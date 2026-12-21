@@ -8568,7 +8568,9 @@
     "humanisme-renaissance"
    ],
    "influences": [
-    "erasme"
+    "erasme",
+    "seneque",
+    "sextus-empiricus"
    ],
    "resume": "Magistrat et maire de Bordeaux, sceptique et tolérant au milieu des guerres de Religion."
   },
@@ -8795,7 +8797,8 @@
    "mort": 1784,
    "pays": "France",
    "courants": [
-    "lumieres-litteraires"
+    "lumieres-litteraires",
+    "philosophie-des-lumieres"
    ],
    "resume": "Directeur de l'Encyclopédie, romancier, critique d'art et philosophe matérialiste."
   },
@@ -9544,9 +9547,15 @@
    "pays": "France",
    "courants": [
     "litterature-engagee",
-    "marxisme-occidental"
+    "marxisme-occidental",
+    "existentialisme",
+    "phenomenologie"
    ],
-   "resume": "Philosophe, romancier et dramaturge de l'existentialisme ; il refuse le prix Nobel en 1964."
+   "resume": "Philosophe, romancier et dramaturge de l'existentialisme ; il refuse le prix Nobel en 1964.",
+   "influences": [
+    "edmund-husserl",
+    "martin-heidegger"
+   ]
   },
   {
    "id": "albert-camus",
@@ -9555,7 +9564,8 @@
    "mort": 1960,
    "pays": "France",
    "courants": [
-    "litterature-engagee"
+    "litterature-engagee",
+    "existentialisme"
    ],
    "resume": "Né en Algérie dans une famille pauvre, résistant, prix Nobel en 1957 ; mort dans un accident de voiture."
   },
@@ -14927,10 +14937,12 @@
    "titre": "Poétique",
    "annee": -335,
    "anneeApprox": true,
-   "auteurs": [],
-   "attribution": "Aristote",
+   "auteurs": [
+    "aristote"
+   ],
    "courants": [
-    "theatre-grec"
+    "theatre-grec",
+    "aristotelisme"
    ],
    "note": "Le premier traité de théorie littéraire : tragédie, mimésis, catharsis."
   },
@@ -14979,10 +14991,12 @@
    "titre": "Les Confessions",
    "annee": 400,
    "anneeApprox": true,
-   "auteurs": [],
-   "attribution": "Augustin d'Hippone",
+   "auteurs": [
+    "augustin"
+   ],
    "courants": [
-    "litterature-latine"
+    "litterature-latine",
+    "patristique"
    ],
    "type": "litterature",
    "note": "Le premier grand récit autobiographique, celui d'une conversion."

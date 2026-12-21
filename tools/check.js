@@ -59,7 +59,7 @@ for (const r of d.personnes) {
   for (const id of src.keys()) if (!st.has(id)) walk(id, []);
 }
 // Champs facultatifs : cases à cocher en booléens, textes en chaînes, genres et domaines connus.
-const DOMS = ['economie', 'politique', 'arts', 'societe', 'technique'];
+const DOMS = ['economie', 'politique', 'arts', 'philosophie', 'societe', 'technique'];
 const TYPES = ['', 'litterature', 'peinture', 'sculpture', 'architecture', 'photographie', 'film', 'spectacle', 'musique'];
 const typed = (c, r, keys, t) => keys.forEach((k) => { if (r[k] != null && typeof r[k] !== t) err(`${c} ${r.id}: ${k} doit être de type ${t}`); });
 for (const c of cols) for (const r of d[c] || []) typed(c, r, ['debutApprox', 'finApprox', 'naissanceApprox', 'mortApprox', 'anneeApprox'], 'boolean');

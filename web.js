@@ -6,7 +6,7 @@
 (() => {
   'use strict';
   // Même ordre que tools/corpus.js : une fiche présente dans deux fichiers est complétée champ par champ.
-  const FICHIERS = ['economie', 'arts', 'politique'];
+  const FICHIERS = ['economie', 'arts', 'philosophie', 'politique'];
   const COLLS = ['familles', 'courants', 'personnes', 'oeuvres', 'evenements'];
   const CLE = 'atlas-courants:lectures';
   const META = Object.freeze({ fromCache: false, hasPendingWrites: false });

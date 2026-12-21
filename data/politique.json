@@ -231,7 +231,8 @@
    "nom": "Contractualisme",
    "famille": "pol-etat",
    "domaines": [
-    "politique"
+    "politique",
+    "philosophie"
    ],
    "debut": 1651,
    "fin": 1789,
@@ -267,7 +268,10 @@
     "droit-naturel-moderne"
    ],
    "oppositions": [],
-   "wiki": "Contrat social"
+   "wiki": "Contrat social",
+   "autresFamilles": [
+    "ph-moderne"
+   ]
   },
   {
    "id": "liberalisme-classique",
@@ -404,7 +408,8 @@
    "nom": "Libéralisme égalitaire",
    "famille": "pol-liberalismes",
    "domaines": [
-    "politique"
+    "politique",
+    "philosophie"
    ],
    "debut": 1971,
    "fin": null,
@@ -436,7 +441,10 @@
    "oppositions": [
     "libertarianisme"
    ],
-   "wiki": "Libéralisme égalitaire"
+   "wiki": "Libéralisme égalitaire",
+   "autresFamilles": [
+    "ph-analytique"
+   ]
   },
   {
    "id": "libertarianisme",
@@ -1320,7 +1328,8 @@
    "nom": "Marxisme occidental et théorie critique",
    "famille": "pol-socialismes",
    "domaines": [
-    "politique"
+    "politique",
+    "philosophie"
    ],
    "debut": 1923,
    "fin": null,
@@ -1355,7 +1364,10 @@
     "marxisme"
    ],
    "oppositions": [],
-   "wiki": "Marxisme occidental"
+   "wiki": "Marxisme occidental",
+   "autresFamilles": [
+    "ph-continentale"
+   ]
   },
   {
    "id": "anarchisme",
@@ -1541,7 +1553,8 @@
    "nom": "Féminismes contemporains",
    "famille": "pol-emancipations",
    "domaines": [
-    "politique"
+    "politique",
+    "philosophie"
    ],
    "debut": 1949,
    "fin": null,
@@ -1570,7 +1583,10 @@
     "feminisme-droits"
    ],
    "oppositions": [],
-   "wiki": "Féminisme"
+   "wiki": "Féminisme",
+   "autresFamilles": [
+    "ph-continentale"
+   ]
   },
   {
    "id": "anticolonialisme",
@@ -1718,11 +1734,13 @@
   {
    "id": "marxisme",
    "autresFamilles": [
-    "pol-socialismes"
+    "pol-socialismes",
+    "ph-continentale"
    ],
    "domaines": [
     "economie",
-    "politique"
+    "politique",
+    "philosophie"
    ]
   },
   {
@@ -1953,7 +1971,8 @@
    "mort": 1679,
    "pays": "Angleterre",
    "courants": [
-    "contractualisme"
+    "contractualisme",
+    "empirisme"
    ],
    "influences": [
     "jean-bodin",
@@ -1969,7 +1988,8 @@
    "pays": "Angleterre",
    "courants": [
     "contractualisme",
-    "liberalisme-classique"
+    "liberalisme-classique",
+    "empirisme"
    ],
    "influences": [
     "hugo-grotius",
@@ -1987,7 +2007,8 @@
    "courants": [
     "contractualisme",
     "republicanisme-classique",
-    "lumieres-litteraires"
+    "lumieres-litteraires",
+    "philosophie-des-lumieres"
    ],
    "influences": [
     "thomas-hobbes",
@@ -2005,7 +2026,8 @@
    "pays": "France",
    "courants": [
     "liberalisme-classique",
-    "lumieres-litteraires"
+    "lumieres-litteraires",
+    "philosophie-des-lumieres"
    ],
    "influences": [
     "john-locke",
@@ -2022,7 +2044,8 @@
    "pays": "France",
    "courants": [
     "liberalisme-classique",
-    "lumieres-litteraires"
+    "lumieres-litteraires",
+    "philosophie-des-lumieres"
    ],
    "influences": [
     "john-locke"
@@ -2217,7 +2240,9 @@
    ],
    "influences": [
     "john-locke",
-    "jean-jacques-rousseau"
+    "jean-jacques-rousseau",
+    "emmanuel-kant",
+    "henry-sidgwick"
    ],
    "resume": "Philosophe de Harvard ; sa Théorie de la justice renouvelle la philosophie politique."
   },
@@ -2257,11 +2282,13 @@
    "mort": null,
    "pays": "États-Unis",
    "courants": [
-    "liberalisme-egalitaire"
+    "liberalisme-egalitaire",
+    "ethique-contemporaine"
    ],
    "influences": [
     "amartya-sen",
-    "john-rawls"
+    "john-rawls",
+    "aristote"
    ],
    "resume": "Philosophe ; dresse une liste des capabilités humaines fondamentales."
   },
@@ -2287,7 +2314,8 @@
    ],
    "influences": [
     "john-locke",
-    "murray-rothbard"
+    "murray-rothbard",
+    "emmanuel-kant"
    ],
    "resume": "Philosophe de Harvard ; défend l'État minimal contre Rawls."
   },
@@ -2600,11 +2628,13 @@
    "mort": 1814,
    "pays": "Allemagne",
    "courants": [
-    "principe-des-nationalites"
+    "principe-des-nationalites",
+    "idealisme-allemand"
    ],
    "influences": [
     "jean-jacques-rousseau",
-    "johann-gottfried-herder"
+    "johann-gottfried-herder",
+    "emmanuel-kant"
    ],
    "resume": "Philosophe ; ses Discours à la nation allemande appellent au réveil national contre Napoléon."
   },
@@ -2998,9 +3028,14 @@
    "mort": 1950,
    "pays": "France",
    "courants": [
-    "democratie-chretienne"
+    "democratie-chretienne",
+    "personnalisme"
    ],
-   "resume": "Philosophe, fondateur de la revue Esprit (1932) et du personnalisme."
+   "resume": "Philosophe, fondateur de la revue Esprit (1932) et du personnalisme.",
+   "influences": [
+    "jacques-maritain",
+    "charles-peguy"
+   ]
   },
   {
    "id": "konrad-adenauer",
@@ -3435,7 +3470,8 @@
    ],
    "influences": [
     "karl-marx",
-    "georg-lukacs"
+    "georg-lukacs",
+    "martin-heidegger"
    ],
    "resume": "Philosophe de l'École de Francfort émigré aux États-Unis, inspirateur de la nouvelle gauche."
   },
@@ -3462,9 +3498,13 @@
    "mort": 1856,
    "pays": "Allemagne",
    "courants": [
-    "anarchisme"
+    "anarchisme",
+    "jeunes-hegeliens"
    ],
-   "resume": "Philosophe de l'égoïsme radical ; inspire l'anarchisme individualiste."
+   "resume": "Philosophe de l'égoïsme radical ; inspire l'anarchisme individualiste.",
+   "influences": [
+    "hegel"
+   ]
   },
   {
    "id": "mikhail-bakounine",
@@ -3654,7 +3694,8 @@
    "mort": 1895,
    "pays": "États-Unis",
    "courants": [
-    "abolitionnisme"
+    "abolitionnisme",
+    "pensee-africaine-americaine"
    ],
    "influences": [
     "william-lloyd-garrison"
@@ -3741,9 +3782,13 @@
    "pays": "France",
    "courants": [
     "feminismes-contemporains",
-    "litterature-engagee"
+    "litterature-engagee",
+    "existentialisme"
    ],
-   "resume": "Philosophe existentialiste ; Le Deuxième Sexe fonde le féminisme contemporain."
+   "resume": "Philosophe existentialiste ; Le Deuxième Sexe fonde le féminisme contemporain.",
+   "influences": [
+    "hegel"
+   ]
   },
   {
    "id": "betty-friedan",
@@ -3819,10 +3864,13 @@
    "mort": null,
    "pays": "États-Unis",
    "courants": [
-    "feminismes-contemporains"
+    "feminismes-contemporains",
+    "post-structuralisme"
    ],
    "influences": [
-    "simone-de-beauvoir"
+    "simone-de-beauvoir",
+    "michel-foucault",
+    "jacques-derrida"
    ],
    "resume": "Philosophe ; analyse le genre comme une performance dans Trouble dans le genre (1990)."
   },
@@ -3835,11 +3883,13 @@
    "courants": [
     "anticolonialisme",
     "droits-civiques",
-    "harlem-renaissance"
+    "harlem-renaissance",
+    "pensee-africaine-americaine"
    ],
    "influences": [
     "frederick-douglass",
-    "gustav-von-schmoller"
+    "gustav-von-schmoller",
+    "william-james"
    ],
    "resume": "Sociologue, cofondateur de la NAACP (1909) et grande figure du panafricanisme."
   },
@@ -3854,7 +3904,8 @@
    ],
    "influences": [
     "giuseppe-mazzini",
-    "leon-tolstoi"
+    "leon-tolstoi",
+    "henry-david-thoreau"
    ],
    "resume": "Avocat, chef du mouvement d'indépendance indien par la non-violence ; assassiné en 1948.",
    "wiki": "Mohandas Karamchand Gandhi"
@@ -3923,7 +3974,8 @@
    "mort": 1972,
    "pays": "Ghana",
    "courants": [
-    "anticolonialisme"
+    "anticolonialisme",
+    "philosophie-africaine"
    ],
    "influences": [
     "web-du-bois",
@@ -3939,10 +3991,12 @@
    "mort": 1961,
    "pays": "Martinique",
    "courants": [
-    "anticolonialisme"
+    "anticolonialisme",
+    "postcolonialisme"
    ],
    "influences": [
-    "aime-cesaire"
+    "aime-cesaire",
+    "jean-paul-sartre"
    ],
    "resume": "Psychiatre engagé aux côtés du FLN algérien ; analyse la violence coloniale."
   },
@@ -4108,13 +4162,16 @@
    "courants": [
     "ecole-classique",
     "liberalisme-classique",
-    "feminisme-droits"
+    "feminisme-droits",
+    "utilitarisme"
    ],
    "influences": [
     "david-ricardo",
     "adam-smith",
     "alexis-de-tocqueville",
-    "saint-simon"
+    "saint-simon",
+    "jeremy-bentham",
+    "auguste-comte"
    ]
   },
   {
@@ -4552,7 +4609,8 @@
     "voltaire"
    ],
    "courants": [
-    "liberalisme-classique"
+    "liberalisme-classique",
+    "philosophie-des-lumieres"
    ],
    "note": "Écrit à l'occasion de l'affaire Calas."
   },
@@ -5467,7 +5525,8 @@
     "emmanuel-mounier"
    ],
    "courants": [
-    "democratie-chretienne"
+    "democratie-chretienne",
+    "personnalisme"
    ],
    "note": "Ni individualisme ni collectivisme : la personne au centre."
   },
@@ -6142,7 +6201,8 @@
     "simone-de-beauvoir"
    ],
    "courants": [
-    "feminismes-contemporains"
+    "feminismes-contemporains",
+    "existentialisme"
    ],
    "note": "La femme construite comme « l'Autre » de l'homme."
   },
@@ -6218,7 +6278,8 @@
     "judith-butler"
    ],
    "courants": [
-    "feminismes-contemporains"
+    "feminismes-contemporains",
+    "post-structuralisme"
    ],
    "note": "Le genre comme performance répétée plutôt que comme essence."
   },
@@ -6331,7 +6392,8 @@
     "frantz-fanon"
    ],
    "courants": [
-    "anticolonialisme"
+    "anticolonialisme",
+    "postcolonialisme"
    ],
    "note": "Préfacé par Sartre : la décolonisation comme lutte, y compris armée."
   },
