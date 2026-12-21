@@ -10,7 +10,7 @@ L'atlas contient aujourd'hui 183 courants, 665 personnes, 832 œuvres et 122 év
 
 - **Frise** : suivre les courants famille par famille, et poser le curseur sur une année pour voir tout ce qui se passait alors.
 - **Graphe** : voir qui a influencé qui, entre courants ou entre personnes.
-- **Carte** : retrouver les courants à leur lieu de naissance, avec les frontières de l'époque.
+- **Carte** : retrouver les courants à leur lieu de naissance, avec les frontières de l'époque, de 10 000 av. J.-C. à aujourd'hui.
 - **Fiches** : lire l'essentiel sur un courant, une personne, une œuvre ou un événement, et savoir où voir les œuvres d'art.
 - **Parcours** : cocher ce qu'on a lu, vu ou écouté, garder ses notes et sa liste « À approfondir ».
 
@@ -37,7 +37,7 @@ La page s'ouvre alors à l'adresse http://localhost:5178. Ouvrir `index.html` d'
 | `index.html`, `app.js` | la page |
 | `web.js` | charge les fiches et garde le suivi de lecture dans le navigateur |
 | `data/` | les fiches, un fichier par domaine |
-| `cartes/` | les fonds de carte, de 1500 à 2012 |
+| `cartes/` | les fonds de carte, de 10 000 av. J.-C. à 2012 |
 | `tools/` | vérification des fiches (`check.js`), fabrication des cartes (`cartes.js`) et petit serveur local (`serve.js`) |
 
 ## Crédits et licences

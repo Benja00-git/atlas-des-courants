@@ -1581,7 +1581,10 @@ function renderParcours() {
 /* ---------- Carte ---------- */
 // Fonds : cartes/AAAA.json, tirés de historical-basemaps (A. Ourednik, GPL-3.0) par tools/cartes.js.
 // Projection de Miller en unités de carte (5000 par radian, y vers le bas) : la même que dans tools/cartes.js.
-const MAP_YEARS = [1500, 1530, 1600, 1650, 1700, 1715, 1783, 1800, 1815, 1871, 1878, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2012];
+// Années négatives : avant notre ère (cartes/-AAAA.json).
+const MAP_YEARS = [-10000, -8000, -5000, -4000, -3000, -2000, -1500, -1000, -700, -500, -400, -323, -300, -200, -100, -1,
+  100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1279, 1300, 1400, 1492,
+  1500, 1530, 1600, 1650, 1700, 1715, 1783, 1800, 1815, 1871, 1878, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2012];
 const MS = 5000;
 const DEG = Math.PI / 180;
 const projX = (lon) => MS * lon * DEG;
@@ -1995,8 +1998,8 @@ function renderMap() {
   el.myr.setAttribute('aria-valuetext', `Année ${fy(Y)}`);
   const my = mapYearFor(Y);
   ensureMap(my);
-  // Avant 1400, aucune carte de l'atlas ne convient : les terres seules, sans frontières ni noms de pays.
-  const old = Y < T0;
+  // Avant la plus ancienne carte (10 000 av. J.-C.) : les terres seules, sans frontières ni noms de pays.
+  const old = Y < MAP_YEARS[0];
   if (old !== mv.old) { mv.old = old; el.mbox.classList.toggle('old', old); if (old && mv.tipKey && mv.tipKey[0] === 'p') mapTipOff(); }
   mv.model = mapModel();
   el.mbox.style.setProperty('--md', `${coarse.matches ? 18 : 14}px`);
@@ -2012,7 +2015,7 @@ function renderMap() {
   }
   el.mly.textContent = fy(Y);
   const shown = mv.year != null ? mv.year : my;
-  el.mnote.textContent = mv.errY === my ? 'Fond de carte indisponible' : old ? `Terres seules : pas de frontières avant ${T0}` : `Frontières de ${fy(shown)}${mv.want != null ? ' · chargement…' : Y < MAP_YEARS[0] ? ' (plus ancienne carte)' : ''}`;
+  el.mnote.textContent = mv.errY === my ? 'Fond de carte indisponible' : old ? `Terres seules : pas de frontières avant ${fy(MAP_YEARS[0])}` : `Frontières de ${fy(shown)}${mv.want != null ? ' · chargement…' : Y < MAP_YEARS[0] ? ' (plus ancienne carte)' : ''}`;
   el.mmsg.hidden = mv.data != null;
   if (!mv.data) el.mmsg.textContent = mv.errY != null ? 'Le fond de carte n’a pas pu être chargé. Changez d’année pour réessayer.' : 'Chargement du fond de carte…';
   const m = mv.model;

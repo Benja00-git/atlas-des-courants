@@ -10,7 +10,10 @@
 const fs = require('fs');
 const path = require('path');
 
-const YEARS = [1500, 1530, 1600, 1650, 1700, 1715, 1783, 1800, 1815, 1871, 1878, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2012];
+// Années négatives : avant notre ère (world_bcAAAA.geojson à la source, cartes/-AAAA.json ici).
+const YEARS = [-10000, -8000, -5000, -4000, -3000, -2000, -1500, -1000, -700, -500, -400, -323, -300, -200, -100, -1,
+  100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1279, 1300, 1400, 1492,
+  1500, 1530, 1600, 1650, 1700, 1715, 1783, 1800, 1815, 1871, 1878, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2012];
 const S = 5000; // unités par radian : 1 unité ≈ 1,3 km à l'équateur
 const TOL = 2.5; // tolérance de simplification, en unités
 const AMIN = 40; // surface minimale d'une île ou d'une enclave gardée, en unités²
@@ -130,7 +133,9 @@ fs.mkdirSync(out, { recursive: true });
 let totalBytes = 0;
 
 for (const year of YEARS) {
-  const g = JSON.parse(fs.readFileSync(path.join(src, `world_${year}.geojson`), 'utf8'));
+  // Les cartes d'avant 1500 ont été ajoutées après les autres : la suite des teintes repart à 1500, comme avant.
+  if (year === 1500) prevColor.clear();
+  const g = JSON.parse(fs.readFileSync(path.join(src, `world_${year < 0 ? `bc${-year}` : year}.geojson`), 'utf8'));
   // 1. Entités et anneaux projetés.
   const feats = [];
   const rings = []; // { f, pts, hole }

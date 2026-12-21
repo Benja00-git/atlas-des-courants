@@ -1,6 +1,6 @@
 # Fonds de carte
 
-Ces 22 fichiers viennent de [historical-basemaps](https://github.com/aourednik/historical-basemaps), d'André Ourednik, sous licence GNU GPL 3.0. Ils ont été modifiés pour l'atlas le 20 décembre 2026 :
+Ces 54 fichiers viennent de [historical-basemaps](https://github.com/aourednik/historical-basemaps), d'André Ourednik, sous licence GNU GPL 3.0. Ils vont de 10 000 av. J.-C. à 2012 et ont été modifiés pour l'atlas les 20 et 21 décembre 2026 :
 
 - projection de Miller, avec des coordonnées entières ;
 - contours simplifiés, et petites îles retirées ;
