@@ -2981,7 +2981,7 @@ function openData() {
   const imp = !readOnly || lectOn();
   const has = `${plural(n, 'élément', 'éléments')} : ${plural(data.familles.size, 'famille', 'familles')}, ${plural(data.courants.size, 'courant', 'courants')}, ${plural(data.personnes.size, 'personne', 'personnes')}, ${plural(data.oeuvres.size, 'œuvre', 'œuvres')} et ${plural(data.evenements.size, 'événement', 'événements')}`;
   el.dlg.innerHTML = `<div class="dh"><h3>Données</h3><button type="button" class="x" data-dlg="close" aria-label="Fermer">×</button></div>
-<p>${WEB ? `L’atlas contient ${has}. Ses fiches sont en lecture seule sur cette page.` : `La base contient ${has}. Elle est enregistrée avec l’outil et vous suit sur tous vos appareils.`}</p>${lectOn() ? `<p>Votre suivi de lecture porte sur ${plural(nl, 'élément', 'éléments')} ; ${WEB ? 'il est enregistré dans ce navigateur, sur cet appareil seulement.' : 'il fait partie de l’export, sous « lectures ».'}</p>` : ''}
+<p>${WEB ? `L’atlas contient ${has}. Ses fiches sont en lecture seule sur cette page.` : `La base contient ${has}. Elle est enregistrée avec l’outil et vous suit sur tous vos appareils.`}</p>${lectOn() ? `<p>Votre suivi de lecture porte sur ${plural(nl, 'élément', 'éléments')} ; ${WEB ? (WEB.ou ? WEB.ou() : 'il est enregistré dans ce navigateur, sur cet appareil seulement.') : 'il fait partie de l’export, sous « lectures ».'}</p>` : ''}
 <h4>Exporter${WEB ? ' mon suivi' : ''}</h4>
 <p>${WEB ? 'Copiez ce texte pour garder une sauvegarde, ou pour retrouver votre suivi sur un autre appareil.' : 'Copiez ce texte pour garder une sauvegarde ou retravailler les données ailleurs.'}</p>
 <textarea id="exp" rows="5" readonly aria-label="${WEB ? 'Suivi de lecture' : 'Données'} au format JSON"></textarea>
