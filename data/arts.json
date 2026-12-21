@@ -8276,7 +8276,8 @@
    "mort": 762,
    "pays": "Chine",
    "courants": [
-    "poesie-tang"
+    "poesie-tang",
+    "tang"
    ],
    "resume": "Le « poète immortel », vagabond et buveur légendaire."
   },
@@ -8287,7 +8288,8 @@
    "mort": 770,
    "pays": "Chine",
    "courants": [
-    "poesie-tang"
+    "poesie-tang",
+    "tang"
    ],
    "influences": [
     "li-bai"
@@ -8318,7 +8320,8 @@
    "mortApprox": true,
    "pays": "Japon",
    "courants": [
-    "litterature-heian"
+    "litterature-heian",
+    "japon-ancien"
    ],
    "resume": "Dame de compagnie de l'impératrice Teishi, esprit vif et moqueur."
   },
@@ -8331,7 +8334,8 @@
    "mortApprox": true,
    "pays": "Japon",
    "courants": [
-    "litterature-heian"
+    "litterature-heian",
+    "japon-ancien"
    ],
    "resume": "Dame de la cour de l'impératrice Shōshi, autrice du Dit du Genji."
   },
@@ -11984,7 +11988,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-mesopotamienne"
+    "sculpture-mesopotamienne",
+    "sumer"
    ],
    "type": "sculpture",
    "conservation": "Musée national d'Irak",
@@ -11999,7 +12004,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-mesopotamienne"
+    "sculpture-mesopotamienne",
+    "sumer"
    ],
    "type": "sculpture",
    "conservation": "Musée du Louvre",
@@ -12011,10 +12017,12 @@
    "titre": "Stèle du Code de Hammurabi",
    "annee": -1750,
    "anneeApprox": true,
-   "auteurs": [],
-   "attribution": "Anonyme",
+   "auteurs": [
+    "hammurabi"
+   ],
    "courants": [
-    "sculpture-mesopotamienne"
+    "sculpture-mesopotamienne",
+    "babylone-ancienne"
    ],
    "type": "sculpture",
    "conservation": "Musée du Louvre",
@@ -12029,7 +12037,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-mesopotamienne"
+    "sculpture-mesopotamienne",
+    "assyrie"
    ],
    "type": "sculpture",
    "conservation": "Musée du Louvre",
@@ -12059,7 +12068,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-egyptienne"
+    "sculpture-egyptienne",
+    "egypte-ancien-empire"
    ],
    "type": "sculpture",
    "conservation": "Plateau de Gizeh",
@@ -12074,7 +12084,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-egyptienne"
+    "sculpture-egyptienne",
+    "egypte-ancien-empire"
    ],
    "type": "sculpture",
    "conservation": "Musée du Louvre",
@@ -12089,7 +12100,8 @@
    "auteurs": [],
    "attribution": "Atelier du sculpteur Thoutmôsis",
    "courants": [
-    "sculpture-egyptienne"
+    "sculpture-egyptienne",
+    "egypte-nouvel-empire"
    ],
    "type": "sculpture",
    "conservation": "Neues Museum",
@@ -12104,7 +12116,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-egyptienne"
+    "sculpture-egyptienne",
+    "egypte-nouvel-empire"
    ],
    "type": "sculpture",
    "conservation": "Temple d'Abou Simbel",
@@ -12134,7 +12147,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-chinoise"
+    "sculpture-chinoise",
+    "qin"
    ],
    "type": "sculpture",
    "conservation": "Musée du mausolée de Qin Shi Huang",
@@ -12164,7 +12178,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-grecque"
+    "sculpture-grecque",
+    "grece-classique"
    ],
    "type": "sculpture",
    "conservation": "Musée archéologique de Delphes",
@@ -12196,7 +12211,8 @@
    ],
    "attribution": "Phidias et son atelier",
    "courants": [
-    "sculpture-grecque"
+    "sculpture-grecque",
+    "grece-classique"
    ],
    "type": "sculpture",
    "conservation": "British Museum et musée de l'Acropole",
@@ -12226,7 +12242,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-hellenistique"
+    "sculpture-hellenistique",
+    "monde-hellenistique"
    ],
    "type": "sculpture",
    "conservation": "Pergamonmuseum (en travaux, réouverture annoncée pour le 4 juin 2027)",
@@ -12241,7 +12258,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-hellenistique"
+    "sculpture-hellenistique",
+    "monde-hellenistique"
    ],
    "type": "sculpture",
    "conservation": "Musée du Louvre",
@@ -12256,7 +12274,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-hellenistique"
+    "sculpture-hellenistique",
+    "monde-hellenistique"
    ],
    "type": "sculpture",
    "conservation": "Musée du Louvre",
@@ -12285,7 +12304,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-romaine"
+    "sculpture-romaine",
+    "empire-romain"
    ],
    "type": "sculpture",
    "conservation": "Musée de l'Ara Pacis",
@@ -12300,7 +12320,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-romaine"
+    "sculpture-romaine",
+    "empire-romain"
    ],
    "type": "sculpture",
    "conservation": "Musées du Vatican",
@@ -12314,7 +12335,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-romaine"
+    "sculpture-romaine",
+    "empire-romain"
    ],
    "type": "sculpture",
    "conservation": "Forum de Trajan",
@@ -12344,7 +12366,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-bouddhique"
+    "sculpture-bouddhique",
+    "empire-gupta"
    ],
    "type": "sculpture",
    "conservation": "Musée archéologique de Sarnath",
@@ -12358,7 +12381,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-bouddhique"
+    "sculpture-bouddhique",
+    "tang"
    ],
    "type": "sculpture",
    "conservation": "Grottes de Longmen",
@@ -12372,7 +12396,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "sculpture-bouddhique"
+    "sculpture-bouddhique",
+    "japon-ancien"
    ],
    "type": "sculpture",
    "conservation": "Temple Tōdai-ji",
@@ -13077,7 +13102,8 @@
    "auteurs": [],
    "attribution": "Anonyme (Ife)",
    "courants": [
-    "sculpture-ife-benin"
+    "sculpture-ife-benin",
+    "ife-benin"
    ],
    "type": "sculpture",
    "conservation": "British Museum",
@@ -13092,7 +13118,8 @@
    "auteurs": [],
    "attribution": "Anonyme (cour du Bénin)",
    "courants": [
-    "sculpture-ife-benin"
+    "sculpture-ife-benin",
+    "ife-benin"
    ],
    "type": "sculpture",
    "conservation": "British Museum",
@@ -13107,7 +13134,8 @@
    "auteurs": [],
    "attribution": "Anonyme (cour du Bénin)",
    "courants": [
-    "sculpture-ife-benin"
+    "sculpture-ife-benin",
+    "ife-benin"
    ],
    "type": "sculpture",
    "conservation": "British Museum, musée d'Ethnologie de Berlin et autres",
@@ -14779,7 +14807,8 @@
    "auteurs": [],
    "attribution": "Sîn-leqi-unninni (version standard)",
    "courants": [
-    "litterature-proche-orient"
+    "litterature-proche-orient",
+    "babylone-ancienne"
    ],
    "type": "litterature",
    "conservation": "Tablettes de la bibliothèque d'Assurbanipal, British Museum",
@@ -14794,7 +14823,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "litterature-proche-orient"
+    "litterature-proche-orient",
+    "egypte-nouvel-empire"
    ],
    "type": "litterature",
    "conservation": "British Museum",
@@ -14809,7 +14839,8 @@
    "auteurs": [],
    "attribution": "Homère",
    "courants": [
-    "epopee-grecque"
+    "epopee-grecque",
+    "grece-classique"
    ],
    "type": "litterature",
    "note": "La colère d'Achille pendant la guerre de Troie."
@@ -14822,7 +14853,8 @@
    "auteurs": [],
    "attribution": "Homère",
    "courants": [
-    "epopee-grecque"
+    "epopee-grecque",
+    "grece-classique"
    ],
    "type": "litterature",
    "note": "Le retour d'Ulysse à Ithaque, au terme de dix ans d'errance."
@@ -14967,7 +14999,8 @@
     "virgile"
    ],
    "courants": [
-    "litterature-latine"
+    "litterature-latine",
+    "empire-romain"
    ],
    "type": "litterature",
    "note": "Le Troyen Énée fuit Troie en flammes pour fonder en Italie la lignée des Romains."
@@ -15050,7 +15083,8 @@
     "sei-shonagon"
    ],
    "courants": [
-    "litterature-heian"
+    "litterature-heian",
+    "japon-ancien"
    ],
    "type": "litterature",
    "note": "Listes, anecdotes et impressions : un ancêtre de l'essai."
@@ -15065,7 +15099,8 @@
     "murasaki-shikibu"
    ],
    "courants": [
-    "litterature-heian"
+    "litterature-heian",
+    "japon-ancien"
    ],
    "type": "litterature",
    "note": "Les amours du prince Genji en cinquante-quatre chapitres."
@@ -15146,7 +15181,8 @@
    "auteurs": [],
    "attribution": "Anonyme (attribuée à Turold)",
    "courants": [
-    "litterature-medievale"
+    "litterature-medievale",
+    "royaume-france"
    ],
    "type": "litterature",
    "conservation": "Bodleian Library (manuscrit d'Oxford)",

@@ -1916,7 +1916,8 @@
    "mort": 1715,
    "pays": "France",
    "courants": [
-    "absolutisme"
+    "absolutisme",
+    "royaume-france"
    ],
    "resume": "Roi de France de 1643 à 1715 ; incarne la monarchie absolue à Versailles."
   },
@@ -4969,7 +4970,8 @@
    ],
    "courants": [
     "republicanisme-classique",
-    "liberalisme-classique"
+    "liberalisme-classique",
+    "etats-unis"
    ],
    "note": "Rédigée pour l'essentiel par Jefferson : égalité des hommes, droits inaliénables, droit de renverser un gouvernement tyrannique."
   },

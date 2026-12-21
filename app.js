@@ -10,9 +10,9 @@ const EROW = 26;
 const COLLS = ['familles', 'courants', 'personnes', 'oeuvres', 'evenements'];
 const KIND = { familles: 'Famille de courants', courants: 'Courant', personnes: 'Personne', oeuvres: 'Œuvre', evenements: 'Événement' };
 const NEWLBL = { familles: 'Nouvelle famille', courants: 'Nouveau courant', personnes: 'Nouvelle personne', oeuvres: 'Nouvelle œuvre', evenements: 'Nouvel événement' };
-const DOMAINES = { economie: 'Économie', politique: 'Politique', arts: 'Arts', philosophie: 'Philosophie', societe: 'Société', technique: 'Technique' };
+const DOMAINES = { economie: 'Économie', politique: 'Politique', arts: 'Arts', philosophie: 'Philosophie', civilisations: 'Civilisations', societe: 'Société', technique: 'Technique' };
 const DOM_ORDER = Object.keys(DOMAINES);
-const SUBS = { economie: 'courants de pensée, de l’école de Salamanque à aujourd’hui', politique: 'idées et régimes, de Machiavel à aujourd’hui', arts: 'peinture, sculpture, musique et littérature, des grottes ornées à aujourd’hui', philosophie: 'traditions de pensée du monde entier, des présocratiques et des Upanishads à aujourd’hui' };
+const SUBS = { economie: 'courants de pensée, de l’école de Salamanque à aujourd’hui', politique: 'idées et régimes, de Machiavel à aujourd’hui', arts: 'peinture, sculpture, musique et littérature, des grottes ornées à aujourd’hui', philosophie: 'traditions de pensée du monde entier, des présocratiques et des Upanishads à aujourd’hui', civilisations: 'États, empires et civilisations du monde entier, de Sumer au XXe siècle' };
 const SLOTS = ['Gris', 'Bleu', 'Orange', 'Turquoise', 'Jaune', 'Rose', 'Vert', 'Violet', 'Rouge'];
 const REPERES = {
   economie: [
@@ -75,12 +75,29 @@ const REPERES = {
     [1929, 'Manifeste du Cercle de Vienne ; débat de Davos'],
     [1966, 'Foucault, Les Mots et les Choses'],
   ],
+  civilisations: [
+    [-3300, 'Invention de l’écriture à Uruk'],
+    [-2560, 'Pyramide de Khéops'],
+    [-1274, 'Bataille de Qadesh'],
+    [-500, 'Perse achéménide, cités grecques, Zhou'],
+    [-221, 'Unification de la Chine par Qin'],
+    [117, 'Rome à son apogée, Han, Kouchans, Parthes'],
+    [476, 'Fin de l’Empire romain d’Occident'],
+    [800, 'Charlemagne, Abbassides, Tang'],
+    [1206, 'Gengis Khan unifie les Mongols'],
+    [1324, 'Pèlerinage de Mansa Moussa'],
+    [1453, 'Prise de Constantinople'],
+    [1521, 'Chute de Tenochtitlan'],
+    [1600, 'Ottomans, Safavides, Moghols, Ming'],
+    [1868, 'Restauration de Meiji'],
+  ],
 };
 // Périodes proposées : chaque domaine peut avoir les siennes ; « Tout » va du premier courant du domaine à aujourd'hui.
 const PRESETS = {
   _: [['all', 'Tout', null, null], ['p1', '1500–1800', 1500, 1800], ['p2', '1750–1914', 1750, 1914], ['p3', '1870–1945', 1870, 1945], ['p4', 'Depuis 1930', 1930, null]],
   arts: [['all', 'Tout', null, null], ['a0', 'Origines', null, 1400], ['a1', '1400–1800', 1400, 1800], ['a2', '1750–1914', 1750, 1914], ['a3', 'Depuis 1900', 1900, null]],
   philosophie: [['all', 'Tout', null, null], ['h0', 'Antiquité', null, 500], ['h1', '500–1600', 500, 1600], ['h2', '1600–1900', 1600, 1900], ['h3', 'Depuis 1850', 1850, null]],
+  civilisations: [['all', 'Tout', null, null], ['c0', 'Antiquité', null, 500], ['c1', '500–1500', 500, 1500], ['c2', '1400–1800', 1400, 1800], ['c3', 'Depuis 1750', 1750, null]],
 };
 const presetsOf = (d) => PRESETS[d] || PRESETS._;
 const PRESET_KEYS = new Set(Object.values(PRESETS).flat().map((x) => x[0]));
@@ -198,13 +215,13 @@ const OTHER_REGION = 'Autres régions';
 const COUNTRY = {};
 [
   'France,Royaume-Uni,Angleterre,Écosse,Pays de Galles,Irlande,Belgique,Pays-Bas,Luxembourg,Espagne,Portugal,Italie,Suisse,Savoie',
-  'Allemagne,Autriche,Hongrie,Pologne,Tchéquie,République tchèque,Slovaquie,Russie,URSS,Ukraine,Roumanie,Bulgarie,Yougoslavie,Serbie,Croatie,Slovénie,Prusse,Bohême,Autriche-Hongrie,Lituanie,Lettonie,Estonie,Grèce,Chypre,Géorgie',
+  'Allemagne,Autriche,Hongrie,Pologne,Tchéquie,République tchèque,Slovaquie,Russie,URSS,Ukraine,Roumanie,Bulgarie,Yougoslavie,Serbie,Croatie,Slovénie,Prusse,Bohême,Autriche-Hongrie,Lituanie,Lettonie,Estonie,Grèce,Chypre,Géorgie,Macédoine du Nord',
   'Suède,Norvège,Danemark,Finlande,Islande',
   'États-Unis,Canada',
-  'Mexique,Chili,Argentine,Brésil,Colombie,Pérou,Venezuela,Uruguay,Cuba,Bolivie,Équateur,Paraguay,Nicaragua,Haïti,Martinique,Guadeloupe,Guyane,Jamaïque,Trinité-et-Tobago',
-  'Égypte,Sénégal,Afrique du Sud,Nigeria,Algérie,Maroc,Tunisie,Ghana,Kenya,Éthiopie,Tanzanie,République démocratique du Congo,Bénin,Cameroun',
+  'Mexique,Chili,Argentine,Brésil,Colombie,Pérou,Venezuela,Uruguay,Cuba,Bolivie,Équateur,Paraguay,Nicaragua,Haïti,Martinique,Guadeloupe,Guyane,Jamaïque,Trinité-et-Tobago,Guatemala,Honduras',
+  'Égypte,Sénégal,Afrique du Sud,Nigeria,Algérie,Maroc,Tunisie,Ghana,Kenya,Éthiopie,Tanzanie,République démocratique du Congo,Bénin,Cameroun,Mali,Angola,Soudan,Mauritanie,Guinée,Tchad,Zimbabwe',
   'Israël,Iran,Turquie,Liban,Arabie saoudite,Irak,Syrie,Jordanie',
-  'Inde,Chine,Japon,Corée,Corée du Sud,Indonésie,Bangladesh,Pakistan,Viêt Nam,Vietnam,Singapour,Afghanistan,Ouzbékistan,Kazakhstan',
+  'Inde,Chine,Japon,Corée,Corée du Sud,Indonésie,Bangladesh,Pakistan,Viêt Nam,Vietnam,Singapour,Afghanistan,Ouzbékistan,Kazakhstan,Mongolie,Cambodge,Thaïlande,Sri Lanka,Kirghizistan,Corée du Nord,Birmanie',
   'Australie,Nouvelle-Zélande,Polynésie française',
 ].forEach((s, i) => s.split(',').forEach((c) => { COUNTRY[norm(c)] = REGIONS[i]; }));
 const CITY = { londres: 'Royaume-Uni', edimbourg: 'Royaume-Uni', glasgow: 'Royaume-Uni', manchester: 'Royaume-Uni', paris: 'France', versailles: 'France', lyon: 'France', philadelphie: 'États-Unis', 'new york': 'États-Unis', washington: 'États-Unis', chicago: 'États-Unis', boston: 'États-Unis', 'bretton woods': 'États-Unis', vienne: 'Autriche', berlin: 'Allemagne', francfort: 'Allemagne', petrograd: 'Russie', moscou: 'Russie', 'saint-petersbourg': 'Russie', stockholm: 'Suède', geneve: 'Suisse', lausanne: 'Suisse', 'mont-pelerin': 'Suisse', salamanque: 'Espagne', madrid: 'Espagne', barcelone: 'Espagne', santiago: 'Chili', 'buenos aires': 'Argentine', potosi: 'Bolivie', florence: 'Italie', rome: 'Italie', milan: 'Italie', turin: 'Italie', munich: 'Allemagne', weimar: 'Allemagne', gotha: 'Allemagne', bonn: 'Allemagne', 'la haye': 'Pays-Bas', amsterdam: 'Pays-Bas', bruxelles: 'Belgique', oslo: 'Norvège', pekin: 'Chine', 'yan an': 'Chine', delhi: 'Inde', 'new delhi': 'Inde', bandung: 'Indonésie', alger: 'Algérie', accra: 'Ghana', montgomery: 'États-Unis', amiens: 'France' };
@@ -390,7 +407,7 @@ function workVisible(w) {
 }
 // Les événements servent de contexte à tous les domaines, sauf ceux des arts : ils restent dans leur domaine,
 // pour ne pas encombrer les frises de l'économie et de la politique.
-const EV_OWN = new Set(['arts', 'philosophie']);
+const EV_OWN = new Set(['arts', 'philosophie', 'civilisations']);
 const evShared = (e, doms) => !EV_OWN.has(e.domaine) || doms.has(e.domaine);
 const evInDom = (e) => evShared(e, new Set([ui.domain]));
 function eventVisible(e) {
@@ -1624,7 +1641,8 @@ for (const s of ('Paris 48.86 2.35|Versailles 48.80 2.13|Saint-Cloud 48.84 2.22|
   + '|Pékin 39.90 116.40|Shanghai 31.23 121.47|Nankin 32.06 118.80|Canton 23.13 113.26|Hong Kong 22.32 114.17|Yan’an 36.59 109.49|Tokyo 35.68 139.69|Kyoto 35.01 135.77|Osaka 34.69 135.50|Séoul 37.57 126.98|Hanoï 21.03 105.85|Saïgon 10.82 106.63|Singapour 1.35 103.82|Jakarta -6.21 106.85|Bandung -6.92 107.62|Manille 14.60 120.98'
   + '|Sydney -33.87 151.21|Melbourne -37.81 144.96|Canberra -35.28 149.13|Wellington -41.29 174.78|Auckland -36.85 174.76|Papeete -17.54 -149.57'
   + '|New York 40.71 -74.01|Boston 42.36 -71.06|Philadelphie 39.95 -75.17|Washington 38.91 -77.04|Chicago 41.88 -87.63|Detroit 42.33 -83.05|Pittsburgh 40.44 -80.00|Atlanta 33.75 -84.39|Montgomery 32.38 -86.30|Seneca Falls 42.91 -76.80|Bretton Woods 44.26 -71.44|Los Angeles 34.05 -118.24|San Francisco 37.77 -122.42|Montréal 45.50 -73.57|Québec 46.81 -71.21|Toronto 43.65 -79.38|Ottawa 45.42 -75.70'
-  + '|Mexico 19.43 -99.13|La Havane 23.11 -82.37|Port-au-Prince 18.54 -72.34|Saint-Domingue 19.76 -72.20|Fort-de-France 14.60 -61.07|Basse-Terre 16.00 -61.73|Cayenne 4.92 -52.33|Kingston 17.97 -76.79|Port-d’Espagne 10.65 -61.51|Managua 12.11 -86.24|Bogota 4.71 -74.07|Caracas 10.48 -66.90|Quito -0.18 -78.47|Lima -12.05 -77.04|La Paz -16.50 -68.15|Potosí -19.58 -65.75|Santiago -33.45 -70.67|Buenos Aires -34.60 -58.38|Montevideo -34.90 -56.16|Asuncion -25.26 -57.58|Rio de Janeiro -22.91 -43.17|São Paulo -23.55 -46.63|Medellín 6.24 -75.58|Baltimore 39.29 -76.61|Davos 46.80 9.84|Xi’an 34.34 108.94|Nicosie 35.17 33.36|Kinshasa -4.32 15.31|Porto-Novo 6.50 2.60|Yaoundé 3.87 11.52|Tachkent 41.30 69.24|Astana 51.17 71.45').split('|')) {
+  + '|Mexico 19.43 -99.13|La Havane 23.11 -82.37|Port-au-Prince 18.54 -72.34|Saint-Domingue 19.76 -72.20|Fort-de-France 14.60 -61.07|Basse-Terre 16.00 -61.73|Cayenne 4.92 -52.33|Kingston 17.97 -76.79|Port-d’Espagne 10.65 -61.51|Managua 12.11 -86.24|Bogota 4.71 -74.07|Caracas 10.48 -66.90|Quito -0.18 -78.47|Lima -12.05 -77.04|La Paz -16.50 -68.15|Potosí -19.58 -65.75|Santiago -33.45 -70.67|Buenos Aires -34.60 -58.38|Montevideo -34.90 -56.16|Asuncion -25.26 -57.58|Rio de Janeiro -22.91 -43.17|São Paulo -23.55 -46.63|Medellín 6.24 -75.58|Baltimore 39.29 -76.61|Davos 46.80 9.84|Xi’an 34.34 108.94|Nicosie 35.17 33.36|Kinshasa -4.32 15.31|Porto-Novo 6.50 2.60|Yaoundé 3.87 11.52|Tachkent 41.30 69.24|Astana 51.17 71.45'
+  + '|Qadesh 34.56 36.52|Actium 38.95 20.77|Verdun 49.16 5.38|Lindisfarne 55.68 -1.80|Hastings 50.91 0.49|Palos de la Frontera 37.23 -6.89|Lublin 51.25 22.57|Talas 42.52 72.24|Malazgirt 39.14 42.54|Aïn Djalout 32.55 35.36|Tchaldiran 39.07 44.38|Jhelum 32.94 73.73|Dhauli 20.19 85.84|Panipat 29.39 76.97|Talikota 16.47 76.31|Palashi 23.80 88.25|Meerut 28.98 77.71|Fukuoka 33.59 130.40|Busan 35.18 129.08|Sekigahara 35.36 136.47|Adoua 14.17 38.90|Cajamarca -7.16 -78.51|Bichkek 42.87 74.59|Phnom Penh 11.56 104.92|Bamako 12.64 -8.00|Guatemala 14.63 -90.51|Oulan-Bator 47.92 106.92|Bangkok 13.76 100.50|Luanda -8.84 13.23|Colombo 6.93 79.85|Khartoum 15.50 32.56|Nouakchott 18.08 -15.98|Conakry 9.64 -13.58|N’Djamena 12.13 15.06|Harare -17.83 31.05|Skopje 42.00 21.43|Pyongyang 39.02 125.75|Naypyidaw 19.76 96.08|Tegucigalpa 14.07 -87.19').split('|')) {
   const m = /^(.+) (-?[\d.]+) (-?[\d.]+)$/.exec(s);
   if (m) GEO.set(norm(m[1]), [Number(m[2]), Number(m[3])]);
 }
@@ -1634,7 +1652,8 @@ for (const s of ('France:Paris|Royaume-Uni:Londres|Angleterre:Londres|Écosse:É
   + '|Roumanie:Bucarest|Bulgarie:Sofia|Yougoslavie:Belgrade|Serbie:Belgrade|Croatie:Zagreb|Slovénie:Ljubljana|Lituanie:Vilnius|Lettonie:Riga|Estonie:Tallinn|Grèce:Athènes|Géorgie:Tbilissi|Suède:Stockholm|Norvège:Oslo|Danemark:Copenhague|Finlande:Helsinki|Islande:Reykjavik'
   + '|États-Unis:Washington|Canada:Ottawa|Mexique:Mexico|Cuba:La Havane|Haïti:Port-au-Prince|Martinique:Fort-de-France|Guadeloupe:Basse-Terre|Guyane:Cayenne|Jamaïque:Kingston|Trinité-et-Tobago:Port-d’Espagne|Nicaragua:Managua|Colombie:Bogota|Venezuela:Caracas|Équateur:Quito|Pérou:Lima|Bolivie:La Paz|Chili:Santiago|Argentine:Buenos Aires|Uruguay:Montevideo|Paraguay:Asuncion|Brésil:Rio de Janeiro'
   + '|Égypte:Le Caire|Tunisie:Tunis|Algérie:Alger|Maroc:Rabat|Sénégal:Dakar|Nigeria:Lagos|Ghana:Accra|Éthiopie:Addis-Abeba|Kenya:Nairobi|Tanzanie:Dar es Salaam|Afrique du Sud:Pretoria'
-  + '|Israël:Jérusalem|Liban:Beyrouth|Syrie:Damas|Irak:Bagdad|Iran:Téhéran|Turquie:Ankara|Empire ottoman:Istanbul|Arabie saoudite:Riyad|Pakistan:Karachi|Inde:New Delhi|Bangladesh:Dacca|Chine:Pékin|Japon:Tokyo|Corée:Séoul|Corée du Sud:Séoul|Viêt Nam:Hanoï|Vietnam:Hanoï|Singapour:Singapour|Indonésie:Jakarta|Philippines:Manille|Australie:Canberra|Nouvelle-Zélande:Wellington|Jordanie:Amman|Afghanistan:Kaboul|Polynésie française:Papeete|Chypre:Nicosie|République démocratique du Congo:Kinshasa|Bénin:Porto-Novo|Cameroun:Yaoundé|Ouzbékistan:Tachkent|Kazakhstan:Astana').split('|')) {
+  + '|Israël:Jérusalem|Liban:Beyrouth|Syrie:Damas|Irak:Bagdad|Iran:Téhéran|Turquie:Ankara|Empire ottoman:Istanbul|Arabie saoudite:Riyad|Pakistan:Karachi|Inde:New Delhi|Bangladesh:Dacca|Chine:Pékin|Japon:Tokyo|Corée:Séoul|Corée du Sud:Séoul|Viêt Nam:Hanoï|Vietnam:Hanoï|Singapour:Singapour|Indonésie:Jakarta|Philippines:Manille|Australie:Canberra|Nouvelle-Zélande:Wellington|Jordanie:Amman|Afghanistan:Kaboul|Polynésie française:Papeete|Chypre:Nicosie|République démocratique du Congo:Kinshasa|Bénin:Porto-Novo|Cameroun:Yaoundé|Ouzbékistan:Tachkent|Kazakhstan:Astana'
+  + '|Kirghizistan:Bichkek|Cambodge:Phnom Penh|Mali:Bamako|Guatemala:Guatemala|Mongolie:Oulan-Bator|Thaïlande:Bangkok|Angola:Luanda|Sri Lanka:Colombo|Soudan:Khartoum|Mauritanie:Nouakchott|Guinée:Conakry|Tchad:N’Djamena|Zimbabwe:Harare|Macédoine du Nord:Skopje|Corée du Nord:Pyongyang|Birmanie:Naypyidaw|Honduras:Tegucigalpa').split('|')) {
   const [p, v] = s.split(':');
   const c = GEO.get(norm(v));
   if (c) CAPS.set(norm(p), c);
@@ -2238,6 +2257,8 @@ function ficheCourant(c) {
   const opp = [...oppIds].map((x) => data.courants.get(x)).filter(Boolean);
   const lieux = placesText(c.lieux);
   const cDoms = new Set(famsOf(c).map((x) => famDom(data.familles.get(x))));
+  // Une civilisation n'a pas d'« idées » ni d'adversaires d'école : ses rubriques changent de nom.
+  const civ = cDoms.size === 1 && cDoms.has('civilisations');
   const tNear = Math.max(10, tolAt(c.debut));
   const near = Number.isFinite(c.debut) ? [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && evShared(e, cDoms) && e.debut >= c.debut - tNear && e.debut <= c.debut + tNear / 2).sort((a, b) => a.debut - b.debut) : [];
   const fams = famsOf(c).map((x) => data.familles.get(x)).filter(Boolean).sort((a, b) => (famDom(b) === ui.domain) - (famDom(a) === ui.domain));
@@ -2249,12 +2270,12 @@ function ficheCourant(c) {
 <p class="meta">${esc(period(c.debut, c.debutApprox, c.fin, c.finApprox))}${lieux ? ` · ${esc(lieux)}` : ''}</p>
 ${c.resume ? `<p class="lead">${esc(c.resume)}</p>` : ''}
 ${actions(c.debut, (pg || ui.view === 'carte' || ui.view === 'parcours' ? '' : lineageBtn()) + (arr(c.lieux).some(geoOf) ? MAP_BTN : ''))}
-${arr(c.idees).length ? `<h3>Idées clés</h3><ul class="ideas">${arr(c.idees).map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}
+${arr(c.idees).length ? `<h3>${civ ? 'Traits marquants' : 'Idées clés'}</h3><ul class="ideas">${arr(c.idees).map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}
 <h3>Figures (${figs.length})</h3>${lifeList(figs, num(c.debut, NOW), endC(c), colC(c))}
 <button type="button" class="add" data-act="new" data-coll="personnes" data-edit>+ Ajouter une figure</button>
 <h3>Œuvres (${wks.length})</h3>${worksList(wks)}
 <button type="button" class="add" data-act="new" data-coll="oeuvres" data-edit>+ Ajouter une œuvre</button>
-<h3>Filiation</h3><dl class="fil">${filRow('Hérite de', inh)}${filRow('A influencé', kids)}${filRow('S’oppose à', opp)}</dl>
+<h3>Filiation</h3><dl class="fil">${filRow('Hérite de', inh)}${filRow('A influencé', kids)}${filRow(civ ? 'Affronte' : 'S’oppose à', opp)}</dl>
 ${gbtn}
 ${near.length ? `<h3>Contexte à son apparition</h3><ul class="items">${near.map(evItem).join('')}</ul>` : ''}
 ${ficheEnd('courants', c, c.wiki || nameOf(c))}`;

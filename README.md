@@ -1,10 +1,10 @@
 # Atlas des courants
 
-Un atlas interactif pour apprendre l'histoire par ses courants : écoles de pensée économique, doctrines et régimes politiques, mouvements de la peinture, de la sculpture, de la musique et de la littérature, traditions philosophiques du monde entier.
+Un atlas interactif pour apprendre l'histoire par ses courants : écoles de pensée économique, doctrines et régimes politiques, mouvements de la peinture, de la sculpture, de la musique et de la littérature, traditions philosophiques et civilisations du monde entier.
 
 **[Ouvrir l'atlas](https://benja00-git.github.io/atlas-des-courants/)**
 
-L'atlas contient aujourd'hui 265 courants, 904 personnes, 1 072 œuvres et 148 événements.
+L'atlas contient aujourd'hui 382 courants, 1 082 personnes, 1 169 œuvres et 214 événements.
 
 ## Ce qu'on peut y faire
 

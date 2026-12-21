@@ -3396,7 +3396,8 @@
    "pays": "Grèce",
    "courants": [
     "platonisme",
-    "socratisme"
+    "socratisme",
+    "grece-classique"
    ],
    "resume": "Disciple de Socrate, fondateur de l’Académie, auteur de dialogues qui ont façonné toute la philosophie occidentale.",
    "naissanceApprox": true,
@@ -3414,7 +3415,8 @@
    "mort": -322,
    "pays": "Grèce",
    "courants": [
-    "aristotelisme"
+    "aristotelisme",
+    "grece-classique"
    ],
    "resume": "Élève de Platon et précepteur d’Alexandre ; logique, physique, biologie, morale, politique, poétique.",
    "influences": [
@@ -3539,7 +3541,8 @@
    "mort": 65,
    "pays": "Espagne",
    "courants": [
-    "stoicisme"
+    "stoicisme",
+    "empire-romain"
    ],
    "resume": "Philosophe, dramaturge et précepteur de Néron, qui le contraint au suicide.",
    "naissanceApprox": true,
@@ -3571,11 +3574,13 @@
    "mort": 180,
    "pays": "Italie",
    "courants": [
-    "stoicisme"
+    "stoicisme",
+    "empire-romain"
    ],
    "resume": "Empereur romain qui écrivit pour lui-même des Pensées stoïciennes.",
    "influences": [
-    "epictete"
+    "epictete",
+    "hadrien"
    ]
   },
   {
@@ -3586,7 +3591,8 @@
    "pays": "Italie",
    "courants": [
     "scepticisme-antique",
-    "stoicisme"
+    "stoicisme",
+    "rome-republique"
    ],
    "resume": "Orateur et homme d’État romain qui transmet en latin la philosophie grecque.",
    "influences": [
@@ -3667,7 +3673,8 @@
    "mort": 415,
    "pays": "Égypte",
    "courants": [
-    "neoplatonisme"
+    "neoplatonisme",
+    "empire-romain"
    ],
    "resume": "Mathématicienne et philosophe d’Alexandrie, tuée par une foule chrétienne.",
    "naissanceApprox": true,
@@ -3697,7 +3704,8 @@
    "mort": -400,
    "pays": "Inde",
    "courants": [
-    "bouddhisme-ancien"
+    "bouddhisme-ancien",
+    "magadha"
    ],
    "resume": "Prince devenu ascète puis « Éveillé » ; ses dates exactes sont discutées.",
    "naissanceApprox": true,
@@ -3931,7 +3939,8 @@
    "mort": -479,
    "pays": "Chine",
    "courants": [
-    "confucianisme"
+    "confucianisme",
+    "zhou"
    ],
    "resume": "Maître Kong, lettré de l’État de Lu, éducateur et conseiller sans grand succès politique de son vivant."
   },
@@ -3942,7 +3951,8 @@
    "mort": -289,
    "pays": "Chine",
    "courants": [
-    "confucianisme"
+    "confucianisme",
+    "zhou"
    ],
    "resume": "Le « second sage » du confucianisme : la nature humaine est bonne.",
    "naissanceApprox": true,
@@ -4017,7 +4027,8 @@
    "mort": -338,
    "pays": "Chine",
    "courants": [
-    "legisme"
+    "legisme",
+    "zhou"
    ],
    "resume": "Ministre réformateur du royaume de Qin, exécuté à la mort de son protecteur.",
    "naissanceApprox": true
@@ -4029,7 +4040,8 @@
    "mort": -233,
    "pays": "Chine",
    "courants": [
-    "legisme"
+    "legisme",
+    "zhou"
    ],
    "resume": "Prince de Han et disciple de Xunzi, il fait la synthèse du légisme.",
    "naissanceApprox": true,
@@ -4087,7 +4099,8 @@
    "pays": "Chine",
    "courants": [
     "bouddhisme-chinois",
-    "yogacara"
+    "yogacara",
+    "tang"
    ],
    "resume": "Moine pèlerin qui étudia à Nālandā et rapporta en Chine des centaines de textes.",
    "influences": [
@@ -4162,7 +4175,8 @@
    "mort": 1200,
    "pays": "Chine",
    "courants": [
-    "neo-confucianisme"
+    "neo-confucianisme",
+    "song"
    ],
    "resume": "Grand synthétiseur du néo-confucianisme, commentateur des Quatre Livres.",
    "influences": [
@@ -4349,7 +4363,8 @@
    "mort": 430,
    "pays": "Algérie",
    "courants": [
-    "patristique"
+    "patristique",
+    "empire-romain"
    ],
    "resume": "Rhéteur converti, évêque d’Hippone, le plus influent des Pères latins.",
    "influences": [
@@ -4480,7 +4495,8 @@
    "mort": 1198,
    "pays": "Espagne",
    "courants": [
-    "falsafa"
+    "falsafa",
+    "almoravides-almohades"
    ],
    "resume": "Juge de Cordoue et « Commentateur » d’Aristote pour toute l’Europe latine.",
    "influences": [
@@ -6496,7 +6512,8 @@
    "mort": 1472,
    "pays": "Mexique",
    "courants": [
-    "pensee-nahua"
+    "pensee-nahua",
+    "azteques"
    ],
    "resume": "Roi-poète de Texcoco, bâtisseur et législateur.",
    "wiki": "Nezahualcóyotl"
@@ -7324,7 +7341,8 @@
     "confucius"
    ],
    "courants": [
-    "confucianisme"
+    "confucianisme",
+    "zhou"
    ],
    "note": "Paroles de Confucius recueillies par ses disciples.",
    "titreOriginal": "Lunyu",
@@ -7363,7 +7381,8 @@
    "annee": -400,
    "auteurs": [],
    "courants": [
-    "taoisme"
+    "taoisme",
+    "zhou"
    ],
    "note": "Quatre-vingt-un courts chapitres sur la Voie et sa vertu, attribués à Laozi, figure semi-légendaire.",
    "titreOriginal": "Daodejing",
@@ -7404,7 +7423,8 @@
     "han-fei"
    ],
    "courants": [
-    "legisme"
+    "legisme",
+    "zhou"
    ],
    "note": "Somme de l’art de gouverner par la loi.",
    "anneeApprox": true
@@ -7417,7 +7437,8 @@
     "shang-yang"
    ],
    "courants": [
-    "legisme"
+    "legisme",
+    "zhou"
    ],
    "note": "Recueil légiste attribué à Shang Yang.",
    "titreOriginal": "Shangjun shu",
