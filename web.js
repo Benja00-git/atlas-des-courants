@@ -93,8 +93,13 @@
   };
 
   /* ---------- Connexion avec GitHub : le suivi dans un Gist secret du visiteur ---------- */
-  // Rempli par tools/site.js depuis tools/site.json. Sans ces deux valeurs, le bouton de connexion n'apparaît pas.
+  // Deux façons de se connecter, comme dans l'app Ascension :
+  // - par défaut, le visiteur colle un jeton d'accès GitHub limité à ses Gists, qu'il crée lui-même sur github.com ;
+  // - si tools/site.json donne une application OAuth et son relais (voir relais/README.md), un clic suffit.
+  // Rempli par tools/site.js depuis tools/site.json.
   const GITHUB = { client: "", relais: "" };
+  const OAUTH = !!(GITHUB.client && GITHUB.relais);
+  const NOUVEAU_JETON = 'https://github.com/settings/tokens/new?scopes=gist&description=Atlas%20des%20courants';
   const API = 'https://api.github.com';
   const NOM_GIST = 'atlas-des-courants-lectures.json';
   const CLE_COMPTE = 'atlas-courants:github'; // { jeton, login, gist }
@@ -102,7 +107,7 @@
   const OUBLI = 180 * 864e5; // une suppression est retenue six mois, le temps que tous les appareils l'apprennent
 
   const gh = (() => {
-    const actif = !!(GITHUB.client && GITHUB.relais);
+    const actif = true;
     let compte = actif ? lireCompte() : null;
     let statut = compte ? 'Connexion…' : '';
     let derniere = 0; // dernière synchronisation réussie
@@ -221,6 +226,29 @@
       minuterie = setTimeout(synchroniser, 1500);
     };
 
+    // Connexion par jeton collé : il est vérifié auprès de GitHub avant d'être gardé.
+    const avecJeton = async (saisie) => {
+      const jeton = String(saisie || '').trim();
+      if (!/^[\w-]{20,255}$/.test(jeton)) return 'Ce texte ne ressemble pas à un jeton GitHub. Il commence d’habitude par « ghp_ » ou « github_pat_ ».';
+      compte = { jeton, login: '', gist: null };
+      statut = 'Connexion…';
+      annoncer();
+      try {
+        compte.login = (await appel('/user')).login;
+        await appel('/gists?per_page=1'); // le jeton peut-il lire les Gists ?
+      } catch (e) {
+        compte = null;
+        statut = '';
+        annoncer();
+        if (e.code === 'github_401') return 'GitHub refuse ce jeton : il est faux, expiré ou révoqué.';
+        if (e.code === 'github_403' || e.code === 'github_404') return 'Ce jeton n’a pas accès aux Gists. Créez-en un avec la case « gist » cochée.';
+        return 'GitHub ne répond pas pour le moment. Réessayez dans un moment.';
+      }
+      garderCompte();
+      await synchroniser();
+      return '';
+    };
+
     const connecter = () => {
       const etat = Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, '0')).join('');
       sessionStorage.setItem(CLE_ETAT, etat);
@@ -283,11 +311,11 @@
 
     const demarrer = () => {
       if (!actif) return;
-      if (new URLSearchParams(location.search).has('state')) retourDeGitHub();
+      if (OAUTH && new URLSearchParams(location.search).has('state')) retourDeGitHub();
       else if (compte) synchroniser();
     };
     const etat = () => ({ actif, login: compte && compte.login, gist: compte && compte.gist, statut, derniere, occupe: !!enCours });
-    return { actif, demarrer, connecter, deconnecter, synchroniser, aEnvoyer, etat, ecouter: (f) => ecouteurs.add(f) };
+    return { actif, demarrer, connecter, avecJeton, deconnecter, synchroniser, aEnvoyer, etat, ecouter: (f) => ecouteurs.add(f) };
   })();
 
   /* ---------- Bouton de connexion, à côté de « Données » ---------- */
@@ -313,8 +341,9 @@
 <p id="ghSay" class="ghsay" role="status" hidden></p>`;
     donnees.before(boite);
     const style = document.createElement('style');
-    style.textContent = `.ghm{width:min(320px,calc(100vw - 32px))}.ghm p{margin:6px 12px 8px;color:var(--mute);font-size:13px;line-height:1.45}.ghm p b{color:var(--ink)}.ghm a{display:flex;align-items:center;height:44px;padding:0 12px;border-radius:8px;color:var(--ink);text-decoration:none}.ghm a:hover,.ghm a:focus-visible{background:var(--soft);outline:0}
+    style.textContent = `.ghm{width:min(320px,calc(100vw - 32px))}.ghm p{margin:6px 12px 8px;color:var(--mute);font-size:13px;line-height:1.45}.ghm p b{color:var(--ink)}.ghm>a{display:flex;align-items:center;height:44px;padding:0 12px;border-radius:8px;color:var(--ink);text-decoration:none}.ghm>a:hover,.ghm>a:focus-visible{background:var(--soft);outline:0}
 .ghsay{position:absolute;z-index:29;right:0;top:50px;width:min(320px,calc(100vw - 32px));margin:0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);box-shadow:0 14px 40px rgb(0 0 0/.12);font-size:13px}
+.ghm .ghl{color:var(--ink);font-weight:600}.ghf{display:flex;gap:8px;margin:2px 12px 8px}.ghf input{flex:1;min-width:0;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font-size:15px}.ghf input:focus{border-color:var(--ink);outline:0}.ghm .ghf button{height:44px;padding:0 14px;border-radius:22px;background:var(--ink);color:var(--bg);font-weight:600;text-align:center}.ghm .ghf button:hover{background:var(--ink);opacity:.88}.ghm .ghf button:disabled{opacity:.5}.ghm .ghe{color:var(--warn)}
 #ghBtn .who{max-width:12em;overflow:hidden;text-overflow:ellipsis}#ghBtn .dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.45}#ghBtn[data-busy] .dot{animation:ghp 1s infinite alternate}@keyframes ghp{to{opacity:1}}`;
     document.head.append(style);
     const bouton = boite.querySelector('#ghBtn');
@@ -325,7 +354,7 @@
     const ouvrir = (oui) => {
       menu.hidden = !oui;
       bouton.setAttribute('aria-expanded', String(oui));
-      if (oui) { dire.hidden = true; const f = menu.querySelector('button,a'); if (f) f.focus(); }
+      if (oui) { dire.hidden = true; const f = menu.querySelector('input,button,a'); if (f) f.focus(); }
     };
     const rendre = () => {
       const e = gh.etat();
@@ -342,9 +371,13 @@ ${e.gist ? `<a href="https://gist.github.com/${encodeURIComponent(e.login)}/${en
         bouton.innerHTML = `${LOGO}<span>Se connecter</span>`;
         bouton.removeAttribute('data-busy');
         bouton.setAttribute('aria-label', 'Se connecter avec GitHub');
-        menu.innerHTML = `<p>Connectez-vous avec votre compte GitHub pour retrouver votre suivi de lecture sur tous vos appareils.</p>
+        menu.innerHTML = OAUTH ? `<p>Connectez-vous avec votre compte GitHub pour retrouver votre suivi de lecture sur tous vos appareils.</p>
 <p>L’atlas le range dans un <b>Gist secret</b> de votre compte : il n’est pas listé, mais toute personne qui en a l’adresse peut le lire. L’atlas ne demande accès qu’à vos Gists. Ce que vous avez déjà coché ici est gardé.</p>
-<button type="button" data-gh="in">Continuer avec GitHub</button>`;
+<button type="button" data-gh="in">Continuer avec GitHub</button>` : `<p>Pour retrouver votre suivi de lecture sur tous vos appareils, reliez l’atlas à votre compte GitHub avec un jeton qui n’ouvre que vos Gists.</p>
+<p><b>1.</b> <a class="ghl" href="${NOUVEAU_JETON}" target="_blank" rel="noopener">Créer le jeton sur GitHub</a> : seule la case « gist » est cochée. Choisissez sa durée, puis « Generate token ».<br><b>2.</b> Copiez-le et collez-le ici.</p>
+<form class="ghf" data-gh-form><input type="password" name="jeton" autocomplete="off" spellcheck="false" placeholder="ghp_…" aria-label="Jeton GitHub" required><button type="submit" class="btn">Se connecter</button></form>
+<p class="ghe" role="alert" hidden></p>
+<p>Votre suivi va dans un <b>Gist secret</b> de votre compte : il n’est pas listé, mais toute personne qui en a l’adresse peut le lire. Le jeton reste dans ce navigateur et n’est envoyé qu’à GitHub. Ce que vous avez déjà coché ici est gardé.</p>`;
       }
       const h = document.getElementById('webHint');
       if (h) h.textContent = `Votre suivi : ${ou()}`;
@@ -352,6 +385,17 @@ ${e.gist ? `<a href="https://gist.github.com/${encodeURIComponent(e.login)}/${en
       vuStatut = e.statut;
     };
     bouton.addEventListener('click', () => ouvrir(menu.hidden));
+    menu.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const f = ev.target.closest('[data-gh-form]');
+      if (!f) return;
+      const b = f.querySelector('button');
+      const msg = menu.querySelector('.ghe');
+      b.disabled = true;
+      msg.hidden = true;
+      const pb = await gh.avecJeton(f.jeton.value);
+      if (pb && menu.querySelector('.ghe')) { const m = menu.querySelector('.ghe'); m.textContent = pb; m.hidden = false; const bb = menu.querySelector('[data-gh-form] button'); if (bb) bb.disabled = false; }
+    });
     menu.addEventListener('click', (ev) => {
       const b = ev.target.closest('[data-gh]');
       if (!b) return;

@@ -14,7 +14,7 @@ L'atlas contient aujourd'hui 183 courants, 665 personnes, 832 œuvres et 122 év
 - **Fiches** : lire l'essentiel sur un courant, une personne, une œuvre ou un événement, et savoir où voir les œuvres d'art.
 - **Parcours** : cocher ce qu'on a lu, vu ou écouté, garder ses notes et sa liste « À approfondir ».
 
-Le suivi de lecture reste dans le navigateur de chaque visiteur : rien n'en est envoyé. Il disparaît si l'on efface les données de navigation. Le bouton « Données » permet d'en garder une copie ou de le reprendre sur un autre appareil.
+Le suivi de lecture est gardé dans le navigateur de chaque visiteur. Pour le retrouver sur tous ses appareils, on peut se connecter avec son compte GitHub (bouton « Se connecter ») : il est alors rangé dans un Gist secret de son propre compte, avec un jeton qui n'ouvre que les Gists. Un Gist secret n'est pas listé, mais toute personne qui en a l'adresse peut le lire. Sans connexion, rien n'est envoyé ; le bouton « Données » permet aussi d'en garder une copie.
 
 ## Fiabilité
 

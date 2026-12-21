@@ -1,8 +1,10 @@
-# Relais de connexion GitHub
+# Relais de connexion GitHub (facultatif)
 
 La page de l'atlas propose « Se connecter » avec un compte GitHub. Le suivi de lecture de chaque personne est alors gardé dans un Gist secret de son propre compte, et la suit d'un appareil à l'autre.
 
-GitHub exige qu'un serveur échange le code de connexion contre un jeton d'accès, avec un secret qui ne doit jamais être dans la page. C'est le rôle de [`worker.js`](worker.js), un petit Worker Cloudflare (gratuit). Il ne stocke rien et ne voit jamais le suivi de lecture.
+**Sans ce relais, la connexion marche déjà** : le visiteur crée sur GitHub un jeton qui n'ouvre que ses Gists, et le colle dans l'atlas. Le relais ne sert qu'à remplacer ce copier-coller par un simple clic sur « Continuer avec GitHub ».
+
+Pour ce clic, GitHub exige qu'un serveur échange le code de connexion contre un jeton d'accès, avec un secret qui ne doit jamais être dans la page. C'est le rôle de [`worker.js`](worker.js), un petit Worker Cloudflare (gratuit). Il ne stocke rien et ne voit jamais le suivi de lecture.
 
 ## Mise en place (une fois, environ 10 minutes)
 
