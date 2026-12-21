@@ -1,0 +1,3727 @@
+{
+'use strict';
+
+/* ================= Outils ================= */
+const $ = (s, r = document) => r.querySelector(s);
+const NOW = new Date().getFullYear();
+const YMIN = -100000;
+const ROW = 28;
+const EROW = 26;
+const COLLS = ['familles', 'courants', 'personnes', 'oeuvres', 'evenements'];
+const KIND = { familles: 'Famille de courants', courants: 'Courant', personnes: 'Personne', oeuvres: 'Œuvre', evenements: 'Événement' };
+const NEWLBL = { familles: 'Nouvelle famille', courants: 'Nouveau courant', personnes: 'Nouvelle personne', oeuvres: 'Nouvelle œuvre', evenements: 'Nouvel événement' };
+const DOMAINES = { economie: 'Économie', politique: 'Politique', arts: 'Arts', societe: 'Société', technique: 'Technique' };
+const DOM_ORDER = Object.keys(DOMAINES);
+const SUBS = { economie: 'courants de pensée, de l’école de Salamanque à aujourd’hui', politique: 'idées et régimes, de Machiavel à aujourd’hui', arts: 'peinture, sculpture, musique et littérature, des grottes ornées à aujourd’hui' };
+const SLOTS = ['Gris', 'Bleu', 'Orange', 'Turquoise', 'Jaune', 'Rose', 'Vert', 'Violet', 'Rouge'];
+const REPERES = {
+  economie: [
+    [1776, 'Adam Smith, La Richesse des nations'],
+    [1789, 'Révolution française'],
+    [1817, 'Ricardo, Des principes de l’économie politique'],
+    [1848, 'Printemps des peuples, Manifeste du parti communiste'],
+    [1867, 'Marx, Le Capital, livre I'],
+    [1871, 'Révolution marginaliste'],
+    [1914, 'Première Guerre mondiale'],
+    [1929, 'Krach de Wall Street'],
+    [1936, 'Keynes, Théorie générale'],
+    [1944, 'Accords de Bretton Woods'],
+    [1971, 'Fin de la convertibilité du dollar en or'],
+    [1979, 'Tournant monétariste'],
+    [2008, 'Crise financière mondiale'],
+  ],
+  politique: [
+    [1513, 'Machiavel écrit Le Prince'],
+    [1576, 'Bodin, Les Six Livres de la République'],
+    [1651, 'Hobbes, Léviathan'],
+    [1689, 'Bill of Rights ; Locke, Deux traités du gouvernement'],
+    [1762, 'Rousseau, Du contrat social'],
+    [1789, 'Révolution française'],
+    [1848, 'Printemps des peuples'],
+    [1871, 'Commune de Paris'],
+    [1917, 'Révolution russe'],
+    [1933, 'Hitler chancelier'],
+    [1945, 'Fin de la Seconde Guerre mondiale'],
+    [1968, 'Mai 68'],
+    [1989, 'Chute du mur de Berlin'],
+  ],
+  arts: [
+    [-34000, 'Peintures de la grotte Chauvet'],
+    [-17000, 'Peintures de la grotte de Lascaux'],
+    [-2600, 'Premiers textes littéraires de Sumer'],
+    [-438, 'Achèvement du Parthénon'],
+    [1321, 'Dante achève la Divine Comédie'],
+    [1503, 'Léonard de Vinci commence la Joconde'],
+    [1607, 'Monteverdi, L’Orfeo'],
+    [1830, 'Bataille d’Hernani, Symphonie fantastique'],
+    [1874, 'Première exposition impressionniste'],
+    [1907, 'Picasso, Les Demoiselles d’Avignon'],
+    [1913, 'Stravinsky, Le Sacre du printemps'],
+    [1954, 'Naissance du rock ’n’ roll'],
+    [1973, 'Naissance du hip-hop'],
+  ],
+};
+// Périodes proposées : chaque domaine peut avoir les siennes ; « Tout » va du premier courant du domaine à aujourd'hui.
+const PRESETS = {
+  _: [['all', 'Tout', null, null], ['p1', '1500–1800', 1500, 1800], ['p2', '1750–1914', 1750, 1914], ['p3', '1870–1945', 1870, 1945], ['p4', 'Depuis 1930', 1930, null]],
+  arts: [['all', 'Tout', null, null], ['a0', 'Origines', null, 1400], ['a1', '1400–1800', 1400, 1800], ['a2', '1750–1914', 1750, 1914], ['a3', 'Depuis 1900', 1900, null]],
+};
+const presetsOf = (d) => PRESETS[d] || PRESETS._;
+const PRESET_KEYS = new Set(Object.values(PRESETS).flat().map((x) => x[0]));
+// Échelle du temps de la frise. Après 1400, une année vaut une unité ; avant, chaque ère est resserrée (k unités
+// par an). Les origines des arts tiennent ainsi dans une partie de la frise, séparée du reste ; les autres
+// domaines, qui commencent plus tard, gardent une échelle simple. « pas » : le déplacement du clavier et des
+// boutons de la coupe ; « tol » : l'écart admis autour de l'année de la coupe pour les œuvres et les événements.
+const T0 = 1400;
+const ERAS = [
+  { nom: 'Préhistoire', a: -Infinity, b: -3000, k: 0.003, pas: 500, snap: 100, tol: 1000 },
+  { nom: 'Antiquité', a: -3000, b: 476, k: 0.04, pas: 25, snap: 5, tol: 30 },
+  { nom: 'Moyen Âge', a: 476, b: T0, k: 0.18, pas: 5, snap: 1, tol: 10 },
+];
+const eraOf = (y) => ERAS.find((e) => y >= e.a && y < e.b) || null;
+const tolAt = (y) => (eraOf(y) || { tol: 3 }).tol;
+const snapYear = (y) => { const g = (eraOf(y) || { snap: 1 }).snap; return Math.round(y / g) * g; };
+// Temps de la frise (unités) depuis une année, et l'inverse.
+function vt(y) {
+  if (y >= T0) return y;
+  let t = T0;
+  for (let i = ERAS.length - 1; i >= 0; i--) {
+    const e = ERAS[i];
+    if (y >= e.a) return t - (e.b - y) * e.k;
+    t -= (e.b - e.a) * e.k;
+  }
+  return t;
+}
+function yt(t) {
+  if (t >= T0) return t;
+  let tb = T0;
+  for (let i = ERAS.length - 1; i >= 0; i--) {
+    const e = ERAS[i];
+    const ta = tb - (e.b - e.a) * e.k;
+    if (t >= ta) return e.b - (tb - t) / e.k;
+    tb = ta;
+  }
+  return -Infinity;
+}
+// Position d'une année sur une largeur W pour la période [from, to], et l'année sous une position.
+function timeScale(from, to, W) {
+  const a = vt(from);
+  const s = Math.max(1e-6, vt(to) - a);
+  return { px: (y) => ((vt(y) - a) / s) * W, yr: (x) => yt(a + (x / W) * s) };
+}
+// Pas suivant de la coupe dans une direction : une année (ou dix) après 1400 ; dans les ères resserrées,
+// l'année ronde suivante selon leur pas (25 ans dans l'Antiquité, 250 avec Maj…).
+function stepYear(y, dir, mult = 1) {
+  const e = eraOf(dir > 0 ? y : y - 1);
+  if (!e) return y + dir * mult;
+  const g = e.pas * mult;
+  return dir > 0 ? Math.floor(y / g) * g + g : Math.ceil(y / g) * g - g;
+}
+// Genres d'œuvres : le suivi de lecture en tire son verbe (un livre se lit, une peinture se voit, une musique s'écoute).
+const WTYPES = [['', 'Livre ou texte'], ['litterature', 'Littérature (roman, poésie, théâtre écrit)'], ['peinture', 'Peinture'], ['sculpture', 'Sculpture'], ['architecture', 'Architecture'], ['photographie', 'Photographie'], ['film', 'Film'], ['spectacle', 'Spectacle (opéra, ballet, théâtre joué)'], ['musique', 'Musique']];
+const WSHORT = { litterature: 'Littérature', spectacle: 'Spectacle' };
+const WVERB = { peinture: 'voir', sculpture: 'voir', architecture: 'voir', photographie: 'voir', film: 'voir', spectacle: 'voir', musique: 'ecouter' };
+const VERBS = {
+  lire: { done: 'Lu en entier', again: 'Relu aujourd’hui', doing: 'En cours de lecture', todo: 'À lire', st: 'Lu', no: 'Non lu', fem: 'lues', j1: 'Lu en entier', j2: 'Relu' },
+  voir: { done: 'Vu', again: 'Revu aujourd’hui', doing: '', todo: 'À voir', st: 'Vu', no: 'Pas encore vu', fem: 'vues', j1: 'Vu', j2: 'Revu' },
+  ecouter: { done: 'Écouté en entier', again: 'Réécouté aujourd’hui', doing: 'En cours d’écoute', todo: 'À écouter', st: 'Écouté', no: 'Pas encore écouté', fem: 'écoutées', j1: 'Écouté en entier', j2: 'Réécouté' },
+};
+const verbOf = (w) => VERBS[WVERB[w && w.type] || 'lire'];
+// Seule une œuvre qui se lit peut approfondir ses courants et ses auteurs ; voir ou écouter ne marque que l'œuvre.
+const toRead = (w) => verbOf(w) === VERBS.lire;
+const wtypeLabel = (t) => WSHORT[t] || (WTYPES.find((x) => x[0] === t) || [t, t])[1];
+
+const arr = (v) => (Array.isArray(v) ? v : []);
+const num = (v, d) => (Number.isFinite(v) ? v : d);
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const norm = (s) => String(s ?? '').toLowerCase().replace(/œ/g, 'oe').replace(/æ/g, 'ae').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, ' ').replace(/\s+/g, ' ').trim();
+const slugify = (s) => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60).replace(/-+$/, '') || 'element';
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const cmpFr = (a, b) => String(a).localeCompare(String(b), 'fr', { sensitivity: 'base' });
+// Années : « 36 000 av. J.-C. » (espace fine au-delà de 9 999), « 1871 ». fyt : forme courte des graduations.
+const fyn = (n) => (n >= 10000 ? String(n).replace(/\B(?=(\d{3})+$)/g, '\u202f') : String(n));
+const fy = (y) => (!Number.isFinite(y) ? '?' : y < 0 ? `${fyn(-y)} av. J.-C.` : fyn(y));
+const fyt = (y) => (y < 0 ? `−${fyn(-y)}` : fyn(y));
+const fya = (y, approx) => (approx ? 'vers ' : '') + fy(y);
+const plural = (n, one, many) => `${n} ${n > 1 ? many : one}`;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const stable = (v) => JSON.stringify(v, (k, x) => (x && typeof x === 'object' && !Array.isArray(x) ? Object.keys(x).sort().reduce((o, key) => ((o[key] = x[key]), o), {}) : x));
+const strip = (r) => { const o = structuredClone(r); delete o.id; return o; };
+const nameOf = (r) => (r && (r.nom || r.titre || r.id)) || '';
+const wikiUrl = (t) => `https://fr.wikipedia.org/w/index.php?search=${encodeURIComponent(t)}&go=Go`;
+const period = (a, aa, b, ba) => (!Number.isFinite(b) ? `${fya(a, aa)} – aujourd’hui` : b === a ? fya(a, aa) : `${fya(a, aa)} – ${fya(b, ba)}`);
+const evPeriod = (e) => period(e.debut, e.debutApprox, num(e.fin, e.debut), e.finApprox);
+const life = (p) => (Number.isFinite(p.mort) ? `${fya(p.naissance, p.naissanceApprox)}–${fya(p.mort, p.mortApprox)}` : `${fya(p.naissance, p.naissanceApprox)} –`);
+const codeOf = (e) => `${(e && (e.code || e.name)) || ''} ${(e && e.message) || ''}`.toLowerCase();
+
+/* ================= Domaines ================= */
+// Le domaine d'un courant est celui de sa famille ; « autresFamilles » le range aussi dans d'autres domaines.
+const domLabel = (d) => DOMAINES[d] || String(d || '').replace(/^./, (x) => x.toUpperCase());
+const domRank = (d) => { const i = DOM_ORDER.indexOf(d); return i < 0 ? 99 : i; };
+const famDom = (f) => (f && typeof f.domaine === 'string' && f.domaine.trim()) || 'economie';
+const famsOf = (c) => [c.famille, ...arr(c.autresFamilles)].filter((x, i, a) => typeof x === 'string' && x && a.indexOf(x) === i);
+const orphanDoms = (c) => { const d = arr(c.domaines).filter((x) => typeof x === 'string' && x); return d.length ? d : ['economie']; };
+function domsOf(c) {
+  const fs = famsOf(c).map((x) => data.familles.get(x)).filter(Boolean);
+  return fs.length ? [...new Set(fs.map(famDom))] : orphanDoms(c);
+}
+// Domaine à afficher pour ouvrir cet élément (null : n'importe lequel).
+function domOfRec(coll, r) {
+  if (!r) return null;
+  if (coll === 'familles') return famDom(r);
+  if (coll === 'courants') { const ds = domsOf(r); return ds.includes(ui.domain) ? ui.domain : ds[0]; }
+  // Dans le graphe des personnes, une personne d'un autre domaine fait passer dans son domaine.
+  if (coll === 'personnes' && isPGraph()) { const ds = personDoms(r); return !ds.length || ds.includes(ui.domain) ? null : ds[0]; }
+  return null;
+}
+
+/* ================= Régions ================= */
+const REGIONS = ['Europe de l’Ouest', 'Europe centrale et orientale', 'Europe du Nord', 'Amérique du Nord', 'Amérique latine', 'Afrique', 'Moyen-Orient', 'Asie', 'Océanie'];
+const OTHER_REGION = 'Autres régions';
+const COUNTRY = {};
+[
+  'France,Royaume-Uni,Angleterre,Écosse,Pays de Galles,Irlande,Belgique,Pays-Bas,Luxembourg,Espagne,Portugal,Italie,Suisse,Savoie',
+  'Allemagne,Autriche,Hongrie,Pologne,Tchéquie,République tchèque,Slovaquie,Russie,URSS,Ukraine,Roumanie,Bulgarie,Yougoslavie,Serbie,Croatie,Slovénie,Prusse,Bohême,Autriche-Hongrie,Lituanie,Lettonie,Estonie,Grèce,Géorgie',
+  'Suède,Norvège,Danemark,Finlande,Islande',
+  'États-Unis,Canada',
+  'Mexique,Chili,Argentine,Brésil,Colombie,Pérou,Venezuela,Uruguay,Cuba,Bolivie,Équateur,Paraguay,Nicaragua,Haïti,Martinique,Guadeloupe,Guyane,Jamaïque,Trinité-et-Tobago',
+  'Égypte,Sénégal,Afrique du Sud,Nigeria,Algérie,Maroc,Tunisie,Ghana,Kenya,Éthiopie,Tanzanie',
+  'Israël,Iran,Turquie,Liban,Arabie saoudite,Irak,Syrie,Jordanie',
+  'Inde,Chine,Japon,Corée,Corée du Sud,Indonésie,Bangladesh,Pakistan,Viêt Nam,Vietnam,Singapour,Afghanistan',
+  'Australie,Nouvelle-Zélande,Polynésie française',
+].forEach((s, i) => s.split(',').forEach((c) => { COUNTRY[norm(c)] = REGIONS[i]; }));
+const CITY = { londres: 'Royaume-Uni', edimbourg: 'Royaume-Uni', glasgow: 'Royaume-Uni', manchester: 'Royaume-Uni', paris: 'France', versailles: 'France', lyon: 'France', philadelphie: 'États-Unis', 'new york': 'États-Unis', washington: 'États-Unis', chicago: 'États-Unis', boston: 'États-Unis', 'bretton woods': 'États-Unis', vienne: 'Autriche', berlin: 'Allemagne', francfort: 'Allemagne', petrograd: 'Russie', moscou: 'Russie', 'saint-petersbourg': 'Russie', stockholm: 'Suède', geneve: 'Suisse', lausanne: 'Suisse', 'mont-pelerin': 'Suisse', salamanque: 'Espagne', madrid: 'Espagne', barcelone: 'Espagne', santiago: 'Chili', 'buenos aires': 'Argentine', potosi: 'Bolivie', florence: 'Italie', rome: 'Italie', milan: 'Italie', turin: 'Italie', munich: 'Allemagne', weimar: 'Allemagne', gotha: 'Allemagne', bonn: 'Allemagne', 'la haye': 'Pays-Bas', amsterdam: 'Pays-Bas', bruxelles: 'Belgique', oslo: 'Norvège', pekin: 'Chine', 'yan an': 'Chine', delhi: 'Inde', 'new delhi': 'Inde', bandung: 'Indonésie', alger: 'Algérie', accra: 'Ghana', montgomery: 'États-Unis', amiens: 'France' };
+const regionOf = (place) => { const t = norm(place); return (t && (COUNTRY[t] || COUNTRY[norm(CITY[t])])) || ''; };
+function regionsOfText(s) {
+  const out = new Set();
+  for (const part of String(s || '').split(/[,()]|\s+et\s+/)) {
+    const t = norm(part);
+    if (!t) continue;
+    if (t === 'europe') { out.add(REGIONS[0]); out.add(REGIONS[1]); out.add(REGIONS[2]); }
+    else if (t === 'europe occidentale' || t === 'europe de l ouest') out.add(REGIONS[0]);
+    else { const r = regionOf(t); if (r) out.add(r); }
+  }
+  return out;
+}
+
+/* ================= État ================= */
+// Version web, hors de Claude : web.js y fournit les fiches, en lecture seule, et garde le suivi de lecture dans ce navigateur.
+const WEB = window.ATLAS_WEB || null;
+const data = Object.fromEntries(COLLS.map((c) => [c, new Map()]));
+const fresh = {};
+let db = null;
+let conn = 'loading';
+let connErr = '';
+let slow = false;
+let readOnly = false;
+let loadTimer = 0;
+let D = null;
+let pScope = null;
+const ui = { domain: 'economie', view: 'frise', gkind: 'courants', hidden: new Set(), from: 1490, to: NOW, preset: 'all', region: '', links: 'sel', ctx: true, rdf: 'all', person: null, year: 1871, sel: null, psel: null, lineage: false, open: null };
+const VIEW_NAMES = ['frise', 'graphe', 'carte', 'parcours'];
+const GKINDS = ['courants', 'personnes'];
+const isGraph = () => ui.view === 'graphe';
+// Le graphe relie des courants, ou des personnes ; chacun garde sa sélection (sel, psel).
+const isPGraph = () => isGraph() && ui.gkind === 'personnes';
+const gsel = () => (isPGraph() ? ui.psel : ui.sel);
+let hist = [];
+let fs = null;
+let returnFocus = null;
+
+const el = {};
+for (const id of ['sub', 'q', 'results', 'addBtn', 'addMenu', 'dataBtn', 'doms', 'views', 'gbar', 'fams', 'presets', 'moreSum', 'from', 'to', 'region', 'links', 'ctx', 'pchip', 'frise', 'axis', 'ticks', 'handle', 'hy', 'state', 'lanes', 'over', 'grid', 'svg', 'curwrap', 'cur', 'coupe', 'coupeT', 'cy', 'csum', 'year', 'ypre', 'cC', 'cW', 'cWt', 'cE', 'cP', 'cPt', 'lst', 'lcount', 'tbody', 'panel', 'tip', 'toast', 'dlg',
+  'carte', 'mplay', 'mpi', 'mpl', 'myr', 'mfr', 'mbox', 'mg', 'mland', 'mhov', 'mov', 'myl', 'mly', 'mnote', 'mzin', 'mzout', 'mmsg', 'mhint', 'mnone',
+  'rdf', 'rdfw', 'parcours', 'prT', 'prSum', 'prBody']) el[id] = document.getElementById(id);
+
+/* ================= Préférences locales ================= */
+const PREF = 'atlas-courants:prefs';
+function loadPrefs() { try { return JSON.parse(localStorage.getItem(PREF) || '{}') || {}; } catch { return {}; } }
+function prefsObj() { return { domain: ui.domain, view: ui.view, gkind: ui.gkind, hidden: [...ui.hidden], from: ui.from, to: ui.to, preset: ui.preset, region: ui.region, links: ui.links, ctx: ui.ctx, rdf: ui.rdf, year: ui.year }; }
+function applyPrefs(p) {
+  if (!p || typeof p !== 'object') return;
+  if (typeof p.domain === 'string' && p.domain.trim()) ui.domain = p.domain.trim();
+  if (VIEW_NAMES.includes(p.view)) ui.view = p.view;
+  if (GKINDS.includes(p.gkind)) ui.gkind = p.gkind;
+  if (Array.isArray(p.hidden)) ui.hidden = new Set(p.hidden.filter((x) => typeof x === 'string'));
+  if (Number.isFinite(p.from) && Number.isFinite(p.to) && p.to - p.from >= 10) { ui.from = p.from; ui.to = Math.min(p.to, NOW); }
+  if (p.preset === 'custom' || PRESET_KEYS.has(p.preset)) ui.preset = p.preset;
+  if (typeof p.region === 'string') ui.region = p.region;
+  if (['sel', 'all', 'none'].includes(p.links)) ui.links = p.links;
+  if (typeof p.ctx === 'boolean') ui.ctx = p.ctx;
+  if (RDF.some((x) => x[0] === p.rdf)) ui.rdf = p.rdf;
+  if (Number.isFinite(p.year)) ui.year = clamp(Math.round(p.year), YMIN, NOW);
+}
+let prefT = 0;
+function savePrefs() { clearTimeout(prefT); prefT = setTimeout(() => { try { localStorage.setItem(PREF, JSON.stringify(prefsObj())); } catch { /* stockage indisponible */ } }, 400); }
+
+/* ================= Index dérivés ================= */
+function derive() {
+  const push = (m, k, v) => { const a = m.get(k); if (a) a.push(v); else m.set(k, [v]); };
+  const famAll = [...data.familles.values()].sort((a, b) => domRank(famDom(a)) - domRank(famDom(b)) || num(a.ordre, 99) - num(b.ordre, 99) || cmpFr(nameOf(a), nameOf(b)));
+  const slotOf = new Map(famAll.map((f) => [f.id, Number.isInteger(f.slot) && f.slot >= 0 && f.slot <= 8 ? f.slot : 0]));
+  const courAll = [...data.courants.values()].filter((c) => Number.isFinite(c.debut)).sort((a, b) => a.debut - b.debut || cmpFr(nameOf(a), nameOf(b)));
+  // Domaines présents : ceux des familles, puis ceux des courants sans famille.
+  const domSet = new Set(famAll.map(famDom));
+  for (const c of courAll) if (!famsOf(c).some((x) => slotOf.has(x))) orphanDoms(c).forEach((d) => domSet.add(d));
+  const domains = [...domSet].sort((a, b) => domRank(a) - domRank(b) || cmpFr(domLabel(a), domLabel(b)));
+  const dom = ui.domain;
+  const fam = famAll.filter((f) => famDom(f) === dom);
+  // famIn : courant du domaine affiché -> sa famille dans ce domaine ('' pour un courant sans famille).
+  const famIn = new Map();
+  const cour = [];
+  for (const c of courAll) {
+    const fs = famsOf(c).filter((x) => slotOf.has(x));
+    const f = fs.find((x) => famDom(data.familles.get(x)) === dom);
+    if (f) { famIn.set(c.id, f); cour.push(c); } else if (!fs.length && orphanDoms(c).includes(dom)) { famIn.set(c.id, ''); cour.push(c); }
+  }
+  const figures = new Map(), works = new Map(), worksBy = new Map(), children = new Map(), opposed = new Map(), regionsOf = new Map(), evRegions = new Map(), pkids = new Map();
+  for (const p of data.personnes.values()) {
+    for (const c of arr(p.courants)) push(figures, c, p);
+    // pkids : personne -> celles qu'elle a influencées.
+    for (const s of new Set(arr(p.influences))) if (s !== p.id && data.personnes.has(s)) push(pkids, s, p);
+  }
+  const pAll = [...data.personnes.values()].filter((p) => Number.isFinite(p.naissance)).sort((a, b) => a.naissance - b.naissance || cmpFr(nameOf(a), nameOf(b)));
+  for (const w of data.oeuvres.values()) { for (const c of arr(w.courants)) push(works, c, w); for (const a of arr(w.auteurs)) push(worksBy, a, w); }
+  const regionSet = new Set();
+  for (const c of courAll) {
+    for (const s of arr(c.influences)) if (s !== c.id) push(children, s, c);
+    for (const o of arr(c.oppositions)) if (o !== c.id) push(opposed, o, c);
+    const rs = new Set();
+    for (const l of arr(c.lieux)) {
+      if (!l) continue;
+      const r = regionOf(l.pays) || regionOf(l.ville);
+      if (r) rs.add(r); else if (l.pays) rs.add(OTHER_REGION);
+    }
+    if (famIn.has(c.id)) rs.forEach((r) => regionSet.add(r));
+    regionsOf.set(c.id, rs);
+  }
+  for (const e of data.evenements.values()) evRegions.set(e.id, regionsOfText(e.lieu));
+  // Gazetier de la carte : les villes connues, puis les coordonnées déjà saisies dans les courants.
+  const gaz = new Map(GEO);
+  for (const c of data.courants.values()) {
+    for (const l of arr(c.lieux)) {
+      if (!l || !l.ville || !Number.isFinite(l.lat) || !Number.isFinite(l.lon)) continue;
+      const v = norm(l.ville);
+      gaz.set(`${v}|${norm(l.pays)}`, [l.lat, l.lon]);
+      if (!gaz.has(v)) gaz.set(v, [l.lat, l.lon]);
+    }
+  }
+  const byBirth = (a, b) => num(a.naissance, 0) - num(b.naissance, 0) || cmpFr(nameOf(a), nameOf(b));
+  const byYear = (a, b) => num(a.annee, 0) - num(b.annee, 0) || cmpFr(nameOf(a), nameOf(b));
+  figures.forEach((v) => v.sort(byBirth));
+  pkids.forEach((v) => v.sort(byBirth));
+  works.forEach((v) => v.sort(byYear));
+  worksBy.forEach((v) => v.sort(byYear));
+  const minY = cour.length ? cour[0].debut : 1500;
+  const pad = Math.max(10, (eraOf(minY) || { pas: 10 }).pas); // marge ronde, à l'échelle de l'ère
+  D = {
+    famAll, fam, slotOf, domains, courAll, cour, famIn, figures, works, worksBy, children, opposed, regionsOf, evRegions, pkids, pAll, gaz,
+    regionList: [...REGIONS, OTHER_REGION].filter((r) => regionSet.has(r)),
+    dataMin: Math.floor(minY / pad) * pad - pad,
+    hasOrphans: cour.some((c) => !famIn.get(c.id)),
+  };
+}
+
+const inDom = (c) => D.famIn.has(c.id);
+const famKey = (c) => D.famIn.get(c.id) || '__autres';
+// Famille qui colore et nomme un courant : celle du domaine affiché, sinon sa famille principale.
+const famOfC = (c) => (inDom(c) ? D.famIn.get(c.id) : c.famille);
+const slotC = (c) => D.slotOf.get(famOfC(c)) ?? 0;
+const colC = (c) => `var(--s${slotC(c)})`;
+const famName = (c) => nameOf(data.familles.get(famOfC(c))) || 'Sans famille';
+const endC = (c) => num(c.fin, NOW);
+const authorsOf = (w) => arr(w.auteurs).map((x) => nameOf(data.personnes.get(x))).filter(Boolean).join(', ');
+// Signature d'une œuvre : ses auteurs, sinon son attribution (« Artistes anonymes du Paléolithique »…).
+const byline = (w) => authorsOf(w) || (typeof w.attribution === 'string' ? w.attribution.trim() : '');
+// Où voir une œuvre : lieu de conservation et ville.
+const whereOf = (w) => [w.conservation, w.ville].filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()).join(', ');
+// Intervalle d'années : « 1868–1874 », « 37 000–35 000 av. J.-C. ».
+const spanTxt = (a, b) => (a < 0 && b < 0 ? `${fyn(-a)}–${fyn(-b)} av. J.-C.` : `${fy(a)}–${fy(b)}`);
+// Courants d'une personne ; le premier du domaine affiché la colore et la range.
+const coursOfP = (p) => arr(p.courants).map((x) => data.courants.get(x)).filter(Boolean);
+const courOfP = (p) => { const cs = coursOfP(p); return cs.find(inDom) || cs[0] || null; };
+const colP = (p) => { const c = courOfP(p); return c ? colC(c) : 'var(--s0)'; };
+const slotP = (p) => { const c = courOfP(p); return c ? slotC(c) : 0; };
+// Une personne sans courant compte dans tous les domaines.
+const personInDom = (p) => { const cs = coursOfP(p); return !cs.length || cs.some(inDom); };
+const personDoms = (p) => [...new Set(coursOfP(p).flatMap(domsOf))];
+const manyDoms = () => D.domains.length > 1;
+const domKeys = () => [...D.fam.map((f) => f.id), ...(D.hasOrphans ? ['__autres'] : [])];
+
+// Le filtre de lecture (« Non lus », « Approfondis »…) s'applique à chaque élément d'après son propre suivi.
+function courantVisible(c, ignorePerson, ignoreRead) {
+  if (!inDom(c)) return false;
+  if (ui.hidden.has(famKey(c))) return false;
+  if (ui.region && !(D.regionsOf.get(c.id) || new Set()).has(ui.region)) return false;
+  if (!ignorePerson && pScope && !pScope.has(c.id)) return false;
+  if (!ignoreRead && !rdOk('courants', c.id)) return false;
+  return true;
+}
+function personVisible(p) {
+  if (ui.region) {
+    const r = regionOf(p.pays) || (p.pays ? OTHER_REGION : '');
+    if (r !== ui.region) return false;
+  }
+  if (!rdOk('personnes', p.id)) return false;
+  const cs = arr(p.courants).map((x) => data.courants.get(x)).filter(Boolean);
+  return !cs.length || cs.some((c) => inDom(c) && !ui.hidden.has(famKey(c)));
+}
+function workVisible(w) {
+  if (!rdOk('oeuvres', w.id)) return false;
+  const cs = arr(w.courants).map((x) => data.courants.get(x)).filter(Boolean);
+  return !cs.length || cs.some((c) => courantVisible(c, true, true));
+}
+// Les événements servent de contexte à tous les domaines, sauf ceux des arts : ils restent dans leur domaine,
+// pour ne pas encombrer les frises de l'économie et de la politique.
+const EV_OWN = new Set(['arts']);
+const evShared = (e, doms) => !EV_OWN.has(e.domaine) || doms.has(e.domaine);
+const evInDom = (e) => evShared(e, new Set([ui.domain]));
+function eventVisible(e) {
+  if (!evInDom(e)) return false;
+  if (!rdOk('evenements', e.id)) return false;
+  if (!ui.region) return true;
+  const rs = D.evRegions.get(e.id);
+  return !rs || !rs.size || rs.has(ui.region);
+}
+function personScope(id = ui.person) {
+  const p = id && data.personnes.get(id);
+  if (!p) return null;
+  const s = new Set(arr(p.courants));
+  for (const w of D.worksBy.get(p.id) || []) for (const x of arr(w.courants)) s.add(x);
+  return s;
+}
+const countVisible = () => D.cour.reduce((n, c) => n + (courantVisible(c) && c.debut <= ui.to && endC(c) >= ui.from ? 1 : 0), 0);
+function lineageOf(id) {
+  const set = new Set([id]);
+  const up = [id];
+  while (up.length) { const c = data.courants.get(up.pop()); for (const s of arr(c && c.influences)) if (!set.has(s) && data.courants.has(s)) { set.add(s); up.push(s); } }
+  const down = [id];
+  const seen = new Set([id]);
+  while (down.length) { const x = down.pop(); for (const ch of D.children.get(x) || []) if (!seen.has(ch.id)) { seen.add(ch.id); set.add(ch.id); down.push(ch.id); } }
+  return set;
+}
+// Lignée d'une personne : celles qui l'ont influencée, de proche en proche, et celles qu'elle a influencées.
+function plineageOf(id) {
+  const set = new Set([id]);
+  const up = [id];
+  while (up.length) { const p = data.personnes.get(up.pop()); for (const s of arr(p && p.influences)) if (!set.has(s) && data.personnes.has(s)) { set.add(s); up.push(s); } }
+  const down = [id];
+  const seen = new Set([id]);
+  while (down.length) { const x = down.pop(); for (const k of D.pkids.get(x) || []) if (!seen.has(k.id)) { seen.add(k.id); set.add(k.id); down.push(k.id); } }
+  return set;
+}
+
+/* ================= Suivi de lecture : données ================= */
+// Collection « lectures », privée (règle de la base) : un document par élément suivi, nommé « courants--ecole-classique ».
+// fiche, wiki, fois : dates (AAAA-MM-JJ) de chaque lecture, relectures comprises, sans limite ;
+// autres : [{ t: titre, d: dates, enCours }] ; enCours, afaire : date ; note : texte ; coll, ref, nom, maj : repères.
+const LCOLLS = ['courants', 'personnes', 'oeuvres', 'evenements'];
+const lect = { ok: null, docs: new Map(), pend: new Map(), seq: 0 };
+let LV = new Map();
+const RDF = [['all', 'Lecture : tout'], ['non', 'Non lus'], ['lu', 'Lus'], ['app', 'Approfondis'], ['afaire', 'À approfondir']];
+const lkey = (coll, id) => `${coll}--${id}`;
+const lectOn = () => lect.ok === true;
+const okDate = (d) => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d);
+const normDates = (a) => [...new Set(arr(a).filter(okDate))].sort();
+function today() { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
+const DFMT = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
+const MFMT = new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric' });
+const toDate = (s) => new Date(Number(s.slice(0, 4)), Number(s.slice(5, 7)) - 1, Number(s.slice(8, 10)));
+// « 1er déc. 2026 », « 20 déc. 2026 »
+function fmtD(s) { return okDate(s) ? DFMT.formatToParts(toDate(s)).map((p) => (p.type === 'day' && p.value === '1' ? '1er' : p.value)).join('') : ''; }
+const fmtM = (s) => { const t = MFMT.format(toDate(s)); return t[0].toUpperCase() + t.slice(1); };
+// « Le 3 déc. 2026, puis le 5 janv. 2027 » ; au-delà de trois dates, le nombre de relectures.
+function datesText(ds) {
+  if (!ds.length) return '';
+  const [a, ...rest] = ds;
+  if (!rest.length) return `Le ${fmtD(a)}`;
+  if (rest.length <= 2) return `Le ${fmtD(a)}, puis le ${rest.map(fmtD).join(' et le ')}`;
+  return `Le ${fmtD(a)}, puis ${rest.length} autres fois, la dernière le ${fmtD(rest[rest.length - 1])}`;
+}
+// Document d'un élément tel qu'il est : une écriture en cours prime sur le dernier instantané reçu.
+function lectGet(coll, id) {
+  const p = lect.pend.get(lkey(coll, id));
+  return p ? p.rec : lect.docs.get(lkey(coll, id)) || null;
+}
+function lectList() {
+  const m = new Map(lect.docs);
+  for (const [k, p] of lect.pend) { if (p.rec) m.set(k, p.rec); else m.delete(k); }
+  const out = [];
+  for (const [k, doc] of m) {
+    const i = k.indexOf('--');
+    const coll = k.slice(0, i);
+    if (i > 0 && LCOLLS.includes(coll)) out.push({ k, coll, id: k.slice(i + 2), doc });
+  }
+  return out;
+}
+// Niveau de lecture : 0 non lu ; 1 lu (la fiche, ou le résumé d'une œuvre) ; 2 approfondi (l'article complet, une
+// autre lecture, ou un livre de l'atlas lu en entier ; pour une œuvre : lue, vue ou écoutée en entier).
+function buildLV() {
+  LV = new Map();
+  if (!lectOn() || !D) return;
+  const done = (w) => { const x = toRead(w) && lectGet('oeuvres', w.id); return !!(x && arr(x.fois).length); };
+  for (const coll of LCOLLS) {
+    for (const r of data[coll].values()) {
+      const x = lectGet(coll, r.id);
+      let l = 0;
+      if (coll === 'oeuvres') l = x && arr(x.fois).length ? 2 : x && (arr(x.wiki).length || arr(x.fiche).length) ? 1 : 0;
+      else if (x && (arr(x.wiki).length || arr(x.autres).some((o) => o && arr(o.d).length))) l = 2;
+      else {
+        const ws = coll === 'courants' ? D.works.get(r.id) : coll === 'personnes' ? D.worksBy.get(r.id) : null;
+        l = ws && ws.some(done) ? 2 : x && arr(x.fiche).length ? 1 : 0;
+      }
+      if (l) LV.set(`${coll}:${r.id}`, l);
+    }
+  }
+}
+const lvOf = (coll, id) => LV.get(`${coll}:${id}`) || 0;
+const afaireOf = (coll, id) => { const x = lectGet(coll, id); return !!(x && x.afaire); };
+function rdOk(coll, id) {
+  const f = ui.rdf;
+  if (f === 'all' || !lectOn()) return true;
+  if (f === 'afaire') return afaireOf(coll, id);
+  const l = lvOf(coll, id);
+  return f === 'non' ? l === 0 : f === 'lu' ? l >= 1 : l === 2;
+}
+// État lisible d'un élément : « Non lu », « Lu », « Approfondi » ; pour une œuvre : « Lu », « Vu », « En cours »…
+function stText(coll, id) {
+  const l = lvOf(coll, id);
+  if (coll === 'oeuvres') {
+    const v = verbOf(data.oeuvres.get(id));
+    const x = lectGet(coll, id);
+    return l === 2 ? v.st : x && x.enCours ? 'En cours' : l === 1 ? 'Résumé lu' : v.no;
+  }
+  return l === 2 ? 'Approfondi' : l === 1 ? 'Lu' : 'Non lu';
+}
+// Marque après un nom : ✓ lu, ✓✓ approfondi (ou œuvre lue en entier), « en cours » pour une œuvre commencée.
+function rdI(coll, id) {
+  if (!lectOn()) return '';
+  const l = lvOf(coll, id);
+  if (l) return `<i class="rd" data-l="${l}" aria-hidden="true"></i>`;
+  if (coll === 'oeuvres') { const x = lectGet(coll, id); if (x && x.enCours) return '<i class="rd rc" aria-hidden="true">en cours</i>'; }
+  return '';
+}
+// Même information pour les lecteurs d'écran, ajoutée au texte masqué d'une barre.
+function rdVh(coll, id) {
+  if (!lectOn()) return '';
+  const l = lvOf(coll, id);
+  const t = stText(coll, id);
+  return l || t === 'En cours' ? `, ${t.toLowerCase()}` : '';
+}
+function rdTip(coll, id) {
+  if (!lectOn()) return '';
+  const l = lvOf(coll, id);
+  const t = stText(coll, id);
+  return l || t === 'En cours' ? `<br><span>${l === 2 ? '✓✓ ' : l ? '✓ ' : ''}${esc(t)}</span>` : '';
+}
+// Largeur de la marque, pour placer les noms sur la frise et le graphe.
+function rdW(coll, id) {
+  if (!lectOn()) return 0;
+  const l = lvOf(coll, id);
+  if (!l) return 0;
+  const k = `\u0002${l}`;
+  let w = mcache.get(k);
+  if (w == null) {
+    mctx.font = '700 11px "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif';
+    w = Math.ceil(mctx.measureText(l === 2 ? '✓✓' : '✓').width) + 6;
+    mcache.set(k, w);
+  }
+  return w;
+}
+
+/* ================= Rendu ================= */
+const need = new Set();
+let rq = 0;
+let rt = 0;
+const VIEWS = ['filters', 'frise', 'coupe', 'table'];
+// Un rendu par image ; le minuteur prend le relais quand l'onglet ne dessine pas (arrière-plan).
+function req(...parts) {
+  for (const p of parts) need.add(p);
+  if (!rq) { rq = requestAnimationFrame(flush); rt = setTimeout(flush, 100); }
+}
+function presetRange(k) {
+  const p = presetsOf(ui.domain).find((x) => x[0] === k);
+  return p ? [p[2] ?? Math.min(D.dataMin, (p[3] ?? NOW) - 10), p[3] ?? NOW] : null;
+}
+function syncPreset() { if (ui.preset !== 'custom') { const r = presetRange(ui.preset); if (r) { ui.from = r[0]; ui.to = r[1]; } } }
+function flush() {
+  cancelAnimationFrame(rq);
+  clearTimeout(rt);
+  rq = 0;
+  if (!need.size) return;
+  if (need.has('data')) { derive(); validateUi(); for (const p of [...VIEWS, 'panel', 'sub', 'lect']) need.add(p); }
+  // Suivi de lecture : les marques et le filtre touchent toutes les vues.
+  if (need.has('lect')) { buildLV(); for (const p of [...VIEWS, 'panel', 'parcours']) need.add(p); }
+  const n = new Set(need);
+  need.clear();
+  syncPreset();
+  pScope = personScope();
+  updateState();
+  if (n.has('filters')) renderFilters();
+  if (n.has('frise')) renderFrise();
+  if (n.has('frise') || n.has('cursor')) renderCursor();
+  // La carte suit tout ce qui change la frise ou l'année ; la fiche ouverte la redemande (renderPanel).
+  if (n.has('frise') || n.has('cursor') || n.has('map')) renderMap();
+  if (n.has('coupe')) renderCoupe();
+  if (n.has('table')) renderTable();
+  if (n.has('panel')) renderPanel(false);
+  if (n.has('sub')) renderSub();
+  if (n.has('parcours')) renderParcours();
+}
+function validateUi() {
+  // Domaine retenu introuvable (supprimé, ou préférence d'un autre appareil) : on prend le premier, une fois les familles lues.
+  if (fresh.familles && D.domains.length && !D.domains.includes(ui.domain)) { ui.domain = D.domains[0]; derive(); }
+  // Une période d'un autre domaine (« Origines » des arts…) laisse place à « Tout ».
+  if (ui.preset !== 'custom' && !presetsOf(ui.domain).some((x) => x[0] === ui.preset)) ui.preset = 'all';
+  if (ui.person && !data.personnes.has(ui.person)) ui.person = null;
+  if (ui.sel && !D.famIn.has(ui.sel)) { ui.sel = null; ui.lineage = false; }
+  if (ui.psel && (!data.personnes.has(ui.psel) || !personInDom(data.personnes.get(ui.psel)))) { ui.psel = null; if (isPGraph()) ui.lineage = false; }
+}
+function focusKey(a) {
+  if (!a || a === document.body || !a.dataset) return null;
+  for (const k of ['open', 'act', 'dom', 'fam', 'p', 'y', 'unref', 'gk']) if (a.dataset[k] != null) return `[data-${k}="${CSS.escape(a.dataset[k])}"]`;
+  return a.id ? `#${CSS.escape(a.id)}` : null;
+}
+function keepFocus(box, fn) {
+  const a = document.activeElement;
+  const key = a && box.contains(a) ? focusKey(a) : null;
+  fn();
+  if (key) { const n = box.querySelector(key); if (n) n.focus({ preventScroll: true }); }
+}
+
+function renderSub() {
+  const lab = domLabel(ui.domain);
+  const nc = D.cour.length;
+  if (!nc) { el.sub.textContent = `${lab} · ${SUBS[ui.domain] || 'courants, figures et œuvres'}`; return; }
+  const has = (r) => arr(r.courants).some((x) => D.famIn.has(x));
+  let np = 0;
+  let nw = 0;
+  for (const p of data.personnes.values()) if (has(p)) np++;
+  for (const w of data.oeuvres.values()) if (has(w)) nw++;
+  let ne = 0;
+  for (const e of data.evenements.values()) if (evInDom(e)) ne++;
+  el.sub.textContent = `${lab} · ${plural(nc, 'courant', 'courants')}, ${plural(np, 'personne', 'personnes')}, ${plural(nw, 'œuvre', 'œuvres')}, ${plural(ne, 'événement', 'événements')}`;
+}
+
+function updateState() {
+  const total = COLLS.reduce((s, c) => s + data[c].size, 0);
+  const allFresh = COLLS.every((c) => fresh[c]);
+  let msg = '';
+  let acts = '';
+  if (conn === 'nohost') msg = 'Cet outil s’ouvre depuis Claude : c’est là que se trouve sa base de données. Ouvrez-le depuis son lien claude.ai.';
+  else if (conn === 'nodb') msg = 'La base de données n’est pas accessible depuis cette vue. Vérifiez votre connexion à Claude, puis rouvrez la page.';
+  else if (conn === 'error' && !total) msg = WEB ? 'Les fiches n’ont pas pu être chargées. Vérifiez votre connexion, puis rechargez la page.' : `Lecture de la base impossible (${connErr || 'erreur inconnue'}). Réessayez dans un moment.`;
+  else if (!total) {
+    if (allFresh) {
+      msg = 'La base est vide. Commencez par créer une famille de courants (par exemple « École classique »), puis ajoutez-y des courants, des personnes et des œuvres. Vous pouvez aussi importer un fichier JSON.';
+      acts = '<div class="acts"><button type="button" class="btn sm" data-act="new" data-coll="familles" data-edit>Créer une famille</button><button type="button" class="btn ghost sm" data-act="data">Importer des données</button></div>';
+    } else msg = slow ? 'La base met du temps à répondre. La page continue d’attendre ; vérifiez votre connexion.' : 'Chargement de la base…';
+  } else if (ui.view === 'parcours') {
+    // Le parcours couvre tous les domaines et ignore les filtres : seuls les messages de connexion le concernent.
+    if (slow && !allFresh) msg = 'Affichage des données en cache : la base ne répond pas encore.';
+  } else if (!D.cour.length) {
+    if (allFresh) {
+      msg = `Le domaine « ${domLabel(ui.domain)} » ne contient encore aucun courant.`;
+      if (D.fam.length) acts = '<div class="acts"><button type="button" class="btn sm" data-act="new" data-coll="courants" data-edit>Ajouter un courant</button></div>';
+    } else msg = slow ? 'La base met du temps à répondre. La page continue d’attendre ; vérifiez votre connexion.' : 'Chargement de la base…';
+  } else if (!countVisible()) {
+    msg = 'Aucun courant ne correspond à ces filtres sur cette période.';
+    acts = '<div class="acts"><button type="button" class="btn ghost sm" data-act="reset">Réinitialiser les filtres</button></div>';
+  } else if (slow && !allFresh) msg = 'Affichage des données en cache : la base ne répond pas encore.';
+  const html = msg ? `<p>${esc(msg)}</p>${acts}` : '';
+  if (el.state.dataset.h !== html) { el.state.innerHTML = html; el.state.dataset.h = html; }
+  el.state.hidden = !html;
+  el.coupe.hidden = !total;
+  el.lst.parentElement.hidden = !total;
+}
+
+function renderFilters() {
+  el.doms.hidden = !manyDoms();
+  keepFocus(el.doms, () => {
+    const h = manyDoms() ? D.domains.map((d) => `<button type="button" data-dom="${esc(d)}" aria-pressed="${d === ui.domain}">${esc(domLabel(d))}</button>`).join('') : '';
+    if (el.doms.dataset.h !== h) { el.doms.innerHTML = h; el.doms.dataset.h = h; }
+  });
+  keepFocus(el.fams, () => {
+    let h = `<button type="button" class="chip" data-fam="__all" aria-pressed="${domKeys().every((k) => !ui.hidden.has(k))}">Toutes</button>`;
+    for (const f of D.fam) h += `<button type="button" class="chip" data-fam="${esc(f.id)}" aria-pressed="${!ui.hidden.has(f.id)}" style="--c:var(--s${D.slotOf.get(f.id)})"><i></i>${esc(nameOf(f))}</button>`;
+    if (D.hasOrphans) h += `<button type="button" class="chip" data-fam="__autres" aria-pressed="${!ui.hidden.has('__autres')}" style="--c:var(--s0)"><i></i>Autres</button>`;
+    el.fams.innerHTML = h;
+  });
+  // Les périodes proposées changent avec le domaine (les arts ont leurs « Origines »).
+  keepFocus(el.presets, () => {
+    const h = presetsOf(ui.domain).map(([k, l, a, b]) => `<button type="button" data-p="${k}" aria-pressed="false"${k === 'a0' ? ` title="Préhistoire, Antiquité et Moyen Âge, jusqu’en ${b}"` : ''}>${esc(l)}</button>`).join('');
+    if (el.presets.dataset.h !== h) { el.presets.innerHTML = h; el.presets.dataset.h = h; }
+  });
+  for (const b of el.presets.children) b.setAttribute('aria-pressed', String(b.dataset.p === ui.preset));
+  if (document.activeElement !== el.from) el.from.value = ui.from;
+  if (document.activeElement !== el.to) el.to.value = ui.to;
+  const regions = [...D.regionList];
+  if (ui.region && !regions.includes(ui.region)) regions.push(ui.region);
+  const opts = '<option value="">Toutes les régions</option>' + regions.map((r) => `<option value="${esc(r)}">${esc(r)}</option>`).join('');
+  if (el.region.dataset.h !== opts) { el.region.innerHTML = opts; el.region.dataset.h = opts; }
+  el.region.value = ui.region;
+  // Le choix des liens ne concerne que la frise : le graphe montre toujours ses liens, la carte aucun.
+  const g = ui.view !== 'frise';
+  for (const b of el.views.children) {
+    b.setAttribute('aria-pressed', String(b.dataset.view === ui.view));
+    // Le parcours n'existe que si le suivi de lecture est accessible (il reste affiché pendant son chargement).
+    if (b.dataset.view === 'parcours') b.hidden = lect.ok === false;
+  }
+  el.links.parentElement.hidden = g;
+  el.rdfw.hidden = !lectOn();
+  document.body.classList.toggle('lo', lectOn());
+  el.rdf.value = ui.rdf;
+  // Sur téléphone, le résumé du volet replié nomme ses réglages et montre les filtres actifs.
+  const rdl = lectOn() && ui.rdf !== 'all' ? RDF.find((x) => x[0] === ui.rdf)[1] : '';
+  const parts = ['Dates', ...(ui.region ? [] : ['région']), ...(g ? [] : ['liens']), ...(lectOn() && !rdl ? ['lecture'] : [])];
+  const sumT = parts.length > 1 ? `${parts.slice(0, -1).join(', ')} et ${parts[parts.length - 1]}` : parts[0];
+  const extra = [ui.region, rdl].filter(Boolean).join(' · ');
+  el.moreSum.textContent = extra ? `${sumT} · ${extra}` : sumT;
+  el.links.value = ui.links;
+  el.ctx.checked = ui.ctx;
+  const p = ui.person && data.personnes.get(ui.person);
+  el.pchip.hidden = !p;
+  if (p) el.pchip.innerHTML = `<span>Filtre : ${esc(nameOf(p))} (${esc(life(p))})</span><button type="button" data-act="unperson" aria-label="Retirer le filtre sur ${esc(nameOf(p))}">×</button>`;
+  else el.pchip.innerHTML = '';
+}
+
+/* ---------- Frise ---------- */
+const mctx = document.createElement('canvas').getContext('2d');
+const mcache = new Map();
+function measure(t) {
+  let w = mcache.get(t);
+  if (w == null) {
+    mctx.font = '500 13px "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif';
+    w = Math.ceil(mctx.measureText(t).width) + 6;
+    mcache.set(t, w);
+  }
+  return w;
+}
+// Largeur de la petite étiquette de domaine (capitales, 11 px, espacées) et de sa marge.
+function measureTag(t) {
+  const k = `\u0001${t}`;
+  let w = mcache.get(k);
+  if (w == null) {
+    const u = t.toUpperCase();
+    mctx.font = '600 11px "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif';
+    w = Math.ceil(mctx.measureText(u).width + u.length * 0.33) + 6;
+    mcache.set(k, w);
+  }
+  return w;
+}
+function tickStep(span, W, min) {
+  const S = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 25000, 50000];
+  for (const s of S) if ((s / span) * W >= min) return s;
+  return S[S.length - 1];
+}
+// Graduations : chaque ère visible a son propre pas. Les limites d'ère passent en premier, puis les années
+// rondes, à condition que leurs étiquettes ne se touchent pas.
+function timeTicks(from, to, W, px) {
+  const gap = W < 520 ? 14 : 22;
+  const out = [];
+  const put = (y, cut) => {
+    const x = px(y);
+    if (x < -0.5 || x > W + 0.5) return;
+    const w = measure(fyt(y)) - 6;
+    const L = x < 24 ? x : x > W - 24 ? x - w : x - w / 2;
+    if (out.some((t) => L < t.R + gap && L + w + gap > t.L)) return;
+    out.push({ y, x, L, R: L + w, cut });
+  };
+  const cuts = ERAS.map((e) => e.b).filter((b) => b > from && b < to).sort((a, b) => b - a);
+  for (const b of cuts) put(b, true);
+  const bounds = [from, ...[...cuts].reverse(), to];
+  for (let i = 0; i < bounds.length - 1; i++) {
+    const a = bounds[i];
+    const b = bounds[i + 1];
+    const w = px(b) - px(a);
+    if (w < 1) continue;
+    const step = tickStep(b - a, w, Math.max(W < 520 ? 52 : 68, measure(fyt(Math.round(a))) - 6 + gap));
+    // L'an 0 n'existe pas : la graduation passe à l'an 1.
+    for (let y = Math.ceil(a / step) * step; y <= b; y += step) put(y || 1, false);
+  }
+  return out.sort((p, q) => p.x - q.x);
+}
+// Bandes des ères resserrées, derrière les couloirs et sous l'axe.
+function eraBands(from, to, px, pc) {
+  let g = '';
+  let t = '';
+  for (const e of ERAS) {
+    const a = Math.max(from, e.a);
+    const b = Math.min(to, e.b);
+    if (b <= a) continue;
+    const x0 = px(a);
+    const w = px(b) - x0;
+    // Trait pointillé entre deux ères, trait plein à 1400, là où reprend l'échelle normale.
+    const end = e.b < to ? (e.b === T0 ? ' last' : ' end') : '';
+    const st = `left:${pc(x0)}%;width:${pc(w)}%`;
+    g += `<i class="era${end}" style="${st}"></i>`;
+    t += `<i class="erb${end}" style="${st}"></i>`;
+    if (w >= measureTag(e.nom) + 8) t += `<span class="erl" style="left:${pc(x0 + 4)}%">${esc(e.nom)}</span>`;
+  }
+  return { g, t };
+}
+function place(rows, L, R) {
+  let i = rows.findIndex((end) => end + 12 <= L);
+  if (i < 0) { i = rows.length; rows.push(R); } else rows[i] = R;
+  return i;
+}
+function renderFrise() {
+  // La classe « g » retire la colonne des couloirs : elle doit être posée avant de mesurer l'axe.
+  const graph = isGraph();
+  el.frise.classList.toggle('g', graph);
+  el.frise.setAttribute('aria-label', graph ? (isPGraph() ? 'Graphe des influences entre personnes' : 'Graphe des influences entre courants') : 'Frise des courants');
+  const W = el.axis.clientWidth;
+  if (!W) return;
+  const { from, to } = ui;
+  const { px } = timeScale(from, to, W);
+  const pc = (x) => ((x / W) * 100).toFixed(3);
+
+  // Avant 1400, l'échelle se resserre : bandes d'ères sous les couloirs et nom de chaque ère sur l'axe.
+  const er = eraBands(from, to, px, pc);
+  let th = er.t;
+  let gh = er.g;
+  for (const t of timeTicks(from, to, W, px)) {
+    th += `<span class="tick${t.x < 24 ? ' first' : t.x > W - 24 ? ' last' : ''}${t.cut ? ' cut' : ''}" style="left:${pc(t.x)}%">${esc(fyt(t.y))}</span>`;
+    gh += `<i class="gl${t.cut ? ' cut' : ''}" style="left:${pc(t.x)}%"></i>`;
+  }
+  el.axis.classList.toggle('er', !!er.g);
+  document.body.classList.toggle('er', !!er.g);
+  el.ticks.innerHTML = th;
+  const pers = ui.person && data.personnes.get(ui.person);
+  if (pers && Number.isFinite(pers.naissance)) {
+    const a = clamp(px(pers.naissance), 0, W);
+    const b = clamp(px(num(pers.mort, NOW)), 0, W);
+    if (b > a) gh += `<i class="lb" style="left:${pc(a)}%;width:${pc(b - a)}%"></i>`;
+  }
+  el.grid.innerHTML = gh;
+
+  const lay = graph ? graphLayout(W, px) : null;
+  let html = graph ? graphHtml(lay, pc) : lanesHtml(W, px, pc);
+  if (ui.ctx && html) html += ctxLane(W, px, pc);
+  renderGraphBar(lay);
+  keepFocus(el.lanes, () => { el.lanes.innerHTML = html; });
+  el.over.hidden = !html;
+  el.curwrap.hidden = !html;
+  if (!html) return;
+  if (graph) drawGraph(lay); else drawLinks(W, px);
+}
+
+// Couloirs de la frise : un par famille du domaine affiché.
+function lanesHtml(W, px, pc) {
+  const { from, to } = ui;
+  const lin = ui.sel && ui.lineage ? lineageOf(ui.sel) : null;
+  const groups = D.fam.map((f) => ({ key: f.id, nom: nameOf(f), slot: D.slotOf.get(f.id), items: [] }));
+  const byKey = new Map(groups.map((g) => [g.key, g]));
+  const autres = { key: '__autres', nom: 'Autres', slot: 0, items: [], plain: true };
+  for (const c of D.cour) {
+    if (!courantVisible(c) || c.debut > to || endC(c) < from) continue;
+    (byKey.get(D.famIn.get(c.id)) || autres).items.push(c);
+  }
+  groups.push(autres);
+  let html = '';
+  for (const g of groups) {
+    if (!g.items.length) continue;
+    const rows = [];
+    let inner = '';
+    for (const c of g.items) {
+      const e = endC(c);
+      const x0 = px(Math.max(c.debut, from));
+      const x1 = Math.max(px(Math.min(e, to)), x0 + 6);
+      const lw = measure(nameOf(c)) + rdW('courants', c.id);
+      const right = x0 + lw > W;
+      let lx0 = right ? x1 - lw : x0;
+      // Sur petit écran, un nom trop long pour finir avec son trait se cale contre le bord droit de la frise.
+      const shift = right && lx0 < 0;
+      if (shift) lx0 = Math.max(0, W - lw);
+      const lx1 = lx0 + lw;
+      const open = !Number.isFinite(c.fin) && e <= to;
+      const row = place(rows, Math.min(x0, lx0), Math.max(x1 + (open ? 9 : 0), lx1));
+      const cls = ['bar'];
+      if (right && !shift) cls.push('r');
+      if (c.debut < from) cls.push('cl');
+      if (e > to) cls.push('cr'); else if (open) cls.push('open');
+      if (ui.sel === c.id) cls.push('sel');
+      if (lin && !lin.has(c.id)) cls.push('dim');
+      const fl = c.debutApprox && c.debut >= from;
+      const fr = c.finApprox && Number.isFinite(c.fin) && c.fin <= to;
+      const m = fl || fr ? `;--m:linear-gradient(90deg,${fl ? 'transparent,var(--c) min(26px,40%)' : 'var(--c)'},${fr ? 'var(--c) calc(100% - min(26px,40%)),transparent' : 'var(--c)'})` : '';
+      inner += `<button type="button" class="${cls.join(' ')}" data-open="courants:${esc(c.id)}" style="left:${pc(x0)}%;width:${pc(x1 - x0)}%;top:${4 + row * ROW}px${m}"><span class="lbl"${shift ? ` style="left:${Math.round(lx0 - x0)}px"` : ''}>${esc(nameOf(c))}${rdI('courants', c.id)}</span><span class="vh">, ${esc(period(c.debut, c.debutApprox, c.fin, c.finApprox))}${esc(rdVh('courants', c.id))}</span><span class="mk"></span></button>`;
+    }
+    const head = `<i></i><span><b>${esc(g.nom)}</b><small>${plural(g.items.length, 'courant', 'courants')}</small></span>`;
+    html += `<div class="lane" style="--c:var(--s${g.slot})">${g.plain ? `<div class="lane-h">${head}</div>` : `<button type="button" class="lane-h" data-open="familles:${esc(g.key)}">${head}</button>`}<div class="track" style="height:${rows.length * ROW + 8}px">${inner}</div></div>`;
+  }
+  return html;
+}
+
+// Couloir du contexte historique, sous la frise comme sous le graphe.
+function ctxLane(W, px, pc) {
+  const { from, to } = ui;
+  let html = '';
+  {
+    const evs = [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && eventVisible(e) && e.debut <= to && num(e.fin, e.debut) >= from).sort((a, b) => a.debut - b.debut);
+    if (evs.length) {
+      // Chaque ligne garde la liste des intervalles occupés, pour pouvoir placer les événements en deux passes.
+      const rows = [];
+      const free = (r, L, R, gap) => r.every(([a, b]) => R + gap <= a || b + gap <= L);
+      const put = (L, R, max, gap, lbl) => {
+        for (let i = 0; i < max; i++) {
+          if (i === rows.length) rows.push([]);
+          if (free(rows[i], L, R, gap)) { rows[i].push([L, R, lbl]); return i; }
+        }
+        return -1;
+      };
+      const placed = [];
+      // Les événements du domaine affiché passent d'abord : ce sont eux qui gardent leur titre quand la place manque.
+      const order = [...evs.filter((e) => e.domaine === ui.domain), ...evs.filter((e) => e.domaine !== ui.domain)];
+      for (const e of order) {
+        const pt = !Number.isFinite(e.fin) || e.fin <= e.debut;
+        const x0 = px(Math.max(e.debut, from));
+        const x1 = pt ? x0 : Math.max(px(Math.min(e.fin, to)), x0 + 4);
+        const lw = measure(nameOf(e)) + rdW('evenements', e.id);
+        let lx0 = pt ? x0 + 10 : x0;
+        let lx1 = lx0 + lw;
+        let right = false;
+        if (lx1 > W) { right = true; lx1 = pt ? x0 - 10 : x1; lx0 = lx1 - lw; }
+        // Au plus 4 lignes : un événement sans place pour son titre (ni à droite ni à gauche de son repère, ou toutes
+        // les lignes prises) garde son repère seul, titre au survol et dans la coupe.
+        let bare = false;
+        let row = lx0 < 0 ? -1 : put(Math.min(x0 - 5, lx0), Math.max(x1 + 5, lx1), 4, 12, true);
+        if (row < 0) { bare = true; row = put(x0 - 6, x1 + 6, 4, 2, false); }
+        if (row < 0) {
+          // Plus aucune place : le repère rejoint la ligne la moins chargée, en évitant d'abord de couvrir un titre.
+          const busy = rows.map((r) => r.reduce((s, [a, b, lbl]) => (x1 + 6 <= a || b <= x0 - 6 ? s : s + (lbl ? 1000 : 1)), 0));
+          row = busy.indexOf(Math.min(...busy));
+          rows[row].push([x0 - 6, x1 + 6, false]);
+        }
+        placed.push({ e, pt, x0, x1, right, bare, row });
+      }
+      // L'ordre du document reste chronologique pour la navigation au clavier.
+      placed.sort((a, b) => a.e.debut - b.e.debut || evs.indexOf(a.e) - evs.indexOf(b.e));
+      let inner = '';
+      for (const { e, pt, x0, x1, right, bare, row } of placed) {
+        inner += `<button type="button" class="bar ev${pt ? ' pt' : ''}${right ? ' r' : ''}${bare ? ' bare' : ''}" data-open="evenements:${esc(e.id)}" style="left:${pc(x0)}%;width:${pt ? 0 : pc(x1 - x0)}%;top:${4 + row * EROW}px"><span class="lbl">${esc(nameOf(e))}${rdI('evenements', e.id)}</span><span class="vh">, ${esc(evPeriod(e))}${esc(rdVh('evenements', e.id))}</span><span class="mk"></span></button>`;
+      }
+      html += `<div class="lane ctx" style="--c:var(--s0)"><div class="lane-h"><i></i><span><b>Contexte historique</b><small>${plural(evs.length, 'événement', 'événements')}</small></span></div><div class="track" style="height:${rows.length * EROW + 8}px">${inner}</div></div>`;
+    }
+  }
+  return html;
+}
+
+function drawLinks(W, px) {
+  const svg = el.svg;
+  const H = el.lanes.offsetHeight;
+  svg.setAttribute('width', W);
+  svg.setAttribute('height', H);
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  const lin = ui.sel && ui.lineage ? lineageOf(ui.sel) : null;
+  const mode = ui.links;
+  if (!lin && (mode === 'none' || (mode === 'sel' && !ui.sel))) { svg.innerHTML = ''; return; }
+  const o = el.over.getBoundingClientRect();
+  const pos = new Map();
+  for (const b of el.lanes.querySelectorAll('.bar:not(.ev)')) {
+    const r = b.querySelector('.mk').getBoundingClientRect();
+    pos.set(b.dataset.open.slice(9), { l: r.left - o.left, r: r.right - o.left, y: r.top - o.top + r.height / 2 });
+  }
+  const f = (v) => v.toFixed(1);
+  const keep = (a, b, hot) => (lin ? lin.has(a) && lin.has(b) : mode === 'all' || hot);
+  let paths = '';
+  let dots = '';
+  let opp = '';
+  const done = new Set();
+  for (const c of D.cour) {
+    const t = pos.get(c.id);
+    if (!t) continue;
+    for (const sid of arr(c.influences)) {
+      const s = pos.get(sid);
+      const src = data.courants.get(sid);
+      if (!s || !src || sid === c.id) continue;
+      const hot = ui.sel === c.id || ui.sel === sid;
+      if (!keep(c.id, sid, hot)) continue;
+      const xs = clamp(px(c.debut), s.l, s.r);
+      const xt = t.l;
+      const xm = (xs + xt) / 2;
+      const st = `var(--s${slotC(src)})`;
+      paths += `<path class="lk${hot ? ' hot' : ''}" style="stroke:${st}" d="M${f(xs)} ${f(s.y)}C${f(xm)} ${f(s.y)} ${f(xm)} ${f(t.y)} ${f(xt)} ${f(t.y)}"/>`;
+      dots += `<circle class="${hot ? 'hot' : ''}" cx="${f(xs)}" cy="${f(s.y)}" r="3.5" style="fill:${st}"/>`;
+    }
+    for (const oid of arr(c.oppositions)) {
+      const s = pos.get(oid);
+      const key = [c.id, oid].sort().join('|');
+      if (!s || oid === c.id || done.has(key)) continue;
+      done.add(key);
+      const hot = ui.sel === c.id || ui.sel === oid;
+      if (!keep(c.id, oid, hot)) continue;
+      const [a, b] = s.l <= t.l ? [s, t] : [t, s];
+      const d = b.l < a.r - 4
+        ? `M${f(b.l + 8)} ${f(a.y)}V${f(b.y)}`
+        : `M${f(a.r)} ${f(a.y)}C${f((a.r + b.l) / 2)} ${f(a.y)} ${f((a.r + b.l) / 2)} ${f(b.y)} ${f(b.l)} ${f(b.y)}`;
+      opp += `<path class="op${hot ? ' hot' : ''}" d="${d}"/>`;
+    }
+  }
+  svg.innerHTML = opp + paths + dots;
+}
+
+/* ---------- Graphe des influences ---------- */
+// Même axe du temps que la frise, mais les lignes suivent les filiations : chaque lignée forme un bloc,
+// et un courant se range sous l'ancêtre dont il descend.
+const GBLOCK = 10;
+const MKY = ROW - 8;
+let hovId = null;
+
+// Ce que relie le graphe : des courants, ou des personnes (une vie, de la naissance à la mort).
+// Les deux exposent les mêmes accès, pour une seule mise en page.
+function graphKind() {
+  if (isPGraph()) {
+    return {
+      coll: 'personnes',
+      all: () => D.pAll,
+      get: (id) => data.personnes.get(id),
+      start: (p) => p.naissance,
+      end: (p) => num(p.mort, NOW),
+      fin: (p) => p.mort,
+      approxS: (p) => !!p.naissanceApprox,
+      approxE: (p) => !!p.mortApprox,
+      main: personInDom,
+      group: (p) => { const c = courOfP(p); return c ? c.id : ''; },
+      srcs: (p) => arr(p.influences),
+      kids: (id) => D.pkids.get(id) || [],
+      opps: () => [],
+      col: colP,
+      slot: slotP,
+      tag: (p) => domLabel(personDoms(p)[0]),
+      span: life,
+      lineage: plineageOf,
+      sel: ui.psel,
+    };
+  }
+  return {
+    coll: 'courants',
+    all: () => D.courAll,
+    get: (id) => data.courants.get(id),
+    start: (c) => c.debut,
+    end: endC,
+    fin: (c) => c.fin,
+    approxS: (c) => !!c.debutApprox,
+    approxE: (c) => !!c.finApprox,
+    main: inDom,
+    group: famOfC,
+    srcs: (c) => arr(c.influences),
+    kids: (id) => D.children.get(id) || [],
+    opps: (c) => [...arr(c.oppositions), ...(D.opposed.get(c.id) || []).map((x) => x.id)],
+    col: colC,
+    slot: slotC,
+    tag: (c) => domLabel(domsOf(c)[0]),
+    span: (c) => period(c.debut, c.debutApprox, c.fin, c.finApprox),
+    lineage: lineageOf,
+    sel: ui.sel,
+  };
+}
+
+// Montrés : les éléments du domaine affiché, puis les « ponts », éléments d'autres domaines qui leur sont reliés.
+// Lignée isolée : ancêtres et héritiers de l'élément choisi, tous domaines confondus.
+function graphSet(G) {
+  const { from, to } = ui;
+  const inWin = (x) => G.start(x) <= to && G.end(x) >= from;
+  let mainOk;
+  let extOk;
+  if (G.coll === 'personnes') {
+    const regOk = (p) => !ui.region || (regionOf(p.pays) || (p.pays ? OTHER_REGION : '')) === ui.region;
+    mainOk = (p) => personVisible(p) && (!pScope || arr(p.courants).some((x) => pScope.has(x))) && inWin(p);
+    extOk = (p) => inWin(p) && regOk(p) && rdOk('personnes', p.id);
+  } else {
+    mainOk = (c) => courantVisible(c) && inWin(c);
+    extOk = (c) => inWin(c) && (!ui.region || (D.regionsOf.get(c.id) || new Set()).has(ui.region)) && (!pScope || pScope.has(c.id)) && rdOk('courants', c.id);
+  }
+  const ok = (x) => (G.main(x) ? mainOk(x) : extOk(x));
+  if (G.sel && ui.lineage) {
+    const lin = G.lineage(G.sel);
+    return G.all().filter((x) => lin.has(x.id) && ok(x));
+  }
+  const main = G.all().filter((x) => G.main(x) && mainOk(x));
+  const ids = new Set(main.map((x) => x.id));
+  const near = new Set();
+  for (const x of main) {
+    for (const id of [...G.srcs(x), ...G.opps(x)]) near.add(id);
+    for (const k of G.kids(x.id)) near.add(k.id);
+  }
+  const ext = [];
+  for (const id of near) {
+    const x = G.get(id);
+    if (x && !ids.has(id) && Number.isFinite(G.start(x)) && !G.main(x) && extOk(x)) ext.push(x);
+  }
+  return [...main, ...ext];
+}
+
+function graphLayout(W, px) {
+  const G = graphKind();
+  const set = graphSet(G);
+  if (!set.length) return null;
+  const { from, to } = ui;
+  const S = new Map(set.map((c) => [c.id, c]));
+  const P = new Map(set.map((c) => [c.id, []]));
+  const K = new Map(set.map((c) => [c.id, []]));
+  const pairs = [];
+  for (const c of set) {
+    for (const s of new Set(G.srcs(c))) {
+      if (s === c.id || !S.has(s)) continue;
+      P.get(c.id).push(s);
+      K.get(s).push(c.id);
+      pairs.push([s, c.id]);
+    }
+  }
+  // Place de chaque courant : sous un ancêtre du domaine affiché (même famille d'abord, puis le plus récent).
+  // Un courant d'un autre domaine se range sous un tel ancêtre, sinon près du courant du domaine qu'il a
+  // influencé (« sat »), sinon près de ses voisins des autres domaines. Aucun choix ne doit former de boucle.
+  const lp = new Map();
+  const reaches = (x, target) => { for (let n = 0; x && n <= set.length; n++) { if (x === target) return true; x = lp.has(x) ? lp.get(x).to : null; } return false; };
+  const isMain = (id) => G.main(S.get(id));
+  const pref = (c, ids, latest) => ids.map((id) => S.get(id)).sort((a, b) => ((G.group(b) === G.group(c)) - (G.group(a) === G.group(c))) || (latest ? G.start(b) - G.start(a) : G.start(a) - G.start(b)) || cmpFr(nameOf(a), nameOf(b)));
+  const order = [...set].sort((a, b) => (G.main(b) - G.main(a)) || G.start(a) - G.start(b) || cmpFr(nameOf(a), nameOf(b)));
+  for (const c of order) {
+    const ps = P.get(c.id);
+    const ks = K.get(c.id);
+    const cands = pref(c, ps.filter(isMain), true).map((x) => [x.id, 'kid']);
+    if (!G.main(c)) {
+      const opp = [...new Set(G.opps(c))].filter((id) => id !== c.id && S.has(id));
+      cands.push(...pref(c, ks.filter(isMain), false).map((x) => [x.id, 'sat']));
+      cands.push(...pref(c, ps.filter((id) => !isMain(id)), true).map((x) => [x.id, 'kid']));
+      cands.push(...pref(c, ks.filter((id) => !isMain(id)), false).map((x) => [x.id, 'sat']));
+      cands.push(...pref(c, opp.filter(isMain), false).map((x) => [x.id, 'sat']));
+    }
+    for (const [id, kind] of cands) if (!reaches(id, c.id)) { lp.set(c.id, { to: id, kind }); break; }
+  }
+  // Un courant resté sans place alors qu'il a des liens (ses héritiers ont choisi un autre ancêtre) se range
+  // près de son premier héritier, sinon sous un ancêtre : il ne finit pas parmi les courants sans lien.
+  const has = new Set([...lp.values()].map((l) => l.to));
+  for (const c of order) {
+    if (lp.has(c.id) || has.has(c.id)) continue;
+    const ks = K.get(c.id);
+    const cands = [...pref(c, ks.filter(isMain), false), ...pref(c, ks.filter((id) => !isMain(id)), false)].map((x) => [x.id, 'sat']);
+    cands.push(...pref(c, P.get(c.id), true).map((x) => [x.id, 'kid']));
+    for (const [id, kind] of cands) if (!reaches(id, c.id)) { lp.set(c.id, { to: id, kind }); has.add(id); break; }
+  }
+  const under = new Map(set.map((c) => [c.id, { sat: [], kid: [] }]));
+  for (const [id, l] of lp) under.get(l.to)[l.kind].push(S.get(id));
+  const byStart = (a, b) => G.start(a) - G.start(b) || cmpFr(nameOf(a), nameOf(b));
+  for (const u of under.values()) { u.sat.sort(byStart); u.kid.sort(byStart); }
+  const roots = order.filter((c) => !lp.has(c.id));
+  const lone = (c) => !under.get(c.id).sat.length && !under.get(c.id).kid.length;
+
+  const geo = (c) => {
+    const e = G.end(c);
+    const x0 = Math.min(px(Math.max(G.start(c), from)), W - 6);
+    const x1 = Math.max(px(Math.min(e, to)), x0 + 6);
+    const ext = !G.main(c);
+    const lw = measure(nameOf(c)) + (ext ? measureTag(G.tag(c)) : 0) + rdW(G.coll, c.id);
+    // Le nom part du début du trait ; s'il déborde à droite, il finit avec le trait ; s'il déborde alors à gauche
+    // (petit écran), il se cale contre le bord droit.
+    const right = x0 + lw > W;
+    let lx = right ? x1 - lw : x0;
+    const shift = right && lx < 0;
+    if (shift) lx = Math.max(0, W - lw);
+    const open = !Number.isFinite(G.fin(c)) && e <= to;
+    return { c, ext, x0, x1, right, shift, lx, open, L: Math.min(x0, lx), R: Math.max(x1 + (open ? 9 : 0), lx + lw) };
+  };
+  // Une ligne garde ses intervalles occupés ; un courant prend la première ligne libre à partir de celle de son ancêtre.
+  const rows = [];
+  const top = [];
+  let gap = 0;
+  const put = (start, g) => {
+    for (let r = start; ; r++) {
+      if (r === rows.length) { rows.push([]); top.push(r ? top[r - 1] + ROW + gap : 4); gap = 0; }
+      if (rows[r].every(([a, b]) => g.R + 12 <= a || b + 12 <= g.L)) { rows[r].push([g.L, g.R]); return r; }
+    }
+  };
+  const nodes = [];
+  const pos = new Map();
+  const visit = (c, start) => {
+    const g = geo(c);
+    g.row = put(start, g);
+    nodes.push(g);
+    pos.set(c.id, g);
+    for (const x of under.get(c.id).sat) visit(x, g.row);
+    for (const x of under.get(c.id).kid) visit(x, g.row);
+  };
+  for (const r of roots) if (!lone(r)) { if (rows.length) gap = GBLOCK; visit(r, rows.length); }
+  // Les courants sans aucun lien affiché se regroupent à la fin, sous une légende.
+  const lones = roots.filter(lone);
+  let cap = -1;
+  if (lones.length) {
+    if (rows.length) { cap = rows.length; rows.push([[-Infinity, Infinity]]); top.push(top[cap - 1] + ROW + GBLOCK); }
+    const base = rows.length;
+    for (const c of lones) { const g = geo(c); g.row = put(base, g); nodes.push(g); pos.set(c.id, g); }
+  }
+  // Élément choisi : sa lignée reste en couleur, ses adversaires aussi ; le reste s'efface.
+  let lin = null;
+  let hl = null;
+  let linN = 0;
+  const sc = G.sel && G.get(G.sel);
+  if (sc) {
+    const full = G.lineage(sc.id);
+    linN = nodes.filter((g) => full.has(g.c.id) && g.c.id !== sc.id).length;
+    if (!ui.lineage) {
+      lin = full;
+      hl = new Set(full);
+      for (const x of G.opps(sc)) hl.add(x);
+    }
+  }
+  return { G, nodes, pos, edges: pairs.map(([s, t]) => [pos.get(s), pos.get(t)]), top, cap, lin, hl, linN, height: top[top.length - 1] + ROW + 8 };
+}
+
+function graphHtml(lay, pc) {
+  if (!lay) return '';
+  const { G } = lay;
+  const { from, to } = ui;
+  let inner = '';
+  for (const g of lay.nodes) {
+    const c = g.c;
+    const cls = ['bar'];
+    if (g.ext) cls.push('ext');
+    if (g.right) cls.push('r');
+    if (G.start(c) < from) cls.push('cl');
+    if (G.end(c) > to) cls.push('cr'); else if (g.open) cls.push('open');
+    if (G.sel === c.id) cls.push('sel');
+    if (lay.hl && !lay.hl.has(c.id)) cls.push('dim');
+    const fl = G.approxS(c) && G.start(c) >= from;
+    const fr = G.approxE(c) && Number.isFinite(G.fin(c)) && G.fin(c) <= to;
+    const m = fl || fr ? `;--m:linear-gradient(90deg,${fl ? 'transparent,var(--c) min(26px,40%)' : 'var(--c)'},${fr ? 'var(--c) calc(100% - min(26px,40%)),transparent' : 'var(--c)'})` : '';
+    const dom = g.ext ? G.tag(c) : '';
+    const src = G.srcs(c).map((x) => G.get(x)).filter((x) => x && x.id !== c.id).map((x) => nameOf(x));
+    const vh = `, ${G.span(c)}${dom ? `, ${dom}` : ''}${rdVh(G.coll, c.id)}${src.length ? `, ${G.coll === 'personnes' ? 'influences reçues : ' : 'hérite de '}${src.join(', ')}` : ''}`;
+    inner += `<button type="button" class="${cls.join(' ')}" data-open="${G.coll}:${esc(c.id)}" style="--c:${G.col(c)};left:${pc(g.x0)}%;width:${pc(g.x1 - g.x0)}%;top:${lay.top[g.row]}px${m}"><span class="lbl"${g.shift ? ` style="left:${(g.lx - g.x0).toFixed(1)}px;right:auto"` : ''}>${esc(nameOf(c))}${rdI(G.coll, c.id)}${dom ? `<small aria-hidden="true">${esc(dom)}</small>` : ''}</span><span class="vh">${esc(vh)}</span><span class="mk"></span></button>`;
+  }
+  if (lay.cap >= 0) inner += `<div class="gcap" style="top:${lay.top[lay.cap] + 8}px">Sans lien d’influence dans cette vue</div>`;
+  return `<div class="lane gph"><div class="track" style="height:${lay.height}px">${inner}</div></div>`;
+}
+
+// Bandeau au-dessus du graphe : ce qu'il relie, puis le mode d'emploi, ou la lignée de l'élément choisi.
+function renderGraphBar(lay) {
+  let h = '';
+  if (isGraph() && (lay || D.cour.length)) {
+    const G = lay ? lay.G : graphKind();
+    const pers = G.coll === 'personnes';
+    h = `<div class="seg gk" role="group" aria-label="Le graphe relie"><button type="button" data-gk="courants" aria-pressed="${!pers}">Courants</button><button type="button" data-gk="personnes" aria-pressed="${pers}">Personnes</button></div>`;
+    const c = lay && G.sel && G.get(G.sel);
+    if (!lay) {
+      h += `<span>${pers ? 'Aucune personne ne correspond à ces filtres sur cette période.' : 'Aucun courant ne correspond à ces filtres sur cette période.'}</span>`;
+    } else if (c) {
+      const n = lay.linN;
+      let what;
+      if (pers) what = n > 0 ? `${n} ${n > 1 ? 'personnes' : 'personne'} en amont ou en aval${ui.lineage ? '' : ', en couleur'}` : 'aucune influence affichée, ni reçue ni transmise';
+      else what = n > 0 ? `${n} ${n > 1 ? 'ancêtres et héritiers' : 'ancêtre ou héritier'}${ui.lineage ? '' : ' en couleur'}` : 'aucun ancêtre ni héritier affiché';
+      const nm = nameOf(c);
+      h += `<span>Lignée ${/^[aeiouyàâäéèêëîïôöùûüÿæœ]/i.test(nm) ? 'd’' : 'de '}<b>${esc(nm)}</b> : ${what}.</span>${n > 0 || ui.lineage ? `<button type="button" class="btn ghost sm" data-act="lineage" aria-pressed="${ui.lineage}">${ui.lineage ? 'Voir tout le graphe' : 'Isoler la lignée'}</button>` : ''}<button type="button" class="btn ghost sm" data-act="unsel">Effacer</button>`;
+    } else if (pers) {
+      h += `<span>${lay.edges.length ? 'Chaque trait part d’une personne et rejoint une personne qu’elle a influencée. Choisissez une personne pour suivre sa lignée.' : 'Aucun lien d’influence entre les personnes affichées.'}</span>`;
+    } else {
+      h += `<span>${lay.edges.length ? 'Chaque trait part d’un courant et rejoint un courant qu’il a influencé. Choisissez un courant pour suivre sa lignée.' : 'Aucun lien d’influence entre les courants affichés.'}</span>`;
+    }
+  }
+  if (el.gbar.dataset.h !== h) keepFocus(el.gbar, () => { el.gbar.innerHTML = h; el.gbar.dataset.h = h; });
+  el.gbar.hidden = !h;
+}
+
+function drawGraph(lay) {
+  const svg = el.svg;
+  const W = el.axis.clientWidth;
+  const H = el.lanes.offsetHeight;
+  svg.setAttribute('width', W);
+  svg.setAttribute('height', H);
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  hovId = null;
+  const track = el.lanes.querySelector('.gph .track');
+  if (!lay || !track) { svg.innerHTML = ''; return; }
+  const { G } = lay;
+  const dy = track.getBoundingClientRect().top - el.over.getBoundingClientRect().top;
+  const Y = (g) => dy + lay.top[g.row] + MKY;
+  const f = (v) => v.toFixed(1);
+  let paths = '';
+  let dots = '';
+  for (const [s, t] of lay.edges) {
+    const xt = t.x0;
+    const ys = Y(s);
+    const yt = Y(t);
+    // Le trait quitte la source peu avant l'apparition de l'héritier, ou à sa fin si elle s'est éteinte avant.
+    const xs = s.x1 < xt ? s.x1 : Math.max(s.x0, xt - 26);
+    const xm = (xs + xt) / 2;
+    const cls = lay.lin ? (lay.lin.has(s.c.id) && lay.lin.has(t.c.id) ? 'hot' : 'lo') : '';
+    const col = `var(--s${G.slot(s.c)})`;
+    const ids = `data-s="${esc(s.c.id)}" data-t="${esc(t.c.id)}"`;
+    paths += `<path class="lk ${cls}" ${ids} style="stroke:${col}" d="M${f(xs)} ${f(ys)}C${f(xm)} ${f(ys)} ${f(xm)} ${f(yt)} ${f(xt)} ${f(yt)}"/>`;
+    dots += `<circle class="${cls}" ${ids} cx="${f(xs)}" cy="${f(ys)}" r="3.5" style="fill:${col}"/>`;
+  }
+  // Oppositions : seulement pour le courant choisi, en pointillés.
+  let opp = '';
+  const a = G.sel && lay.pos.get(G.sel);
+  if (a) {
+    const ids = new Set(G.opps(a.c));
+    ids.delete(a.c.id);
+    for (const id of ids) {
+      const b = lay.pos.get(id);
+      if (!b) continue;
+      const [p, q] = a.x0 <= b.x0 ? [a, b] : [b, a];
+      const xm = (p.x1 + q.x0) / 2;
+      const d = q.x0 < p.x1 - 4 ? `M${f(q.x0 + 8)} ${f(Y(p))}V${f(Y(q))}` : `M${f(p.x1)} ${f(Y(p))}C${f(xm)} ${f(Y(p))} ${f(xm)} ${f(Y(q))} ${f(q.x0)} ${f(Y(q))}`;
+      opp += `<path class="op hot" d="${d}"/>`;
+    }
+  }
+  svg.innerHTML = opp + paths + dots;
+}
+
+// Survol d'un courant du graphe : ses liens directs ressortent.
+function hoverGraph(id) {
+  if (hovId === id) return;
+  hovId = id;
+  for (const n of el.svg.querySelectorAll('.hov')) n.classList.remove('hov');
+  if (!id || !isGraph()) return;
+  const q = CSS.escape(id);
+  for (const n of el.svg.querySelectorAll(`[data-s="${q}"],[data-t="${q}"]`)) n.classList.add('hov');
+}
+
+function renderCursor() {
+  const W = el.axis.clientWidth;
+  if (!W) return;
+  const { from, to, year } = ui;
+  const inside = year >= from && year <= to;
+  const x = clamp(timeScale(from, to, W).px(year), 0, W);
+  const p = `${((x / W) * 100).toFixed(3)}%`;
+  el.cur.style.left = p;
+  el.cur.hidden = !inside;
+  el.handle.style.left = p;
+  el.handle.classList.toggle('first', x < 36);
+  el.handle.classList.toggle('last', x > W - 36);
+  el.handle.classList.toggle('out', !inside);
+  el.hy.textContent = fy(year);
+  // Une graduation que le curseur recouvre en partie s'efface, au lieu d'en laisser dépasser un bout.
+  const h = el.handle.getBoundingClientRect();
+  const under = [...el.ticks.querySelectorAll('.tick')].map((t) => { const r = t.getBoundingClientRect(); return [t, r.right > h.left - 4 && r.left < h.right + 4]; });
+  for (const [t, u] of under) t.style.visibility = u ? 'hidden' : '';
+  el.handle.setAttribute('aria-valuemin', from);
+  el.handle.setAttribute('aria-valuemax', to);
+  el.handle.setAttribute('aria-valuenow', year);
+  el.handle.setAttribute('aria-valuetext', `Année ${fy(year)}`);
+}
+
+/* ---------- Coupe dans le temps ---------- */
+function renderCoupe() {
+  const Y = ui.year;
+  el.cy.textContent = fy(Y);
+  if (document.activeElement !== el.year) el.year.value = Y;
+  if (el.ypre.dataset.d !== ui.domain) {
+    const rep = REPERES[ui.domain] || REPERES.politique;
+    el.ypre.innerHTML = `<span>Repères :</span>${rep.map(([y, t]) => `<button type="button" data-y="${y}" aria-pressed="false" title="${esc(fy(y))} : ${esc(t)}" aria-label="${esc(fy(y))}, ${esc(t)}">${esc(fyt(y))}</button>`).join('')}`;
+    el.ypre.dataset.d = ui.domain;
+  }
+  // Les boutons de la coupe avancent d'une année, ou du pas de l'ère resserrée où elle se trouve.
+  const gb = (eraOf(Y - 1) || { pas: 1 }).pas;
+  const gf = (eraOf(Y) || { pas: 1 }).pas;
+  for (const [id, s, g] of [['ym10', '−', gb * 10], ['ym1', '−', gb], ['yp1', '+', gf], ['yp10', '+', gf * 10]]) {
+    const b = document.getElementById(id);
+    const t = `${s}${fyn(g)}`;
+    if (b.textContent !== t) { b.textContent = t; b.setAttribute('aria-label', `${s === '−' ? 'Reculer' : 'Avancer'} ${g === 1 ? 'd’un an' : `de ${fyn(g)} ans`}`); }
+  }
+  const tol = tolAt(Y);
+  for (const b of el.ypre.querySelectorAll('[data-y]')) b.setAttribute('aria-pressed', String(Number(b.dataset.y) === Y));
+  const act = D.cour.filter((c) => courantVisible(c, true) && c.debut <= Y && endC(c) >= Y);
+  const ws = [...data.oeuvres.values()].filter((w) => Number.isFinite(w.annee) && Math.abs(w.annee - Y) <= tol && workVisible(w))
+    .sort((a, b) => Math.abs(a.annee - Y) - Math.abs(b.annee - Y) || a.annee - b.annee || cmpFr(nameOf(a), nameOf(b)));
+  const evs = [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && eventVisible(e))
+    .map((e) => { const f = num(e.fin, e.debut); return { e, d: Y < e.debut ? e.debut - Y : Y > f ? Y - f : 0 }; })
+    .filter((x) => x.d <= tol).sort((a, b) => a.d - b.d || a.e.debut - b.e.debut);
+  const ppl = [...data.personnes.values()].filter((p) => Number.isFinite(p.naissance) && p.naissance <= Y && num(p.mort, NOW) >= Y && personVisible(p))
+    .sort((a, b) => a.naissance - b.naissance || cmpFr(nameOf(a), nameOf(b)));
+  keepFocus(el.coupe, () => {
+    el.cC.innerHTML = act.length ? act.map((c) => {
+      const age = Y - c.debut;
+      const note = age <= 2 ? `<b class="new">${age ? `apparaît en ${esc(fy(c.debut))}` : 'apparaît cette année'}</b>` : `depuis ${c.debutApprox ? 'environ ' : ''}${esc(fy(c.debut))}`;
+      const fin = Number.isFinite(c.fin) && c.fin - Y <= 2 ? ` · <b class="new">${c.fin === Y ? 's’achève cette année' : `s’achève en ${esc(fy(c.fin))}`}</b>` : '';
+      return `<li><button type="button" data-open="courants:${esc(c.id)}" style="--c:${colC(c)}"><i></i><span>${esc(nameOf(c))}${rdI('courants', c.id)}</span><small>${esc(famName(c))} · ${note}${fin}${esc(rdVh('courants', c.id))}</small></button></li>`;
+    }).join('') : '<li class="empty">Aucun courant actif cette année-là avec les filtres actuels.</li>';
+    el.cWt.textContent = `Œuvres, ${spanTxt(Y - tol, Y + tol)}`;
+    el.cW.innerHTML = ws.length
+      ? ws.slice(0, 14).map((w) => `<li><button type="button" data-open="oeuvres:${esc(w.id)}"${w.annee === Y ? ' class="ex"' : ''}><span class="y">${esc(fyt(w.annee))}</span><span>${esc(nameOf(w))}${rdI('oeuvres', w.id)}</span><small>${esc(byline(w) || 'Auteur non renseigné')}${esc(rdVh('oeuvres', w.id))}</small></button></li>`).join('') + (ws.length > 14 ? `<li class="empty">et ${ws.length - 14} autres</li>` : '')
+      : '<li class="empty">Aucune œuvre du corpus à ces dates.</li>';
+    el.cE.innerHTML = evs.length
+      ? evs.map(({ e, d }) => `<li><button type="button" data-open="evenements:${esc(e.id)}"${d ? '' : ' class="ex"'}><span class="y">${esc(fyt(e.debut))}</span><span>${esc(nameOf(e))}${rdI('evenements', e.id)}</span><small>${esc([Number.isFinite(e.fin) && e.fin > e.debut ? evPeriod(e) : '', e.lieu].filter(Boolean).join(' · '))}${esc(rdVh('evenements', e.id))}</small></button></li>`).join('')
+      : '<li class="empty">Aucun événement du corpus à ces dates.</li>';
+    el.cPt.textContent = `Ils vivaient alors (${ppl.length})`;
+    el.cP.innerHTML = ppl.length
+      ? ppl.map((p) => { const a = Y - p.naissance; return `<button type="button" data-open="personnes:${esc(p.id)}" style="--c:${colP(p)}"><i></i>${esc(nameOf(p))}${rdI('personnes', p.id)} <small>${a ? plural(a, 'an', 'ans') : 'naissance'}${esc(rdVh('personnes', p.id))}</small></button>`; }).join('')
+      : '<p class="empty">Personne du corpus n’est en vie cette année-là.</p>';
+  });
+  const nW = ws.filter((w) => w.annee === Y).length;
+  const nE = evs.filter((x) => !x.d).length;
+  el.csum.textContent = `${plural(act.length, 'courant actif', 'courants actifs')}, ${plural(ppl.length, 'personne en vie', 'personnes en vie')}, ${plural(nW, 'œuvre', 'œuvres')} et ${plural(nE, 'événement', 'événements')} cette année-là.`;
+}
+
+/* ---------- Tableau ---------- */
+function renderTable() {
+  const rows = D.cour.filter((c) => courantVisible(c) && c.debut <= ui.to && endC(c) >= ui.from);
+  el.lcount.textContent = rows.length;
+  keepFocus(el.tbody, () => {
+    el.tbody.innerHTML = rows.map((c) => {
+      const figs = D.figures.get(c.id) || [];
+      const names = figs.slice(0, 4).map((p) => nameOf(p)).join(', ') + (figs.length > 4 ? ` et ${figs.length - 4} autres` : '');
+      return `<tr><td><button type="button" class="lnk" data-open="courants:${esc(c.id)}">${esc(nameOf(c))}</button>${lectOn() && lvOf('courants', c.id) ? ` <small class="rdt">${rdI('courants', c.id)} ${esc(stText('courants', c.id).toLowerCase())}</small>` : ''}</td><td>${esc(famName(c))}</td><td>${esc(period(c.debut, c.debutApprox, c.fin, c.finApprox))}</td><td>${esc(arr(c.lieux).map((l) => l && (l.ville || l.pays)).filter(Boolean).join(', '))}</td><td>${esc(names)}</td></tr>`;
+    }).join('');
+  });
+}
+
+/* ---------- Parcours ---------- */
+// Tout ce qui a été lu, dans tous les domaines : progression, lectures en cours, à approfondir, pistes, journal, notes.
+const prLim = { j: 40, n: 12 };
+const KINDS = [['courants', 'Courants'], ['personnes', 'Personnes'], ['oeuvres', 'Œuvres'], ['evenements', 'Événements']];
+// Accords : « 1 lu », « 12 lus », « 3 lues »… (zéro et un au singulier).
+const AGR = { courants: ['lu', 'lus', 'approfondi', 'approfondis'], personnes: ['lue', 'lues', 'approfondie', 'approfondies'], evenements: ['lu', 'lus', 'approfondi', 'approfondis'] };
+function itemDoms(coll, r) {
+  if (coll === 'courants') return domsOf(r);
+  if (coll === 'personnes') return personDoms(r);
+  if (coll === 'oeuvres') return [...new Set(arr(r.courants).map((x) => data.courants.get(x)).filter(Boolean).flatMap(domsOf))];
+  return r.domaine ? [r.domaine] : [];
+}
+// Jauge : la part approfondie en plein, la part seulement lue en hachures, séparées par un filet.
+function meter(total, app, lu, label, col = 'var(--ink)') {
+  const pa = total ? (app / total) * 100 : 0;
+  const pl = total ? (lu / total) * 100 : 0;
+  const l = lu ? `<i class="l" style="left:${app ? `calc(${pa.toFixed(2)}% + 2px)` : '0'};width:${app ? `max(4px, calc(${pl.toFixed(2)}% - 2px))` : `${pl.toFixed(2)}%`}"></i>` : '';
+  return `<span class="meter" style="--c:${col}" role="img" aria-label="${esc(label)}">${app ? `<i class="a" style="width:${pa.toFixed(2)}%"></i>` : ''}${l}</span>`;
+}
+// Repère à gauche d'une ligne : la couleur d'un courant ou d'une personne, l'année d'une œuvre ou d'un événement.
+function prLead(coll, r) {
+  if (!r) return '<span class="y">·</span>';
+  if (coll === 'courants') return `<i style="--c:${colC(r)}"></i>`;
+  if (coll === 'personnes') return `<i style="--c:${colP(r)}"></i>`;
+  return `<span class="y">${esc(fyt(coll === 'oeuvres' ? r.annee : r.debut))}</span>`;
+}
+// La marque de lecture suit le nom de l'élément ; elle est omise quand la ligne parle d'autre chose (un livre lié,
+// une date du journal, une lecture en cours).
+function prItem(coll, id, r, nom, sub, lead, mark = true) {
+  const inner = `${lead ?? prLead(coll, r)}<span>${esc(nom)}${r && mark ? rdI(coll, id) : ''}</span><small>${esc(sub)}${r ? '' : ' · retiré de l’atlas'}</small>`;
+  return r ? `<button type="button" data-open="${coll}:${esc(id)}">${inner}</button>` : `<div class="gone">${inner}</div>`;
+}
+function prDomain(d) {
+  let rows = '';
+  for (const [coll, lab] of KINDS) {
+    let total = 0;
+    let l1 = 0;
+    let l2 = 0;
+    let cours = 0;
+    const vs = new Set();
+    for (const r of data[coll].values()) {
+      if (!itemDoms(coll, r).includes(d)) continue;
+      total++;
+      const l = lvOf(coll, r.id);
+      if (l === 2) l2++; else if (l === 1) l1++;
+      if (coll === 'oeuvres') { vs.add(verbOf(r).fem); const x = lectGet(coll, r.id); if (l < 2 && x && x.enCours) cours++; }
+    }
+    if (!total) continue;
+    let txt;
+    if (coll === 'oeuvres') {
+      const fem = [...vs];
+      const many = fem.length > 1 ? `${fem.slice(0, -1).join(', ')} ou ${fem[fem.length - 1]}` : fem[0];
+      txt = `${l2} ${l2 > 1 ? many : many.replace(/s\b/g, '')} sur ${total}${cours ? ` · ${cours} en cours` : ''}${l1 ? ` · ${plural(l1, 'résumé lu', 'résumés lus')}` : ''}`;
+    } else {
+      const a = AGR[coll];
+      const n = l1 + l2;
+      txt = `${n} ${n > 1 ? a[1] : a[0]} sur ${total}${l2 ? ` · dont ${l2} ${l2 > 1 ? a[3] : a[2]}` : ''}`;
+    }
+    rows += `<div class="prow"><div class="pk"><b>${esc(lab)}</b><span class="pn">${esc(txt)}</span></div>${meter(total, l2, l1, `${lab} : ${txt}`)}</div>`;
+  }
+  // Par famille de courants, repliable.
+  let fams = '';
+  let nf = 0;
+  for (const f of D.famAll) {
+    if (famDom(f) !== d) continue;
+    const cs = D.courAll.filter((c) => famsOf(c).includes(f.id));
+    if (!cs.length) continue;
+    nf++;
+    const n2 = cs.filter((c) => lvOf('courants', c.id) === 2).length;
+    const n1 = cs.filter((c) => lvOf('courants', c.id) === 1).length;
+    const col = `var(--s${D.slotOf.get(f.id) ?? 0})`;
+    const t = `${n1 + n2} sur ${cs.length}${n2 ? `, dont ${n2} ${n2 > 1 ? 'approfondis' : 'approfondi'}` : ''}`;
+    fams += `<li><button type="button" data-open="familles:${esc(f.id)}" style="--c:${col}"><i></i><span>${esc(nameOf(f))}</span><small>${esc(t)}</small></button>${meter(cs.length, n2, n1, `${nameOf(f)} : ${t}`, col)}</li>`;
+  }
+  return `<div class="pdom"><h3>${esc(domLabel(d))}</h3>${rows}${nf ? `<details class="pfam"><summary>Courants par famille (${nf})</summary><ul>${fams}</ul></details>` : ''}</div>`;
+}
+// Journal : chaque date enregistrée devient une ligne, de la plus récente à la plus ancienne.
+function prJournal(list) {
+  const out = [];
+  for (const { coll, id, doc } of list) {
+    const r = data[coll] && data[coll].get(id);
+    const nom = (r && nameOf(r)) || doc.nom || id;
+    const add = (d, txt, label) => { if (okDate(d)) out.push({ d, coll, id, r, nom: label || nom, txt, o: !!label }); };
+    normDates(doc.fiche).forEach((d, i) => add(d, i ? 'Fiche relue' : 'Fiche lue'));
+    normDates(doc.wiki).forEach((d, i) => add(d, i ? 'Article Wikipédia relu' : coll === 'oeuvres' ? 'Article Wikipédia lu' : 'Article Wikipédia lu en entier'));
+    if (coll === 'oeuvres') {
+      const v = verbOf(r);
+      normDates(doc.fois).forEach((d, i) => add(d, i ? v.j2 : v.j1));
+      add(doc.enCours, v === VERBS.ecouter ? 'Écoute commencée' : 'Lecture commencée');
+    }
+    for (const o of arr(doc.autres)) {
+      if (!o || !o.t) continue;
+      normDates(o.d).forEach((d, i) => add(d, `${i ? 'Relu' : 'Lu'} · sur ${nom}`, `« ${o.t} »`));
+      add(o.enCours, `Commencé · sur ${nom}`, `« ${o.t} »`);
+    }
+  }
+  return out.sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0));
+}
+// Pistes : prolonger une fiche lue, suivre la lignée d'un courant lu, découvrir les œuvres de ce qu'on a lu.
+function prPistes(list) {
+  const lastFiche = new Map(list.map(({ coll, id, doc }) => [`${coll}:${id}`, normDates(doc.fiche).pop() || '']));
+  const deeper = [];
+  for (const coll of ['courants', 'personnes', 'evenements']) {
+    for (const r of data[coll].values()) {
+      if (lvOf(coll, r.id) !== 1 || afaireOf(coll, r.id)) continue;
+      const ws = (coll === 'courants' ? D.works.get(r.id) || [] : coll === 'personnes' ? D.worksBy.get(r.id) || [] : []).filter(toRead);
+      const d = lastFiche.get(`${coll}:${r.id}`) || '';
+      deeper.push({ coll, r, d, sub: `Fiche lue${d ? ` le ${fmtD(d)}` : ''} · ${ws.length ? `l’article complet, ou ${plural(ws.length, 'œuvre', 'œuvres')} de l’atlas à lire` : 'l’article Wikipédia complet'}` });
+    }
+  }
+  deeper.sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0));
+  const near = new Map();
+  const reads = D.courAll.filter((c) => lvOf('courants', c.id)).sort((a, b) => lvOf('courants', b.id) - lvOf('courants', a.id));
+  for (const c of reads) {
+    for (const s of arr(c.influences)) { const k = data.courants.get(s); if (k && k.id !== c.id && !lvOf('courants', k.id) && !near.has(k.id)) near.set(k.id, { coll: 'courants', r: k, sub: `Source d’un courant lu : ${nameOf(c)}` }); }
+    for (const k of D.children.get(c.id) || []) if (!lvOf('courants', k.id) && !near.has(k.id)) near.set(k.id, { coll: 'courants', r: k, sub: `Héritier d’un courant lu : ${nameOf(c)}` });
+  }
+  const works = [];
+  for (const w of data.oeuvres.values()) {
+    if (lvOf('oeuvres', w.id) || afaireOf('oeuvres', w.id) || (lectGet('oeuvres', w.id) || {}).enCours) continue;
+    const via = [...arr(w.courants).map((x) => ['courants', data.courants.get(x)]), ...arr(w.auteurs).map((x) => ['personnes', data.personnes.get(x)])].find(([c, x]) => x && lvOf(c, x.id));
+    if (via) works.push({ coll: 'oeuvres', r: w, sub: `${byline(w) || 'Auteur non renseigné'} · ${via[0] === 'courants' ? 'courant lu' : 'auteur lu'} : ${nameOf(via[1])}` });
+  }
+  works.sort((a, b) => num(a.r.annee, 0) - num(b.r.annee, 0));
+  const li = (x) => `<li>${prItem(x.coll, x.r.id, x.r, nameOf(x.r), x.sub)}</li>`;
+  const part = (t, xs) => (xs.length ? `<h4>${esc(t)}</h4><ul class="items">${xs.slice(0, 5).map(li).join('')}</ul>` : '');
+  return part('Approfondir une fiche lue', deeper) + part('Dans la lignée de vos lectures', [...near.values()]) + part('Œuvres liées à vos lectures', works);
+}
+function renderParcours() {
+  if (ui.view !== 'parcours') return;
+  let sum;
+  let h;
+  if (!lectOn()) {
+    sum = lect.ok === null ? 'Chargement de votre suivi de lecture…' : 'Le suivi de lecture n’est pas accessible depuis cette vue.';
+    h = '';
+  } else {
+    const list = lectList();
+    let nRead = 0;
+    let nApp = 0;
+    // Les œuvres vues ou écoutées se comptent à part de ce qui se lit.
+    let nSeen = 0;
+    for (const [k, l] of LV) {
+      const w = l === 2 && k.startsWith('oeuvres:') ? data.oeuvres.get(k.slice(8)) : null;
+      if (w && !toRead(w)) { nSeen++; continue; }
+      nRead++;
+      if (l === 2) nApp++;
+    }
+    const J = prJournal(list);
+    sum = J.length || nRead
+      ? `${[nRead || !nSeen ? `${plural(nRead, 'élément lu', 'éléments lus')}, dont ${plural(nApp, 'approfondi', 'approfondis')}` : '', nSeen ? plural(nSeen, 'œuvre vue ou écoutée', 'œuvres vues ou écoutées') : '', J.length ? `dernière entrée le ${fmtD(J[0].d)}` : ''].filter(Boolean).join(' · ')}.`
+      : 'Rien n’est encore noté : votre parcours se remplit à mesure que vous lisez.';
+    h = J.length || list.length ? '' : '<p class="pempty">Ouvrez une fiche et lisez-la, puis cochez « Fiche de l’atlas lue » dans « Ma lecture », en bas de la fiche : l’élément est lu. Cochez « Article Wikipédia lu en entier », ajoutez un livre, ou lisez en entier un livre de l’atlas : il est approfondi. Un tableau, une sculpture ou une musique se marque dans sa propre fiche : « Vu » ou « Écouté en entier ». Chaque relecture ajoute une date.</p><div class="acts"><button type="button" class="btn sm" data-act="frise">Ouvrir la frise</button></div>';
+    h += `<div class="pgrid">${D.domains.map(prDomain).join('')}</div>`;
+    h += '<div class="pleg" aria-hidden="true"><span><span class="meter" style="--c:var(--ink)"><i class="a" style="width:100%"></i></span>Approfondi, ou œuvre lue, vue ou écoutée en entier</span><span><span class="meter" style="--c:var(--ink)"><i class="l" style="left:0;width:100%"></i></span>Lu : la fiche, ou le résumé d’une œuvre</span></div>';
+    // En cours, à approfondir, pistes.
+    const name = (coll, id, doc) => { const r = data[coll] && data[coll].get(id); return [r, (r && nameOf(r)) || doc.nom || id]; };
+    const cours = [];
+    const todo = [];
+    for (const { coll, id, doc } of list) {
+      const [r, nom] = name(coll, id, doc);
+      if (coll === 'oeuvres' && okDate(doc.enCours)) cours.push({ coll, id, r, nom, d: doc.enCours, i: -1, sub: `Depuis le ${fmtD(doc.enCours)}${r && authorsOf(r) ? ` · ${authorsOf(r)}` : ''}` });
+      if (okDate(doc.afaire)) todo.push({ coll, id, r, nom, d: doc.afaire, sub: `${coll === 'oeuvres' ? verbOf(r).todo : 'À approfondir'} · noté le ${fmtD(doc.afaire)}` });
+      arr(doc.autres).forEach((o, i) => {
+        if (!o || !o.t) return;
+        if (okDate(o.enCours)) cours.push({ coll, id, r, nom: `« ${o.t} »`, d: o.enCours, i, sub: `Depuis le ${fmtD(o.enCours)} · sur ${nom}` });
+        else if (!arr(o.d).length) todo.push({ coll, id, r, nom: `« ${o.t} »`, d: '', o: true, sub: `À lire · sur ${nom}` });
+      });
+    }
+    const byD = (a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0);
+    cours.sort(byD);
+    todo.sort(byD);
+    const fin = (x) => `<button type="button" class="btn ghost sm" id="prf-${esc(x.coll)}-${esc(x.id)}-${x.i}" data-la="${x.i < 0 ? 'finish' : 'ofinish'}" data-c="${esc(x.coll)}" data-id="${esc(x.id)}" data-i="${x.i}" aria-label="Terminé : ${esc(x.nom)}">Terminé</button>`;
+    const pistes = prPistes(list);
+    h += `<div class="pgrid">
+<div><h3>En cours (${cours.length})</h3>${cours.length ? `<ul class="items">${cours.map((x) => `<li class="pi">${prItem(x.coll, x.id, x.r, x.nom, x.sub, undefined, false)}${fin(x)}</li>`).join('')}</ul>` : '<p class="empty">Aucune lecture en cours. Cochez « En cours de lecture » dans la fiche d’une œuvre, ou ajoutez une lecture en cours à un courant.</p>'}</div>
+<div><h3>À approfondir et à lire (${todo.length})</h3>${todo.length ? `<ul class="items">${todo.map((x) => `<li>${prItem(x.coll, x.id, x.r, x.nom, x.sub, undefined, !x.o)}</li>`).join('')}</ul>` : '<p class="empty">Rien de noté. Cochez « À approfondir » en bas d’une fiche pour la retrouver ici.</p>'}</div>
+<div class="pp"><h3>Pistes</h3>${pistes || '<p class="empty">Les pistes viennent avec vos premières lectures : fiches à approfondir, courants voisins, œuvres à découvrir.</p>'}</div>
+</div>`;
+    // Journal, mois par mois, et notes.
+    let jh = '';
+    let month = '';
+    for (const e of J.slice(0, prLim.j)) {
+      const m = e.d.slice(0, 7);
+      if (m !== month) { if (month) jh += '</ul>'; jh += `<h4>${esc(fmtM(e.d))}</h4><ul class="items">`; month = m; }
+      jh += `<li>${prItem(e.coll, e.id, e.r, e.nom, e.o ? e.txt : `${e.txt} · ${KIND[e.coll]}`, `<span class="y">${Number(e.d.slice(8))}</span>`, false)}</li>`;
+    }
+    if (month) jh += '</ul>';
+    if (J.length > prLim.j) jh += `<button type="button" class="add" data-act="prmore" data-k="j">Voir les lectures plus anciennes (${J.length - prLim.j})</button>`;
+    const notes = list.filter((x) => typeof x.doc.note === 'string' && x.doc.note.trim()).sort((a, b) => String(b.doc.maj || '').localeCompare(String(a.doc.maj || '')));
+    const nh = notes.slice(0, prLim.n).map(({ coll, id, doc }) => {
+      const [r, nom] = name(coll, id, doc);
+      const t = doc.note.trim();
+      const md = String(doc.maj || '').slice(0, 10);
+      return `<li>${prItem(coll, id, r, nom, `${KIND[coll]}${okDate(md) ? ` · ${fmtD(md)}` : ''}`)}<p class="pnote">${esc(t.length > 600 ? `${t.slice(0, 600)}…` : t)}</p></li>`;
+    }).join('');
+    const nmore = notes.length > prLim.n ? `<button type="button" class="add" data-act="prmore" data-k="n">Voir les autres notes (${notes.length - prLim.n})</button>` : '';
+    h += `<div class="pgrid pg2">
+<div class="jr"><h3>Journal (${J.length})</h3>${jh || '<p class="empty">Chaque lecture cochée s’inscrit ici, avec sa date ; les relectures aussi.</p>'}</div>
+<div><h3>Mes notes (${notes.length})</h3>${notes.length ? `<ul class="items">${nh}</ul>${nmore}` : '<p class="empty">Les notes prises dans « Ce que j’en retiens » se retrouvent ici.</p>'}</div>
+</div>`;
+  }
+  el.prSum.textContent = sum;
+  if (el.prBody.dataset.h === h) return;
+  const inBody = el.prBody.contains(document.activeElement);
+  keepFocus(el.prBody, () => { el.prBody.innerHTML = h; });
+  el.prBody.dataset.h = h;
+  // Une lecture terminée quitte « En cours » avec son bouton : le focus passe à la suivante, sinon au titre.
+  if (inBody && !el.prBody.contains(document.activeElement)) { const n = $('[data-la="finish"],[data-la="ofinish"]', el.prBody) || el.prT; n.focus({ preventScroll: true }); }
+}
+
+/* ---------- Carte ---------- */
+// Fonds : cartes/AAAA.json, tirés de historical-basemaps (A. Ourednik, GPL-3.0) par tools/cartes.js.
+// Projection de Miller en unités de carte (5000 par radian, y vers le bas) : la même que dans tools/cartes.js.
+const MAP_YEARS = [1500, 1530, 1600, 1650, 1700, 1715, 1783, 1800, 1815, 1871, 1878, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2012];
+const MS = 5000;
+const DEG = Math.PI / 180;
+const projX = (lon) => MS * lon * DEG;
+const projY = (lat) => -MS * 1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * lat * DEG));
+const WORLD = [projX(-180), projY(80), projX(180), projY(-58)];
+const EUROPE = [projX(-11), projY(61), projX(40), projY(35)];
+const KMAX = 2;
+const mapYearFor = (y) => MAP_YEARS.reduce((m, x) => (x <= y ? x : m), MAP_YEARS[0]);
+// Villes connues, pour les lieux saisis sans coordonnées et ceux des événements ; un pays se place à sa capitale.
+const GEO = new Map();
+for (const s of ('Paris 48.86 2.35|Versailles 48.80 2.13|Saint-Cloud 48.84 2.22|Lyon 45.76 4.84|Marseille 43.30 5.37|Toulouse 43.60 1.44|Lille 50.63 3.06|Nantes 47.22 -1.55|Strasbourg 48.57 7.75|Bordeaux 44.84 -0.58|Rouen 49.44 1.10|Nancy 48.69 6.18|Amiens 49.89 2.30|Grenoble 45.19 5.72|Chambéry 45.57 5.92'
+  + '|Londres 51.51 -0.13|Birmingham 52.49 -1.89|Liverpool 53.41 -2.98|Manchester 53.48 -2.24|Leeds 53.80 -1.55|Oxford 51.75 -1.26|Cambridge 52.21 0.12|Édimbourg 55.95 -3.19|Glasgow 55.86 -4.25|Cardiff 51.48 -3.18|Dublin 53.35 -6.26|Belfast 54.60 -5.93'
+  + '|Bruxelles 50.85 4.35|Anvers 51.22 4.40|Gand 51.05 3.72|Liège 50.63 5.57|Amsterdam 52.37 4.90|Rotterdam 51.92 4.48|La Haye 52.08 4.30|Leyde 52.16 4.49|Luxembourg 49.61 6.13'
+  + '|Berlin 52.52 13.40|Hambourg 53.55 9.99|Munich 48.14 11.58|Cologne 50.94 6.96|Francfort 50.11 8.68|Dresde 51.05 13.74|Leipzig 51.34 12.37|Stuttgart 48.78 9.18|Heidelberg 49.40 8.67|Göttingen 51.54 9.93|Iéna 50.93 11.59|Weimar 50.98 11.33|Gotha 50.95 10.70|Trèves 49.75 6.64|Bonn 50.74 7.10|Münster 51.96 7.63|Osnabrück 52.28 8.05|Karlsruhe 49.01 8.40|Königsberg 54.71 20.51'
+  + '|Vienne 48.21 16.37|Salzbourg 47.81 13.06|Prague 50.08 14.44|Bratislava 48.15 17.11|Budapest 47.50 19.04|Varsovie 52.23 21.01|Cracovie 50.06 19.94|Genève 46.20 6.14|Lausanne 46.52 6.63|Mont-Pèlerin 46.48 6.86|Berne 46.95 7.45|Zurich 47.38 8.54|Bâle 47.56 7.59'
+  + '|Rome 41.90 12.50|Milan 45.46 9.19|Turin 45.07 7.69|Gênes 44.41 8.93|Venise 45.44 12.33|Florence 43.77 11.26|Bologne 44.49 11.34|Naples 40.85 14.27|Madrid 40.42 -3.70|Barcelone 41.39 2.17|Séville 37.39 -5.98|Valence 39.47 -0.38|Salamanque 40.97 -5.66|Tolède 39.86 -4.03|Lisbonne 38.72 -9.14|Porto 41.15 -8.61|Coimbra 40.21 -8.43'
+  + '|Copenhague 55.68 12.57|Stockholm 59.33 18.07|Uppsala 59.86 17.64|Lund 55.70 13.19|Oslo 59.91 10.75|Helsinki 60.17 24.94|Reykjavik 64.15 -21.94|Moscou 55.76 37.62|Saint-Pétersbourg 59.94 30.31|Petrograd 59.94 30.31|Leningrad 59.94 30.31|Kyiv 50.45 30.52|Kiev 50.45 30.52|Minsk 53.90 27.57|Vilnius 54.69 25.28|Riga 56.95 24.11|Tallinn 59.44 24.75'
+  + '|Bucarest 44.43 26.10|Sofia 42.70 23.32|Belgrade 44.79 20.45|Zagreb 45.81 15.98|Ljubljana 46.06 14.51|Athènes 37.98 23.73|Istanbul 41.01 28.98|Constantinople 41.01 28.98|Ankara 39.93 32.86|Tbilissi 41.72 44.79'
+  + '|Le Caire 30.04 31.24|Alexandrie 31.20 29.92|Tunis 36.81 10.18|Alger 36.75 3.06|Rabat 34.02 -6.84|Casablanca 33.57 -7.59|Dakar 14.69 -17.44|Lagos 6.52 3.38|Accra 5.60 -0.19|Addis-Abeba 9.03 38.74|Nairobi -1.29 36.82|Dar es Salaam -6.79 39.21|Johannesburg -26.20 28.05|Pretoria -25.75 28.19|Le Cap -33.92 18.42'
+  + '|Jérusalem 31.77 35.21|Tel Aviv 32.09 34.78|Beyrouth 33.89 35.50|Damas 33.51 36.28|Amman 31.95 35.93|Bagdad 33.31 44.36|Kaboul 34.53 69.17|Téhéran 35.69 51.39|Riyad 24.71 46.68|La Mecque 21.39 39.86|Karachi 24.86 67.01|Islamabad 33.68 73.05|Delhi 28.66 77.23|New Delhi 28.61 77.21|Bombay 19.08 72.88|Mumbai 19.08 72.88|Calcutta 22.57 88.36|Madras 13.08 80.27|Dandi 21.33 72.62|Dacca 23.81 90.41'
+  + '|Pékin 39.90 116.40|Shanghai 31.23 121.47|Nankin 32.06 118.80|Canton 23.13 113.26|Hong Kong 22.32 114.17|Yan’an 36.59 109.49|Tokyo 35.68 139.69|Kyoto 35.01 135.77|Osaka 34.69 135.50|Séoul 37.57 126.98|Hanoï 21.03 105.85|Saïgon 10.82 106.63|Singapour 1.35 103.82|Jakarta -6.21 106.85|Bandung -6.92 107.62|Manille 14.60 120.98'
+  + '|Sydney -33.87 151.21|Melbourne -37.81 144.96|Canberra -35.28 149.13|Wellington -41.29 174.78|Auckland -36.85 174.76|Papeete -17.54 -149.57'
+  + '|New York 40.71 -74.01|Boston 42.36 -71.06|Philadelphie 39.95 -75.17|Washington 38.91 -77.04|Chicago 41.88 -87.63|Detroit 42.33 -83.05|Pittsburgh 40.44 -80.00|Atlanta 33.75 -84.39|Montgomery 32.38 -86.30|Seneca Falls 42.91 -76.80|Bretton Woods 44.26 -71.44|Los Angeles 34.05 -118.24|San Francisco 37.77 -122.42|Montréal 45.50 -73.57|Québec 46.81 -71.21|Toronto 43.65 -79.38|Ottawa 45.42 -75.70'
+  + '|Mexico 19.43 -99.13|La Havane 23.11 -82.37|Port-au-Prince 18.54 -72.34|Saint-Domingue 19.76 -72.20|Fort-de-France 14.60 -61.07|Basse-Terre 16.00 -61.73|Cayenne 4.92 -52.33|Kingston 17.97 -76.79|Port-d’Espagne 10.65 -61.51|Managua 12.11 -86.24|Bogota 4.71 -74.07|Caracas 10.48 -66.90|Quito -0.18 -78.47|Lima -12.05 -77.04|La Paz -16.50 -68.15|Potosí -19.58 -65.75|Santiago -33.45 -70.67|Buenos Aires -34.60 -58.38|Montevideo -34.90 -56.16|Asuncion -25.26 -57.58|Rio de Janeiro -22.91 -43.17|São Paulo -23.55 -46.63').split('|')) {
+  const m = /^(.+) (-?[\d.]+) (-?[\d.]+)$/.exec(s);
+  if (m) GEO.set(norm(m[1]), [Number(m[2]), Number(m[3])]);
+}
+const CAPS = new Map();
+for (const s of ('France:Paris|Royaume-Uni:Londres|Angleterre:Londres|Écosse:Édimbourg|Pays de Galles:Cardiff|Irlande:Dublin|Belgique:Bruxelles|Pays-Bas:Amsterdam|Luxembourg:Luxembourg|Espagne:Madrid|Portugal:Lisbonne|Italie:Rome|Suisse:Berne|Savoie:Chambéry'
+  + '|Allemagne:Berlin|Prusse:Berlin|Autriche:Vienne|Autriche-Hongrie:Vienne|Hongrie:Budapest|Pologne:Varsovie|Tchéquie:Prague|République tchèque:Prague|Bohême:Prague|Tchécoslovaquie:Prague|Slovaquie:Bratislava|Russie:Moscou|URSS:Moscou|Ukraine:Kyiv|Biélorussie:Minsk'
+  + '|Roumanie:Bucarest|Bulgarie:Sofia|Yougoslavie:Belgrade|Serbie:Belgrade|Croatie:Zagreb|Slovénie:Ljubljana|Lituanie:Vilnius|Lettonie:Riga|Estonie:Tallinn|Grèce:Athènes|Géorgie:Tbilissi|Suède:Stockholm|Norvège:Oslo|Danemark:Copenhague|Finlande:Helsinki|Islande:Reykjavik'
+  + '|États-Unis:Washington|Canada:Ottawa|Mexique:Mexico|Cuba:La Havane|Haïti:Port-au-Prince|Martinique:Fort-de-France|Guadeloupe:Basse-Terre|Guyane:Cayenne|Jamaïque:Kingston|Trinité-et-Tobago:Port-d’Espagne|Nicaragua:Managua|Colombie:Bogota|Venezuela:Caracas|Équateur:Quito|Pérou:Lima|Bolivie:La Paz|Chili:Santiago|Argentine:Buenos Aires|Uruguay:Montevideo|Paraguay:Asuncion|Brésil:Rio de Janeiro'
+  + '|Égypte:Le Caire|Tunisie:Tunis|Algérie:Alger|Maroc:Rabat|Sénégal:Dakar|Nigeria:Lagos|Ghana:Accra|Éthiopie:Addis-Abeba|Kenya:Nairobi|Tanzanie:Dar es Salaam|Afrique du Sud:Pretoria'
+  + '|Israël:Jérusalem|Liban:Beyrouth|Syrie:Damas|Irak:Bagdad|Iran:Téhéran|Turquie:Ankara|Empire ottoman:Istanbul|Arabie saoudite:Riyad|Pakistan:Karachi|Inde:New Delhi|Bangladesh:Dacca|Chine:Pékin|Japon:Tokyo|Corée:Séoul|Corée du Sud:Séoul|Viêt Nam:Hanoï|Vietnam:Hanoï|Singapour:Singapour|Indonésie:Jakarta|Philippines:Manille|Australie:Canberra|Nouvelle-Zélande:Wellington|Jordanie:Amman|Afghanistan:Kaboul|Polynésie française:Papeete').split('|')) {
+  const [p, v] = s.split(':');
+  const c = GEO.get(norm(v));
+  if (c) CAPS.set(norm(p), c);
+}
+// État de la carte : zoom k et décalage (tx, ty) en pixels, fond chargé, points du moment.
+const mv = { k: 0.05, tx: 0, ty: 0, W: 0, H: 0, kMin: 0.01, fitted: false, focus: null, mark: null, year: null, want: null, errY: null, data: null, cache: new Map(), model: null, items: [], hov: null, tipKey: null, timer: 0, drag: false, hintT: 0, old: false };
+const coarse = matchMedia('(pointer: coarse)');
+
+function loadMap(y) {
+  let p = mv.cache.get(y);
+  if (!p) {
+    p = fetch(`cartes/${y}.json`).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); });
+    p.catch(() => mv.cache.delete(y));
+    mv.cache.set(y, p);
+  }
+  return p;
+}
+// Le fond affiché change aux dates des cartes ; une réponse arrivée trop tard est ignorée.
+function ensureMap(my) {
+  if (mv.year === my || mv.want === my || mv.errY === my) return;
+  mv.want = my;
+  loadMap(my).then((j) => {
+    if (mv.want !== my) return;
+    mv.want = null;
+    mv.errY = null;
+    mv.year = my;
+    mv.data = j && Array.isArray(j.pays) ? j : { pays: [] };
+    // L'info-bulle et le contour d'un pays de l'ancienne carte disparaissent avec elle.
+    if (mv.tipKey) mapTipOff();
+    mv.hov = null;
+    mv.tipKey = null;
+    el.mhov.removeAttribute('d');
+    el.mland.innerHTML = mv.data.pays.map((p, i) => (p && typeof p.d === 'string' ? `<path data-i="${i}" class="l${(p.c | 0) % 6}${p.p ? ' p' : ''}" d="${esc(p.d)}"/>` : '')).join('');
+    req('map');
+  }, () => {
+    if (mv.want !== my) return;
+    mv.want = null;
+    mv.errY = my;
+    req('map');
+  });
+}
+// Position d'un lieu : ses coordonnées, sinon la ville connue, sinon la capitale du pays (position approchée).
+function geoOf(l) {
+  if (!l) return null;
+  const v = String(l.ville || '').trim();
+  const p = String(l.pays || '').trim();
+  const label = v ? (p ? `${v} (${p})` : v) : p;
+  let c = Number.isFinite(l.lat) && Number.isFinite(l.lon) ? [l.lat, l.lon] : null;
+  if (!c && v) c = D.gaz.get(`${norm(v)}|${norm(p)}`) || D.gaz.get(norm(v)) || null;
+  let approx = false;
+  if (!c && p) { c = CAPS.get(norm(p)) || null; approx = !!(c && v); }
+  return c ? { lat: c[0], lon: c[1], name: v || p, label, approx } : null;
+}
+// « Münster et Osnabrück (Allemagne) », « Pologne, Allemagne », « Europe » (introuvable : sans lieu précis).
+function evPlaces(e) {
+  let t = String((e && e.lieu) || '').trim();
+  let hint = '';
+  const m = /\(([^)]+)\)\s*$/.exec(t);
+  if (m) { hint = m[1].trim(); t = t.slice(0, m.index).trim(); }
+  const out = [];
+  for (const part of t.split(/\s*[,;]\s*|\s+et\s+/)) {
+    const s = part.trim();
+    if (!s) continue;
+    const n = norm(s);
+    const g = D.gaz.has(n) ? geoOf({ ville: s, pays: hint }) : CAPS.has(n) ? geoOf({ pays: s }) : hint ? geoOf({ ville: s, pays: hint }) : null;
+    if (g && !out.some((o) => o.lat === g.lat && o.lon === g.lon)) out.push(g);
+  }
+  return out;
+}
+// Les points de l'année, regroupés par lieu : chaque courant actif à son premier lieu (celui de sa naissance),
+// le courant choisi aussi à ses autres lieux (« sec »), et les événements à trois ans près (davantage dans
+// les ères resserrées : voir tolAt).
+function mapModel() {
+  const Y = ui.year;
+  const groups = new Map();
+  const none = [];
+  let nc = 0;
+  let ne = 0;
+  const add = (coll, r, g, sec) => {
+    const key = `${g.lat.toFixed(2)},${g.lon.toFixed(2)}`;
+    let G = groups.get(key);
+    if (!G) { G = { x: projX(g.lon), y: projY(g.lat), name: g.name, items: [] }; groups.set(key, G); }
+    const it = G.items.find((x) => x.r === r);
+    if (!it) { G.items.push({ coll, r, places: [g.label], approx: g.approx, sec }); return; }
+    if (!sec) it.sec = false;
+    if (!it.places.includes(g.label)) it.places.push(g.label);
+  };
+  const chosen = ui.open && !ui.open.form && ui.open.coll === 'courants' ? ui.open.id : ui.sel;
+  for (const c of D.cour) {
+    if (!courantVisible(c) || c.debut > Y || endC(c) < Y) continue;
+    nc++;
+    const gs = arr(c.lieux).map(geoOf).filter(Boolean);
+    if (!gs.length) { none.push(['courants', c]); continue; }
+    add('courants', c, gs[0], false);
+    if (c.id === chosen || c.id === ui.sel) for (const g of gs.slice(1)) add('courants', c, g, true);
+  }
+  if (ui.ctx) {
+    for (const e of data.evenements.values()) {
+      if (!Number.isFinite(e.debut) || !eventVisible(e)) continue;
+      const f = num(e.fin, e.debut);
+      if ((Y < e.debut ? e.debut - Y : Y > f ? Y - f : 0) > tolAt(Y)) continue;
+      ne++;
+      const gs = evPlaces(e);
+      if (gs.length) for (const g of gs) add('evenements', e, g, false); else none.push(['evenements', e]);
+    }
+  }
+  return { groups: [...groups.values()], none, nc, ne };
+}
+function boundsOf(pts, min) {
+  if (!pts.length) return EUROPE;
+  let x0 = Infinity;
+  let y0 = Infinity;
+  let x1 = -Infinity;
+  let y1 = -Infinity;
+  for (const p of pts) { x0 = Math.min(x0, p.x); y0 = Math.min(y0, p.y); x1 = Math.max(x1, p.x); y1 = Math.max(y1, p.y); }
+  const cx = (x0 + x1) / 2;
+  const cy = (y0 + y1) / 2;
+  const hw = Math.max((x1 - x0) / 2, min / 2);
+  const hh = Math.max((y1 - y0) / 2, min / 4);
+  return [cx - hw, cy - hh, cx + hw, cy + hh];
+}
+// Le centre de la vue reste sur le monde, et le zoom entre le monde entier et une région.
+function clampView() {
+  const { W, H } = mv;
+  mv.k = clamp(mv.k, mv.kMin, KMAX);
+  const cx = clamp((W / 2 - mv.tx) / mv.k, WORLD[0], WORLD[2]);
+  const cy = clamp((H / 2 - mv.ty) / mv.k, WORLD[1], WORLD[3]);
+  mv.tx = W / 2 - cx * mv.k;
+  mv.ty = H / 2 - cy * mv.k;
+}
+function mapFit(b, pad = 40) {
+  const { W, H } = mv;
+  if (!W || !H) return;
+  const top = Math.min(70, H / 5);
+  mv.k = clamp(Math.min((W - 2 * pad) / Math.max(1, b[2] - b[0]), (H - top - pad) / Math.max(1, b[3] - b[1])), mv.kMin, KMAX);
+  mv.tx = W / 2 - (mv.k * (b[0] + b[2])) / 2;
+  mv.ty = top + (H - top - pad) / 2 - (mv.k * (b[1] + b[3])) / 2;
+  clampView();
+}
+function mapFrame(kind) {
+  if (kind === 'monde') mapFit(WORLD, 8);
+  else if (kind === 'europe') mapFit(EUROPE);
+  else mapFit(boundsOf(mv.model ? mv.model.groups : [], 2600));
+  mv.fitted = true;
+  mapRedraw();
+}
+// La taille de la carte change (fenêtre, fiche ouverte) : le centre de la vue reste en place.
+function sizeMap() {
+  const W = el.mbox.clientWidth;
+  const H = el.mbox.clientHeight;
+  if (W === mv.W && H === mv.H) return;
+  if (mv.W && mv.H && W && H) {
+    const cx = (mv.W / 2 - mv.tx) / mv.k;
+    const cy = (mv.H / 2 - mv.ty) / mv.k;
+    mv.tx = W / 2 - cx * mv.k;
+    mv.ty = H / 2 - cy * mv.k;
+  }
+  mv.W = W;
+  mv.H = H;
+  if (W && H) { mv.kMin = Math.min(W / (WORLD[2] - WORLD[0]), H / (WORLD[3] - WORLD[1])); clampView(); }
+}
+function zoomAt(x, y, f) {
+  if (!mv.W) return;
+  const k = clamp(mv.k * f, mv.kMin, KMAX);
+  mv.tx = x - ((x - mv.tx) / mv.k) * k;
+  mv.ty = y - ((y - mv.ty) / mv.k) * k;
+  mv.k = k;
+  clampView();
+  mapRedraw();
+}
+// Points d'un même lieu, serrés en nid d'abeille et centrés sur le lieu ; rayon du groupe, marge comprise.
+const hexCache = new Map();
+function hexPos(n, s) {
+  const key = `${n}:${s}`;
+  let h = hexCache.get(key);
+  if (h) return h;
+  const out = [[0, 0]];
+  const dirs = [[-0.5, 0.866], [-1, 0], [-0.5, -0.866], [0.5, -0.866], [1, 0], [0.5, 0.866]];
+  for (let ring = 1; out.length < n; ring++) {
+    let x = ring * s;
+    let y = 0;
+    for (const [dx, dy] of dirs) for (let i = 0; i < ring && out.length < n; i++) { out.push([x, y]); x += dx * s; y += dy * s; }
+  }
+  const mx = out.reduce((a, p) => a + p[0], 0) / n;
+  const my = out.reduce((a, p) => a + p[1], 0) / n;
+  const pos = out.map(([x, y]) => [x - mx, y - my]);
+  h = { pos, r: Math.max(...pos.map(([x, y]) => Math.hypot(x, y))) + s / 2 + 2 };
+  hexCache.set(key, h);
+  return h;
+}
+function mapMeasure(t, size, caps) {
+  const key = `\u0002${size}${caps ? 'c' : ''}${t}`;
+  let w = mcache.get(key);
+  if (w == null) {
+    mctx.font = `600 ${size}px "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif`;
+    const u = caps ? t.toUpperCase() : t;
+    w = Math.ceil(mctx.measureText(u).width + (caps ? u.length * size * 0.06 : 0)) + 2;
+    mcache.set(key, w);
+  }
+  return w;
+}
+function splitHalf(t) {
+  let best = -1;
+  for (let i = 0; i < t.length; i++) if (t[i] === ' ' && (best < 0 || Math.abs(i - t.length / 2) < Math.abs(best - t.length / 2))) best = i;
+  return best < 0 ? null : [t.slice(0, best), t.slice(best + 1)];
+}
+let mraf = 0;
+function mapRedraw() { if (!mraf) mraf = requestAnimationFrame(() => { mraf = 0; mapDraw(); }); }
+// Groupes de points à ce zoom, en pixels depuis l'origine de la carte. Les lieux presque confondus fusionnent
+// autour du plus fourni ; les autres s'écartent un peu de leur lieu (au plus leur rayon), et ceux qui se
+// chevauchent encore fusionnent à leur tour. Le résultat ne dépend que du zoom : il resert pendant un glissement.
+let clCache = null;
+function mapClusters(k, S) {
+  if (clCache && clCache.model === mv.model && clCache.k === k && clCache.S === S) return clCache.cl;
+  const rad = (n) => hexPos(n, S).r;
+  const merge = (t, c) => {
+    for (const it of c.items) {
+      const same = t.items.find((x) => x.r === it.r);
+      if (!same) { t.items.push(it); continue; }
+      if (!it.sec) same.sec = false;
+      for (const p of it.places) if (!same.places.includes(p)) same.places.push(p);
+    }
+    t.names.push(...c.names);
+    t.r = rad(t.items.length);
+  };
+  const bySize = (a, b) => b.items.length - a.items.length;
+  let cl = mv.model.groups.map((g) => ({ ax: g.x * k, ay: g.y * k, x: g.x * k, y: g.y * k, r: rad(g.items.length), names: [g.name], items: g.items.map((it) => ({ ...it, places: [...it.places] })) }));
+  for (let round = 0; round < 12; round++) {
+    cl.sort(bySize);
+    const kept = [];
+    for (const c of cl) {
+      const t = kept.find((o) => Math.hypot(o.ax - c.ax, o.ay - c.ay) < Math.max(o.r, c.r));
+      if (t) merge(t, c); else kept.push(c);
+    }
+    cl = kept;
+    for (const c of cl) { c.x = c.ax; c.y = c.ay; }
+    for (let it = 0; it < 40; it++) {
+      let moved = false;
+      for (let i = 0; i < cl.length; i++) {
+        for (let j = i + 1; j < cl.length; j++) {
+          const a = cl[i];
+          const b = cl[j];
+          const d = Math.hypot(b.x - a.x, b.y - a.y);
+          const need = a.r + b.r + 2;
+          if (d >= need) continue;
+          const ux = d > 0.01 ? (b.x - a.x) / d : 0;
+          const uy = d > 0.01 ? (b.y - a.y) / d : 1;
+          const wa = b.items.length / (a.items.length + b.items.length);
+          a.x -= ux * (need - d) * wa;
+          a.y -= uy * (need - d) * wa;
+          b.x += ux * (need - d) * (1 - wa);
+          b.y += uy * (need - d) * (1 - wa);
+          moved = true;
+        }
+      }
+      for (const c of cl) {
+        const dd = Math.hypot(c.x - c.ax, c.y - c.ay);
+        const cap = c.r + 6;
+        if (dd > cap) { c.x = c.ax + ((c.x - c.ax) * cap) / dd; c.y = c.ay + ((c.y - c.ay) * cap) / dd; }
+      }
+      if (!moved) break;
+    }
+    cl.sort(bySize);
+    const keep = [];
+    let merged = false;
+    for (const c of cl) {
+      const t = keep.find((o) => Math.hypot(o.x - c.x, o.y - c.y) < o.r + c.r - 2);
+      if (t) { merge(t, c); merged = true; } else keep.push(c);
+    }
+    cl = keep;
+    if (!merged) break;
+  }
+  clCache = { model: mv.model, k, S, cl };
+  return cl;
+}
+// Dessin à l'écran : le fond suit le zoom ; points, villes et noms de pays restent à taille fixe,
+// et un nom ne s'affiche que s'il tient dans son pays sans chevaucher un autre nom ou un groupe de points.
+function mapDraw() {
+  const { W, H, k, tx, ty } = mv;
+  if (!W || !H || !mv.model) return;
+  el.mg.setAttribute('transform', `matrix(${k} 0 0 ${k} ${tx.toFixed(1)} ${ty.toFixed(1)})`);
+  const S = coarse.matches ? 18 : 14;
+  const boxes = [[0, 0, el.myl.offsetWidth + 20, el.myl.offsetHeight + 14], [W - 60, 0, W, 104]];
+  const hit = (b) => boxes.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+  const out = (b) => b[0] < 2 || b[1] < 2 || b[2] > W - 2 || b[3] > H - 2;
+  const cl = mapClusters(k, S).map((c) => ({ ...c, x: c.x + tx, y: c.y + ty, ax: c.ax + tx, ay: c.ay + ty }))
+    .filter((c) => c.x > -80 && c.x < W + 80 && c.y > -80 && c.y < H + 80);
+  // Un groupe écarté de son lieu y reste relié par un trait fin, qui part d'un petit point.
+  let links = '';
+  for (const c of cl) {
+    const d = Math.hypot(c.x - c.ax, c.y - c.ay);
+    if (d < 4) continue;
+    const ex = c.x + ((c.ax - c.x) / d) * (c.r - 4);
+    const ey = c.y + ((c.ay - c.y) / d) * (c.r - 4);
+    links += `<path d="M${c.ax.toFixed(1)} ${c.ay.toFixed(1)}L${ex.toFixed(1)} ${ey.toFixed(1)}"/><circle cx="${c.ax.toFixed(1)}" cy="${c.ay.toFixed(1)}" r="2.5"/>`;
+  }
+  const items = [];
+  const openKey = ui.open && !ui.open.form ? `${ui.open.coll}:${ui.open.id}` : '';
+  let dots = links ? `<svg class="mlk" width="${W}" height="${H}" aria-hidden="true">${links}</svg>` : '';
+  for (const c of cl) {
+    // Courants d'abord, du plus ancien au plus récent, puis autres lieux du courant choisi, puis événements.
+    const rank = (it) => (it.coll === 'evenements' ? 2 : it.sec ? 1 : 0);
+    c.items.sort((a, b) => rank(a) - rank(b) || num(a.r.debut, 0) - num(b.r.debut, 0) || cmpFr(nameOf(a.r), nameOf(b.r)));
+    const { pos } = hexPos(c.items.length, S);
+    boxes.push([c.x - c.r, c.y - c.r, c.x + c.r, c.y + c.r]);
+    c.items.forEach((it, i) => {
+      const key = `${it.coll}:${it.r.id}`;
+      const ev = it.coll === 'evenements';
+      const sel = key === openKey || (!ev && it.r.id === ui.sel) || (ev && it.r.id === mv.mark);
+      // Un élément lu porte un petit badge : ✓ lu, ✓✓ approfondi.
+      const l = lectOn() ? lvOf(it.coll, it.r.id) : 0;
+      dots += `<button type="button" class="mdot${ev ? ' e' : ''}${it.sec ? ' o' : ''}${sel ? ' sel' : ''}" data-open="${esc(key)}" data-t="${items.push(it) - 1}"${l ? ` data-rd="${l}"` : ''} style="left:${(c.x + pos[i][0]).toFixed(1)}px;top:${(c.y + pos[i][1]).toFixed(1)}px${ev ? '' : `;--c:${colC(it.r)}`}" aria-label="${esc(`${nameOf(it.r)}${rdVh(it.coll, it.r.id)}${it.sec ? ', autre lieu' : ''}, ${it.places.join(', ')}`)}"></button>`;
+    });
+  }
+  // Nom du lieu à côté de son groupe : à droite, à gauche, au-dessus ou au-dessous, là où il y a la place.
+  // Un groupe qui rassemble plusieurs lieux porte les deux plus fournis, et des points de suspension.
+  let cities = '';
+  for (const c of cl) {
+    const names = [...new Set(c.names)];
+    const t = names.slice(0, 2).join(', ') + (names.length > 2 ? '…' : '');
+    const w = mapMeasure(t, 12, false);
+    const h = 16;
+    for (const [x, y] of [[c.x + c.r + 3, c.y - h / 2], [c.x - c.r - 3 - w, c.y - h / 2], [c.x - w / 2, c.y - c.r - 2 - h], [c.x - w / 2, c.y + c.r + 2]]) {
+      const b = [x, y, x + w, y + h];
+      if (out(b) || hit(b)) continue;
+      boxes.push(b);
+      cities += `<span class="mcy" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px">${esc(t)}</span>`;
+      break;
+    }
+  }
+  let ctry = '';
+  if (mv.data && !mv.old) {
+    for (const p of mv.data.pays) {
+      if (!p || !p.n) continue;
+      const rr = p.r * k;
+      if (rr < 7) continue;
+      const x = p.x * k + tx;
+      const y = p.y * k + ty;
+      if (x < 0 || x > W || y < 0 || y > H) continue;
+      const big = rr > 46;
+      const fs = big ? 12 : 10.5;
+      const lh = Math.round(fs * 1.15);
+      const room = p.w * k - 4;
+      let lines = [p.n];
+      let w = mapMeasure(p.n, fs, true);
+      if (w > room) {
+        const sp = splitHalf(p.n);
+        if (!sp || rr < lh + 2) continue;
+        w = Math.max(mapMeasure(sp[0], fs, true), mapMeasure(sp[1], fs, true));
+        if (w > room) continue;
+        lines = sp;
+      }
+      const h = lh * lines.length;
+      const b = [x - w / 2, y - h / 2, x + w / 2, y + h / 2];
+      if (out(b) || hit(b)) continue;
+      boxes.push(b);
+      ctry += `<span class="mct${big ? ' b' : ''}" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px">${lines.map(esc).join('<br>')}</span>`;
+    }
+  }
+  mv.items = items;
+  const html = ctry + dots + cities;
+  if (el.mov.dataset.h !== html) {
+    // Les points ont changé sous la souris : l'info-bulle d'un point reviendra au prochain mouvement.
+    if (mv.tipKey && mv.tipKey[0] === 'd') mapTipOff();
+    keepFocus(el.mov, () => { el.mov.innerHTML = html; });
+    el.mov.dataset.h = html;
+  }
+}
+function renderMap() {
+  if (ui.view !== 'carte') { if (mv.timer) mapPlay(false); return; }
+  if (!D) return;
+  const Y = ui.year;
+  // La glissière suit l'échelle de la frise : les ères resserrées y occupent la même place.
+  el.myr.min = vt(ui.from);
+  el.myr.max = vt(ui.to);
+  el.myr.value = vt(clamp(Y, ui.from, ui.to));
+  el.myr.setAttribute('aria-valuetext', `Année ${fy(Y)}`);
+  const my = mapYearFor(Y);
+  ensureMap(my);
+  // Avant 1400, aucune carte de l'atlas ne convient : les terres seules, sans frontières ni noms de pays.
+  const old = Y < T0;
+  if (old !== mv.old) { mv.old = old; el.mbox.classList.toggle('old', old); if (old && mv.tipKey && mv.tipKey[0] === 'p') mapTipOff(); }
+  mv.model = mapModel();
+  el.mbox.style.setProperty('--md', `${coarse.matches ? 18 : 14}px`);
+  sizeMap();
+  if (mv.W && mv.H) {
+    if (mv.focus) { mapFit(boundsOf(mv.focus.map((g) => ({ x: projX(g.lon), y: projY(g.lat) })), 2600)); mv.focus = null; mv.fitted = true; }
+    else if (!mv.fitted) {
+      // Premier cadrage sur les courants de l'année, une fois la base lue (l'Europe en attendant).
+      const ready = mv.model.groups.length || COLLS.every((c) => fresh[c]);
+      mapFit(ready ? boundsOf(mv.model.groups, 2600) : EUROPE);
+      mv.fitted = !!ready;
+    }
+  }
+  el.mly.textContent = fy(Y);
+  const shown = mv.year != null ? mv.year : my;
+  el.mnote.textContent = mv.errY === my ? 'Fond de carte indisponible' : old ? `Terres seules : pas de frontières avant ${T0}` : `Frontières de ${fy(shown)}${mv.want != null ? ' · chargement…' : Y < MAP_YEARS[0] ? ' (plus ancienne carte)' : ''}`;
+  el.mmsg.hidden = mv.data != null;
+  if (!mv.data) el.mmsg.textContent = mv.errY != null ? 'Le fond de carte n’a pas pu être chargé. Changez d’année pour réessayer.' : 'Chargement du fond de carte…';
+  const m = mv.model;
+  const nC = m.nc ? plural(m.nc, 'courant actif', 'courants actifs') : 'aucun courant actif';
+  const nE = m.ne ? plural(m.ne, 'événement', 'événements') : 'aucun événement';
+  const tl = tolAt(Y) === 3 ? 'trois ans' : `${fyn(tolAt(Y))} ans`;
+  const sum = !ui.ctx ? nC : m.nc || m.ne ? `${nC} et ${nE} à ${tl} près` : `aucun courant actif ni événement à ${tl} près`;
+  el.mbox.setAttribute('aria-label', `Carte en ${fy(Y)} : ${old ? 'terres seules, sans frontières' : `frontières de ${fy(shown)}`}, ${nC}`);
+  let h = `${esc(sum[0].toUpperCase() + sum.slice(1))} en ${esc(fy(Y))}.`;
+  if (m.none.length) h += ` Sans lieu précis sur la carte : ${m.none.map(([coll, r]) => `<button type="button" data-open="${coll}:${esc(r.id)}">${esc(nameOf(r))}</button>${coll === 'evenements' && r.lieu ? ` (${esc(r.lieu)})` : ''}`).join(', ')}.`;
+  if (el.mnone.dataset.h !== h) { keepFocus(el.mnone, () => { el.mnone.innerHTML = h; }); el.mnone.dataset.h = h; }
+  mapDraw();
+}
+// Animation : huit pas par seconde jusqu'à la fin de la période (un pas : une année après 1400, davantage
+// dans les ères resserrées) ; la carte suivante se charge en avance.
+function mapPlay(on) {
+  clearInterval(mv.timer);
+  mv.timer = 0;
+  if (on && ui.view === 'carte') {
+    if (ui.year >= ui.to || ui.year < ui.from) setYear(ui.from);
+    mv.timer = setInterval(() => {
+      if (ui.view !== 'carte' || document.hidden || ui.year >= ui.to) { mapPlay(false); return; }
+      setYear(Math.min(ui.to, stepYear(ui.year, 1)));
+      const nx = MAP_YEARS.find((y) => y > ui.year);
+      if (nx && nx - ui.year <= 12) loadMap(nx).catch(() => {});
+    }, 125);
+  }
+  const p = !!mv.timer;
+  el.mplay.setAttribute('aria-pressed', String(p));
+  el.mpl.textContent = p ? 'Pause' : 'Animer';
+  el.mpi.setAttribute('d', p ? 'M2 1h3v10H2zM7 1h3v10H7z' : 'M2 1l9 5-9 5z');
+}
+function mapHov(p) {
+  const i = p ? p.dataset.i : null;
+  if (i === mv.hov) return;
+  mv.hov = i;
+  if (p) el.mhov.setAttribute('d', p.getAttribute('d')); else el.mhov.removeAttribute('d');
+}
+function mapTipOff() { mv.tipKey = null; el.tip.hidden = true; mapHov(null); }
+// Info-bulle : un point (courant ou événement), sinon le pays survolé.
+function mapHover(e) {
+  const t = e.target;
+  const d = t.closest && t.closest('.mdot');
+  let key = '';
+  let html = '';
+  if (d) {
+    const it = mv.items[Number(d.dataset.t)];
+    mapHov(null);
+    if (it) {
+      key = `d:${d.dataset.open}:${it.places.join('|')}`;
+      const r = it.r;
+      const where = it.places.join(', ') + (it.approx ? ' (position approchée)' : '');
+      html = (it.coll === 'courants'
+        ? `<b>${esc(nameOf(r))}</b><span>${esc(period(r.debut, r.debutApprox, r.fin, r.finApprox))} · ${esc(famName(r))}</span><br><span>${it.sec ? 'Autre lieu : ' : ''}${esc(where)}</span>`
+        : `<b>${esc(nameOf(r))}</b><span>${esc(evPeriod(r))}</span><br><span>${esc(r.lieu || where)}</span>`) + rdTip(it.coll, r.id);
+    }
+  } else {
+    const p = t.closest && t.closest('#mland path');
+    const P = p && mv.data && !mv.old && mv.data.pays[Number(p.dataset.i)];
+    mapHov(P && P.n ? p : null);
+    if (P && P.n) {
+      key = `p:${mv.year}:${p.dataset.i}`;
+      html = `<b>${esc(P.n)}</b><span>${esc([P.s ? `dépend de : ${P.s}` : '', P.p ? 'frontières approximatives' : '', `carte de ${mv.year}`].filter(Boolean).join(' · '))}</span>`;
+    }
+  }
+  if (!key) { mapTipOff(); return; }
+  if (key !== mv.tipKey) { mv.tipKey = key; el.tip.innerHTML = html; }
+  el.tip.hidden = false;
+  tipAt(e.clientX, e.clientY);
+}
+function mapHint() {
+  el.mhint.hidden = false;
+  clearTimeout(mv.hintT);
+  mv.hintT = setTimeout(() => { el.mhint.hidden = true; }, 1400);
+}
+// Depuis une fiche : l'année passe dans sa période, la carte s'affiche et se cadre sur ses lieux.
+function showOnMap(coll, id) {
+  const r = data[coll] && data[coll].get(id);
+  if (!r) return;
+  const a = r.debut;
+  const b = coll === 'courants' ? endC(r) : num(r.fin, r.debut);
+  if (Number.isFinite(a) && (ui.year < a || ui.year > b)) setYear(a, { show: true });
+  if (coll === 'evenements' && !ui.ctx) { ui.ctx = true; req('filters'); savePrefs(); }
+  mv.mark = coll === 'evenements' ? id : null;
+  const pts = (coll === 'courants' ? arr(r.lieux).map(geoOf) : evPlaces(r)).filter(Boolean);
+  if (pts.length) mv.focus = pts;
+  setView('carte');
+  req('map');
+  if (innerWidth < 1100 && !el.panel.hidden) closePanel(false).then(() => { if (coll === 'courants') { ui.sel = id; req('map'); } });
+  requestAnimationFrame(() => el.carte.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' }));
+}
+
+/* ================= Fiches ================= */
+// Un élément d'un autre domaine porte le nom de ce domaine.
+const domNote = (d) => `<small>${esc(domLabel(d))}</small>`;
+const tagC = (c) => `<button type="button" class="tag" data-open="courants:${esc(c.id)}" style="--c:${colC(c)}"><i></i>${esc(nameOf(c))}${manyDoms() && !inDom(c) ? domNote(domsOf(c)[0]) : ''}</button>`;
+const tagP = (p) => `<button type="button" class="tag" data-open="personnes:${esc(p.id)}" style="--c:${colP(p)}"><i></i>${esc(nameOf(p))}${manyDoms() && !personInDom(p) ? domNote(personDoms(p)[0]) : ''}</button>`;
+const tagF = (f) => `<button type="button" class="tag" data-open="familles:${esc(f.id)}" style="--c:var(--s${D.slotOf.get(f.id) ?? 0})"><i></i>${esc(nameOf(f))}${manyDoms() && famDom(f) !== ui.domain ? domNote(famDom(f)) : ''}</button>`;
+const wikiLink = (t) => `<p><a class="wiki" href="${esc(wikiUrl(t))}">Lire l’article Wikipédia</a></p>`;
+const evItem = (e) => `<li><button type="button" data-open="evenements:${esc(e.id)}"><span class="y">${esc(fy(e.debut))}</span><span>${esc(nameOf(e))}${rdI('evenements', e.id)}</span><small>${esc([Number.isFinite(e.fin) && e.fin > e.debut ? evPeriod(e) : '', e.lieu].filter(Boolean).join(' · '))}</small></button></li>`;
+// « Glasgow, Édimbourg, Londres (Royaume-Uni) · Paris (France) »
+function placesText(lieux) {
+  const groups = new Map();
+  for (const l of arr(lieux)) {
+    if (!l) continue;
+    const k = l.pays || '';
+    if (!groups.has(k)) groups.set(k, []);
+    if (l.ville) groups.get(k).push(l.ville);
+  }
+  return [...groups].map(([pays, villes]) => (villes.length ? `${villes.join(', ')}${pays ? ` (${pays})` : ''}` : pays)).filter(Boolean).join(' · ');
+}
+function filRow(label, list, tag = tagC, none = 'aucun renseigné') {
+  return `<dt>${esc(label)}</dt><dd><div class="tags">${list.length ? list.map(tag).join('') : `<span class="hint">${esc(none)}</span>`}</div></dd>`;
+}
+// Bouton de la lignée, dans une fiche ouverte pendant que le graphe montre ce genre d'élément.
+function lineageBtn() {
+  const l = isGraph() ? (ui.lineage ? 'Voir tout le graphe' : 'Isoler la lignée') : ui.lineage ? 'Masquer la lignée' : 'Voir la lignée';
+  return `<button type="button" class="btn ghost sm" data-act="lineage" aria-pressed="${ui.lineage}">${l}</button>`;
+}
+function worksList(ws) {
+  if (!ws.length) return '<p class="empty">Aucune œuvre pour l’instant.</p>';
+  return `<ul class="wl">${ws.map((w) => `<li><button type="button" data-open="oeuvres:${esc(w.id)}"><span class="y">${esc(fyt(w.annee))}</span><span>${esc(nameOf(w))}${rdI('oeuvres', w.id)}</span><small>${esc([byline(w), w.type ? wtypeLabel(w.type) : ''].filter(Boolean).join(' · '))}${esc(rdVh('oeuvres', w.id))}</small></button></li>`).join('')}</ul>`;
+}
+function lifeList(ps, a, b, col) {
+  const ok = ps.filter((p) => Number.isFinite(p.naissance));
+  if (!ok.length) return '<p class="empty">Aucune personne pour l’instant.</p>';
+  const lo = Math.min(a, ...ok.map((p) => p.naissance));
+  const hi = Math.max(b, ...ok.map((p) => num(p.mort, NOW)));
+  const sp = Math.max(1, hi - lo);
+  const P = (y) => ((y - lo) / sp) * 100;
+  const bw = Math.max(1.5, P(b) - P(a));
+  return `<div class="lifeax" aria-hidden="true"><span>${esc(fy(lo))}</span><span>${esc(fy(hi))}</span></div><ul class="life" style="--c:${col}">${ok.map((p) => `<li><button type="button" data-open="personnes:${esc(p.id)}"><span class="nm">${esc(nameOf(p))}${rdI('personnes', p.id)}</span><span class="ll" aria-hidden="true"><span class="bd" style="left:${P(a).toFixed(2)}%;width:${bw.toFixed(2)}%"></span><span class="ln" style="left:${P(p.naissance).toFixed(2)}%;width:${Math.max(1, P(num(p.mort, NOW)) - P(p.naissance)).toFixed(2)}%"></span></span><small>${esc(life(p))}${p.pays ? ` · ${esc(p.pays)}` : ''}</small></button></li>`).join('')}</ul>`;
+}
+const MAP_BTN = '<button type="button" class="btn ghost sm" data-act="map">Voir sur la carte</button>';
+function actions(y, extra = '') {
+  return `<div class="acts">${Number.isFinite(y) ? `<button type="button" class="btn sm" data-act="goto" data-y="${y}">Aller en ${esc(fy(y))}</button>` : ''}${extra}<button type="button" class="btn ghost sm" data-act="edit" data-edit>Modifier</button></div>`;
+}
+
+/* ---------- Bloc « Ma lecture » ---------- */
+// En bas de chaque fiche : des cases à cocher datées (chaque relecture ajoute une date), les autres lectures,
+// « À approfondir » et des notes. Sans accès au suivi, la fiche garde son simple lien vers Wikipédia.
+function stBadge(coll, id, btn) {
+  const l = lvOf(coll, id);
+  const t = stText(coll, id);
+  const inner = `${l ? `<i class="rd" data-l="${l}" aria-hidden="true"></i> ` : ''}${esc(t)}`;
+  return btn
+    ? `<button type="button" class="rdb" data-act="mlgo" data-l="${l}" aria-label="${esc(t)} : aller à « Ma lecture »">${inner}</button>`
+    : `<span class="rdb" data-l="${l}">${inner}</span>`;
+}
+function mlRow(k, label, ds, again, extra = '') {
+  const on = ds.length > 0;
+  return `<li><label class="ck"><input type="checkbox" id="mlc-${k}" data-lk="${k}"${on ? ' checked' : ''}> ${esc(label)}</label>${extra}${on ? `<p class="mld">${esc(datesText(ds))}</p><div class="mla"><button type="button" id="mla-${k}" data-la="again" data-lk="${k}">${esc(again)}</button><button type="button" id="mld-${k}" data-la="dates" data-lk="${k}">Dates…</button></div>` : ''}</li>`;
+}
+// Une autre lecture : lue (avec ses dates), en cours, ou prévue.
+function oRow(o, i) {
+  const ds = arr(o.d);
+  const st = o.enCours ? `En cours depuis le ${fmtD(o.enCours)}${ds.length ? ` · ${datesText(ds).replace(/^Le/, 'déjà lu le')}` : ''}` : ds.length ? datesText(ds) : 'À lire';
+  const b = (sfx, la, txt, aria) => `<button type="button" id="mlo${i}${sfx}" data-la="${la}" data-i="${i}"${aria ? ` aria-label="${esc(aria)}"` : ''}>${esc(txt)}</button>`;
+  let acts = o.enCours ? b('a', 'ofinish', 'Terminé') : ds.length ? b('a', 'oagain', 'Relu aujourd’hui') : b('a', 'ostart', 'Commencé') + b('l', 'ofinish', 'Lu aujourd’hui');
+  if (ds.length) acts += b('d', 'odates', 'Dates…');
+  acts += b('x', 'odel', 'Retirer', `Retirer « ${o.t} »`);
+  return `<li><b>${esc(o.t)}</b><p class="mld">${esc(st)}</p><div class="mla">${acts}</div></li>`;
+}
+function mlBlock(coll, r) {
+  const x = lectGet(coll, r.id) || {};
+  const wikiT = coll === 'oeuvres' ? r.titreOriginal || nameOf(r) : r.wiki || nameOf(r);
+  const wa = `<a class="wiki" href="${esc(wikiUrl(wikiT))}">Lire l’article Wikipédia</a>`;
+  const flag = (k, label) => `<li><label class="ck"><input type="checkbox" id="mlc-${k}" data-lk="${k}"${x[k] ? ' checked' : ''}> ${esc(label)}</label>${x[k] ? `<p class="mld">${k === 'enCours' ? 'Depuis' : 'Noté'} le ${esc(fmtD(x[k]))}</p>` : ''}</li>`;
+  let rows = '';
+  if (coll === 'oeuvres') {
+    const v = verbOf(r);
+    rows += mlRow('fois', v.done, arr(x.fois), v.again);
+    if (v.doing) rows += flag('enCours', v.doing);
+    rows += mlRow('wiki', 'Article Wikipédia lu', arr(x.wiki), 'Relu aujourd’hui', wa);
+    rows += flag('afaire', v.todo);
+  } else {
+    rows += mlRow('fiche', 'Fiche de l’atlas lue', arr(x.fiche), 'Relue aujourd’hui');
+    rows += mlRow('wiki', 'Article Wikipédia lu en entier', arr(x.wiki), 'Relu aujourd’hui', wa);
+    // Un livre de l'atlas lu en entier approfondit ses courants et ses auteurs : on le marque depuis sa propre fiche.
+    // Les œuvres vues ou écoutées sont comptées ici aussi, sans changer le niveau de lecture.
+    const ws = coll === 'courants' ? D.works.get(r.id) || [] : coll === 'personnes' ? D.worksBy.get(r.id) || [] : [];
+    if (ws.length) {
+      const done = ws.filter((w) => lvOf('oeuvres', w.id) === 2);
+      const vs = [...new Set(ws.map((w) => verbOf(w).fem))];
+      const part = vs.length > 1 ? `${vs.slice(0, -1).join(', ')} ou ${vs[vs.length - 1]}` : vs[0];
+      rows += `<li><span class="mlh">Œuvres de l’atlas ${part} : ${done.length} sur ${ws.length}</span><p class="mld">${done.length ? esc(done.map((w) => nameOf(w)).join(', ')) : 'Ouvrez une œuvre de la liste ci-dessus pour la marquer.'}</p></li>`;
+    }
+    const os = arr(x.autres);
+    rows += `<li><span class="mlh">Autres lectures</span>${os.length ? `<ul class="mlo">${os.map(oRow).join('')}</ul>` : '<p class="mld">Un livre, un article ou un cours en dehors de l’atlas.</p>'}<button type="button" class="add" id="mla-onew" data-la="onew">+ Ajouter une lecture</button></li>`;
+    rows += flag('afaire', 'À approfondir');
+  }
+  return `<section class="ml" id="ml" aria-labelledby="mlT"><h3 id="mlT" tabindex="-1">Ma lecture ${stBadge(coll, r.id)}</h3><ul class="mlr">${rows}</ul><label class="mlnl" for="mlN">Ce que j’en retiens</label><textarea id="mlN" rows="4" maxlength="20000" placeholder="Idées, citations, questions…"></textarea><p class="hint" id="mlNs" role="status"></p></section>`;
+}
+// Fin de fiche : le bloc de lecture, ou le lien vers Wikipédia quand le suivi n'est pas accessible.
+const ficheEnd = (coll, r, wikiT) => (lectOn() ? mlBlock(coll, r) : wikiLink(wikiT));
+
+function ficheCourant(c) {
+  const figs = D.figures.get(c.id) || [];
+  const wks = D.works.get(c.id) || [];
+  const inh = arr(c.influences).map((x) => data.courants.get(x)).filter((x) => x && x.id !== c.id);
+  const kids = D.children.get(c.id) || [];
+  const oppIds = new Set([...arr(c.oppositions), ...(D.opposed.get(c.id) || []).map((x) => x.id)]);
+  oppIds.delete(c.id);
+  const opp = [...oppIds].map((x) => data.courants.get(x)).filter(Boolean);
+  const lieux = placesText(c.lieux);
+  const cDoms = new Set(famsOf(c).map((x) => famDom(data.familles.get(x))));
+  const tNear = Math.max(10, tolAt(c.debut));
+  const near = Number.isFinite(c.debut) ? [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && evShared(e, cDoms) && e.debut >= c.debut - tNear && e.debut <= c.debut + tNear / 2).sort((a, b) => a.debut - b.debut) : [];
+  const fams = famsOf(c).map((x) => data.familles.get(x)).filter(Boolean).sort((a, b) => (famDom(b) === ui.domain) - (famDom(a) === ui.domain));
+  // Le graphe des personnes garde sa propre lignée : la fiche d'un courant y propose le graphe des courants.
+  const pg = isPGraph();
+  const gbtn = isGraph() && !pg ? '' : `<button type="button" class="add" data-act="graph" data-kind="courants">${pg ? 'Voir dans le graphe des courants' : 'Voir dans le graphe des influences'}</button>`;
+  return `<div class="tags">${fams.length ? fams.map(tagF).join('') : '<span class="tag">Sans famille</span>'}</div>
+<h2 id="ph2" tabindex="-1">${esc(nameOf(c))}</h2>
+<p class="meta">${esc(period(c.debut, c.debutApprox, c.fin, c.finApprox))}${lieux ? ` · ${esc(lieux)}` : ''}</p>
+${c.resume ? `<p class="lead">${esc(c.resume)}</p>` : ''}
+${actions(c.debut, (pg || ui.view === 'carte' || ui.view === 'parcours' ? '' : lineageBtn()) + (arr(c.lieux).some(geoOf) ? MAP_BTN : ''))}
+${arr(c.idees).length ? `<h3>Idées clés</h3><ul class="ideas">${arr(c.idees).map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}
+<h3>Figures (${figs.length})</h3>${lifeList(figs, num(c.debut, NOW), endC(c), colC(c))}
+<button type="button" class="add" data-act="new" data-coll="personnes" data-edit>+ Ajouter une figure</button>
+<h3>Œuvres (${wks.length})</h3>${worksList(wks)}
+<button type="button" class="add" data-act="new" data-coll="oeuvres" data-edit>+ Ajouter une œuvre</button>
+<h3>Filiation</h3><dl class="fil">${filRow('Hérite de', inh)}${filRow('A influencé', kids)}${filRow('S’oppose à', opp)}</dl>
+${gbtn}
+${near.length ? `<h3>Contexte à son apparition</h3><ul class="items">${near.map(evItem).join('')}</ul>` : ''}
+${ficheEnd('courants', c, c.wiki || nameOf(c))}`;
+}
+
+function fichePersonne(p) {
+  const cs = arr(p.courants).map((x) => data.courants.get(x)).filter(Boolean);
+  const ws = D.worksBy.get(p.id) || [];
+  const end = num(p.mort, NOW);
+  // Seules les années sont connues : l'âge est à un an près, d'où « environ ».
+  const age = Number.isFinite(p.naissance) ? end - p.naissance : null;
+  const evs = Number.isFinite(p.naissance) ? [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && e.debut >= p.naissance && e.debut <= end).sort((a, b) => a.debut - b.debut) : [];
+  const gy = ws.length && Number.isFinite(ws[0].annee) ? ws[0].annee : Number.isFinite(p.naissance) ? Math.min(NOW, p.naissance + 35) : null;
+  const on = ui.person === p.id;
+  const filterBtn = `<button type="button" class="btn ghost sm" data-act="person" aria-pressed="${on}">${on ? 'Retirer le filtre' : 'Filtrer la frise'}</button>`;
+  // Influences : celles qu'elle a reçues (saisies dans sa fiche), celles qu'elle a transmises (déduites des autres fiches).
+  const srcs = arr(p.influences).map((x) => data.personnes.get(x)).filter((x) => x && x.id !== p.id);
+  const heirs = D.pkids.get(p.id) || [];
+  const pg = isPGraph();
+  const gbtn = pg || !(srcs.length || heirs.length) ? '' : `<button type="button" class="add" data-act="graph" data-kind="personnes">${isGraph() ? 'Voir dans le graphe des personnes' : 'Voir dans le graphe des influences'}</button>`;
+  return `<div class="tags">${cs.length ? cs.map(tagC).join('') : '<span class="hint">Aucun courant renseigné</span>'}</div>
+<h2 id="ph2" tabindex="-1">${esc(nameOf(p))}</h2>
+<p class="meta">${esc(life(p))}${age != null ? ` · environ ${plural(age, 'an', 'ans')}` : ''}${p.pays ? ` · ${esc(p.pays)}` : ''}</p>
+${p.resume ? `<p class="lead">${esc(p.resume)}</p>` : ''}
+${actions(gy, (pg ? lineageBtn() : '') + filterBtn)}
+<h3>Œuvres (${ws.length})</h3>${worksList(ws)}
+<button type="button" class="add" data-act="new" data-coll="oeuvres" data-edit>+ Ajouter une œuvre</button>
+<h3>Influences</h3><dl class="fil">${filRow('Influences reçues', srcs, tagP, 'aucune renseignée')}${filRow('A influencé', heirs, tagP, 'aucune personne renseignée')}</dl>
+${gbtn}
+${evs.length ? `<h3>De son vivant</h3><ul class="items">${evs.map(evItem).join('')}</ul>` : ''}
+${ficheEnd('personnes', p, p.wiki || nameOf(p))}`;
+}
+
+function ficheOeuvre(w) {
+  const au = arr(w.auteurs).map((x) => data.personnes.get(x)).filter(Boolean);
+  const cs = arr(w.courants).map((x) => data.courants.get(x)).filter(Boolean);
+  const att = !au.length ? byline(w) : '';
+  const where = whereOf(w);
+  return `<div class="tags">${cs.map(tagC).join('')}</div>
+<h2 id="ph2" tabindex="-1">${esc(nameOf(w))}</h2>
+<p class="meta">${esc(fya(w.annee, w.anneeApprox))}${au.length ? ` · ${esc(au.map((p) => nameOf(p)).join(', '))}` : att ? ` · ${esc(att)}` : ''}${w.type ? ` · ${esc(wtypeLabel(w.type))}` : ''}</p>
+${w.titreOriginal ? `<p class="meta"><i>${esc(w.titreOriginal)}</i></p>` : ''}
+${where ? `<p class="where"><b>Où la voir</b>${esc(where)}</p>` : ''}
+${w.note ? `<p class="lead">${esc(w.note)}</p>` : ''}
+${actions(w.annee)}
+${au.length ? `<h3>${au.length > 1 ? 'Auteurs' : 'Auteur'}</h3>${lifeList(au, num(w.annee, NOW), num(w.annee, NOW), 'var(--ink)')}` : `<h3>Auteur</h3><p class="empty">${esc(att || 'Aucun auteur renseigné.')}</p>`}
+${ficheEnd('oeuvres', w, w.titreOriginal || nameOf(w))}`;
+}
+
+function ficheEvenement(e) {
+  const Y = e.debut;
+  const act = Number.isFinite(Y) ? D.cour.filter((c) => c.debut <= Y && endC(c) >= Y) : [];
+  const ws = Number.isFinite(Y) ? [...data.oeuvres.values()].filter((w) => Number.isFinite(w.annee) && Math.abs(w.annee - Y) <= tolAt(Y)).sort((a, b) => a.annee - b.annee) : [];
+  return `<div class="tags"><span class="tag">${esc(e.domaine ? domLabel(e.domaine) : 'Événement')}</span></div>
+<h2 id="ph2" tabindex="-1">${esc(nameOf(e))}</h2>
+<p class="meta">${esc(evPeriod(e))}${e.lieu ? ` · ${esc(e.lieu)}` : ''}</p>
+${e.description ? `<p class="lead">${esc(e.description)}</p>` : ''}
+${actions(Y, evPlaces(e).length ? MAP_BTN : '')}
+<h3>Courants actifs en ${esc(fy(Y))} (${act.length})</h3><div class="tags">${act.map(tagC).join('') || '<span class="hint">aucun</span>'}</div>
+<h3>Œuvres autour de ${esc(fy(Y))}</h3>${worksList(ws)}
+${ficheEnd('evenements', e, nameOf(e))}`;
+}
+
+function ficheFamille(f) {
+  const cs = D.courAll.filter((c) => famsOf(c).includes(f.id));
+  const slot = D.slotOf.get(f.id) ?? 0;
+  const others = domKeys().filter((k) => k !== f.id);
+  const solo = !ui.hidden.has(f.id) && others.every((k) => ui.hidden.has(k));
+  const span = cs.length ? ` · ${esc(fy(cs[0].debut))} – ${cs.some((c) => !Number.isFinite(c.fin)) ? 'aujourd’hui' : esc(fy(Math.max(...cs.map(endC))))}` : '';
+  return `<div class="tags">${manyDoms() ? `<span class="tag">${esc(domLabel(famDom(f)))}</span>` : ''}<span class="tag" style="--c:var(--s${slot})"><i></i>${esc(SLOTS[slot])}</span></div>
+<h2 id="ph2" tabindex="-1">${esc(nameOf(f))}</h2>
+<p class="meta">${plural(cs.length, 'courant', 'courants')}${span}</p>
+${f.description ? `<p class="lead">${esc(f.description)}</p>` : ''}
+<div class="acts"><button type="button" class="btn sm" data-act="solo">${solo ? 'Montrer toutes les familles' : 'Ne montrer que cette famille'}</button><button type="button" class="btn ghost sm" data-act="edit" data-edit>Modifier</button></div>
+<h3>Courants</h3>${cs.length ? `<ul class="items">${cs.map((c) => `<li><button type="button" data-open="courants:${esc(c.id)}" style="--c:${colC(c)}"><i></i><span>${esc(nameOf(c))}${rdI('courants', c.id)}</span><small>${esc(period(c.debut, c.debutApprox, c.fin, c.finApprox))}${esc(rdVh('courants', c.id))}</small></button></li>`).join('')}</ul>` : '<p class="empty">Aucun courant dans cette famille.</p>'}
+<button type="button" class="add" data-act="new" data-coll="courants" data-edit>+ Ajouter un courant</button>`;
+}
+
+const FICHE = { courants: ficheCourant, personnes: fichePersonne, oeuvres: ficheOeuvre, evenements: ficheEvenement, familles: ficheFamille };
+
+function head(label, back = true, extra = '') {
+  return `<div class="ph"><div class="phl">${back && hist.length ? '<button type="button" class="btn ghost sm" data-act="back">← Retour</button>' : ''}<span class="kind">${esc(label)}</span>${extra}</div><button type="button" class="x" data-act="close" aria-label="Fermer">×</button></div>`;
+}
+function showPanel() { el.panel.hidden = false; document.body.classList.add('wp'); }
+let panelH = '';
+function renderPanel(focus) {
+  if (!ui.open || ui.open.form) return;
+  // Sur la carte, l'élément ouvert est cerclé, et un courant montre aussi ses autres lieux.
+  if (ui.view === 'carte') req('map');
+  const { coll, id } = ui.open;
+  const r = data[coll] && data[coll].get(id);
+  const st = r && lectOn() && LCOLLS.includes(coll) ? stBadge(coll, id, true) : '';
+  const html = head(KIND[coll] || '', true, st) + (r ? FICHE[coll](r) : '<h2 id="ph2" tabindex="-1">Élément introuvable</h2><p class="lead">Cet élément n’existe plus dans la base.</p>');
+  // Rien n'a changé à l'écran (une note vient d'être enregistrée, par exemple) : la fiche reste telle quelle.
+  // Le texte des notes n'est pas dans le HTML comparé : il est posé après coup, et le curseur reste en place.
+  if (!focus && html === panelH) return;
+  const a = document.activeElement;
+  const sel = a && a.id === 'mlN' && el.panel.contains(a) ? [a.selectionStart, a.selectionEnd, a.scrollTop] : null;
+  keepFocus(el.panel, () => { el.panel.innerHTML = html; });
+  panelH = html;
+  const n = $('#mlN', el.panel);
+  if (n) {
+    n.value = noteBuf && noteBuf.coll === coll && noteBuf.id === id ? noteBuf.val : (lectGet(coll, id) || {}).note || '';
+    if (sel) { n.setSelectionRange(sel[0], sel[1]); n.scrollTop = sel[2]; }
+  }
+  if (focus) { el.panel.scrollTop = 0; const h = $('#ph2', el.panel); if (h) h.focus({ preventScroll: true }); }
+}
+async function leaveForm() {
+  if (!ui.open || !ui.open.form || !fs || !fs.dirty) return true;
+  return confirmDlg('Abandonner les modifications ?', 'Ce que vous avez saisi dans le formulaire sera perdu.', 'Abandonner');
+}
+async function openFiche(coll, id, from) {
+  if (!FICHE[coll]) return;
+  if (!(await leaveForm())) return;
+  noteFlush();
+  if (ui.open && !ui.open.form) {
+    if (ui.open.coll === coll && ui.open.id === id) { showPanel(); renderPanel(true); return; }
+    hist.push(ui.open);
+  } else if (!ui.open) { hist = []; returnFocus = from ? focusKey(from) : null; }
+  // Dans le graphe, une lignée isolée suit l'élément choisi, même d'un domaine à l'autre.
+  const keepLin = isGraph() && ui.lineage;
+  // Un courant ou une famille d'un autre domaine (une personne, dans son graphe) : la frise passe dans ce domaine.
+  const d = domOfRec(coll, data[coll] && data[coll].get(id));
+  if (d && d !== ui.domain && D.domains.includes(d)) setDomain(d, { announce: true, keepPanel: true });
+  fs = null;
+  ui.open = { coll, id };
+  selectFor(coll, id, keepLin);
+  showPanel();
+  renderPanel(true);
+}
+// La sélection suit la fiche ouverte : un courant pour la frise et son graphe, une personne pour le sien.
+function selectFor(coll, id, keepLin) {
+  const sel = coll === 'courants' ? id : null;
+  const psel = coll === 'personnes' ? id : null;
+  if (sel === ui.sel && psel === ui.psel) return;
+  const was = gsel();
+  ui.sel = sel;
+  ui.psel = psel;
+  if (gsel() !== was) ui.lineage = !!gsel() && keepLin;
+  req('frise');
+}
+async function closePanel(restore = true) {
+  if (!(await leaveForm())) return;
+  noteFlush();
+  el.panel.hidden = true;
+  el.panel.innerHTML = '';
+  panelH = '';
+  document.body.classList.remove('wp');
+  ui.open = null;
+  fs = null;
+  hist = [];
+  if (!isGraph()) { ui.sel = null; ui.psel = null; ui.lineage = false; }
+  req('frise');
+  const k = restore ? returnFocus : null;
+  returnFocus = null;
+  if (k) requestAnimationFrame(() => { const n = document.querySelector(k); if (n) n.focus({ preventScroll: true }); });
+}
+function goBack() {
+  noteFlush();
+  const prev = hist.pop();
+  if (!prev) { closePanel(); return; }
+  fs = null;
+  const keepLin = isGraph() && ui.lineage;
+  const d = domOfRec(prev.coll, data[prev.coll] && data[prev.coll].get(prev.id));
+  if (d && d !== ui.domain && D.domains.includes(d)) setDomain(d, { announce: true, keepPanel: true });
+  ui.open = prev;
+  selectFor(prev.coll, prev.id, keepLin);
+  renderPanel(true);
+}
+
+/* ================= Formulaires ================= */
+const famOpts = () => D.famAll.map((f) => [f.id, manyDoms() ? `${nameOf(f)} (${domLabel(famDom(f))})` : nameOf(f)]);
+const domOpts = () => { const o = Object.entries(DOMAINES); for (const d of D.domains) if (!DOMAINES[d]) o.push([d, domLabel(d)]); return o; };
+const WIKI_HINT = 'Titre exact de l’article ; laissez vide pour chercher le nom.';
+const SCHEMA = {
+  courants: [
+    { k: 'nom', t: 'text', l: 'Nom', req: 1 },
+    { k: 'famille', t: 'select', l: 'Famille', opts: famOpts },
+    { k: 'autresFamilles', t: 'refs', l: 'Aussi dans les familles', coll: 'familles', hint: 'Facultatif : pour un courant qui compte dans plusieurs domaines, comme le marxisme en économie et en politique.' },
+    { row: [{ k: 'debut', t: 'year', l: 'Début', req: 1 }, { k: 'fin', t: 'year', l: 'Fin', hint: 'Vide si le courant est toujours actif.' }] },
+    { row: [{ k: 'debutApprox', t: 'check', l: 'Début approximatif' }, { k: 'finApprox', t: 'check', l: 'Fin approximative' }] },
+    { k: 'lieux', t: 'lieux', l: 'Lieux', hint: 'Un lieu par ligne, sous la forme « Ville, Pays ».' },
+    { k: 'resume', t: 'area', l: 'Résumé' },
+    { k: 'idees', t: 'lines', l: 'Idées clés', hint: 'Une idée par ligne.' },
+    { k: 'influences', t: 'refs', l: 'Hérite de', coll: 'courants' },
+    { k: 'oppositions', t: 'refs', l: 'S’oppose à', coll: 'courants' },
+    { k: 'wiki', t: 'text', l: 'Article Wikipédia', hint: WIKI_HINT },
+  ],
+  personnes: [
+    { k: 'nom', t: 'text', l: 'Nom', req: 1 },
+    { row: [{ k: 'naissance', t: 'year', l: 'Naissance', req: 1 }, { k: 'mort', t: 'year', l: 'Mort', hint: 'Vide si la personne est en vie.' }] },
+    { row: [{ k: 'naissanceApprox', t: 'check', l: 'Naissance approximative' }, { k: 'mortApprox', t: 'check', l: 'Mort approximative' }] },
+    { k: 'pays', t: 'text', l: 'Pays' },
+    { k: 'courants', t: 'refs', l: 'Courants', coll: 'courants' },
+    { k: 'influences', t: 'refs', l: 'Influences reçues', coll: 'personnes', hint: 'Les personnes qui ont marqué sa pensée ou son action. « A influencé » se remplit tout seul.' },
+    { k: 'resume', t: 'area', l: 'Résumé' },
+    { k: 'wiki', t: 'text', l: 'Article Wikipédia', hint: WIKI_HINT },
+  ],
+  oeuvres: [
+    { k: 'titre', t: 'text', l: 'Titre', req: 1 },
+    { k: 'titreOriginal', t: 'text', l: 'Titre original' },
+    { k: 'type', t: 'select', l: 'Genre', opts: () => WTYPES.map((x) => [...x]), hint: 'Le suivi de lecture en dépend : une peinture se voit, une musique s’écoute, un livre se lit.' },
+    { k: 'annee', t: 'year', l: 'Année', req: 1, hint: 'Parution d’un texte, création d’une œuvre d’art. Avant notre ère, une année négative : -447 pour 447 av. J.-C.' },
+    { k: 'anneeApprox', t: 'check', l: 'Année approximative' },
+    { k: 'auteurs', t: 'refs', l: 'Auteurs', coll: 'personnes' },
+    { k: 'attribution', t: 'text', l: 'Attribution', hint: 'Sans auteur connu : « Anonyme », « Atelier de Phidias »…' },
+    { k: 'courants', t: 'refs', l: 'Courants', coll: 'courants' },
+    { row: [{ k: 'conservation', t: 'text', l: 'Où la voir', hint: 'Musée, église ou site : « Musée du Louvre ».' }, { k: 'ville', t: 'text', l: 'Ville', hint: '« Paris »' }] },
+    { k: 'note', t: 'area', l: 'Note' },
+  ],
+  evenements: [
+    { k: 'titre', t: 'text', l: 'Titre', req: 1 },
+    { row: [{ k: 'debut', t: 'year', l: 'Début', req: 1 }, { k: 'fin', t: 'year', l: 'Fin', hint: 'Vide pour un événement ponctuel.' }] },
+    { row: [{ k: 'debutApprox', t: 'check', l: 'Début approximatif' }, { k: 'finApprox', t: 'check', l: 'Fin approximative' }] },
+    { k: 'domaine', t: 'select', l: 'Domaine', opts: domOpts },
+    { k: 'lieu', t: 'text', l: 'Lieu' },
+    { k: 'description', t: 'area', l: 'Description' },
+  ],
+  familles: [
+    { k: 'nom', t: 'text', l: 'Nom', req: 1 },
+    { k: 'domaine', t: 'select', l: 'Domaine', opts: domOpts, hint: 'La frise montre un domaine à la fois ; chaque domaine a ses propres familles.' },
+    { k: 'slot', t: 'slot', l: 'Couleur', hint: 'Évitez de donner la même couleur à deux familles du même domaine.' },
+    { k: 'ordre', t: 'num', l: 'Position', hint: 'Les couloirs de la frise sont rangés de la plus petite à la plus grande valeur.' },
+    { k: 'description', t: 'area', l: 'Description' },
+  ],
+};
+const flat = (coll) => SCHEMA[coll].flatMap((f) => f.row || [f]);
+const DEFAULTS = {
+  courants: () => ({ nom: '', famille: ((D.fam.find((f) => !ui.hidden.has(f.id)) || D.fam[0]) || {}).id || '', debut: ui.year, fin: null, debutApprox: false, finApprox: false, lieux: [], resume: '', idees: [], influences: [], oppositions: [], domaines: [ui.domain] }),
+  personnes: () => ({ nom: '', naissance: Math.min(NOW, ui.year - 30), mort: null, pays: '', courants: [], resume: '' }),
+  oeuvres: () => ({ titre: '', annee: ui.year, auteurs: [], courants: [], note: '' }),
+  evenements: () => ({ titre: '', debut: ui.year, fin: null, debutApprox: false, finApprox: false, domaine: ui.domain, lieu: '', description: '' }),
+  familles: () => {
+    const used = new Set(D.fam.map((f) => D.slotOf.get(f.id)));
+    return { nom: '', domaine: ui.domain, slot: [1, 2, 3, 4, 5, 6, 7, 8].find((s) => !used.has(s)) ?? 0, ordre: D.fam.reduce((m, f) => Math.max(m, num(f.ordre, 0)), 0) + 1, description: '' };
+  },
+};
+
+function refChips(k, coll) {
+  return fs.refs[k].map((id) => {
+    const n = nameOf(data[coll].get(id)) || id;
+    return `<span class="rchip">${esc(n)}<button type="button" data-unref="${esc(id)}" data-field="${k}" aria-label="Retirer ${esc(n)}">×</button></span>`;
+  }).join('');
+}
+function fieldHtml(f, v) {
+  const id = `f-${f.k}`;
+  const hint = f.hint ? `<span class="hint" id="${id}-h">${esc(f.hint)}</span>` : '';
+  const ad = f.hint ? ` aria-describedby="${id}-h"` : '';
+  const lab = `<label for="${id}">${esc(f.l)}</label>`;
+  switch (f.t) {
+    case 'text': return `<div class="f">${lab}<input type="text" id="${id}" name="${f.k}" value="${esc(v ?? '')}" autocomplete="off"${ad}>${hint}</div>`;
+    case 'year':
+    case 'num': return `<div class="f">${lab}<input type="number" step="1" id="${id}" name="${f.k}" value="${Number.isFinite(v) ? v : ''}"${ad}>${hint}</div>`;
+    case 'check': return `<label class="ck"><input type="checkbox" name="${f.k}"${v ? ' checked' : ''}> ${esc(f.l)}</label>`;
+    case 'select': {
+      const opts = f.opts();
+      if (v && !opts.some(([k]) => k === v)) opts.push([v, v]);
+      return `<div class="f">${lab}<select id="${id}" name="${f.k}"${ad}>${opts.map(([k, l]) => `<option value="${esc(k)}"${k === v ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>${hint}</div>`;
+    }
+    case 'area': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="4"${ad}>${esc(v ?? '')}</textarea>${hint}</div>`;
+    case 'lines': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="4"${ad}>${esc(arr(v).join('\n'))}</textarea>${hint}</div>`;
+    case 'lieux': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="3"${ad}>${esc(arr(v).map((l) => l && [l.ville, l.pays].filter(Boolean).join(', ')).filter(Boolean).join('\n'))}</textarea>${hint}</div>`;
+    case 'refs': return `<div class="f">${lab}<div class="refs"><span class="rc">${refChips(f.k, f.coll)}</span><input type="text" id="${id}" list="dl-${f.coll}" data-ref="${f.k}" data-coll="${f.coll}" placeholder="Taper un nom…" autocomplete="off"${ad}></div>${hint}<span class="hint" data-msg aria-live="polite"></span></div>`;
+    case 'slot': return `<fieldset class="f"><legend>${esc(f.l)}</legend><div class="slots">${[1, 2, 3, 4, 5, 6, 7, 8, 0].map((s) => `<label class="sw" style="--c:var(--s${s})"><input type="radio" name="slot" value="${s}"${s === v ? ' checked' : ''} aria-label="${SLOTS[s]}"><i></i></label>`).join('')}</div>${hint}</fieldset>`;
+    default: return '';
+  }
+}
+async function openForm(coll, id, pre) {
+  if (!SCHEMA[coll]) return;
+  if (readOnly) { toast('Cette base est en lecture seule pour vous.'); return; }
+  if (!(await leaveForm())) return;
+  const rec = id ? data[coll].get(id) : null;
+  if (id && !rec) return;
+  const base = rec ? strip(rec) : { ...DEFAULTS[coll](), ...(pre || {}) };
+  if (ui.open && !ui.open.form) hist.push(ui.open);
+  else if (!ui.open) { hist = []; returnFocus = null; }
+  ui.open = { form: true, coll, id: id || null };
+  fs = { coll, id: id || null, base, refs: {}, dirty: false, saving: false };
+  for (const f of flat(coll)) if (f.t === 'refs') fs.refs[f.k] = arr(base[f.k]).filter((x) => typeof x === 'string');
+  const lists = [...new Set(flat(coll).filter((f) => f.t === 'refs').map((f) => f.coll))];
+  el.panel.innerHTML = head(id ? `Modifier · ${KIND[coll]}` : KIND[coll], false)
+    + `<h2 id="ph2" tabindex="-1">${esc(id ? nameOf(rec) : NEWLBL[coll])}</h2>`
+    + `<form id="frm" novalidate>${SCHEMA[coll].map((f) => (f.row ? `<div class="two">${f.row.map((g) => fieldHtml(g, base[g.k])).join('')}</div>` : fieldHtml(f, base[f.k]))).join('')}`
+    + '<p class="ferr" id="ferr" role="alert"></p>'
+    + `<div class="fact"><button type="submit" class="btn">Enregistrer</button><button type="button" class="btn ghost" data-act="cancel">Annuler</button>${id ? '<button type="button" class="btn ghost" data-act="delete">Supprimer</button>' : ''}</div></form>`
+    + lists.map((c) => `<datalist id="dl-${c}">${[...data[c].values()].sort((a, b) => cmpFr(nameOf(a), nameOf(b))).map((r) => `<option value="${esc(nameOf(r))}"></option>`).join('')}</datalist>`).join('');
+  panelH = '';
+  showPanel();
+  el.panel.scrollTop = 0;
+  $('#ph2', el.panel).focus({ preventScroll: true });
+}
+function setFieldMsg(input, msg) { const m = input.closest('.f') && input.closest('.f').querySelector('[data-msg]'); if (m) m.textContent = msg; }
+function addRef(input) {
+  const k = input.dataset.ref;
+  const coll = input.dataset.coll;
+  const v = norm(input.value);
+  if (!v || !fs) return !v;
+  const all = [...data[coll].values()];
+  let hit = all.find((r) => norm(nameOf(r)) === v);
+  if (!hit) { const c = all.filter((r) => norm(nameOf(r)).includes(v)); if (c.length === 1) hit = c[0]; }
+  if (!hit) { setFieldMsg(input, `Aucun élément ne s’appelle « ${input.value.trim()} ». Créez-le d’abord, puis revenez ici.`); return false; }
+  if (fs.coll === coll && hit.id === fs.id) { setFieldMsg(input, 'Un élément ne peut pas se citer lui-même.'); return false; }
+  if (!fs.refs[k].includes(hit.id)) fs.refs[k].push(hit.id);
+  input.value = '';
+  fs.dirty = true;
+  input.closest('.refs').querySelector('.rc').innerHTML = refChips(k, coll);
+  setFieldMsg(input, '');
+  return true;
+}
+function parseLieux(text, old) {
+  const prev = arr(old);
+  return text.split('\n').map((s) => s.trim()).filter(Boolean).map((line) => {
+    const i = line.lastIndexOf(',');
+    let ville = (i < 0 ? line : line.slice(0, i)).trim();
+    let pays = i < 0 ? '' : line.slice(i + 1).trim();
+    if (i < 0 && COUNTRY[norm(ville)]) { pays = ville; ville = ''; }
+    const r = ville ? { ville, pays } : { pays };
+    const o = prev.find((l) => l && norm(l.ville) === norm(ville) && norm(l.pays) === norm(pays));
+    if (o && Number.isFinite(o.lat) && Number.isFinite(o.lon)) { r.lat = o.lat; r.lon = o.lon; }
+    return r;
+  });
+}
+function uniqueId(coll, base) { let id = base; let i = 2; while (data[coll].has(id)) id = `${base}-${i++}`; return id; }
+
+async function submitForm(form) {
+  if (!fs || fs.saving) return;
+  const { coll, id, base } = fs;
+  const errEl = $('#ferr', el.panel);
+  for (const inp of form.querySelectorAll('[data-ref]')) {
+    if (inp.value.trim() && !addRef(inp)) { errEl.textContent = 'Un nom saisi dans une liste n’a pas été reconnu : corrigez-le ou effacez-le.'; inp.focus(); return; }
+  }
+  const rec = structuredClone(base);
+  const errs = [];
+  for (const f of flat(coll)) {
+    const inp = form.elements[f.k];
+    switch (f.t) {
+      case 'text':
+      case 'area': {
+        const v = inp.value.trim();
+        if (f.req && !v) errs.push([f.k, `${f.l} : champ obligatoire.`]);
+        if (v || f.req || f.t === 'area') rec[f.k] = v; else delete rec[f.k];
+        break;
+      }
+      case 'year':
+      case 'num': {
+        const s = inp.value.trim();
+        if (!s) { if (f.req) errs.push([f.k, `${f.l} : indiquez une année.`]); rec[f.k] = f.t === 'num' ? 0 : null; break; }
+        const n = Number(s);
+        if (!Number.isInteger(n) || (f.t === 'year' && (n < YMIN || n > NOW))) errs.push([f.k, f.t === 'year' ? `${f.l} : une année entière entre ${YMIN} et ${NOW}.` : `${f.l} : un nombre entier.`]);
+        rec[f.k] = n;
+        break;
+      }
+      case 'check': rec[f.k] = inp.checked; break;
+      case 'select': rec[f.k] = inp.value; break;
+      case 'lines': rec[f.k] = inp.value.split('\n').map((s) => s.trim()).filter(Boolean); break;
+      case 'lieux': rec[f.k] = parseLieux(inp.value, base.lieux); break;
+      case 'refs': rec[f.k] = [...fs.refs[f.k]]; break;
+      case 'slot': { const c = form.querySelector('input[name="slot"]:checked'); rec[f.k] = c ? Number(c.value) : 0; break; }
+      default: break;
+    }
+  }
+  const s0 = coll === 'personnes' ? 'naissance' : 'debut';
+  const s1 = coll === 'personnes' ? 'mort' : 'fin';
+  if (coll !== 'oeuvres' && coll !== 'familles' && Number.isFinite(rec[s1]) && Number.isFinite(rec[s0]) && rec[s1] < rec[s0]) errs.push([s1, coll === 'personnes' ? 'La mort précède la naissance.' : 'La fin précède le début.']);
+  if (coll === 'courants' && !rec.famille) errs.push(['famille', 'Choisissez une famille (créez-en une d’abord si besoin).']);
+  if (errs.length) {
+    errEl.textContent = errs.map((x) => x[1]).join(' ');
+    const first = form.elements[errs[0][0]];
+    if (first && first.focus) first.focus();
+    return;
+  }
+  errEl.textContent = '';
+  if (coll === 'oeuvres' && !rec.type) delete rec.type;
+  const newId = id || uniqueId(coll, slugify(nameOf(rec)));
+  if (coll === 'courants') {
+    rec.influences = rec.influences.filter((x) => x !== newId);
+    rec.oppositions = rec.oppositions.filter((x) => x !== newId);
+    rec.autresFamilles = arr(rec.autresFamilles).filter((x) => x !== rec.famille);
+    if (!rec.autresFamilles.length) delete rec.autresFamilles;
+    // « domaines » suit les familles, pour qu'un courant privé de famille garde son domaine.
+    const ds = [...new Set(famsOf(rec).map((x) => data.familles.get(x)).filter(Boolean).map(famDom))];
+    if (ds.length) rec.domaines = ds;
+  }
+  if (coll === 'personnes') {
+    // Une liste vide n'est pas écrite : la fiche reste comparable à celle d'avant.
+    rec.influences = arr(rec.influences).filter((x) => x !== newId);
+    if (!rec.influences.length) delete rec.influences;
+  }
+  const prev = id ? data[coll].get(id) : null;
+  if (prev && stable(rec) === stable(strip(prev))) { fs = null; afterSave(coll, newId); return; }
+  fs.saving = true;
+  const btn = form.querySelector('[type=submit]');
+  btn.disabled = true;
+  btn.textContent = 'Enregistrement…';
+  try {
+    await putDoc(coll, newId, rec);
+    data[coll].set(newId, Object.freeze({ ...rec, id: newId }));
+    req('data');
+    fs = null;
+    afterSave(coll, newId);
+    toast(prev ? 'Modifications enregistrées.' : `« ${nameOf(rec)} » ajouté à la base.`, undoTo(coll, newId, prev));
+  } catch (e) {
+    if (fs) fs.saving = false;
+    btn.disabled = false;
+    btn.textContent = 'Enregistrer';
+    errEl.textContent = writeErr(e);
+  }
+}
+function afterSave(coll, id) {
+  while (hist.length && hist[hist.length - 1].coll === coll && hist[hist.length - 1].id === id) hist.pop();
+  ui.open = { coll, id };
+  // Un courant ou une famille passé dans un autre domaine : la frise le suit.
+  const d = domOfRec(coll, data[coll].get(id));
+  if (d && d !== ui.domain) setDomain(d, { keepPanel: true });
+  selectFor(coll, id, false);
+  req('frise');
+  renderPanel(true);
+}
+function cancelForm() { fs = null; if (hist.length) goBack(); else closePanel(); }
+async function deleteRec(coll, id) {
+  const r = data[coll].get(id);
+  if (!r) return;
+  let extra = '';
+  if (coll === 'familles') {
+    const n = D.courAll.filter((c) => c.famille === id).length;
+    if (n) extra = ` ${n > 1 ? `Ses ${n} courants seront rangés` : 'Son courant sera rangé'} dans « Autres ».`;
+  }
+  const ok = await confirmDlg(`Supprimer « ${nameOf(r)} » ?`, `L’élément sera retiré de la base.${extra} Un bouton « Annuler » permet de revenir en arrière pendant quelques secondes.`, 'Supprimer');
+  if (!ok) return;
+  try {
+    await delDoc(coll, id);
+    data[coll].delete(id);
+    if (fs) fs.dirty = false;
+    req('data');
+    await closePanel(false);
+    toast(`« ${nameOf(r)} » supprimé.`, undoTo(coll, id, r));
+  } catch (e) { toast(writeErr(e)); }
+}
+
+/* ================= Écritures ================= */
+const queues = new Map();
+function enqueue(path, fn) { const p = (queues.get(path) || Promise.resolve()).catch(() => {}).then(fn); queues.set(path, p); return p; }
+const noDb = () => Promise.reject(Object.assign(new Error('Base indisponible'), { code: 'unavailable' }));
+function putDoc(coll, id, rec) { return db ? enqueue(`${coll}/${id}`, () => db.doc(`${coll}/${id}`).set(rec)) : noDb(); }
+function delDoc(coll, id) { return db ? enqueue(`${coll}/${id}`, () => db.doc(`${coll}/${id}`).delete()) : noDb(); }
+function undoTo(coll, id, prevRec) {
+  return async () => {
+    if (prevRec) { await putDoc(coll, id, strip(prevRec)); data[coll].set(id, prevRec); }
+    else { await delDoc(coll, id); data[coll].delete(id); if (ui.open && !ui.open.form && ui.open.coll === coll && ui.open.id === id) closePanel(false); }
+    req('data');
+  };
+}
+function setReadOnly() { readOnly = true; document.body.classList.add('ro'); }
+function writeErr(e) {
+  const c = codeOf(e);
+  if (/invalid_argument|not_granted|permission|denied|revoked/.test(c)) { setReadOnly(); return 'Vous ne pouvez pas modifier cette base depuis cette vue.'; }
+  if (/resource_exhausted/.test(c)) return 'Trop d’écritures rapprochées : réessayez dans quelques secondes.';
+  if (/quota_exceeded/.test(c)) return WEB ? 'L’espace de stockage de ce navigateur est plein : plus rien ne peut y être enregistré.' : 'La base est pleine : plus rien ne peut y être enregistré.';
+  if (/capability|unavailable/.test(c)) return 'La base n’est pas disponible pour le moment.';
+  return 'L’enregistrement a échoué. Vérifiez la connexion et réessayez.';
+}
+
+/* ================= Messages et dialogues ================= */
+let toastT = 0;
+function toast(msg, undo) {
+  clearTimeout(toastT);
+  el.toast.innerHTML = `<span>${esc(msg)}</span>${undo ? '<button type="button">Annuler</button>' : ''}`;
+  el.toast.hidden = false;
+  if (undo) {
+    el.toast.querySelector('button').addEventListener('click', async () => {
+      el.toast.hidden = true;
+      try { await undo(); toast('C’est annulé.'); } catch (e) { toast(writeErr(e)); }
+    }, { once: true });
+  }
+  toastT = setTimeout(() => { el.toast.hidden = true; }, undo ? 8000 : 4000);
+}
+function confirmDlg(title, text, ok) {
+  return new Promise((resolve) => {
+    el.dlg.innerHTML = `<h3>${esc(title)}</h3><p>${esc(text)}</p><div class="acts"><button type="button" class="btn danger" data-v="1">${esc(ok)}</button><button type="button" class="btn ghost" data-v="0">Annuler</button></div>`;
+    const onClose = () => resolve(false);
+    el.dlg.addEventListener('close', onClose, { once: true });
+    for (const b of el.dlg.querySelectorAll('[data-v]')) {
+      b.addEventListener('click', () => { el.dlg.removeEventListener('close', onClose); el.dlg.close(); resolve(b.dataset.v === '1'); });
+    }
+    el.dlg.showModal();
+    el.dlg.querySelector('[data-v="0"]').focus();
+  });
+}
+
+/* ================= Suivi de lecture : écritures et actions ================= */
+function lectErr(e) {
+  if (/invalid_argument|not_granted|permission|denied|revoked/.test(codeOf(e))) return 'Votre suivi de lecture ne peut pas être enregistré depuis cette vue.';
+  return writeErr(e);
+}
+// Document propre : dates valides et triées, champs vides retirés ; null s'il ne reste rien (le document est alors supprimé).
+function lectClean(x, coll, id) {
+  x = x || {};
+  const o = {};
+  for (const f of ['fiche', 'wiki', 'fois']) { const d = normDates(x[f]); if (d.length) o[f] = d; }
+  const au = arr(x.autres).map((a) => {
+    const r = { t: String((a && a.t) || '').trim().slice(0, 300), d: normDates(a && a.d) };
+    if (a && okDate(a.enCours)) r.enCours = a.enCours;
+    return r;
+  }).filter((a) => a.t);
+  if (au.length) o.autres = au;
+  if (okDate(x.enCours)) o.enCours = x.enCours;
+  if (okDate(x.afaire)) o.afaire = x.afaire;
+  const note = typeof x.note === 'string' ? x.note.slice(0, 20000) : '';
+  if (note.trim()) o.note = note;
+  if (!Object.keys(o).length) return null;
+  const r = data[coll] && data[coll].get(id);
+  return { coll, ref: id, nom: (r && nameOf(r)) || x.nom || id, ...o, maj: new Date().toISOString() };
+}
+// Enregistre le suivi d'un élément. La page se met à jour tout de suite ; l'écriture en cours prime sur les
+// instantanés reçus jusqu'à ce que la base l'ait prise en compte.
+function lectSave(coll, id, next, o = {}) {
+  if (!db || !lectOn()) return Promise.resolve();
+  const k = lkey(coll, id);
+  const prev = lectGet(coll, id);
+  const rec = lectClean(next, coll, id);
+  const ent = { rec, n: ++lect.seq, done: false };
+  lect.pend.set(k, ent);
+  req('lect');
+  const ref = db.doc(`lectures/${k}`);
+  const p = enqueue(`lectures/${k}`, () => (rec ? ref.set(rec) : ref.delete()));
+  p.then(() => {
+    ent.done = true;
+    setTimeout(() => { if (lect.pend.get(k) === ent) { lect.pend.delete(k); req('lect'); } }, 4000);
+  }, (e) => {
+    if (lect.pend.get(k) === ent) lect.pend.delete(k);
+    req('lect');
+    toast(lectErr(e));
+  });
+  if (o.msg) toast(o.msg, o.undo ? () => lectSave(coll, id, prev ? structuredClone(prev) : {}) : undefined);
+  return p;
+}
+const lectCopy = (coll, id) => structuredClone(lectGet(coll, id) || {});
+const curFiche = () => (ui.open && !ui.open.form && LCOLLS.includes(ui.open.coll) ? ui.open : null);
+
+// Case cochée : la date du jour s'ajoute ; décochée : les dates s'effacent (avec confirmation s'il y en a plusieurs).
+async function lectToggle(t) {
+  const cur = curFiche();
+  if (!cur || !lectOn()) return;
+  const { coll, id } = cur;
+  const k = t.dataset.lk;
+  const x = lectCopy(coll, id);
+  const day = today();
+  let msg = '';
+  let undo = false;
+  if (t.checked) {
+    if (k === 'afaire') x.afaire = day;
+    else if (k === 'enCours') { x.enCours = day; delete x.afaire; }
+    else {
+      x[k] = normDates([...arr(x[k]), day]);
+      const todo = coll === 'oeuvres' ? verbOf(data.oeuvres.get(id)).todo : 'À approfondir';
+      // L'œuvre lue en entier n'est plus « en cours » ; ce qui est approfondi quitte sa liste d'attente.
+      if (k === 'fois') delete x.enCours;
+      if (x.afaire && (k === 'fois' || (k === 'wiki' && coll !== 'oeuvres'))) { delete x.afaire; msg = `Retiré de « ${todo} ».`; }
+    }
+  } else if (k === 'afaire' || k === 'enCours') delete x[k];
+  else {
+    const n = arr(x[k]).length;
+    if (n > 1 && !(await confirmDlg('Effacer ces dates ?', `Les ${n} dates enregistrées pour cette case seront effacées. Vous pourrez annuler juste après.`, 'Effacer'))) { t.checked = true; return; }
+    delete x[k];
+    msg = n > 1 ? 'Dates effacées.' : 'Lecture retirée.';
+    undo = true;
+  }
+  const on = t.checked;
+  // Rien n'a été enregistré : la case reprend son état d'avant.
+  lectSave(coll, id, x, { msg, undo }).catch(() => { t.checked = !on; });
+}
+// Boutons du suivi, dans une fiche ou dans le parcours (data-c et data-id y désignent l'élément).
+function lectAct(a) {
+  const cur = curFiche();
+  const coll = a.dataset.c || (cur && cur.coll);
+  const id = a.dataset.id || (cur && cur.id);
+  if (!coll || !id || !lectOn()) return;
+  const k = a.dataset.lk;
+  const i = Number(a.dataset.i);
+  const x = lectCopy(coll, id);
+  const o = arr(x.autres)[i];
+  const day = today();
+  switch (a.dataset.la) {
+    case 'again':
+      if (arr(x[k]).includes(day)) { toast('C’est déjà noté pour aujourd’hui.'); return; }
+      x[k] = normDates([...arr(x[k]), day]);
+      if (k === 'fois') delete x.enCours;
+      lectSave(coll, id, x);
+      break;
+    case 'dates': openDates(coll, id, k, -1); break;
+    case 'onew': openOther(coll, id); break;
+    case 'ostart': if (o) { o.enCours = day; lectSave(coll, id, x); } break;
+    case 'oagain':
+    case 'ofinish': {
+      if (!o) return;
+      if (arr(o.d).includes(day) && !o.enCours) { toast('C’est déjà noté pour aujourd’hui.'); return; }
+      o.d = normDates([...arr(o.d), day]);
+      delete o.enCours;
+      let msg = a.dataset.la === 'ofinish' ? `« ${o.t} » : lecture terminée.` : '';
+      if (x.afaire) { delete x.afaire; msg = `${msg} Retiré de « À approfondir ».`.trim(); }
+      lectSave(coll, id, x, { msg });
+      break;
+    }
+    case 'odates': openDates(coll, id, 'autres', i); break;
+    case 'odel': if (o) { x.autres.splice(i, 1); lectSave(coll, id, x, { msg: `« ${o.t} » retiré de vos lectures.`, undo: true }); } break;
+    // Depuis le parcours : une œuvre en cours est terminée aujourd'hui.
+    case 'finish': {
+      const v = verbOf(data.oeuvres.get(id));
+      x.fois = normDates([...arr(x.fois), day]);
+      delete x.enCours;
+      delete x.afaire;
+      lectSave(coll, id, x, { msg: `${v.j1} aujourd’hui : ${nameOf(data.oeuvres.get(id)) || x.nom || ''}.` });
+      break;
+    }
+    default: break;
+  }
+}
+
+// Fenêtre « Dates » : chaque lecture d'une case ou d'une autre lecture ; on en retire, on ajoute une date passée.
+let ldS = null;
+function openDates(coll, id, k, i) {
+  ldS = { coll, id, k, i };
+  renderDates();
+  if (!el.dlg.open) el.dlg.showModal();
+  const n = $('#ldIn', el.dlg);
+  if (n) n.focus();
+}
+function ldTarget(x, S) { return S.k === 'autres' ? arr(x.autres)[S.i] : x; }
+function renderDates() {
+  const S = ldS;
+  if (!S) return;
+  const r = data[S.coll] && data[S.coll].get(S.id);
+  const x = lectGet(S.coll, S.id) || {};
+  const tg = ldTarget(x, S) || {};
+  const ds = normDates(S.k === 'autres' ? tg.d : tg[S.k]);
+  const what = S.k === 'fiche' ? 'Fiche de l’atlas' : S.k === 'wiki' ? 'Article Wikipédia' : S.k === 'fois' ? verbOf(r).done : `« ${tg.t || ''} »`;
+  el.dlg.innerHTML = `<div class="dh"><h3>Dates</h3><button type="button" class="x" data-dlg="close" aria-label="Fermer">×</button></div>
+<p><b>${esc(what)}</b> · ${esc(nameOf(r) || x.nom || '')}</p>
+${ds.length ? `<ul class="dl">${ds.map((d, j) => `<li><span>${esc(fmtD(d))}</span><button type="button" class="btn ghost sm" id="ldDel${j}" data-ld="del" data-j="${j}" aria-label="Retirer le ${esc(fmtD(d))}">Retirer</button></li>`).join('')}</ul>` : '<p class="hint">Aucune date pour l’instant.</p>'}
+<h4><label for="ldIn">Ajouter une date</label></h4>
+<div class="frow"><input type="date" id="ldIn" max="${today()}" value="${today()}"><button type="button" class="btn sm" data-ld="add">Ajouter</button></div>
+<p class="hint" id="ldMsg" role="status"></p>`;
+}
+function ldAct(b) {
+  const S = ldS;
+  if (!S) return;
+  const x = lectCopy(S.coll, S.id);
+  const tg = ldTarget(x, S);
+  if (!tg) return;
+  const f = S.k === 'autres' ? 'd' : S.k;
+  const say = (t) => { const m = $('#ldMsg', el.dlg); if (m) m.textContent = t; };
+  if (b.dataset.ld === 'del') {
+    const j = Number(b.dataset.j);
+    const ds = normDates(tg[f]);
+    const gone = ds.splice(j, 1)[0];
+    tg[f] = ds;
+    lectSave(S.coll, S.id, x);
+    renderDates();
+    const n = $(`#ldDel${Math.min(j, ds.length - 1)}`, el.dlg) || $('#ldIn', el.dlg);
+    if (n) n.focus();
+    say(`${fmtD(gone)} : date retirée.`);
+  } else if (b.dataset.ld === 'add') {
+    const v = $('#ldIn', el.dlg).value;
+    if (!okDate(v) || v > today()) { say('Choisissez une date passée, ou celle d’aujourd’hui.'); return; }
+    if (arr(tg[f]).includes(v)) { say('Cette date est déjà enregistrée.'); return; }
+    tg[f] = normDates([...arr(tg[f]), v]);
+    lectSave(S.coll, S.id, x);
+    renderDates();
+    $('#ldIn', el.dlg).focus();
+    say(`${fmtD(v)} : date ajoutée.`);
+  }
+}
+// Fenêtre « Autre lecture » : un livre, un article ou un cours hors de l'atlas, lu, en cours ou prévu.
+function openOther(coll, id) {
+  const r = data[coll] && data[coll].get(id);
+  ldS = null;
+  el.dlg.innerHTML = `<div class="dh"><h3>Autre lecture</h3><button type="button" class="x" data-dlg="close" aria-label="Fermer">×</button></div>
+<p>Un livre, un article ou un cours sur <b>${esc(nameOf(r))}</b>, en dehors de l’atlas.</p>
+<form id="ldf" class="ldf" data-c="${esc(coll)}" data-id="${esc(id)}" novalidate>
+<div class="f"><label for="ldT">Titre</label><input type="text" id="ldT" maxlength="300" autocomplete="off" placeholder="Auteur, titre"></div>
+<fieldset class="f"><legend>Où en êtes-vous ?</legend>
+<label class="ck"><input type="radio" name="lds" value="lu" checked> Je l’ai lu</label>
+<label class="ck"><input type="radio" name="lds" value="cours"> Je suis en train de le lire</label>
+<label class="ck"><input type="radio" name="lds" value="alire"> Je compte le lire</label></fieldset>
+<p class="ferr" id="ldErr" role="alert"></p>
+<div class="acts"><button type="submit" class="btn sm">Ajouter</button><button type="button" class="btn ghost sm" data-dlg="close">Annuler</button></div></form>`;
+  el.dlg.showModal();
+  $('#ldT', el.dlg).focus();
+}
+function submitOther(f) {
+  const t = $('#ldT', f).value.trim();
+  if (!t) { $('#ldErr', f).textContent = 'Indiquez un titre.'; $('#ldT', f).focus(); return; }
+  const st = (f.querySelector('input[name="lds"]:checked') || {}).value || 'lu';
+  const { c: coll, id } = f.dataset;
+  const x = lectCopy(coll, id);
+  const day = today();
+  const o = { t, d: st === 'lu' ? [day] : [] };
+  if (st === 'cours') o.enCours = day;
+  x.autres = [...arr(x.autres), o];
+  let msg = st === 'lu' ? 'Lecture ajoutée.' : st === 'cours' ? 'Lecture en cours ajoutée.' : 'Lecture prévue ajoutée.';
+  if (st === 'lu' && x.afaire) { delete x.afaire; msg += ' Retiré de « À approfondir ».'; }
+  el.dlg.close();
+  lectSave(coll, id, x, { msg });
+  requestAnimationFrame(() => { const n = $('#mla-onew', el.panel); if (n) n.focus({ preventScroll: true }); });
+}
+
+// Notes : enregistrées après une pause dans la frappe, en quittant le champ ou la fiche.
+let noteBuf = null;
+function noteInput(t) {
+  const cur = curFiche();
+  if (!cur) return;
+  if (noteBuf) clearTimeout(noteBuf.t);
+  noteBuf = { coll: cur.coll, id: cur.id, val: t.value, t: setTimeout(noteFlush, 1200) };
+  const s = $('#mlNs', el.panel);
+  if (s) s.textContent = '';
+}
+function noteFlush() {
+  const b = noteBuf;
+  if (!b) return;
+  clearTimeout(b.t);
+  noteBuf = null;
+  const x = lectCopy(b.coll, b.id);
+  if ((x.note || '') === b.val) return;
+  x.note = b.val;
+  lectSave(b.coll, b.id, x).then(() => {
+    const s = $('#mlNs', el.panel);
+    const cur = curFiche();
+    if (s && cur && cur.coll === b.coll && cur.id === b.id && !noteBuf) s.textContent = 'Notes enregistrées.';
+  }, () => {});
+}
+
+// La sauvegarde comprend le suivi de lecture quand il est accessible : « lectures », un objet par élément suivi.
+// Sur le web, elle ne contient que lui : les fiches y sont les mêmes pour tout le monde.
+function exportJson() {
+  const lists = WEB ? [] : COLLS.map((c) => [c, [...data[c].values()].map((r) => { const { id, ...rest } = r; return { id, ...rest }; })]);
+  if (lectOn()) lists.push(['lectures', lectList().map(({ k, doc }) => ({ id: k, ...doc }))]);
+  return `{\n${lists.map(([c, rs]) => `"${c}": [\n${rs.sort((a, b) => cmpFr(a.id, b.id)).map((r) => JSON.stringify(r)).join(',\n')}\n]`).join(',\n')}\n}\n`;
+}
+function openData() {
+  const n = COLLS.reduce((s, c) => s + data[c].size, 0);
+  const nl = lectOn() ? lectList().length : 0;
+  // En lecture seule, le suivi de lecture s'importe encore, si on y a accès.
+  const imp = !readOnly || lectOn();
+  const has = `${plural(n, 'élément', 'éléments')} : ${plural(data.familles.size, 'famille', 'familles')}, ${plural(data.courants.size, 'courant', 'courants')}, ${plural(data.personnes.size, 'personne', 'personnes')}, ${plural(data.oeuvres.size, 'œuvre', 'œuvres')} et ${plural(data.evenements.size, 'événement', 'événements')}`;
+  el.dlg.innerHTML = `<div class="dh"><h3>Données</h3><button type="button" class="x" data-dlg="close" aria-label="Fermer">×</button></div>
+<p>${WEB ? `L’atlas contient ${has}. Ses fiches sont en lecture seule sur cette page.` : `La base contient ${has}. Elle est enregistrée avec l’outil et vous suit sur tous vos appareils.`}</p>${lectOn() ? `<p>Votre suivi de lecture porte sur ${plural(nl, 'élément', 'éléments')} ; ${WEB ? 'il est enregistré dans ce navigateur, sur cet appareil seulement.' : 'il fait partie de l’export, sous « lectures ».'}</p>` : ''}
+<h4>Exporter${WEB ? ' mon suivi' : ''}</h4>
+<p>${WEB ? 'Copiez ce texte pour garder une sauvegarde, ou pour retrouver votre suivi sur un autre appareil.' : 'Copiez ce texte pour garder une sauvegarde ou retravailler les données ailleurs.'}</p>
+<textarea id="exp" rows="5" readonly aria-label="${WEB ? 'Suivi de lecture' : 'Données'} au format JSON"></textarea>
+<div class="acts"><button type="button" class="btn sm" data-dlg="copy">Copier le JSON</button><span class="hint" id="copyMsg" role="status"></span></div>
+<h4>Importer${WEB ? ' un suivi' : ''}</h4>
+<p>${WEB ? 'Collez un export de l’atlas, ou choisissez un fichier : seul le suivi de lecture (« lectures ») en est repris.' : 'Collez un JSON au même format, ou choisissez un fichier.'} Chaque élément est ajouté ou remplacé selon son identifiant ; rien n’est supprimé.</p>
+<input type="file" id="impFile" accept=".json,application/json" aria-label="Choisir un fichier JSON">
+<textarea id="imp" rows="5" aria-label="JSON à importer" placeholder="${WEB ? '{&quot;lectures&quot;: [{&quot;id&quot;: &quot;courants--…&quot;, &quot;fiche&quot;: [&quot;2026-12-21&quot;]}]}' : '{&quot;courants&quot;: [{&quot;id&quot;: &quot;…&quot;, &quot;nom&quot;: &quot;…&quot;}]}'}"></textarea>
+<div class="acts"><button type="button" class="btn sm" data-dlg="import"${imp ? '' : ' disabled'}>Importer</button><span class="hint" id="impMsg" role="status">${imp ? '' : 'Import impossible : la base est en lecture seule pour vous.'}</span></div>`;
+  $('#exp', el.dlg).value = exportJson();
+  el.dlg.showModal();
+}
+async function copyExport() {
+  const ta = $('#exp', el.dlg);
+  const msg = $('#copyMsg', el.dlg);
+  try { await navigator.clipboard.writeText(ta.value); msg.textContent = 'Copié.'; return; } catch { /* repli ci-dessous */ }
+  ta.focus();
+  ta.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch { ok = false; }
+  msg.textContent = ok ? 'Copié.' : 'Le texte est sélectionné : copiez-le avec Ctrl + C.';
+}
+async function runImport(btn) {
+  const msg = $('#impMsg', el.dlg);
+  const say = (t) => { msg.textContent = t; };
+  let j;
+  try { j = JSON.parse($('#imp', el.dlg).value); } catch { say('Ce texte n’est pas un JSON valide.'); return; }
+  if (!j || typeof j !== 'object' || Array.isArray(j)) { say('Le JSON doit être un objet avec des listes « familles », « courants », « personnes », « oeuvres », « evenements ».'); return; }
+  if (readOnly && j.lectures == null) { say('Ce texte ne contient pas de suivi de lecture (« lectures »), et les fiches sont en lecture seule.'); return; }
+  const ops = [];
+  // Le suivi de lecture s'importe aussi, quand il est accessible depuis cette vue ; en lecture seule, il s'importe seul.
+  for (const coll of [...(readOnly ? [] : COLLS), ...(lectOn() ? ['lectures'] : [])]) {
+    if (j[coll] == null) continue;
+    if (!Array.isArray(j[coll])) { say(`« ${coll} » doit être une liste.`); return; }
+    for (const r of j[coll]) {
+      if (!r || typeof r !== 'object' || typeof r.id !== 'string' || !/^[a-z0-9][a-z0-9-]{0,80}$/.test(r.id)) { say(`Un élément de « ${coll} » n’a pas d’identifiant valide (lettres minuscules, chiffres et tirets).`); return; }
+      const { id, ...rest } = r;
+      if (JSON.stringify(rest).length > 200000) { say(`L’élément « ${id} » est trop volumineux.`); return; }
+      const cur = coll === 'lectures' ? lect.docs.get(id) : data[coll].get(id);
+      if (cur && stable(rest) === stable(coll === 'lectures' ? cur : strip(cur))) continue;
+      if (coll === 'lectures') {
+        // Un suivi se nomme « courants--ecole-classique » ; il est remis en forme comme une saisie (dates valides, champs connus).
+        const m = /^(courants|personnes|oeuvres|evenements)--(.+)$/.exec(id);
+        if (!m) { say(`Le suivi « ${id} » doit se nommer d’après sa collection, par exemple « courants--ecole-classique ».`); return; }
+        const rec = lectClean(rest, m[1], m[2]);
+        if (!rec) continue;
+        if (typeof rest.maj === 'string' && !Number.isNaN(Date.parse(rest.maj))) rec.maj = rest.maj;
+        ops.push([coll, id, rec]);
+        continue;
+      }
+      ops.push([coll, id, rest]);
+    }
+  }
+  if (!ops.length) { say('Rien à importer : tout est déjà à jour.'); return; }
+  btn.disabled = true;
+  let done = 0;
+  for (const [coll, id, rec] of ops) {
+    let tries = 0;
+    for (;;) {
+      try { await putDoc(coll, id, rec); break; } catch (e) {
+        if (/resource_exhausted/.test(codeOf(e)) && tries++ < 8) { say(`Pause pour ménager la base… (${done} sur ${ops.length})`); await sleep(2500); continue; }
+        say(`Import arrêté après ${plural(done, 'élément', 'éléments')} : ${writeErr(e)}`);
+        btn.disabled = false;
+        return;
+      }
+    }
+    done++;
+    if (done % 5 === 0 || done === ops.length) say(`${done} sur ${ops.length} enregistrés…`);
+  }
+  say(`Import terminé : ${plural(done, 'élément ajouté ou mis à jour', 'éléments ajoutés ou mis à jour')}.`);
+  btn.disabled = false;
+}
+
+/* ================= Recherche ================= */
+function search(q) {
+  const n = norm(q);
+  if (n.length < 2) return [];
+  const out = [];
+  const rank = { courants: 0, personnes: 1, oeuvres: 2, evenements: 3, familles: 4 };
+  // « by » : l'auteur d'une œuvre. Ses œuvres passent avant les fiches qui ne font que le citer.
+  const add = (coll, r, name, extra, sub, by) => {
+    const nn = norm(name);
+    const s = nn.startsWith(n) ? 0 : nn.includes(` ${n}`) ? 1 : nn.includes(n) || (by && norm(by).includes(n)) ? 2 : extra && norm(extra).includes(n) ? 3 : -1;
+    if (s >= 0) out.push({ coll, r, name, sub, s });
+  };
+  const many = manyDoms();
+  for (const c of data.courants.values()) add('courants', c, nameOf(c), `${arr(c.idees).join(' ')} ${c.resume || ''}`, `Courant · ${many ? `${domsOf(c).map(domLabel).join(', ')} · ` : ''}${period(c.debut, c.debutApprox, c.fin, c.finApprox)}`);
+  for (const p of data.personnes.values()) add('personnes', p, nameOf(p), p.resume, `Personne · ${life(p)}`);
+  for (const w of data.oeuvres.values()) {
+    const by = byline(w);
+    add('oeuvres', w, nameOf(w), [w.titreOriginal, w.conservation, w.ville].filter(Boolean).join(' '), `Œuvre · ${fya(w.annee, w.anneeApprox)}${by ? ` · ${by}` : ''}${whereOf(w) ? ` · ${whereOf(w)}` : ''}`, by);
+  }
+  for (const e of data.evenements.values()) add('evenements', e, nameOf(e), e.description, `Événement · ${evPeriod(e)}`);
+  for (const f of data.familles.values()) add('familles', f, nameOf(f), f.description, many ? `Famille de courants · ${domLabel(famDom(f))}` : 'Famille de courants');
+  return out.sort((a, b) => a.s - b.s || rank[a.coll] - rank[b.coll] || cmpFr(a.name, b.name)).slice(0, 14);
+}
+function renderResults() {
+  const q = el.q.value.trim();
+  if (q.length < 2) { hideResults(); return; }
+  const res = search(q);
+  el.results.innerHTML = res.length
+    ? res.map((r) => `<li><button type="button" data-open="${r.coll}:${esc(r.r.id)}"><b>${esc(r.name)}${r.coll === 'familles' ? '' : rdI(r.coll, r.r.id)}</b><small>${esc(r.sub)}${r.coll === 'familles' ? '' : esc(rdVh(r.coll, r.r.id))}</small></button></li>`).join('')
+    : `<li class="none">Aucun résultat pour « ${esc(q)} ».</li>`;
+  el.results.hidden = false;
+}
+function hideResults() { el.results.hidden = true; }
+function toggleMenu(open) {
+  el.addMenu.hidden = !open;
+  el.addBtn.setAttribute('aria-expanded', String(open));
+  if (open) el.addMenu.querySelector('button').focus();
+}
+
+/* ================= Actions ================= */
+// Change le domaine affiché. Une fiche de courant ou de famille qui n'en fait pas partie se ferme.
+function setDomain(d, o = {}) {
+  if (!d || d === ui.domain) return;
+  ui.domain = d;
+  mv.fitted = false;
+  derive();
+  validateUi();
+  // Une période choisie à la main est recadrée sur les dates du nouveau domaine ; la coupe aussi, si elle
+  // tombe avant son premier courant (en quittant la préhistoire des arts, par exemple).
+  if (ui.preset === 'custom') {
+    const from = Math.max(ui.from, D.dataMin);
+    if (ui.to - from < 10) ui.preset = 'all'; else ui.from = from;
+  }
+  if (D.cour.length && ui.year < D.dataMin) ui.year = Math.min(NOW, D.cour[0].debut);
+  req('data', 'cursor');
+  savePrefs();
+  if (o.announce) toast(`Domaine affiché : ${domLabel(d)}.`);
+  const cur = ui.open && !ui.open.form ? ui.open : null;
+  if (!o.keepPanel && cur && (cur.coll === 'courants' || cur.coll === 'familles')) {
+    const rd = domOfRec(cur.coll, data[cur.coll].get(cur.id));
+    if (rd && rd !== d) closePanel(false);
+  }
+}
+// La page suit la vue : légende du graphe (« vg »), de celui des personnes (« vp ») et de la carte (« vm ») ;
+// la carte prend la place de la frise, qui ne garde que son message d'état.
+// Le parcours (« vr ») remplace frise, coupe et tableau ; les filtres de la frise y sont masqués.
+function syncView() {
+  const m = ui.view === 'carte';
+  const r = ui.view === 'parcours';
+  document.body.classList.toggle('vg', isGraph());
+  document.body.classList.toggle('vp', isPGraph());
+  document.body.classList.toggle('vm', m);
+  document.body.classList.toggle('vr', r);
+  el.frise.classList.toggle('m', m || r);
+  el.carte.hidden = !m;
+  el.parcours.hidden = !r;
+}
+// Une action qui montre la frise ou la coupe (aller à une date, filtrer par personne…) quitte le parcours.
+function leaveParcours() { if (ui.view === 'parcours') setView('frise'); }
+// Change de vue, ou ce que relie le graphe. Dans la frise, la sélection suit la fiche ouverte ; dans le graphe,
+// elle reste quand la fiche se ferme. Une lignée isolée ne passe pas d'un genre d'élément à l'autre.
+function setView(v, kind = ui.gkind) {
+  if (!VIEW_NAMES.includes(v) || !GKINDS.includes(kind) || (v === ui.view && kind === ui.gkind)) return;
+  const was = isPGraph();
+  ui.view = v;
+  ui.gkind = kind;
+  if (isPGraph() !== was) ui.lineage = false;
+  syncView();
+  const f = ui.open && !ui.open.form ? ui.open.coll : '';
+  if (v !== 'graphe') {
+    if (f !== 'courants') { ui.sel = null; ui.lineage = false; }
+    if (f !== 'personnes') ui.psel = null;
+  }
+  if (v !== 'carte') { mapPlay(false); mv.mark = null; }
+  req('frise', 'filters', 'cursor', 'panel', 'parcours');
+  savePrefs();
+}
+function clearSel() {
+  const pg = isPGraph();
+  if (pg) ui.psel = null; else ui.sel = null;
+  ui.lineage = false;
+  if (ui.open && !ui.open.form && ui.open.coll === (pg ? 'personnes' : 'courants')) closePanel(false);
+  req('frise', 'panel');
+}
+// Depuis une fiche : le graphe s'affiche ; sur petit écran la fiche se ferme, et la lignée reste en couleur.
+function showGraph(kind) {
+  setView('graphe', GKINDS.includes(kind) ? kind : ui.gkind);
+  if (innerWidth < 1100 && !el.panel.hidden) closePanel(false);
+  requestAnimationFrame(() => el.frise.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' }));
+}
+function setWindow(from, to, preset) {
+  if (!Number.isFinite(from) || !Number.isFinite(to)) { req('filters'); return; }
+  to = clamp(Math.round(to), YMIN + 10, NOW);
+  from = clamp(Math.round(from), YMIN, to - 10);
+  ui.from = from;
+  ui.to = to;
+  ui.preset = preset;
+  req(...VIEWS, 'cursor');
+  savePrefs();
+}
+function setYear(y, o = {}) {
+  if (!Number.isFinite(y)) return;
+  y = clamp(Math.round(y), YMIN, NOW);
+  ui.year = y;
+  if (o.show && (y < ui.from || y > ui.to)) {
+    const from = y < ui.from ? Math.floor((y - 20) / 10) * 10 : ui.from;
+    const to = y > ui.to ? Math.min(NOW, Math.ceil((y + 20) / 10) * 10) : ui.to;
+    setWindow(from, to, 'custom');
+  }
+  req('cursor', 'coupe');
+  savePrefs();
+}
+function goYear(y) {
+  if (!Number.isFinite(y)) return;
+  setYear(y, { show: true });
+  if (innerWidth < 1100 && !el.panel.hidden) closePanel(false);
+  requestAnimationFrame(() => {
+    el.coupe.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' });
+    el.coupeT.focus({ preventScroll: true });
+  });
+}
+function setPerson(id) {
+  ui.person = id;
+  // Si la personne n'a aucun courant dans le domaine affiché, on passe dans le sien.
+  const s = id ? personScope(id) : null;
+  if (s && s.size && ![...s].some((x) => D.famIn.has(x))) {
+    const c = [...s].map((x) => data.courants.get(x)).find(Boolean);
+    const d = c && domsOf(c)[0];
+    if (d && d !== ui.domain && D.domains.includes(d)) setDomain(d, { announce: true, keepPanel: true });
+  }
+  req(...VIEWS, 'panel');
+}
+function solo(fid) {
+  if (!fid) return;
+  const keys = domKeys();
+  const others = keys.filter((k) => k !== fid);
+  const isSolo = !ui.hidden.has(fid) && others.every((k) => ui.hidden.has(k));
+  for (const k of keys) ui.hidden.delete(k);
+  if (!isSolo) for (const k of others) ui.hidden.add(k);
+  req(...VIEWS, 'panel');
+  savePrefs();
+}
+function resetFilters() {
+  ui.hidden = new Set();
+  ui.region = '';
+  ui.rdf = 'all';
+  ui.person = null;
+  ui.preset = 'all';
+  req(...VIEWS, 'cursor', 'panel');
+  savePrefs();
+}
+function prefill(coll, cur) {
+  const r = cur && data[cur.coll] && data[cur.coll].get(cur.id);
+  if (!r) return {};
+  if (cur.coll === 'courants' && coll === 'personnes') return { courants: [r.id], naissance: Math.min(NOW, num(r.debut, ui.year) - 30) };
+  if (cur.coll === 'courants' && coll === 'oeuvres') return { courants: [r.id], annee: num(r.debut, ui.year) };
+  if (cur.coll === 'personnes' && coll === 'oeuvres') return { auteurs: [r.id], courants: arr(r.courants).slice(0, 1), annee: Math.min(NOW, num(r.naissance, ui.year - 40) + 40) };
+  if (cur.coll === 'familles' && coll === 'courants') return { famille: r.id };
+  return {};
+}
+function act(name, a) {
+  const cur = ui.open && !ui.open.form ? ui.open : null;
+  switch (name) {
+    case 'close': closePanel(); break;
+    case 'back': goBack(); break;
+    case 'edit': if (cur) openForm(cur.coll, cur.id); break;
+    case 'new': openForm(a.dataset.coll, null, prefill(a.dataset.coll, cur)); break;
+    case 'cancel': cancelForm(); break;
+    case 'delete': if (fs && fs.id) deleteRec(fs.coll, fs.id); break;
+    case 'goto': leaveParcours(); goYear(Number(a.dataset.y)); break;
+    case 'lineage': ui.lineage = !ui.lineage; req('frise', 'panel'); break;
+    case 'unsel': clearSel(); break;
+    case 'graph': showGraph(a.dataset.kind); break;
+    case 'map': if (cur) showOnMap(cur.coll, cur.id); break;
+    case 'person': leaveParcours(); setPerson(cur && cur.coll === 'personnes' && ui.person !== cur.id ? cur.id : null); break;
+    case 'unperson': setPerson(null); break;
+    case 'solo': if (cur) { leaveParcours(); solo(cur.id); } break;
+    case 'reset': resetFilters(); break;
+    case 'data': openData(); break;
+    case 'mlgo': { const h = $('#mlT', el.panel); if (h) { h.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' }); h.focus({ preventScroll: true }); } break; }
+    case 'prmore': prLim[a.dataset.k] = (prLim[a.dataset.k] || 0) + 40; req('parcours'); break;
+    case 'frise': setView('frise'); break;
+    default: break;
+  }
+}
+
+/* ================= Événements ================= */
+// Info-bulle près du pointeur, sans sortir de la fenêtre.
+function tipAt(cx, cy) {
+  const tw = el.tip.offsetWidth;
+  const th = el.tip.offsetHeight;
+  let x = cx + 14;
+  let y = cy + 18;
+  if (x + tw > innerWidth - 8) x = cx - tw - 14;
+  if (y + th > innerHeight - 8) y = cy - th - 14;
+  el.tip.style.left = `${Math.max(8, x)}px`;
+  el.tip.style.top = `${Math.max(8, y)}px`;
+}
+function bind() {
+  document.addEventListener('click', (e) => {
+    const t = e.target;
+    if (!(t instanceof Element)) return;
+    if (!t.closest('.search')) hideResults();
+    if (!t.closest('#addWrap') && !el.addMenu.hidden) toggleMenu(false);
+    const u = t.closest('[data-unref]');
+    if (u && fs) {
+      const k = u.dataset.field;
+      fs.refs[k] = fs.refs[k].filter((x) => x !== u.dataset.unref);
+      fs.dirty = true;
+      const box = u.closest('.refs');
+      const inp = box.querySelector('[data-ref]');
+      box.querySelector('.rc').innerHTML = refChips(k, inp.dataset.coll);
+      inp.focus();
+      return;
+    }
+    const o = t.closest('[data-open]');
+    if (o) {
+      e.preventDefault();
+      const v = o.dataset.open;
+      const i = v.indexOf(':');
+      const fromSearch = !!o.closest('#results');
+      if (fromSearch) { el.q.value = ''; hideResults(); }
+      openFiche(v.slice(0, i), v.slice(i + 1), fromSearch ? null : o);
+      return;
+    }
+    const la = t.closest('[data-la]');
+    if (la && !la.closest('dialog')) { lectAct(la); return; }
+    const a = t.closest('[data-act]');
+    if (a && !a.closest('dialog')) act(a.dataset.act, a);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (el.dlg.open) return;
+      if (!el.results.hidden) { hideResults(); el.q.focus(); return; }
+      if (!el.addMenu.hidden) { toggleMenu(false); el.addBtn.focus(); return; }
+      if (!el.panel.hidden) { e.preventDefault(); closePanel(); }
+      else if (isGraph() && gsel()) { e.preventDefault(); clearSel(); }
+    } else if (e.key === '/' && !e.ctrlKey && !e.metaKey && !el.dlg.open) {
+      const tag = document.activeElement && document.activeElement.tagName;
+      if (!/^(INPUT|TEXTAREA|SELECT)$/.test(tag || '')) { e.preventDefault(); el.q.focus(); }
+    }
+  });
+
+  el.q.addEventListener('input', renderResults);
+  el.q.addEventListener('focus', () => { if (el.q.value.trim().length >= 2) renderResults(); });
+  el.q.addEventListener('keydown', (e) => {
+    const first = el.results.querySelector('button');
+    if (e.key === 'ArrowDown' && first) { e.preventDefault(); first.focus(); }
+    else if (e.key === 'Enter' && first) { e.preventDefault(); first.click(); }
+  });
+  el.results.addEventListener('keydown', (e) => {
+    const bs = [...el.results.querySelectorAll('button')];
+    const i = bs.indexOf(document.activeElement);
+    if (e.key === 'ArrowDown') { e.preventDefault(); if (bs[i + 1]) bs[i + 1].focus(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); if (i <= 0) el.q.focus(); else bs[i - 1].focus(); }
+  });
+
+  el.addBtn.addEventListener('click', () => toggleMenu(el.addMenu.hidden));
+  el.addMenu.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-new]');
+    if (!b) return;
+    toggleMenu(false);
+    const cur = ui.open && !ui.open.form ? ui.open : null;
+    openForm(b.dataset.new, null, prefill(b.dataset.new, cur));
+  });
+  el.dataBtn.addEventListener('click', openData);
+
+  el.doms.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-dom]');
+    if (b) setDomain(b.dataset.dom);
+  });
+  el.views.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-view]');
+    if (b) setView(b.dataset.view);
+  });
+  el.gbar.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-gk]');
+    if (b) setView('graphe', b.dataset.gk);
+  });
+  el.fams.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-fam]');
+    if (!b) return;
+    const k = b.dataset.fam;
+    if (k === '__all') for (const x of domKeys()) ui.hidden.delete(x);
+    else if (ui.hidden.has(k)) ui.hidden.delete(k);
+    else ui.hidden.add(k);
+    req(...VIEWS, 'panel');
+    savePrefs();
+  });
+  el.presets.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-p]');
+    if (!b) return;
+    ui.preset = b.dataset.p;
+    req(...VIEWS, 'cursor');
+    savePrefs();
+  });
+  const winChange = () => {
+    if (el.from.value === '' || el.to.value === '') { req('filters'); return; }
+    setWindow(Number(el.from.value), Number(el.to.value), 'custom');
+  };
+  el.from.addEventListener('change', winChange);
+  el.to.addEventListener('change', winChange);
+  for (const inp of [el.from, el.to]) inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); winChange(); } });
+  el.region.addEventListener('change', () => { ui.region = el.region.value; req(...VIEWS); savePrefs(); });
+  el.links.addEventListener('change', () => { ui.links = el.links.value; req('frise'); savePrefs(); });
+  el.ctx.addEventListener('change', () => { ui.ctx = el.ctx.checked; req('frise'); savePrefs(); });
+  el.rdf.addEventListener('change', () => { ui.rdf = el.rdf.value; req(...VIEWS); savePrefs(); });
+
+  const steps = { ym10: [-1, 10], ym1: [-1, 1], yp1: [1, 1], yp10: [1, 10] };
+  for (const [id, [d, m]] of Object.entries(steps)) document.getElementById(id).addEventListener('click', () => setYear(stepYear(ui.year, d, m), { show: true }));
+  const applyYear = () => {
+    const v = Number(el.year.value);
+    if (el.year.value !== '' && Number.isFinite(v)) setYear(v, { show: true }); else el.year.value = ui.year;
+  };
+  el.year.addEventListener('change', applyYear);
+  el.year.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); applyYear(); } });
+  el.ypre.addEventListener('click', (e) => { const b = e.target.closest('[data-y]'); if (b) setYear(Number(b.dataset.y), { show: true }); });
+
+  // Curseur de la coupe : glisser sur l'axe, ou clavier sur la poignée.
+  let drag = null;
+  // Année sous le pointeur, arrondie au pas de son ère (la centaine en préhistoire…).
+  const yearAt = (x, box = el.axis) => { const r = box.getBoundingClientRect(); return clamp(snapYear(timeScale(ui.from, ui.to, r.width).yr(clamp(x - r.left, 0, r.width))), ui.from, ui.to); };
+  el.axis.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0) return;
+    drag = e.pointerId;
+    try { el.axis.setPointerCapture(e.pointerId); } catch { /* sans capture */ }
+    e.preventDefault();
+    el.handle.focus({ preventScroll: true });
+    setYear(yearAt(e.clientX));
+  });
+  el.axis.addEventListener('pointermove', (e) => { if (drag === e.pointerId) setYear(yearAt(e.clientX)); });
+  const endDrag = (e) => { if (drag === e.pointerId) drag = null; };
+  el.axis.addEventListener('pointerup', endDrag);
+  el.axis.addEventListener('pointercancel', endDrag);
+  el.handle.addEventListener('keydown', (e) => {
+    const k = e.key;
+    // Une année par flèche après 1400 ; dans les ères resserrées, leur pas (25 ans dans l'Antiquité…).
+    let d = 0;
+    let m = 1;
+    if (k === 'ArrowLeft' || k === 'ArrowDown') { d = -1; m = e.shiftKey ? 10 : 1; }
+    else if (k === 'ArrowRight' || k === 'ArrowUp') { d = 1; m = e.shiftKey ? 10 : 1; }
+    else if (k === 'PageDown') { d = -1; m = 10; }
+    else if (k === 'PageUp') { d = 1; m = 10; }
+    else if (k === 'Home' || k === 'End') { e.preventDefault(); setYear(k === 'Home' ? ui.from : ui.to); return; }
+    if (d) { e.preventDefault(); setYear(clamp(stepYear(ui.year, d, m), ui.from, ui.to)); }
+  });
+
+  // Un clic dans un couloir, hors d'une barre, place la coupe à cette date.
+  el.lanes.addEventListener('click', (e) => {
+    if (e.target.closest('.bar, .lane-h')) return;
+    const tr = e.target.closest('.track');
+    if (tr) setYear(yearAt(e.clientX, tr));
+  });
+
+  // Info-bulle au survol (souris seulement).
+  let tipFor = null;
+  const hideTip = () => { tipFor = null; el.tip.hidden = true; hoverGraph(null); };
+  el.lanes.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    const b = e.target.closest('.bar');
+    if (!b) { hideTip(); return; }
+    if (tipFor !== b) {
+      tipFor = b;
+      const v = b.dataset.open;
+      const i = v.indexOf(':');
+      const coll = v.slice(0, i);
+      const r = data[coll] && data[coll].get(v.slice(i + 1));
+      if (!r) { hideTip(); return; }
+      if (coll === 'courants') {
+        // Dans le graphe, l'info-bulle dit aussi le domaine d'un courant « pont » et compte ses liens directs.
+        const dom = manyDoms() && !inDom(r) ? `${domLabel(domsOf(r)[0])} · ` : '';
+        const nIn = arr(r.influences).filter((x) => x !== r.id && data.courants.has(x)).length;
+        const nOut = (D.children.get(r.id) || []).length;
+        const fil = isGraph() ? `<br><span>${plural(nIn, 'ancêtre direct', 'ancêtres directs')}, ${plural(nOut, 'héritier direct', 'héritiers directs')}</span>` : '';
+        el.tip.innerHTML = `<b>${esc(nameOf(r))}</b><span>${esc(dom)}${esc(period(r.debut, r.debutApprox, r.fin, r.finApprox))} · ${esc(famName(r))}</span><br><span>${plural((D.figures.get(r.id) || []).length, 'figure', 'figures')}, ${plural((D.works.get(r.id) || []).length, 'œuvre', 'œuvres')}</span>${fil}${rdTip(coll, r.id)}`;
+      } else if (coll === 'personnes') {
+        // Graphe des personnes : domaine d'une personne « pont », courants, et liens directs.
+        const dom = manyDoms() && !personInDom(r) ? `${domLabel(personDoms(r)[0])} · ` : '';
+        const cs = coursOfP(r).map((c) => nameOf(c));
+        const nIn = arr(r.influences).filter((x) => x !== r.id && data.personnes.has(x)).length;
+        const nOut = (D.pkids.get(r.id) || []).length;
+        el.tip.innerHTML = `<b>${esc(nameOf(r))}</b><span>${esc(dom)}${esc([life(r), r.pays].filter(Boolean).join(' · '))}</span>${cs.length ? `<br><span>${esc(cs.join(', '))}</span>` : ''}<br><span>${plural(nIn, 'influence reçue', 'influences reçues')}, ${plural(nOut, 'personne influencée', 'personnes influencées')}</span>${rdTip(coll, r.id)}`;
+      } else el.tip.innerHTML = `<b>${esc(nameOf(r))}</b><span>${esc([evPeriod(r), r.lieu].filter(Boolean).join(' · '))}</span>${rdTip(coll, r.id)}`;
+      hoverGraph(coll === 'courants' || coll === 'personnes' ? r.id : null);
+      el.tip.hidden = false;
+    }
+    tipAt(e.clientX, e.clientY);
+  });
+  el.lanes.addEventListener('pointerleave', hideTip);
+  addEventListener('scroll', () => { hideTip(); mapTipOff(); }, { passive: true });
+
+  // Carte : glisser pour déplacer, pincer ou Ctrl + molette pour zoomer, flèches et + / − au clavier.
+  // Un clic sur un point ouvre sa fiche ; après un glissement, le clic est ignoré.
+  const ptrs = new Map();
+  let pan = null;
+  let pinch = null;
+  const local = (e) => { const r = el.mbox.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  el.mbox.addEventListener('pointerdown', (e) => {
+    mv.drag = false;
+    if ((e.pointerType === 'mouse' && e.button !== 0) || e.target.closest('.mzoom')) return;
+    ptrs.set(e.pointerId, local(e));
+    if (ptrs.size === 1) pan = { id: e.pointerId, p: local(e), tx: mv.tx, ty: mv.ty, on: false };
+    else if (ptrs.size === 2) {
+      const [a, b] = [...ptrs.values()];
+      pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]) || 1, m: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], k: mv.k, tx: mv.tx, ty: mv.ty };
+      pan = null;
+      mv.drag = true;
+      mapTipOff();
+      for (const id of ptrs.keys()) { try { el.mbox.setPointerCapture(id); } catch { /* sans capture */ } }
+    }
+  });
+  el.mbox.addEventListener('pointermove', (e) => {
+    if (ptrs.has(e.pointerId)) {
+      ptrs.set(e.pointerId, local(e));
+      if (pinch && ptrs.size >= 2) {
+        const [a, b] = [...ptrs.values()];
+        const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+        const k = clamp((pinch.k * (Math.hypot(a[0] - b[0], a[1] - b[1]) || 1)) / pinch.d, mv.kMin, KMAX);
+        mv.tx = m[0] - ((pinch.m[0] - pinch.tx) / pinch.k) * k;
+        mv.ty = m[1] - ((pinch.m[1] - pinch.ty) / pinch.k) * k;
+        mv.k = k;
+        clampView();
+        mapRedraw();
+        return;
+      }
+      if (pan && pan.id === e.pointerId) {
+        const p = local(e);
+        const dx = p[0] - pan.p[0];
+        const dy = p[1] - pan.p[1];
+        if (!pan.on && Math.hypot(dx, dy) < 5) return;
+        if (!pan.on) {
+          pan.on = true;
+          mv.drag = true;
+          el.mbox.classList.add('drag');
+          mapTipOff();
+          try { el.mbox.setPointerCapture(e.pointerId); } catch { /* sans capture */ }
+        }
+        mv.tx = pan.tx + dx;
+        mv.ty = pan.ty + dy;
+        clampView();
+        mapRedraw();
+        return;
+      }
+    }
+    if (e.pointerType === 'mouse' && !ptrs.size) mapHover(e);
+  });
+  const upMap = (e) => {
+    if (!ptrs.delete(e.pointerId)) return;
+    if (pinch && ptrs.size < 2) {
+      pinch = null;
+      const rest = [...ptrs.entries()][0];
+      pan = rest ? { id: rest[0], p: rest[1], tx: mv.tx, ty: mv.ty, on: true } : null;
+    } else if (pan && pan.id === e.pointerId) pan = null;
+    if (!ptrs.size) el.mbox.classList.remove('drag');
+  };
+  el.mbox.addEventListener('pointerup', upMap);
+  el.mbox.addEventListener('pointercancel', upMap);
+  el.mbox.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') mapTipOff(); });
+  el.mbox.addEventListener('click', (e) => { if (mv.drag) { e.stopPropagation(); e.preventDefault(); mv.drag = false; } }, true);
+  el.mbox.addEventListener('wheel', (e) => {
+    if (!e.ctrlKey && !e.metaKey) { mapHint(); return; }
+    e.preventDefault();
+    const [x, y] = local(e);
+    zoomAt(x, y, Math.exp(-e.deltaY * (e.deltaMode === 1 ? 0.05 : 0.0025)));
+  }, { passive: false });
+  el.mbox.addEventListener('dblclick', (e) => {
+    if (e.target.closest('.mdot, .mzoom')) return;
+    const [x, y] = local(e);
+    zoomAt(x, y, e.shiftKey ? 0.5 : 2);
+  });
+  el.mbox.addEventListener('keydown', (e) => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    const k = e.key;
+    const s = 90;
+    if (k === '+' || k === '=') zoomAt(mv.W / 2, mv.H / 2, 1.5);
+    else if (k === '-' || k === '_') zoomAt(mv.W / 2, mv.H / 2, 1 / 1.5);
+    else if (k === '0') mapFrame('cour');
+    else if (k.startsWith('Arrow')) {
+      if (k === 'ArrowLeft') mv.tx += s; else if (k === 'ArrowRight') mv.tx -= s; else if (k === 'ArrowUp') mv.ty += s; else mv.ty -= s;
+      clampView();
+      mapRedraw();
+    } else return;
+    e.preventDefault();
+  });
+  el.mzin.addEventListener('click', () => zoomAt(mv.W / 2, mv.H / 2, 1.6));
+  el.mzout.addEventListener('click', () => zoomAt(mv.W / 2, mv.H / 2, 1 / 1.6));
+  el.mfr.addEventListener('click', (e) => { const b = e.target.closest('[data-mf]'); if (b) mapFrame(b.dataset.mf); });
+  el.mplay.addEventListener('click', () => mapPlay(!mv.timer));
+  el.myr.addEventListener('input', () => { mapPlay(false); setYear(clamp(snapYear(yt(Number(el.myr.value))), ui.from, ui.to)); });
+  new ResizeObserver(() => { if (ui.view === 'carte') req('map'); }).observe(el.mbox);
+
+  // Ctrl + molette : zoom autour de la date pointée.
+  el.frise.addEventListener('wheel', (e) => {
+    if (!e.ctrlKey && !e.metaKey) return;
+    const r = el.axis.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right) return;
+    e.preventDefault();
+    // Le zoom se fait dans le temps de la frise : les ères resserrées le restent.
+    const f = (e.clientX - r.left) / r.width;
+    const a = vt(ui.from);
+    const span = vt(ui.to) - a;
+    const lo = vt(D.dataMin - 100);
+    const ns = clamp(span * (e.deltaY > 0 ? 1.25 : 0.8), 20, NOW - lo);
+    const na = clamp(a + f * span - f * ns, lo, NOW - ns);
+    setWindow(Math.round(yt(na)), Math.min(NOW, Math.round(yt(na + ns))), 'custom');
+  }, { passive: false });
+
+  // Formulaires dans le panneau, et bloc « Ma lecture » des fiches.
+  el.panel.addEventListener('input', (e) => {
+    if (e.target.id === 'mlN') { noteInput(e.target); return; }
+    if (!fs) return;
+    fs.dirty = true;
+    const t = e.target;
+    if (t.dataset && t.dataset.ref && (!e.inputType || e.inputType === 'insertReplacementText')) {
+      const v = norm(t.value);
+      if (v && [...data[t.dataset.coll].values()].some((r) => norm(nameOf(r)) === v)) addRef(t);
+    }
+  });
+  el.panel.addEventListener('change', (e) => {
+    const t = e.target;
+    if (t.dataset && t.dataset.lk && t.type === 'checkbox') { lectToggle(t); return; }
+    if (t.id === 'mlN') { noteFlush(); return; }
+    if (fs && t.dataset && t.dataset.ref && t.value.trim()) addRef(t);
+  });
+  addEventListener('pagehide', noteFlush);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) noteFlush(); });
+  el.panel.addEventListener('keydown', (e) => {
+    const t = e.target;
+    if (!fs || !t.dataset || !t.dataset.ref) return;
+    if (e.key === 'Enter') { e.preventDefault(); addRef(t); }
+    else if (e.key === 'Backspace' && !t.value && fs.refs[t.dataset.ref].length) {
+      fs.refs[t.dataset.ref].pop();
+      fs.dirty = true;
+      t.closest('.refs').querySelector('.rc').innerHTML = refChips(t.dataset.ref, t.dataset.coll);
+    }
+  });
+  el.panel.addEventListener('submit', (e) => { e.preventDefault(); submitForm(e.target); });
+
+  // Fenêtre « Données ».
+  el.dlg.addEventListener('click', (e) => {
+    const l = e.target.closest('[data-ld]');
+    if (l) { ldAct(l); return; }
+    const b = e.target.closest('[data-dlg]');
+    if (!b) return;
+    if (b.dataset.dlg === 'close') el.dlg.close();
+    else if (b.dataset.dlg === 'copy') copyExport();
+    else if (b.dataset.dlg === 'import') runImport(b);
+  });
+  el.dlg.addEventListener('submit', (e) => { if (e.target.id === 'ldf') { e.preventDefault(); submitOther(e.target); } });
+  el.dlg.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.id === 'ldIn') { e.preventDefault(); ldAct({ dataset: { ld: 'add' } }); } });
+  // La fiche a pu être redessinée pendant que la fenêtre « Dates » était ouverte : le focus revient au bouton qui l'a ouverte.
+  el.dlg.addEventListener('close', () => {
+    const S = ldS;
+    ldS = null;
+    if (!S) return;
+    const ids = S.k === 'autres' ? [`#mlo${S.i}d`, `#mlo${S.i}a`, '#mla-onew'] : [`#mld-${S.k}`, `#mlc-${S.k}`];
+    const n = ids.map((s) => $(s, el.panel)).find(Boolean);
+    if (n) n.focus({ preventScroll: true });
+  });
+  el.dlg.addEventListener('change', async (e) => {
+    if (e.target.id !== 'impFile' || !e.target.files || !e.target.files[0]) return;
+    try { $('#imp', el.dlg).value = await e.target.files[0].text(); $('#impMsg', el.dlg).textContent = 'Fichier chargé : vérifiez puis importez.'; } catch { $('#impMsg', el.dlg).textContent = 'Lecture du fichier impossible.'; }
+  });
+
+  let lastW = 0;
+  new ResizeObserver(() => { const w = el.axis.clientWidth; if (w !== lastW) { lastW = w; req('frise'); } }).observe(el.frise);
+
+  // Sur grand écran, les filtres secondaires restent ouverts ; sur téléphone, ils se replient.
+  const more = document.getElementById('more');
+  const wide = matchMedia('(min-width: 761px)');
+  const syncMore = () => { if (wide.matches) more.open = true; };
+  syncMore();
+  wide.addEventListener('change', syncMore);
+}
+
+/* ================= Base de données ================= */
+function onSnap(coll, snap) {
+  const m = new Map();
+  for (const d of snap.docs || []) {
+    let v = null;
+    try { v = d.data(); } catch { v = null; }
+    if (v && typeof v === 'object') m.set(d.id, Object.freeze({ ...v, id: d.id }));
+  }
+  data[coll] = m;
+  if (!snap.metadata || !snap.metadata.fromCache) {
+    fresh[coll] = true;
+    clearTimeout(loadTimer);
+    if (COLLS.every((c) => fresh[c])) slow = false;
+  }
+  req('data');
+}
+function onSnapErr(err) {
+  clearTimeout(loadTimer);
+  connErr = String((err && (err.code || err.message)) || 'erreur');
+  conn = /not_granted|capability|revoked/.test(codeOf(err)) ? 'nodb' : 'error';
+  req('data');
+}
+// Suivi de lecture : sa propre collection, lisible seulement par le propriétaire de l'atlas. Si elle ne se lit pas
+// (autre personne, droits insuffisants), le suivi disparaît de la page sans gêner le reste.
+function onLect(snap) {
+  const m = new Map();
+  for (const d of snap.docs || []) {
+    let v = null;
+    try { v = d.data(); } catch { v = null; }
+    if (v && typeof v === 'object') m.set(d.id, v);
+  }
+  lect.docs = m;
+  // Une écriture terminée figure désormais dans l'instantané : elle ne prime plus.
+  for (const [k, e] of lect.pend) if (e.done) lect.pend.delete(k);
+  lect.ok = true;
+  req('lect');
+}
+function onLectErr() {
+  lect.ok = false;
+  lect.pend.clear();
+  if (ui.view === 'parcours') setView('frise');
+  req('lect');
+}
+async function connect() {
+  const host = WEB || window.claude;
+  if (!host || typeof host.use !== 'function') { conn = 'nohost'; lect.ok = false; req('data'); return; }
+  if (WEB) setReadOnly();
+  loadTimer = setTimeout(() => { slow = true; req('data'); }, 10000);
+  let h = null;
+  try { h = await host.use('db'); } catch { h = null; }
+  if (!h) { clearTimeout(loadTimer); conn = 'nodb'; onLectErr(); req('data'); return; }
+  db = h;
+  conn = 'ok';
+  for (const coll of COLLS) {
+    try { db.collection(coll).onSnapshot((snap) => onSnap(coll, snap), onSnapErr); } catch (err) { onSnapErr(err); }
+  }
+  try { db.collection('lectures').onSnapshot(onLect, onLectErr); } catch { onLectErr(); }
+}
+
+/* ================= Démarrage ================= */
+function start(prev) {
+  applyPrefs(loadPrefs());
+  if (prev && prev.prefs) applyPrefs(prev.prefs);
+  syncView();
+  derive();
+  bind();
+  req('data');
+  if (document.fonts && document.fonts.load) document.fonts.load('500 13px "Instrument Sans"').then(() => { mcache.clear(); req('frise'); }).catch(() => {});
+  if (window.claude && window.claude.hot && window.claude.hot.snapshot) window.claude.hot.snapshot(() => ({ prefs: prefsObj() }));
+  connect();
+}
+if (window.claude && window.claude.hot && window.claude.hot.ready) window.claude.hot.ready(start);
+else start((window.claude && window.claude.hot && window.claude.hot.data) || {});
+}

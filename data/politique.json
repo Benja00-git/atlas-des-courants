@@ -1,0 +1,6927 @@
+{
+ "familles": [
+  {
+   "id": "pol-etat",
+   "nom": "État moderne et souveraineté",
+   "domaine": "politique",
+   "ordre": 1,
+   "slot": 5,
+   "description": "Comment fonder le pouvoir de l'État moderne : réalisme de Machiavel, droit de résistance, souveraineté absolue, droit naturel et contrat social (XVIᵉ–XVIIIᵉ siècle)."
+  },
+  {
+   "id": "pol-liberalismes",
+   "nom": "Libéralismes",
+   "domaine": "politique",
+   "ordre": 2,
+   "slot": 4,
+   "description": "Protéger les libertés individuelles en limitant le pouvoir : de Locke et Montesquieu au libéralisme social, au néolibéralisme, à Rawls et aux libertariens."
+  },
+  {
+   "id": "pol-republicanismes",
+   "nom": "Républicanismes et démocraties",
+   "domaine": "politique",
+   "ordre": 3,
+   "slot": 3,
+   "description": "Le gouvernement des citoyens par eux-mêmes : vertu civique, souveraineté du peuple, révolutions atlantiques, République laïque et liberté comme non-domination."
+  },
+  {
+   "id": "pol-nationalismes",
+   "nom": "Nationalismes et fascismes",
+   "domaine": "politique",
+   "ordre": 4,
+   "slot": 2,
+   "description": "La nation comme principe politique, du principe des nationalités du XIXᵉ siècle aux nationalismes autoritaires, aux fascismes et au national-populisme."
+  },
+  {
+   "id": "pol-conservatismes",
+   "nom": "Conservatismes et droites",
+   "domaine": "politique",
+   "ordre": 5,
+   "slot": 1,
+   "description": "Défendre l'ordre, la tradition et l'autorité face aux révolutions : Burke, contre-révolution, bonapartisme, démocratie chrétienne, gaullisme, néoconservatisme."
+  },
+  {
+   "id": "pol-socialismes",
+   "nom": "Socialismes et communismes",
+   "domaine": "politique",
+   "ordre": 6,
+   "slot": 8,
+   "description": "Réformer ou abolir le capitalisme au nom de l'égalité : premiers socialistes, marxisme et ses héritiers, social-démocratie et communismes du XXᵉ siècle."
+  },
+  {
+   "id": "pol-anarchismes",
+   "nom": "Anarchismes",
+   "domaine": "politique",
+   "ordre": 7,
+   "slot": 7,
+   "description": "Une société sans État ni domination, fondée sur la libre association : de Proudhon et Bakounine au syndicalisme révolutionnaire."
+  },
+  {
+   "id": "pol-emancipations",
+   "nom": "Émancipations et écologie",
+   "domaine": "politique",
+   "ordre": 8,
+   "slot": 6,
+   "description": "Les combats pour l'égalité des droits (abolition de l'esclavage, féminismes, décolonisation, droits civiques) et l'écologie politique."
+  }
+ ],
+ "courants": [
+  {
+   "id": "realisme-politique",
+   "nom": "Réalisme politique",
+   "famille": "pol-etat",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1513,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Florence",
+     "pays": "Italie",
+     "lat": 43.769,
+     "lon": 11.256
+    },
+    {
+     "ville": "Chicago",
+     "pays": "États-Unis",
+     "lat": 41.878,
+     "lon": -87.63
+    }
+   ],
+   "resume": "Avec Machiavel, la politique devient un art autonome, jugé à ses effets et non à la morale chrétienne : conquérir et conserver le pouvoir, assurer la survie de l'État. La « raison d'État » des XVIᵉ et XVIIᵉ siècles en découle, puis, au XXᵉ siècle, l'école réaliste des relations internationales, pour qui les États poursuivent leur puissance dans un monde sans autorité supérieure.",
+   "idees": [
+    "La politique obéit à ses propres règles, distinctes de la morale privée",
+    "Le prince doit apprendre à pouvoir ne pas être bon quand la survie de l'État l'exige (Machiavel)",
+    "La raison d'État justifie des moyens exceptionnels (Botero, 1589 ; Richelieu)",
+    "Entre États sans arbitre, la puissance et l'équilibre des forces décident (Morgenthau, 1948)"
+   ],
+   "influences": [],
+   "oppositions": [],
+   "wiki": "Machiavélisme"
+  },
+  {
+   "id": "monarchomaques",
+   "nom": "Monarchomaques",
+   "famille": "pol-etat",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1573,
+   "fin": 1610,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Genève",
+     "pays": "Suisse",
+     "lat": 46.204,
+     "lon": 6.143
+    },
+    {
+     "ville": "Édimbourg",
+     "pays": "Écosse",
+     "lat": 55.953,
+     "lon": -3.188
+    },
+    {
+     "ville": "Tolède",
+     "pays": "Espagne",
+     "lat": 39.863,
+     "lon": -4.027
+    }
+   ],
+   "resume": "Après le massacre de la Saint-Barthélemy (1572), des juristes et théologiens protestants, puis des catholiques de la Ligue, contestent le pouvoir absolu des rois. Le pouvoir vient du peuple, lié au roi par un pacte ; un tyran qui le viole peut être destitué par les magistrats et les états, voire, pour certains, mis à mort.",
+   "idees": [
+    "Le roi tient son pouvoir du peuple par un pacte, et non de Dieu seul",
+    "Les magistrats et les états généraux peuvent résister au tyran",
+    "Une ancienne constitution limite la monarchie (Hotman, Francogallia, 1573)",
+    "Le tyrannicide peut être légitime (Mariana, De rege, 1599)"
+   ],
+   "influences": [],
+   "oppositions": [
+    "absolutisme"
+   ],
+   "wiki": "Monarchomaques"
+  },
+  {
+   "id": "absolutisme",
+   "nom": "Souveraineté et absolutisme",
+   "famille": "pol-etat",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1576,
+   "fin": 1789,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Versailles",
+     "pays": "France",
+     "lat": 48.805,
+     "lon": 2.12
+    },
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    }
+   ],
+   "resume": "Au cœur des guerres de Religion, Jean Bodin définit la souveraineté comme une puissance absolue et perpétuelle, qui ne se partage pas. Les théoriciens de la monarchie de droit divin (Jacques Iᵉʳ, Filmer, Bossuet) ajoutent que le roi ne tient son pouvoir que de Dieu. La monarchie de Louis XIV en est l'incarnation, jusqu'à la Révolution française.",
+   "idees": [
+    "La souveraineté est « la puissance absolue et perpétuelle d'une République » (Bodin, 1576)",
+    "Le pouvoir souverain est indivisible : il fait la loi sans le consentement de quiconque",
+    "Le roi tient son pouvoir de Dieu seul et n'en répond qu'à lui (droit divin)",
+    "Le monarque reste soumis aux lois de Dieu, de la nature et aux lois fondamentales du royaume"
+   ],
+   "influences": [],
+   "oppositions": [],
+   "wiki": "Absolutisme"
+  },
+  {
+   "id": "droit-naturel-moderne",
+   "nom": "École du droit naturel moderne",
+   "famille": "pol-etat",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1625,
+   "fin": 1780,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Lund",
+     "pays": "Suède",
+     "lat": 55.705,
+     "lon": 13.191
+    },
+    {
+     "ville": "Neuchâtel",
+     "pays": "Suisse",
+     "lat": 46.99,
+     "lon": 6.929
+    }
+   ],
+   "resume": "Grotius, Pufendorf puis Vattel fondent le droit sur la nature humaine et la raison plutôt que sur la seule révélation : ses règles vaudraient même si Dieu n'existait pas. Ils posent les bases du droit international (droit de la guerre et de la paix, droit des gens) et des droits naturels de l'individu, que reprendront les révolutions.",
+   "idees": [
+    "Le droit naturel découle de la raison et de la sociabilité humaine",
+    "Il vaudrait même si l'on supposait que Dieu n'existe pas (Grotius, 1625)",
+    "Les États sont liés par un droit des gens, y compris dans la guerre",
+    "Nul ne peut s'approprier l'océan : liberté des mers (Grotius, 1609)"
+   ],
+   "influences": [
+    "scolastique-salamanque"
+   ],
+   "oppositions": [],
+   "wiki": "Jusnaturalisme"
+  },
+  {
+   "id": "contractualisme",
+   "nom": "Contractualisme",
+   "famille": "pol-etat",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1651,
+   "fin": 1789,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    },
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Genève",
+     "pays": "Suisse",
+     "lat": 46.204,
+     "lon": 6.143
+    }
+   ],
+   "resume": "Pour Hobbes, Locke et Rousseau, le pouvoir n'est ni naturel ni divin : il naît d'un contrat par lequel des individus libres et égaux quittent l'« état de nature ». Tout dépend de la manière d'imaginer cet état : guerre de tous contre tous chez Hobbes, d'où un souverain absolu ; droits naturels chez Locke, d'où un gouvernement limité ; liberté et égalité chez Rousseau, d'où la souveraineté de la volonté générale.",
+   "idees": [
+    "Le pouvoir légitime naît du consentement d'individus libres et égaux",
+    "Sans État, la vie humaine serait solitaire, misérable, brutale et brève (Hobbes, 1651)",
+    "Un gouvernement qui viole les droits naturels peut être renversé (Locke, 1689)",
+    "Chacun s'unit à tous et n'obéit pourtant qu'à lui-même : la volonté générale (Rousseau, 1762)"
+   ],
+   "influences": [
+    "droit-naturel-moderne"
+   ],
+   "oppositions": [],
+   "wiki": "Contrat social"
+  },
+  {
+   "id": "liberalisme-classique",
+   "nom": "Libéralisme politique classique",
+   "famille": "pol-liberalismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1689,
+   "fin": 1914,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    },
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Bordeaux",
+     "pays": "France",
+     "lat": 44.838,
+     "lon": -0.579
+    }
+   ],
+   "resume": "Né de la Glorieuse Révolution anglaise et des Lumières, le libéralisme politique veut protéger l'individu contre l'arbitraire : droits naturels, tolérance religieuse, séparation des pouvoirs, gouvernement représentatif et constitutionnel. Au XIXᵉ siècle, Constant, Tocqueville et Mill s'inquiètent aussi de la tyrannie de la majorité et défendent la liberté de pensée et d'expression.",
+   "idees": [
+    "Les individus ont des droits naturels (vie, liberté, propriété) que l'État doit garantir",
+    "« Pour qu'on ne puisse abuser du pouvoir, il faut que le pouvoir arrête le pouvoir » (Montesquieu, 1748)",
+    "La liberté des Modernes est la jouissance paisible de l'indépendance privée (Constant, 1819)",
+    "Le seul motif légitime de contraindre quelqu'un est d'empêcher qu'il nuise à autrui (Mill, 1859)"
+   ],
+   "influences": [
+    "contractualisme",
+    "droit-naturel-moderne"
+   ],
+   "oppositions": [
+    "absolutisme"
+   ],
+   "wiki": "Libéralisme"
+  },
+  {
+   "id": "liberalisme-social",
+   "nom": "Libéralisme social",
+   "famille": "pol-liberalismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1880,
+   "debutApprox": true,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Oxford",
+     "pays": "Angleterre",
+     "lat": 51.752,
+     "lon": -1.258
+    },
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    }
+   ],
+   "resume": "À la fin du XIXᵉ siècle, des libéraux britanniques (le « nouveau libéralisme ») jugent que la liberté reste formelle pour ceux que la misère, l'ignorance ou la maladie privent de choix réels. L'État doit donc créer les conditions de la liberté : école, assurances sociales, impôt progressif. Ce courant inspire les réformes libérales de 1906–1914, puis l'État-providence de Beveridge et de Keynes.",
+   "idees": [
+    "La liberté réelle suppose des capacités : éducation, santé, sécurité matérielle",
+    "L'État peut intervenir pour rendre chacun capable d'user de sa liberté (Green, Hobhouse)",
+    "Impôt progressif et assurances sociales (réformes libérales britanniques, 1906–1914)",
+    "Vaincre les « cinq géants » : besoin, maladie, ignorance, taudis, oisiveté (Beveridge, 1942)"
+   ],
+   "influences": [
+    "liberalisme-classique"
+   ],
+   "oppositions": [],
+   "wiki": "Libéralisme social"
+  },
+  {
+   "id": "neoliberalisme",
+   "nom": "Néolibéralisme",
+   "famille": "pol-liberalismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1938,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Mont-Pèlerin",
+     "pays": "Suisse",
+     "lat": 46.479,
+     "lon": 6.858
+    },
+    {
+     "ville": "Chicago",
+     "pays": "États-Unis",
+     "lat": 41.878,
+     "lon": -87.63
+    }
+   ],
+   "resume": "Réunis à Paris au colloque Walter Lippmann (1938), puis à la Société du Mont-Pèlerin (1947), des libéraux veulent refonder leur doctrine contre le laissez-faire comme contre le planisme : l'État doit construire et garantir l'ordre du marché (concurrence, droit, monnaie stable) plutôt que diriger l'économie. Minoritaire pendant les Trente Glorieuses, ce courant inspire après 1979 les politiques de Thatcher et de Reagan : privatisations, déréglementation, baisse des impôts.",
+   "idees": [
+    "Refonder le libéralisme contre le laissez-faire et contre la planification (colloque Lippmann, 1938)",
+    "La planification centrale mène à la servitude (Hayek, 1944)",
+    "Liberté économique et liberté politique vont de pair (Friedman, 1962)",
+    "L'État doit garantir la concurrence, le droit et une monnaie stable plutôt que produire lui-même"
+   ],
+   "influences": [
+    "liberalisme-classique",
+    "ecole-autrichienne",
+    "ordoliberalisme"
+   ],
+   "oppositions": [
+    "social-democratie",
+    "keynesianisme"
+   ],
+   "wiki": "Néolibéralisme"
+  },
+  {
+   "id": "liberalisme-egalitaire",
+   "nom": "Libéralisme égalitaire",
+   "famille": "pol-liberalismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1971,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Cambridge",
+     "pays": "États-Unis",
+     "lat": 42.374,
+     "lon": -71.117
+    },
+    {
+     "ville": "Oxford",
+     "pays": "Angleterre",
+     "lat": 51.752,
+     "lon": -1.258
+    }
+   ],
+   "resume": "Avec Théorie de la justice (1971), John Rawls renouvelle le contrat social : quels principes choisirions-nous si nous ignorions la place que nous occuperons dans la société ? Il en tire la priorité des libertés de base et un « principe de différence » qui n'accepte les inégalités que si elles profitent aux plus défavorisés. Dworkin, Sen et Nussbaum prolongent cette réflexion sur l'égalité.",
+   "idees": [
+    "Les principes justes sont ceux qu'on choisirait sous un « voile d'ignorance »",
+    "Priorité des libertés de base, égales pour tous",
+    "Principe de différence : une inégalité n'est juste que si elle profite aux plus défavorisés",
+    "Juger la justice aux « capabilités », les libertés réelles de chacun (Sen, Nussbaum)"
+   ],
+   "influences": [
+    "contractualisme",
+    "liberalisme-social"
+   ],
+   "oppositions": [
+    "libertarianisme"
+   ],
+   "wiki": "Libéralisme égalitaire"
+  },
+  {
+   "id": "libertarianisme",
+   "nom": "Libertarianisme",
+   "famille": "pol-liberalismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1957,
+   "debutApprox": true,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "New York",
+     "pays": "États-Unis",
+     "lat": 40.713,
+     "lon": -74.006
+    },
+    {
+     "ville": "Cambridge",
+     "pays": "États-Unis",
+     "lat": 42.374,
+     "lon": -71.117
+    }
+   ],
+   "resume": "Dans l'Amérique des années 1950 à 1970, des penseurs poussent le libéralisme jusqu'au bout : chacun est propriétaire de lui-même et des fruits de son travail, et l'État n'a pas à redistribuer. Pour Nozick, seul un État minimal (police, justice, défense) est légitime ; pour les anarcho-capitalistes comme Rothbard, même ces fonctions peuvent revenir au marché. Popularisé par les romans d'Ayn Rand, le mouvement fonde le Parti libertarien américain en 1971.",
+   "idees": [
+    "Chacun est propriétaire de soi-même et de ce qu'il acquiert justement",
+    "Seul un « État minimal » est légitime (Nozick, 1974)",
+    "L'impôt redistributif s'apparente à du travail forcé",
+    "Anarcho-capitalisme : confier même la sécurité et la justice au marché (Rothbard, D. Friedman)"
+   ],
+   "influences": [
+    "liberalisme-classique",
+    "neo-autrichiens"
+   ],
+   "oppositions": [
+    "liberalisme-egalitaire"
+   ],
+   "wiki": "Libertarianisme"
+  },
+  {
+   "id": "republicanisme-classique",
+   "nom": "Républicanisme classique",
+   "famille": "pol-republicanismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1517,
+   "debutApprox": true,
+   "fin": 1800,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Florence",
+     "pays": "Italie",
+     "lat": 43.769,
+     "lon": 11.256
+    },
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    },
+    {
+     "ville": "Philadelphie",
+     "pays": "États-Unis",
+     "lat": 39.953,
+     "lon": -75.165
+    }
+   ],
+   "resume": "Héritiers de Rome et des cités italiennes, les républicains de la Renaissance, de la révolution anglaise puis des révolutions atlantiques définissent la liberté comme l'absence de domination : n'être soumis au bon vouloir de personne. Elle exige des lois communes, la participation des citoyens, la vertu civique et la méfiance envers le pouvoir personnel. Machiavel (Discours sur Tite-Live), Harrington, Sidney, Paine puis Rousseau en sont les grandes voix.",
+   "idees": [
+    "Un peuple libre n'obéit qu'aux lois qu'il se donne, non au bon vouloir d'un maître",
+    "La vertu civique et la participation des citoyens protègent la liberté",
+    "Les conflits entre le peuple et les grands peuvent fortifier la république (Machiavel)",
+    "La stabilité d'une république dépend d'une répartition équilibrée de la propriété (Harrington, 1656)"
+   ],
+   "influences": [],
+   "oppositions": [
+    "absolutisme"
+   ],
+   "wiki": "Républicanisme"
+  },
+  {
+   "id": "niveleurs",
+   "nom": "Niveleurs",
+   "famille": "pol-republicanismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1645,
+   "debutApprox": true,
+   "fin": 1650,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    },
+    {
+     "ville": "Putney",
+     "pays": "Angleterre",
+     "lat": 51.461,
+     "lon": -0.217
+    }
+   ],
+   "resume": "Pendant la révolution anglaise, ce mouvement de soldats de l'armée parlementaire et d'artisans londoniens réclame une constitution écrite, l'égalité devant la loi, la tolérance religieuse et un large droit de vote. Son « Accord du peuple » est débattu à Putney avec les chefs de l'armée en 1647. Cromwell les écrase en 1649, mais on voit en eux des précurseurs de la démocratie moderne.",
+   "idees": [
+    "La souveraineté appartient au peuple, et non au roi ni même au Parlement",
+    "Une constitution écrite fixe des droits qu'aucun pouvoir ne peut violer (Accord du peuple, 1647)",
+    "Égalité devant la loi et droit de vote élargi",
+    "Liberté de conscience et tolérance religieuse"
+   ],
+   "influences": [],
+   "oppositions": [
+    "absolutisme"
+   ],
+   "wiki": "Niveleurs"
+  },
+  {
+   "id": "federalistes",
+   "nom": "Fédéralistes américains",
+   "famille": "pol-republicanismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1787,
+   "fin": 1800,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Philadelphie",
+     "pays": "États-Unis",
+     "lat": 39.953,
+     "lon": -75.165
+    },
+    {
+     "ville": "New York",
+     "pays": "États-Unis",
+     "lat": 40.713,
+     "lon": -74.006
+    }
+   ],
+   "resume": "Pour faire adopter la Constitution rédigée à Philadelphie en 1787, Madison, Hamilton et Jay publient sous le pseudonyme de Publius 85 articles réunis dans Le Fédéraliste. Ils défendent une république étendue et fédérale, un gouvernement central assez fort et des pouvoirs séparés qui se freinent les uns les autres. Leurs adversaires, les antifédéralistes, obtiennent l'ajout d'une Déclaration des droits (1791).",
+   "idees": [
+    "Une grande république contient mieux les factions qu'une petite (Madison, n° 10)",
+    "Freins et contrepoids : que l'ambition contrecarre l'ambition (Madison, n° 51)",
+    "Un pouvoir fédéral fort au-dessus des États, mais aux compétences énumérées",
+    "Les juges, pouvoir « le moins dangereux », contrôlent la conformité des lois (Hamilton, n° 78)"
+   ],
+   "influences": [
+    "republicanisme-classique",
+    "liberalisme-classique"
+   ],
+   "oppositions": [],
+   "wiki": "Le Fédéraliste"
+  },
+  {
+   "id": "jacobinisme",
+   "nom": "Jacobinisme",
+   "famille": "pol-republicanismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1789,
+   "fin": 1794,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    }
+   ],
+   "resume": "Le club des Jacobins, fondé en 1789, devient le foyer de la Révolution radicale. Ses chefs, Robespierre et Saint-Just, défendent la souveraineté une et indivisible du peuple, la République et l'égalité des droits, et justifient la Terreur (1793–1794) comme une arme de salut public contre les ennemis de la Révolution. Le mot désigne ensuite un républicanisme centralisateur, attaché à un État fort et unitaire.",
+   "idees": [
+    "La souveraineté appartient au peuple, une et indivisible",
+    "Une République centralisée, contre le « fédéralisme » des Girondins",
+    "La vertu sans la terreur est impuissante, la terreur sans la vertu est funeste (Robespierre, 1794)",
+    "Suffrage universel masculin et droit à l'assistance (Constitution de 1793)"
+   ],
+   "influences": [
+    "contractualisme",
+    "republicanisme-classique"
+   ],
+   "oppositions": [
+    "contre-revolution"
+   ],
+   "wiki": "Jacobinisme"
+  },
+  {
+   "id": "radicalisme-republicain",
+   "nom": "Républicains et radicaux",
+   "famille": "pol-republicanismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1869,
+   "fin": 1940,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    }
+   ],
+   "resume": "Sous le Second Empire, le programme de Belleville (1869) de Gambetta réclame suffrage universel, libertés publiques, instruction laïque et séparation des Églises et de l'État. Les républicains l'emportent après 1877 et fondent la IIIᵉ République : école gratuite, laïque et obligatoire (lois Ferry, 1881–1882), loi de séparation de 1905. Le Parti radical (1901) en est le pivot jusqu'en 1940 et prône la « solidarité ».",
+   "idees": [
+    "Suffrage universel et libertés de presse, de réunion et d'association",
+    "École gratuite, laïque et obligatoire (lois Ferry, 1881–1882)",
+    "Séparation des Églises et de l'État (1905)",
+    "Solidarisme : chacun a une dette envers la société, qui justifie l'impôt et l'assurance (Bourgeois, 1896)"
+   ],
+   "influences": [
+    "jacobinisme",
+    "liberalisme-classique"
+   ],
+   "oppositions": [
+    "contre-revolution",
+    "nationalisme-integral",
+    "bonapartisme"
+   ],
+   "wiki": "Radicalisme"
+  },
+  {
+   "id": "neo-republicanisme",
+   "nom": "Néo-républicanisme",
+   "famille": "pol-republicanismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1975,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Cambridge",
+     "pays": "Angleterre",
+     "lat": 52.205,
+     "lon": 0.119
+    },
+    {
+     "ville": "Princeton",
+     "pays": "États-Unis",
+     "lat": 40.357,
+     "lon": -74.667
+    }
+   ],
+   "resume": "Des historiens de l'école de Cambridge (Pocock, Skinner) redécouvrent une tradition républicaine distincte du libéralisme. Le philosophe Philip Pettit en tire une théorie : la liberté n'est pas seulement l'absence d'interférence, mais l'absence de domination, c'est-à-dire du pouvoir arbitraire d'autrui sur soi. Une loi juste ne restreint donc pas la liberté : elle la constitue.",
+   "idees": [
+    "La liberté comme non-domination : n'être à la merci de personne (Pettit, 1997)",
+    "Un esclave au maître bienveillant n'est pas libre, même s'il n'est jamais contraint",
+    "Une loi non arbitraire protège la liberté au lieu de la restreindre",
+    "Retrouver la tradition de Machiavel et des révolutions atlantiques (Pocock, 1975)"
+   ],
+   "influences": [
+    "republicanisme-classique"
+   ],
+   "oppositions": [],
+   "wiki": "Néo-républicanisme"
+  },
+  {
+   "id": "principe-des-nationalites",
+   "nom": "Principe des nationalités",
+   "famille": "pol-nationalismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1807,
+   "fin": 1919,
+   "lieux": [
+    {
+     "ville": "Berlin",
+     "pays": "Allemagne",
+     "lat": 52.52,
+     "lon": 13.405
+    },
+    {
+     "ville": "Marseille",
+     "pays": "France",
+     "lat": 43.296,
+     "lon": 5.37
+    },
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    }
+   ],
+   "resume": "Dans le sillage de la Révolution française et du romantisme, la nation devient la source de la légitimité politique : à chaque peuple, défini par sa langue, son histoire ou sa volonté, son État. Ce principe porte les révolutions de 1848, les unités italienne et allemande, puis le démembrement des empires en 1918–1919. Il peut être libéral et fraternel, comme chez Mazzini, ou ethnique et exclusif.",
+   "idees": [
+    "Chaque peuple a un génie propre, porté par sa langue et sa culture (Herder)",
+    "À chaque nation son État : le droit des peuples à disposer d'eux-mêmes",
+    "La nation est « un plébiscite de tous les jours » (Renan, 1882)",
+    "Nation, république et fraternité des peuples vont ensemble (Mazzini, Jeune Italie, 1831)"
+   ],
+   "influences": [
+    "jacobinisme"
+   ],
+   "oppositions": [],
+   "wiki": "Principe des nationalités"
+  },
+  {
+   "id": "nationalisme-integral",
+   "nom": "Nationalisme intégral",
+   "famille": "pol-nationalismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1899,
+   "fin": 1944,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    }
+   ],
+   "resume": "Né dans la France de l'affaire Dreyfus, ce nationalisme fait de la nation un absolu auquel tout doit être subordonné. Avec l'Action française, Charles Maurras prône le retour à une monarchie héréditaire et antiparlementaire et fait de l'antisémitisme une doctrine ; Barrès exalte l'enracinement, « la terre et les morts ». Le courant influence une partie de l'extrême droite européenne et le régime de Vichy.",
+   "idees": [
+    "« Politique d'abord » : restaurer la monarchie héréditaire (Maurras)",
+    "La nation comme héritage : « la terre et les morts » (Barrès)",
+    "Rejet de la démocratie parlementaire, de l'individualisme et de l'héritage de 1789",
+    "Xénophobie et antisémitisme érigés en doctrine"
+   ],
+   "influences": [
+    "contre-revolution"
+   ],
+   "oppositions": [
+    "radicalisme-republicain"
+   ],
+   "wiki": "Nationalisme intégral"
+  },
+  {
+   "id": "revolution-conservatrice",
+   "nom": "Révolution conservatrice",
+   "famille": "pol-nationalismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1918,
+   "fin": 1933,
+   "lieux": [
+    {
+     "ville": "Berlin",
+     "pays": "Allemagne",
+     "lat": 52.52,
+     "lon": 13.405
+    },
+    {
+     "ville": "Munich",
+     "pays": "Allemagne",
+     "lat": 48.137,
+     "lon": 11.575
+    }
+   ],
+   "resume": "Sous la république de Weimar, des intellectuels allemands rejettent à la fois le libéralisme, la démocratie parlementaire et le marxisme. Ils annoncent le déclin de l'Occident, exaltent la communauté nationale, l'expérience de la guerre et l'autorité, et appellent un État fort. Sans être tous nazis, loin de là, ils ont contribué à discréditer Weimar et à préparer le terrain idéologique du nazisme.",
+   "idees": [
+    "La civilisation occidentale est entrée dans son déclin (Spengler, 1918)",
+    "Est souverain celui qui décide de l'état d'exception (Schmitt, 1922)",
+    "Le politique repose sur la distinction de l'ami et de l'ennemi (Schmitt, 1932)",
+    "Rejet de Weimar, du libéralisme et de la démocratie parlementaire"
+   ],
+   "influences": [
+    "contre-revolution"
+   ],
+   "oppositions": [
+    "liberalisme-classique",
+    "marxisme"
+   ],
+   "wiki": "Révolution conservatrice (Allemagne)"
+  },
+  {
+   "id": "fascisme",
+   "nom": "Fascisme",
+   "famille": "pol-nationalismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1919,
+   "fin": 1945,
+   "lieux": [
+    {
+     "ville": "Milan",
+     "pays": "Italie",
+     "lat": 45.464,
+     "lon": 9.19
+    },
+    {
+     "ville": "Rome",
+     "pays": "Italie",
+     "lat": 41.903,
+     "lon": 12.496
+    }
+   ],
+   "resume": "Fondé par Mussolini à Milan en 1919, le mouvement fasciste prend le pouvoir après la marche sur Rome (1922) et installe à partir de 1925 une dictature qui se veut totalitaire : parti unique, culte du chef, encadrement de la jeunesse et du travail, exaltation de la nation, de la guerre et de la violence. Il inspire de nombreux mouvements en Europe et s'effondre avec la défaite de 1945.",
+   "idees": [
+    "« Tout dans l'État, rien hors de l'État, rien contre l'État » (Mussolini, 1925)",
+    "Culte du chef, parti unique et mobilisation des masses",
+    "Corporatisme : patrons et ouvriers encadrés par l'État, syndicats libres interdits",
+    "Nationalisme expansionniste et exaltation de la guerre"
+   ],
+   "influences": [
+    "nationalisme-integral",
+    "futurisme-litteraire"
+   ],
+   "oppositions": [
+    "liberalisme-classique",
+    "marxisme"
+   ],
+   "wiki": "Fascisme"
+  },
+  {
+   "id": "nazisme",
+   "nom": "National-socialisme",
+   "famille": "pol-nationalismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1920,
+   "fin": 1945,
+   "lieux": [
+    {
+     "ville": "Munich",
+     "pays": "Allemagne",
+     "lat": 48.137,
+     "lon": 11.575
+    },
+    {
+     "ville": "Berlin",
+     "pays": "Allemagne",
+     "lat": 52.52,
+     "lon": 13.405
+    }
+   ],
+   "resume": "Le parti national-socialiste (NSDAP), fondé à Munich en 1920 et dirigé par Hitler, arrive au pouvoir en 1933. Il fonde le IIIᵉ Reich sur un racisme biologique et un antisémitisme radical, la toute-puissance du Führer, la terreur policière et la conquête d'un « espace vital » à l'Est. Il déclenche la Seconde Guerre mondiale et organise le génocide des Juifs d'Europe, la Shoah, ainsi que celui des Tsiganes.",
+   "idees": [
+    "Racisme biologique et hiérarchie prétendue des « races »",
+    "Antisémitisme d'extermination, jusqu'au génocide des Juifs d'Europe",
+    "Principe du chef (Führerprinzip) : tout pouvoir procède du Führer",
+    "Conquête d'un « espace vital » à l'Est par la guerre"
+   ],
+   "influences": [
+    "fascisme",
+    "revolution-conservatrice"
+   ],
+   "oppositions": [
+    "marxisme",
+    "social-democratie"
+   ],
+   "wiki": "Nazisme"
+  },
+  {
+   "id": "national-populisme",
+   "nom": "National-populisme",
+   "famille": "pol-nationalismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1972,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Vienne",
+     "pays": "Autriche",
+     "lat": 48.208,
+     "lon": 16.373
+    }
+   ],
+   "resume": "Depuis les années 1970–1980, des partis de droite radicale se présentent comme la voix du « peuple » face à des « élites » jugées corrompues ou lointaines. L'immigration, l'identité nationale et la souveraineté face à l'Union européenne et à la mondialisation sont leurs thèmes centraux, et ils jouent le jeu électoral. Le Front national (1972) et le FPÖ autrichien en sont des exemples précoces ; ces partis progressent fortement en Europe au XXIᵉ siècle.",
+   "idees": [
+    "Opposition du « peuple » aux « élites »",
+    "Priorité nationale et restriction de l'immigration",
+    "Souveraineté nationale face à l'Union européenne et à la mondialisation",
+    "Appel au référendum et à un chef charismatique, par-dessus les corps intermédiaires"
+   ],
+   "influences": [
+    "nationalisme-integral",
+    "bonapartisme"
+   ],
+   "oppositions": [],
+   "wiki": "National-populisme"
+  },
+  {
+   "id": "conservatisme",
+   "nom": "Conservatisme",
+   "famille": "pol-conservatismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1790,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    }
+   ],
+   "resume": "Dans ses Réflexions sur la Révolution de France (1790), Edmund Burke oppose aux principes abstraits des révolutionnaires la sagesse accumulée des institutions, des traditions et des préjugés hérités. Le conservatisme n'est pas l'immobilisme : il accepte des réformes prudentes et graduelles. Disraeli y ajoute au XIXᵉ siècle le souci social d'une « nation unique » ; Oakeshott et Scruton le prolongent au XXᵉ siècle.",
+   "idees": [
+    "La société est un pacte entre les morts, les vivants et ceux qui sont à naître (Burke)",
+    "Se méfier des plans rationnels qui prétendent refaire la société de zéro",
+    "Réformer pour conserver : changer prudemment, par petites touches",
+    "Valeur des institutions héritées : famille, religion, propriété, monarchie"
+   ],
+   "influences": [],
+   "oppositions": [
+    "jacobinisme"
+   ],
+   "wiki": "Conservatisme"
+  },
+  {
+   "id": "contre-revolution",
+   "nom": "Pensée contre-révolutionnaire",
+   "famille": "pol-conservatismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1796,
+   "fin": 1883,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Lausanne",
+     "pays": "Suisse",
+     "lat": 46.52,
+     "lon": 6.633
+    },
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Madrid",
+     "pays": "Espagne",
+     "lat": 40.417,
+     "lon": -3.704
+    }
+   ],
+   "resume": "Contre la Révolution française et l'héritage des Lumières, Joseph de Maistre et Louis de Bonald défendent un ordre fondé sur Dieu, la tradition et l'autorité : monarchie de droit divin, Église, famille. L'individu n'existe pas hors de la société qui le forme, et une constitution ne s'écrit pas : elle se reçoit de l'histoire. Ce traditionalisme nourrit le légitimisme français et le catholicisme intransigeant du XIXᵉ siècle.",
+   "idees": [
+    "La Révolution est un châtiment providentiel et une révolte contre Dieu (Maistre, 1796)",
+    "L'homme abstrait des droits de l'homme n'existe pas : il n'y a que des peuples particuliers",
+    "La société précède l'individu ; la famille et la religion la fondent (Bonald)",
+    "Restaurer la monarchie légitime et l'alliance du trône et de l'autel"
+   ],
+   "influences": [],
+   "oppositions": [
+    "jacobinisme",
+    "liberalisme-classique"
+   ],
+   "wiki": "Contre-révolution"
+  },
+  {
+   "id": "bonapartisme",
+   "nom": "Bonapartisme",
+   "famille": "pol-conservatismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1799,
+   "fin": 1870,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    }
+   ],
+   "resume": "Né du coup d'État de Bonaparte (1799), le bonapartisme associe un pouvoir personnel fort, légitimé par le plébiscite, et la conservation des acquis de la Révolution : égalité civile, Code civil, promotion au mérite. Napoléon III le renouvelle sous le Second Empire (1852–1870) avec le suffrage universel masculin et un souci de modernisation économique et sociale. L'historien René Rémond en fait l'une des trois droites françaises.",
+   "idees": [
+    "Un chef fort, lié directement au peuple par le plébiscite",
+    "Ordre et autorité, mais maintien de l'égalité civile issue de 1789 (Code civil, 1804)",
+    "Gouverner au-dessus des partis et des factions",
+    "Moderniser l'économie et combattre la pauvreté (Louis-Napoléon Bonaparte, 1844)"
+   ],
+   "influences": [],
+   "oppositions": [],
+   "wiki": "Bonapartisme"
+  },
+  {
+   "id": "democratie-chretienne",
+   "nom": "Démocratie chrétienne",
+   "famille": "pol-conservatismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1891,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Rome",
+     "pays": "Italie",
+     "lat": 41.903,
+     "lon": 12.496
+    },
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Bonn",
+     "pays": "Allemagne",
+     "lat": 50.737,
+     "lon": 7.098
+    }
+   ],
+   "resume": "L'encyclique Rerum novarum (1891) de Léon XIII ouvre la voie à des catholiques qui acceptent la démocratie et cherchent une troisième voie entre libéralisme et socialisme : doctrine sociale de l'Église, syndicalisme chrétien, personnalisme. Après 1945, les partis démocrates-chrétiens dominent l'Italie (De Gasperi) et l'Allemagne de l'Ouest (Adenauer), bâtissent l'économie sociale de marché et lancent la construction européenne avec Robert Schuman.",
+   "idees": [
+    "Ni libéralisme sans frein ni socialisme : la doctrine sociale de l'Église (Rerum novarum, 1891)",
+    "Subsidiarité : l'échelon supérieur n'agit que si l'inférieur ne le peut pas (Quadragesimo anno, 1931)",
+    "La personne passe avant l'État et le marché (personnalisme)",
+    "Réconciliation franco-allemande et construction européenne après 1945"
+   ],
+   "influences": [],
+   "oppositions": [
+    "marxisme-leninisme"
+   ],
+   "wiki": "Démocratie chrétienne"
+  },
+  {
+   "id": "gaullisme",
+   "nom": "Gaullisme",
+   "famille": "pol-conservatismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1940,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    },
+    {
+     "ville": "Bayeux",
+     "pays": "France",
+     "lat": 49.276,
+     "lon": -0.703
+    },
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    }
+   ],
+   "resume": "Le gaullisme naît de l'appel du 18 juin 1940, lancé de Londres par le général de Gaulle. Doctrine plus pragmatique que systématique, il place au-dessus de tout l'indépendance et la grandeur de la nation, et veut un exécutif fort, arbitre au-dessus des partis (discours de Bayeux, 1946), que réalise la Vᵉ République en 1958. Il recourt au référendum et cherche à dépasser le clivage gauche-droite.",
+   "idees": [
+    "Indépendance nationale : dissuasion nucléaire, sortie du commandement intégré de l'OTAN (1966)",
+    "Un exécutif fort, arbitre au-dessus des partis (discours de Bayeux, 1946)",
+    "Lien direct entre le chef de l'État et le peuple par le référendum",
+    "Une « Europe des nations » plutôt qu'une Europe fédérale"
+   ],
+   "influences": [
+    "bonapartisme"
+   ],
+   "oppositions": [],
+   "wiki": "Gaullisme"
+  },
+  {
+   "id": "neoconservatisme",
+   "nom": "Néoconservatisme",
+   "famille": "pol-conservatismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1965,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "New York",
+     "pays": "États-Unis",
+     "lat": 40.713,
+     "lon": -74.006
+    },
+    {
+     "ville": "Washington",
+     "pays": "États-Unis",
+     "lat": 38.907,
+     "lon": -77.037
+    }
+   ],
+   "resume": "Aux États-Unis, d'anciens intellectuels de gauche, souvent new-yorkais, critiquent à partir des années 1960 les effets pervers des programmes sociaux et la contre-culture, autour de la revue The Public Interest (1965). Ils défendent une politique étrangère offensive au nom de la démocratie et des valeurs occidentales, qui culmine sous George W. Bush avec la guerre d'Irak (2003).",
+   "idees": [
+    "Les politiques sociales ambitieuses ont souvent des effets pervers",
+    "Défense des valeurs traditionnelles face à la contre-culture des années 1960",
+    "Exporter la démocratie, au besoin par la force",
+    "Fermeté face à l'URSS : distinguer dictatures autoritaires et régimes totalitaires (Kirkpatrick, 1979)"
+   ],
+   "influences": [
+    "conservatisme"
+   ],
+   "oppositions": [],
+   "wiki": "Néoconservatisme"
+  },
+  {
+   "id": "social-democratie",
+   "nom": "Social-démocratie",
+   "famille": "pol-socialismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1875,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Gotha",
+     "pays": "Allemagne",
+     "lat": 50.949,
+     "lon": 10.701
+    },
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    },
+    {
+     "ville": "Stockholm",
+     "pays": "Suède",
+     "lat": 59.329,
+     "lon": 18.069
+    }
+   ],
+   "resume": "Issue du mouvement ouvrier et du marxisme, la social-démocratie choisit la conquête du pouvoir par les élections et les réformes plutôt que par la révolution. Bernstein théorise ce « révisionnisme » (1899) ; Jaurès, les travaillistes britanniques et les sociaux-démocrates suédois l'incarnent. Au pouvoir après 1945, elle bâtit l'État-providence et l'économie mixte ; en 1959, le SPD renonce au marxisme au congrès de Bad Godesberg.",
+   "idees": [
+    "Transformer la société par le suffrage universel et des réformes graduelles",
+    "Droit du travail, assurances sociales et services publics",
+    "Économie mixte et État-providence (modèle suédois, travaillisme britannique)",
+    "Accepter l'économie de marché et renoncer au marxisme (Bad Godesberg, 1959)"
+   ],
+   "influences": [
+    "marxisme",
+    "premiers-socialismes"
+   ],
+   "oppositions": [
+    "marxisme-leninisme"
+   ],
+   "wiki": "Social-démocratie"
+  },
+  {
+   "id": "marxisme-leninisme",
+   "nom": "Marxisme-léninisme",
+   "famille": "pol-socialismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1902,
+   "fin": 1991,
+   "lieux": [
+    {
+     "ville": "Saint-Pétersbourg",
+     "pays": "Russie",
+     "lat": 59.934,
+     "lon": 30.335
+    },
+    {
+     "ville": "Moscou",
+     "pays": "Russie",
+     "lat": 55.756,
+     "lon": 37.617
+    }
+   ],
+   "resume": "Lénine adapte le marxisme à la Russie : un parti d'avant-garde de révolutionnaires professionnels doit diriger la classe ouvrière, prendre le pouvoir et exercer la dictature du prolétariat. Après la révolution d'Octobre (1917), les bolcheviks fondent l'URSS. Staline fige la doctrine en « marxisme-léninisme » : socialisme dans un seul pays, parti unique, planification, collectivisation forcée et terreur de masse. Elle reste l'idéologie officielle du bloc communiste jusqu'en 1991.",
+   "idees": [
+    "Un parti d'avant-garde de révolutionnaires professionnels (Que faire ?, 1902)",
+    "L'impérialisme, stade suprême du capitalisme, rend la révolution possible à sa périphérie",
+    "Dictature du prolétariat et centralisme démocratique",
+    "Socialisme dans un seul pays, planification et collectivisation (Staline)"
+   ],
+   "influences": [
+    "marxisme"
+   ],
+   "oppositions": [
+    "social-democratie"
+   ],
+   "wiki": "Marxisme-léninisme"
+  },
+  {
+   "id": "trotskisme",
+   "nom": "Trotskisme",
+   "famille": "pol-socialismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1923,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Moscou",
+     "pays": "Russie",
+     "lat": 55.756,
+     "lon": 37.617
+    },
+    {
+     "ville": "Mexico",
+     "pays": "Mexique",
+     "lat": 19.35,
+     "lon": -99.162
+    },
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    }
+   ],
+   "resume": "Rival de Staline après la mort de Lénine, Léon Trotski anime à partir de 1923 l'Opposition de gauche puis, exilé, dénonce la bureaucratie qui a « trahi » la révolution. Contre le « socialisme dans un seul pays », il défend la révolution permanente, qui doit s'étendre au monde, et fonde la IVᵉ Internationale en 1938. Assassiné au Mexique en 1940 sur ordre de Staline, il laisse un courant actif dans l'extrême gauche.",
+   "idees": [
+    "Révolution permanente : la révolution doit s'étendre au monde entier",
+    "L'URSS stalinienne est un État ouvrier dégénéré, dominé par une bureaucratie (1936)",
+    "Démocratie ouvrière contre la dictature du parti-État",
+    "Une IVᵉ Internationale pour coordonner la révolution mondiale (1938)"
+   ],
+   "influences": [
+    "marxisme-leninisme"
+   ],
+   "oppositions": [],
+   "wiki": "Trotskisme"
+  },
+  {
+   "id": "maoisme",
+   "nom": "Maoïsme",
+   "famille": "pol-socialismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1927,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Yan'an",
+     "pays": "Chine",
+     "lat": 36.585,
+     "lon": 109.49
+    },
+    {
+     "ville": "Pékin",
+     "pays": "Chine",
+     "lat": 39.904,
+     "lon": 116.407
+    }
+   ],
+   "resume": "Mao Zedong adapte le marxisme-léninisme à une Chine rurale : la paysannerie devient la principale force révolutionnaire, et la guerre populaire prolongée encercle les villes par les campagnes. Au pouvoir en 1949, Mao lance le Grand Bond en avant (1958), dont la famine fait des dizaines de millions de morts, puis la Révolution culturelle (1966–1976). Le maoïsme inspire des guérillas du tiers-monde et l'extrême gauche occidentale des années 1960–1970.",
+   "idees": [
+    "La paysannerie est la principale force révolutionnaire (rapport sur le Hunan, 1927)",
+    "Guerre populaire prolongée : encercler les villes par les campagnes",
+    "« Le pouvoir est au bout du fusil » (Mao, 1927)",
+    "Mobiliser les masses contre les « révisionnistes » du parti (Révolution culturelle, 1966)"
+   ],
+   "influences": [
+    "marxisme-leninisme"
+   ],
+   "oppositions": [],
+   "wiki": "Maoïsme"
+  },
+  {
+   "id": "marxisme-occidental",
+   "nom": "Marxisme occidental et théorie critique",
+   "famille": "pol-socialismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1923,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Francfort",
+     "pays": "Allemagne",
+     "lat": 50.11,
+     "lon": 8.682
+    },
+    {
+     "ville": "Turin",
+     "pays": "Italie",
+     "lat": 45.07,
+     "lon": 7.687
+    },
+    {
+     "ville": "New York",
+     "pays": "États-Unis",
+     "lat": 40.713,
+     "lon": -74.006
+    }
+   ],
+   "resume": "Après l'échec des révolutions en Europe de l'Ouest (1918–1923), des marxistes cherchent ce qui maintient le capitalisme : la culture, l'idéologie, la conscience. Lukács analyse la réification, Gramsci l'hégémonie culturelle, et l'École de Francfort (Horkheimer, Adorno, Marcuse) élabore une « théorie critique » de la raison instrumentale et de l'industrie culturelle. Marcuse devient une référence de la nouvelle gauche et de 1968 ; Habermas prolonge l'école vers une théorie de la démocratie délibérative.",
+   "idees": [
+    "La domination passe aussi par le consentement : l'hégémonie culturelle (Gramsci)",
+    "Réification : les rapports humains prennent la forme de rapports entre choses (Lukács, 1923)",
+    "Critique de la raison instrumentale et de l'« industrie culturelle » (Horkheimer et Adorno, 1947)",
+    "La société de consommation intègre et désamorce la contestation (Marcuse, 1964)"
+   ],
+   "influences": [
+    "marxisme"
+   ],
+   "oppositions": [],
+   "wiki": "Marxisme occidental"
+  },
+  {
+   "id": "anarchisme",
+   "nom": "Anarchisme",
+   "famille": "pol-anarchismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1840,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Saint-Imier",
+     "pays": "Suisse",
+     "lat": 47.153,
+     "lon": 6.996
+    },
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    }
+   ],
+   "resume": "En 1840, Proudhon est le premier à se dire anarchiste : la propriété capitaliste est un vol et l'État une domination à abolir. Bakounine fait de l'anarchisme un mouvement révolutionnaire opposé à Marx dans la Première Internationale (rupture de 1872). Kropotkine, Reclus, Malatesta et Emma Goldman développent un communisme libertaire fondé sur l'entraide, la libre fédération des communes et le refus de toute autorité imposée.",
+   "idees": [
+    "« La propriété, c'est le vol » (Proudhon, 1840)",
+    "Abolir l'État en même temps que le capitalisme, sans dictature du prolétariat (Bakounine)",
+    "Fédéralisme : libre association des individus, des communes et des métiers",
+    "L'entraide est un facteur d'évolution aussi puissant que la lutte (Kropotkine, 1902)"
+   ],
+   "influences": [
+    "premiers-socialismes"
+   ],
+   "oppositions": [
+    "marxisme"
+   ],
+   "wiki": "Anarchisme"
+  },
+  {
+   "id": "syndicalisme-revolutionnaire",
+   "nom": "Syndicalisme révolutionnaire et anarcho-syndicalisme",
+   "famille": "pol-anarchismes",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1895,
+   "fin": 1939,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Amiens",
+     "pays": "France",
+     "lat": 49.894,
+     "lon": 2.296
+    },
+    {
+     "ville": "Barcelone",
+     "pays": "Espagne",
+     "lat": 41.385,
+     "lon": 2.173
+    }
+   ],
+   "resume": "À la fin du XIXᵉ siècle, des militants anarchistes entrent dans les syndicats : la CGT française (1895), puis la CNT espagnole (1910). Le syndicat est à la fois l'outil de la lutte quotidienne et la cellule de la société future ; la grève générale doit renverser le capitalisme. La charte d'Amiens (1906) affirme l'indépendance syndicale à l'égard des partis. En Espagne, la CNT collectivise terres et usines pendant la guerre civile (1936–1939).",
+   "idees": [
+    "Le syndicat prépare l'émancipation intégrale des travailleurs (charte d'Amiens, 1906)",
+    "Action directe et grève générale plutôt que conquête électorale du pouvoir",
+    "Indépendance des syndicats à l'égard des partis politiques",
+    "Gestion directe de la production par les travailleurs (collectivisations espagnoles, 1936)"
+   ],
+   "influences": [
+    "anarchisme"
+   ],
+   "oppositions": [
+    "social-democratie"
+   ],
+   "wiki": "Syndicalisme révolutionnaire"
+  },
+  {
+   "id": "abolitionnisme",
+   "nom": "Abolitionnisme",
+   "famille": "pol-emancipations",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1787,
+   "fin": 1888,
+   "lieux": [
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    },
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Boston",
+     "pays": "États-Unis",
+     "lat": 42.36,
+     "lon": -71.059
+    },
+    {
+     "ville": "Port-au-Prince",
+     "pays": "Haïti",
+     "lat": 18.594,
+     "lon": -72.307
+    }
+   ],
+   "resume": "À la fin du XVIIIᵉ siècle naissent des sociétés pour l'abolition de la traite, à Londres en 1787 et à Paris avec la Société des amis des Noirs en 1788. La révolte des esclaves de Saint-Domingue (1791) mène à l'indépendance d'Haïti (1804). Récits d'anciens esclaves, pétitions et campagnes obtiennent l'abolition de la traite (Royaume-Uni, 1807), puis de l'esclavage : Royaume-Uni 1833, France 1848, États-Unis 1865, Brésil 1888.",
+   "idees": [
+    "L'esclavage viole l'égalité naturelle des êtres humains",
+    "Abolir d'abord la traite, puis l'esclavage lui-même",
+    "La parole des anciens esclaves comme arme politique (Equiano, Douglass)",
+    "La liberté conquise par la révolte : la révolution haïtienne (1791–1804)"
+   ],
+   "influences": [
+    "liberalisme-classique"
+   ],
+   "oppositions": [],
+   "wiki": "Abolitionnisme"
+  },
+  {
+   "id": "feminisme-droits",
+   "nom": "Féminisme : égalité des droits et suffrage",
+   "famille": "pol-emancipations",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1791,
+   "fin": 1945,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    },
+    {
+     "ville": "Seneca Falls",
+     "pays": "États-Unis",
+     "lat": 42.911,
+     "lon": -76.797
+    }
+   ],
+   "resume": "Dès la Révolution, Olympe de Gouges réclame pour les femmes les mêmes droits que pour les hommes, et Mary Wollstonecraft leur droit à l'éducation. Au XIXᵉ siècle, le mouvement s'organise : convention de Seneca Falls (1848), suffragistes et suffragettes britanniques, campagnes d'Hubertine Auclert en France. Le droit de vote est conquis peu à peu : Nouvelle-Zélande 1893, Royaume-Uni 1918, États-Unis 1920, France 1944.",
+   "idees": [
+    "« La femme naît libre et demeure égale à l'homme en droits » (Olympe de Gouges, 1791)",
+    "Les femmes ont droit à l'éducation et à la raison (Wollstonecraft, 1792)",
+    "Égalité civile : mariage, propriété, accès aux professions (Mill, 1869)",
+    "Conquérir le droit de vote, par la persuasion ou par l'action directe des suffragettes"
+   ],
+   "influences": [
+    "liberalisme-classique"
+   ],
+   "oppositions": [],
+   "wiki": "Histoire du féminisme"
+  },
+  {
+   "id": "feminismes-contemporains",
+   "nom": "Féminismes contemporains",
+   "famille": "pol-emancipations",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1949,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "New York",
+     "pays": "États-Unis",
+     "lat": 40.713,
+     "lon": -74.006
+    }
+   ],
+   "resume": "Avec Le Deuxième Sexe (1949), Simone de Beauvoir montre que la condition féminine est une construction sociale. Le féminisme dit de la deuxième vague, dans les années 1960–1970, porte la lutte sur le corps, la sexualité, la famille et le travail : contraception, avortement (loi Veil, 1975), égalité salariale, lutte contre les violences. Depuis, les féminismes se diversifient : intersectionnalité, études de genre, mouvement #MeToo (2017).",
+   "idees": [
+    "« On ne naît pas femme : on le devient » (Beauvoir, 1949)",
+    "« Le privé est politique » : famille, sexualité et travail domestique sont des enjeux de pouvoir",
+    "Disposer de son corps : contraception et avortement",
+    "Intersectionnalité : les dominations de sexe, de race et de classe se combinent (Crenshaw, 1989)"
+   ],
+   "influences": [
+    "feminisme-droits"
+   ],
+   "oppositions": [],
+   "wiki": "Féminisme"
+  },
+  {
+   "id": "anticolonialisme",
+   "nom": "Anticolonialisme",
+   "famille": "pol-emancipations",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1900,
+   "debutApprox": true,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "New Delhi",
+     "pays": "Inde",
+     "lat": 28.614,
+     "lon": 77.209
+    },
+    {
+     "ville": "Accra",
+     "pays": "Ghana",
+     "lat": 5.603,
+     "lon": -0.187
+    },
+    {
+     "ville": "Bandung",
+     "pays": "Indonésie",
+     "lat": -6.917,
+     "lon": 107.619
+    },
+    {
+     "ville": "Alger",
+     "pays": "Algérie",
+     "lat": 36.754,
+     "lon": 3.059
+    },
+    {
+     "ville": "Fort-de-France",
+     "pays": "Martinique",
+     "lat": 14.616,
+     "lon": -61.059
+    }
+   ],
+   "resume": "Face aux empires coloniaux, des mouvements réclament l'égalité puis l'indépendance : panafricanisme de Du Bois, non-violence de Gandhi en Inde, négritude de Césaire et Senghor, lutte armée au Viêt Nam et en Algérie. Après 1945, la décolonisation l'emporte : Inde (1947), Ghana (1957), Algérie (1962). La conférence de Bandung (1955) affirme la solidarité du tiers-monde, et Fanon analyse la violence coloniale et ses effets sur les colonisés.",
+   "idees": [
+    "Le droit des peuples colonisés à disposer d'eux-mêmes",
+    "Résistance non violente et désobéissance civile (Gandhi)",
+    "Négritude et panafricanisme : revaloriser les cultures africaines et unir les peuples noirs",
+    "La colonisation déshumanise le colonisé comme le colonisateur (Césaire, 1950 ; Fanon, 1961)"
+   ],
+   "influences": [
+    "marxisme",
+    "principe-des-nationalites"
+   ],
+   "oppositions": [],
+   "wiki": "Anticolonialisme"
+  },
+  {
+   "id": "droits-civiques",
+   "nom": "Mouvement des droits civiques",
+   "famille": "pol-emancipations",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1954,
+   "fin": 1968,
+   "lieux": [
+    {
+     "ville": "Montgomery",
+     "pays": "États-Unis",
+     "lat": 32.377,
+     "lon": -86.3
+    },
+    {
+     "ville": "Atlanta",
+     "pays": "États-Unis",
+     "lat": 33.749,
+     "lon": -84.388
+    },
+    {
+     "ville": "Washington",
+     "pays": "États-Unis",
+     "lat": 38.907,
+     "lon": -77.037
+    }
+   ],
+   "resume": "Dans le Sud des États-Unis, les Afro-Américains luttent contre la ségrégation raciale et pour le droit de vote : arrêt Brown de la Cour suprême (1954), boycott des bus de Montgomery (1955), marche sur Washington (1963). Martin Luther King en fait un mouvement de désobéissance civile non violente, tandis que Malcolm X puis le Black Power défendent l'autonomie et l'autodéfense. Le Civil Rights Act (1964) et le Voting Rights Act (1965) abolissent la ségrégation légale.",
+   "idees": [
+    "Désobéissance civile non violente contre des lois injustes (King, 1963)",
+    "Fin de la ségrégation dans les écoles, les transports et les lieux publics",
+    "Droit de vote effectif pour les Afro-Américains (Voting Rights Act, 1965)",
+    "Intégration (King) ou autonomie et Black Power (Malcolm X) : un débat interne au mouvement"
+   ],
+   "influences": [
+    "anticolonialisme",
+    "abolitionnisme"
+   ],
+   "oppositions": [],
+   "wiki": "Mouvement afro-américain des droits civiques"
+  },
+  {
+   "id": "ecologie-politique",
+   "nom": "Écologie politique",
+   "famille": "pol-emancipations",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1972,
+   "debutApprox": true,
+   "fin": null,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Karlsruhe",
+     "pays": "Allemagne",
+     "lat": 49.007,
+     "lon": 8.404
+    },
+    {
+     "ville": "Oslo",
+     "pays": "Norvège",
+     "lat": 59.913,
+     "lon": 10.752
+    }
+   ],
+   "resume": "Dans les années 1970, la critique de la société industrielle et de la croissance devient un projet politique. Après Printemps silencieux de Rachel Carson (1962) et le rapport au Club de Rome (1972), André Gorz, Ivan Illich, René Dumont ou Murray Bookchin lient protection de la nature, autonomie et justice sociale. Les partis verts naissent : candidature de René Dumont à la présidentielle française (1974), Die Grünen en Allemagne (1980).",
+   "idees": [
+    "Une croissance infinie est impossible dans un monde fini",
+    "Autonomie, outils conviviaux et réduction du temps de travail (Illich, Gorz)",
+    "Écologie sociale : dominer la nature prolonge la domination entre humains (Bookchin)",
+    "Agir de sorte que nos actes restent compatibles avec la permanence d'une vie humaine sur terre (Jonas, 1979)"
+   ],
+   "influences": [
+    "economie-ecologique",
+    "anarchisme"
+   ],
+   "oppositions": [],
+   "wiki": "Écologie politique"
+  },
+  {
+   "id": "marxisme",
+   "autresFamilles": [
+    "pol-socialismes"
+   ],
+   "domaines": [
+    "economie",
+    "politique"
+   ]
+  },
+  {
+   "id": "premiers-socialismes",
+   "autresFamilles": [
+    "pol-socialismes"
+   ],
+   "domaines": [
+    "economie",
+    "politique"
+   ]
+  }
+ ],
+ "personnes": [
+  {
+   "id": "nicolas-machiavel",
+   "nom": "Nicolas Machiavel",
+   "naissance": 1469,
+   "mort": 1527,
+   "pays": "Italie",
+   "courants": [
+    "realisme-politique",
+    "republicanisme-classique"
+   ],
+   "resume": "Secrétaire de la République de Florence ; fonde la pensée politique moderne avec Le Prince et les Discours sur Tite-Live."
+  },
+  {
+   "id": "giovanni-botero",
+   "nom": "Giovanni Botero",
+   "naissance": 1544,
+   "mort": 1617,
+   "pays": "Italie",
+   "courants": [
+    "realisme-politique"
+   ],
+   "influences": [
+    "jean-bodin"
+   ],
+   "resume": "Ancien jésuite piémontais ; popularise l'expression « raison d'État » (1589)."
+  },
+  {
+   "id": "richelieu",
+   "nom": "Cardinal de Richelieu",
+   "naissance": 1585,
+   "mort": 1642,
+   "pays": "France",
+   "courants": [
+    "realisme-politique",
+    "absolutisme"
+   ],
+   "resume": "Principal ministre de Louis XIII ; fait primer la raison d'État et renforce le pouvoir royal.",
+   "wiki": "Armand Jean du Plessis de Richelieu"
+  },
+  {
+   "id": "hans-morgenthau",
+   "nom": "Hans Morgenthau",
+   "naissance": 1904,
+   "mort": 1980,
+   "pays": "États-Unis",
+   "courants": [
+    "realisme-politique"
+   ],
+   "influences": [
+    "max-weber",
+    "carl-schmitt"
+   ],
+   "resume": "Juriste allemand émigré à Chicago ; fondateur de l'école réaliste des relations internationales."
+  },
+  {
+   "id": "henry-kissinger",
+   "nom": "Henry Kissinger",
+   "naissance": 1923,
+   "mort": 2023,
+   "pays": "États-Unis",
+   "courants": [
+    "realisme-politique"
+   ],
+   "influences": [
+    "hans-morgenthau"
+   ],
+   "resume": "Conseiller puis secrétaire d'État de Nixon ; incarne la Realpolitik américaine (détente, ouverture à la Chine)."
+  },
+  {
+   "id": "francois-hotman",
+   "nom": "François Hotman",
+   "naissance": 1524,
+   "mort": 1590,
+   "pays": "France",
+   "courants": [
+    "monarchomaques"
+   ],
+   "resume": "Juriste protestant ; sa Francogallia oppose à l'absolutisme une ancienne constitution du royaume."
+  },
+  {
+   "id": "theodore-de-beze",
+   "nom": "Théodore de Bèze",
+   "naissance": 1519,
+   "mort": 1605,
+   "pays": "France",
+   "courants": [
+    "monarchomaques"
+   ],
+   "resume": "Successeur de Calvin à Genève ; justifie la résistance des magistrats au tyran."
+  },
+  {
+   "id": "george-buchanan",
+   "nom": "George Buchanan",
+   "naissance": 1506,
+   "mort": 1582,
+   "pays": "Écosse",
+   "courants": [
+    "monarchomaques"
+   ],
+   "resume": "Humaniste, précepteur du jeune Jacques VI ; soutient que le peuple peut déposer un roi tyrannique."
+  },
+  {
+   "id": "philippe-duplessis-mornay",
+   "nom": "Philippe Duplessis-Mornay",
+   "naissance": 1549,
+   "mort": 1623,
+   "pays": "France",
+   "courants": [
+    "monarchomaques"
+   ],
+   "influences": [
+    "theodore-de-beze",
+    "francois-hotman"
+   ],
+   "resume": "Conseiller protestant d'Henri de Navarre ; auteur présumé des Vindiciae contra tyrannos."
+  },
+  {
+   "id": "jacques-vi-ier",
+   "nom": "Jacques VI et Iᵉʳ",
+   "naissance": 1566,
+   "mort": 1625,
+   "pays": "Écosse",
+   "courants": [
+    "absolutisme"
+   ],
+   "resume": "Roi d'Écosse puis d'Angleterre (1603) ; théoricien de la monarchie de droit divin.",
+   "wiki": "Jacques Ier (roi d'Angleterre)"
+  },
+  {
+   "id": "robert-filmer",
+   "nom": "Robert Filmer",
+   "naissance": 1588,
+   "naissanceApprox": true,
+   "mort": 1653,
+   "pays": "Angleterre",
+   "courants": [
+    "absolutisme"
+   ],
+   "influences": [
+    "jean-bodin"
+   ],
+   "resume": "Fonde le pouvoir royal sur l'autorité paternelle d'Adam ; Locke le réfute."
+  },
+  {
+   "id": "bossuet",
+   "nom": "Jacques-Bénigne Bossuet",
+   "naissance": 1627,
+   "mort": 1704,
+   "pays": "France",
+   "courants": [
+    "absolutisme"
+   ],
+   "resume": "Évêque de Meaux et précepteur du Dauphin ; théoricien de la monarchie de droit divin."
+  },
+  {
+   "id": "louis-xiv",
+   "nom": "Louis XIV",
+   "naissance": 1638,
+   "mort": 1715,
+   "pays": "France",
+   "courants": [
+    "absolutisme"
+   ],
+   "resume": "Roi de France de 1643 à 1715 ; incarne la monarchie absolue à Versailles."
+  },
+  {
+   "id": "hugo-grotius",
+   "nom": "Hugo Grotius",
+   "naissance": 1583,
+   "mort": 1645,
+   "pays": "Pays-Bas",
+   "courants": [
+    "droit-naturel-moderne"
+   ],
+   "influences": [
+    "francisco-de-vitoria"
+   ],
+   "resume": "Juriste hollandais ; père du droit international moderne."
+  },
+  {
+   "id": "samuel-von-pufendorf",
+   "nom": "Samuel von Pufendorf",
+   "naissance": 1632,
+   "mort": 1694,
+   "pays": "Allemagne",
+   "courants": [
+    "droit-naturel-moderne"
+   ],
+   "influences": [
+    "hugo-grotius",
+    "thomas-hobbes"
+   ],
+   "resume": "Professeur à Heidelberg puis à Lund ; systématise le droit naturel et les devoirs de l'homme."
+  },
+  {
+   "id": "emer-de-vattel",
+   "nom": "Emer de Vattel",
+   "naissance": 1714,
+   "mort": 1767,
+   "pays": "Suisse",
+   "courants": [
+    "droit-naturel-moderne"
+   ],
+   "influences": [
+    "hugo-grotius",
+    "samuel-von-pufendorf"
+   ],
+   "resume": "Diplomate neuchâtelois ; son Droit des gens fait référence chez les diplomates et les révolutionnaires américains."
+  },
+  {
+   "id": "thomas-hobbes",
+   "nom": "Thomas Hobbes",
+   "naissance": 1588,
+   "mort": 1679,
+   "pays": "Angleterre",
+   "courants": [
+    "contractualisme"
+   ],
+   "influences": [
+    "jean-bodin",
+    "hugo-grotius"
+   ],
+   "resume": "Philosophe de la guerre civile anglaise ; fonde la souveraineté absolue sur un contrat né de la peur."
+  },
+  {
+   "id": "john-locke",
+   "nom": "John Locke",
+   "naissance": 1632,
+   "mort": 1704,
+   "pays": "Angleterre",
+   "courants": [
+    "contractualisme",
+    "liberalisme-classique"
+   ],
+   "influences": [
+    "hugo-grotius",
+    "thomas-hobbes",
+    "samuel-von-pufendorf"
+   ],
+   "resume": "Médecin et philosophe ; théoricien des droits naturels, du gouvernement limité et de la tolérance."
+  },
+  {
+   "id": "jean-jacques-rousseau",
+   "nom": "Jean-Jacques Rousseau",
+   "naissance": 1712,
+   "mort": 1778,
+   "pays": "Suisse",
+   "courants": [
+    "contractualisme",
+    "republicanisme-classique",
+    "lumieres-litteraires"
+   ],
+   "influences": [
+    "thomas-hobbes",
+    "john-locke",
+    "montesquieu",
+    "nicolas-machiavel"
+   ],
+   "resume": "« Citoyen de Genève » ; pense la souveraineté du peuple et la volonté générale."
+  },
+  {
+   "id": "montesquieu",
+   "nom": "Montesquieu",
+   "naissance": 1689,
+   "mort": 1755,
+   "pays": "France",
+   "courants": [
+    "liberalisme-classique",
+    "lumieres-litteraires"
+   ],
+   "influences": [
+    "john-locke",
+    "jean-bodin",
+    "nicolas-machiavel"
+   ],
+   "resume": "Magistrat bordelais ; théorise la séparation des pouvoirs dans De l'esprit des lois."
+  },
+  {
+   "id": "voltaire",
+   "nom": "Voltaire",
+   "naissance": 1694,
+   "mort": 1778,
+   "pays": "France",
+   "courants": [
+    "liberalisme-classique",
+    "lumieres-litteraires"
+   ],
+   "influences": [
+    "john-locke"
+   ],
+   "resume": "Écrivain des Lumières ; combat l'intolérance religieuse et l'arbitraire (affaire Calas)."
+  },
+  {
+   "id": "germaine-de-stael",
+   "nom": "Germaine de Staël",
+   "naissance": 1766,
+   "mort": 1817,
+   "pays": "France",
+   "courants": [
+    "liberalisme-classique",
+    "romantisme-litteraire"
+   ],
+   "influences": [
+    "jean-jacques-rousseau",
+    "montesquieu"
+   ],
+   "resume": "Romancière et essayiste, opposante à Napoléon ; inspire le libéralisme de la Restauration."
+  },
+  {
+   "id": "benjamin-constant",
+   "nom": "Benjamin Constant",
+   "naissance": 1767,
+   "mort": 1830,
+   "pays": "France",
+   "courants": [
+    "liberalisme-classique",
+    "romantisme-litteraire"
+   ],
+   "influences": [
+    "montesquieu",
+    "germaine-de-stael"
+   ],
+   "resume": "Écrivain et député né à Lausanne ; théoricien de la liberté des Modernes et du régime représentatif."
+  },
+  {
+   "id": "francois-guizot",
+   "nom": "François Guizot",
+   "naissance": 1787,
+   "mort": 1874,
+   "pays": "France",
+   "courants": [
+    "liberalisme-classique"
+   ],
+   "resume": "Historien et chef du gouvernement sous Louis-Philippe ; libéral conservateur, attaché au suffrage censitaire."
+  },
+  {
+   "id": "alexis-de-tocqueville",
+   "nom": "Alexis de Tocqueville",
+   "naissance": 1805,
+   "mort": 1859,
+   "pays": "France",
+   "courants": [
+    "liberalisme-classique"
+   ],
+   "influences": [
+    "montesquieu",
+    "francois-guizot",
+    "jean-jacques-rousseau"
+   ],
+   "resume": "Magistrat et député ; analyse la démocratie américaine et le risque d'une tyrannie de la majorité."
+  },
+  {
+   "id": "thomas-hill-green",
+   "nom": "Thomas Hill Green",
+   "naissance": 1836,
+   "mort": 1882,
+   "pays": "Angleterre",
+   "courants": [
+    "liberalisme-social"
+   ],
+   "resume": "Philosophe d'Oxford ; définit la liberté comme capacité positive de se réaliser."
+  },
+  {
+   "id": "leonard-hobhouse",
+   "nom": "Leonard Hobhouse",
+   "naissance": 1864,
+   "mort": 1929,
+   "pays": "Angleterre",
+   "courants": [
+    "liberalisme-social"
+   ],
+   "influences": [
+    "thomas-hill-green",
+    "john-stuart-mill"
+   ],
+   "resume": "Sociologue ; théoricien du nouveau libéralisme dans Liberalism (1911)."
+  },
+  {
+   "id": "john-a-hobson",
+   "nom": "John A. Hobson",
+   "naissance": 1858,
+   "mort": 1940,
+   "pays": "Angleterre",
+   "courants": [
+    "liberalisme-social"
+   ],
+   "resume": "Économiste hétérodoxe ; critique la sous-consommation et l'impérialisme (1902)."
+  },
+  {
+   "id": "david-lloyd-george",
+   "nom": "David Lloyd George",
+   "naissance": 1863,
+   "mort": 1945,
+   "pays": "Pays de Galles",
+   "courants": [
+    "liberalisme-social"
+   ],
+   "resume": "Chancelier de l'Échiquier puis Premier ministre ; « budget du peuple » de 1909 et assurance nationale de 1911."
+  },
+  {
+   "id": "william-beveridge",
+   "nom": "William Beveridge",
+   "naissance": 1879,
+   "mort": 1963,
+   "pays": "Angleterre",
+   "courants": [
+    "liberalisme-social"
+   ],
+   "influences": [
+    "sidney-webb",
+    "beatrice-webb"
+   ],
+   "resume": "Économiste libéral ; son rapport de 1942 fonde l'État-providence britannique."
+  },
+  {
+   "id": "walter-lippmann",
+   "nom": "Walter Lippmann",
+   "naissance": 1889,
+   "mort": 1974,
+   "pays": "États-Unis",
+   "courants": [
+    "neoliberalisme"
+   ],
+   "resume": "Journaliste ; son livre La Cité libre suscite le colloque de Paris de 1938."
+  },
+  {
+   "id": "louis-rougier",
+   "nom": "Louis Rougier",
+   "naissance": 1889,
+   "mort": 1982,
+   "pays": "France",
+   "courants": [
+    "neoliberalisme"
+   ],
+   "influences": [
+    "walter-lippmann"
+   ],
+   "resume": "Philosophe ; organise le colloque Walter Lippmann à Paris en 1938."
+  },
+  {
+   "id": "margaret-thatcher",
+   "nom": "Margaret Thatcher",
+   "naissance": 1925,
+   "mort": 2013,
+   "pays": "Angleterre",
+   "courants": [
+    "neoliberalisme"
+   ],
+   "influences": [
+    "friedrich-hayek",
+    "milton-friedman"
+   ],
+   "resume": "Première ministre britannique de 1979 à 1990 ; privatisations et affrontement avec les syndicats."
+  },
+  {
+   "id": "ronald-reagan",
+   "nom": "Ronald Reagan",
+   "naissance": 1911,
+   "mort": 2004,
+   "pays": "États-Unis",
+   "courants": [
+    "neoliberalisme"
+   ],
+   "influences": [
+    "milton-friedman",
+    "friedrich-hayek"
+   ],
+   "resume": "Président des États-Unis de 1981 à 1989 ; baisses d'impôts et déréglementation."
+  },
+  {
+   "id": "john-rawls",
+   "nom": "John Rawls",
+   "naissance": 1921,
+   "mort": 2002,
+   "pays": "États-Unis",
+   "courants": [
+    "liberalisme-egalitaire"
+   ],
+   "influences": [
+    "john-locke",
+    "jean-jacques-rousseau"
+   ],
+   "resume": "Philosophe de Harvard ; sa Théorie de la justice renouvelle la philosophie politique."
+  },
+  {
+   "id": "ronald-dworkin",
+   "nom": "Ronald Dworkin",
+   "naissance": 1931,
+   "mort": 2013,
+   "pays": "États-Unis",
+   "courants": [
+    "liberalisme-egalitaire"
+   ],
+   "influences": [
+    "john-rawls"
+   ],
+   "resume": "Juriste et philosophe ; défend l'égale considération due à chacun et les droits comme « atouts »."
+  },
+  {
+   "id": "amartya-sen",
+   "nom": "Amartya Sen",
+   "naissance": 1933,
+   "mort": null,
+   "pays": "Inde",
+   "courants": [
+    "liberalisme-egalitaire"
+   ],
+   "influences": [
+    "john-rawls",
+    "adam-smith"
+   ],
+   "resume": "Économiste et philosophe, prix Nobel d'économie 1998 ; fonde l'approche par les capabilités."
+  },
+  {
+   "id": "martha-nussbaum",
+   "nom": "Martha Nussbaum",
+   "naissance": 1947,
+   "mort": null,
+   "pays": "États-Unis",
+   "courants": [
+    "liberalisme-egalitaire"
+   ],
+   "influences": [
+    "amartya-sen",
+    "john-rawls"
+   ],
+   "resume": "Philosophe ; dresse une liste des capabilités humaines fondamentales."
+  },
+  {
+   "id": "ayn-rand",
+   "nom": "Ayn Rand",
+   "naissance": 1905,
+   "mort": 1982,
+   "pays": "États-Unis",
+   "courants": [
+    "libertarianisme"
+   ],
+   "resume": "Romancière née à Saint-Pétersbourg ; exalte l'individualisme et l'égoïsme rationnel."
+  },
+  {
+   "id": "robert-nozick",
+   "nom": "Robert Nozick",
+   "naissance": 1938,
+   "mort": 2002,
+   "pays": "États-Unis",
+   "courants": [
+    "libertarianisme"
+   ],
+   "influences": [
+    "john-locke",
+    "murray-rothbard"
+   ],
+   "resume": "Philosophe de Harvard ; défend l'État minimal contre Rawls."
+  },
+  {
+   "id": "david-friedman",
+   "nom": "David Friedman",
+   "naissance": 1945,
+   "mort": null,
+   "pays": "États-Unis",
+   "courants": [
+    "libertarianisme"
+   ],
+   "influences": [
+    "milton-friedman"
+   ],
+   "resume": "Économiste, fils de Milton Friedman ; théoricien de l'anarcho-capitalisme.",
+   "wiki": "David D. Friedman"
+  },
+  {
+   "id": "james-harrington",
+   "nom": "James Harrington",
+   "naissance": 1611,
+   "mort": 1677,
+   "pays": "Angleterre",
+   "courants": [
+    "republicanisme-classique"
+   ],
+   "influences": [
+    "nicolas-machiavel"
+   ],
+   "resume": "Penseur républicain ; lie la liberté politique à la répartition des terres dans Oceana."
+  },
+  {
+   "id": "john-milton",
+   "nom": "John Milton",
+   "naissance": 1608,
+   "mort": 1674,
+   "pays": "Angleterre",
+   "courants": [
+    "republicanisme-classique",
+    "poesie-baroque"
+   ],
+   "influences": [
+    "nicolas-machiavel",
+    "george-buchanan"
+   ],
+   "resume": "Poète du Paradis perdu ; défend la liberté de la presse et la république anglaise."
+  },
+  {
+   "id": "algernon-sidney",
+   "nom": "Algernon Sidney",
+   "naissance": 1623,
+   "mort": 1683,
+   "pays": "Angleterre",
+   "courants": [
+    "republicanisme-classique"
+   ],
+   "influences": [
+    "nicolas-machiavel"
+   ],
+   "resume": "Républicain anglais exécuté pour complot ; ses Discourses inspirent les révolutionnaires américains."
+  },
+  {
+   "id": "thomas-paine",
+   "nom": "Thomas Paine",
+   "naissance": 1737,
+   "mort": 1809,
+   "pays": "Angleterre",
+   "courants": [
+    "republicanisme-classique"
+   ],
+   "resume": "Pamphlétaire des révolutions américaine et française (Le Sens commun, Les Droits de l'homme)."
+  },
+  {
+   "id": "thomas-jefferson",
+   "nom": "Thomas Jefferson",
+   "naissance": 1743,
+   "mort": 1826,
+   "pays": "États-Unis",
+   "courants": [
+    "republicanisme-classique"
+   ],
+   "influences": [
+    "john-locke",
+    "algernon-sidney"
+   ],
+   "resume": "Rédacteur de la Déclaration d'indépendance, président des États-Unis de 1801 à 1809."
+  },
+  {
+   "id": "john-lilburne",
+   "nom": "John Lilburne",
+   "naissance": 1614,
+   "naissanceApprox": true,
+   "mort": 1657,
+   "pays": "Angleterre",
+   "courants": [
+    "niveleurs"
+   ],
+   "resume": "Pamphlétaire surnommé « Free-born John », figure de proue des Niveleurs."
+  },
+  {
+   "id": "william-walwyn",
+   "nom": "William Walwyn",
+   "naissance": 1600,
+   "mort": 1681,
+   "pays": "Angleterre",
+   "courants": [
+    "niveleurs"
+   ],
+   "resume": "Marchand et pamphlétaire niveleur ; défenseur de la tolérance religieuse."
+  },
+  {
+   "id": "james-madison",
+   "nom": "James Madison",
+   "naissance": 1751,
+   "mort": 1836,
+   "pays": "États-Unis",
+   "courants": [
+    "federalistes"
+   ],
+   "influences": [
+    "montesquieu",
+    "david-hume"
+   ],
+   "resume": "« Père de la Constitution », coauteur du Fédéraliste, président de 1809 à 1817."
+  },
+  {
+   "id": "alexander-hamilton",
+   "nom": "Alexander Hamilton",
+   "naissance": 1755,
+   "naissanceApprox": true,
+   "mort": 1804,
+   "pays": "États-Unis",
+   "courants": [
+    "federalistes"
+   ],
+   "influences": [
+    "david-hume"
+   ],
+   "resume": "Coauteur du Fédéraliste et premier secrétaire au Trésor ; partisan d'un pouvoir fédéral fort."
+  },
+  {
+   "id": "john-jay",
+   "nom": "John Jay",
+   "naissance": 1745,
+   "mort": 1829,
+   "pays": "États-Unis",
+   "courants": [
+    "federalistes"
+   ],
+   "resume": "Diplomate, coauteur du Fédéraliste et premier président de la Cour suprême."
+  },
+  {
+   "id": "maximilien-de-robespierre",
+   "nom": "Maximilien de Robespierre",
+   "naissance": 1758,
+   "mort": 1794,
+   "pays": "France",
+   "courants": [
+    "jacobinisme"
+   ],
+   "influences": [
+    "jean-jacques-rousseau"
+   ],
+   "resume": "Avocat d'Arras, chef des Jacobins ; domine le Comité de salut public pendant la Terreur."
+  },
+  {
+   "id": "saint-just",
+   "nom": "Louis Antoine de Saint-Just",
+   "naissance": 1767,
+   "mort": 1794,
+   "pays": "France",
+   "courants": [
+    "jacobinisme"
+   ],
+   "influences": [
+    "jean-jacques-rousseau",
+    "maximilien-de-robespierre"
+   ],
+   "resume": "Député montagnard et membre du Comité de salut public, guillotiné avec Robespierre."
+  },
+  {
+   "id": "georges-danton",
+   "nom": "Georges Danton",
+   "naissance": 1759,
+   "mort": 1794,
+   "pays": "France",
+   "courants": [
+    "jacobinisme"
+   ],
+   "resume": "Tribun de la Révolution, ministre de la Justice en 1792 ; guillotiné pour avoir réclamé l'indulgence."
+  },
+  {
+   "id": "leon-gambetta",
+   "nom": "Léon Gambetta",
+   "naissance": 1838,
+   "mort": 1882,
+   "pays": "France",
+   "courants": [
+    "radicalisme-republicain"
+   ],
+   "resume": "Avocat et tribun ; candidat du programme de Belleville, l'un des fondateurs de la IIIᵉ République."
+  },
+  {
+   "id": "jules-ferry",
+   "nom": "Jules Ferry",
+   "naissance": 1832,
+   "mort": 1893,
+   "pays": "France",
+   "courants": [
+    "radicalisme-republicain"
+   ],
+   "resume": "Ministre républicain des lois scolaires de 1881–1882, mais aussi de l'expansion coloniale."
+  },
+  {
+   "id": "georges-clemenceau",
+   "nom": "Georges Clemenceau",
+   "naissance": 1841,
+   "mort": 1929,
+   "pays": "France",
+   "courants": [
+    "radicalisme-republicain"
+   ],
+   "influences": [
+    "john-stuart-mill"
+   ],
+   "resume": "Chef radical et dreyfusard, président du Conseil pendant la Grande Guerre."
+  },
+  {
+   "id": "ferdinand-buisson",
+   "nom": "Ferdinand Buisson",
+   "naissance": 1841,
+   "mort": 1932,
+   "pays": "France",
+   "courants": [
+    "radicalisme-republicain"
+   ],
+   "resume": "Pédagogue, artisan de l'école laïque ; prix Nobel de la paix 1927."
+  },
+  {
+   "id": "leon-bourgeois",
+   "nom": "Léon Bourgeois",
+   "naissance": 1851,
+   "mort": 1925,
+   "pays": "France",
+   "courants": [
+    "radicalisme-republicain"
+   ],
+   "resume": "Président du Conseil radical ; théoricien du solidarisme, prix Nobel de la paix 1920."
+  },
+  {
+   "id": "jga-pocock",
+   "nom": "J. G. A. Pocock",
+   "naissance": 1924,
+   "mort": 2023,
+   "pays": "Nouvelle-Zélande",
+   "courants": [
+    "neo-republicanisme"
+   ],
+   "resume": "Historien ; retrace dans Le Moment machiavélien la tradition républicaine atlantique."
+  },
+  {
+   "id": "quentin-skinner",
+   "nom": "Quentin Skinner",
+   "naissance": 1940,
+   "mort": null,
+   "pays": "Angleterre",
+   "courants": [
+    "neo-republicanisme"
+   ],
+   "influences": [
+    "jga-pocock"
+   ],
+   "resume": "Historien de Cambridge ; oppose la liberté républicaine à la liberté libérale."
+  },
+  {
+   "id": "philip-pettit",
+   "nom": "Philip Pettit",
+   "naissance": 1945,
+   "mort": null,
+   "pays": "Irlande",
+   "courants": [
+    "neo-republicanisme"
+   ],
+   "influences": [
+    "quentin-skinner"
+   ],
+   "resume": "Philosophe ; théorise la liberté comme non-domination."
+  },
+  {
+   "id": "johann-gottfried-herder",
+   "nom": "Johann Gottfried Herder",
+   "naissance": 1744,
+   "mort": 1803,
+   "pays": "Allemagne",
+   "courants": [
+    "principe-des-nationalites",
+    "sturm-und-drang"
+   ],
+   "influences": [
+    "jean-jacques-rousseau",
+    "montesquieu"
+   ],
+   "resume": "Philosophe ; chaque peuple a un esprit propre (Volksgeist), exprimé par sa langue."
+  },
+  {
+   "id": "johann-gottlieb-fichte",
+   "nom": "Johann Gottlieb Fichte",
+   "naissance": 1762,
+   "mort": 1814,
+   "pays": "Allemagne",
+   "courants": [
+    "principe-des-nationalites"
+   ],
+   "influences": [
+    "jean-jacques-rousseau",
+    "johann-gottfried-herder"
+   ],
+   "resume": "Philosophe ; ses Discours à la nation allemande appellent au réveil national contre Napoléon."
+  },
+  {
+   "id": "giuseppe-mazzini",
+   "nom": "Giuseppe Mazzini",
+   "naissance": 1805,
+   "mort": 1872,
+   "pays": "Italie",
+   "courants": [
+    "principe-des-nationalites"
+   ],
+   "resume": "Fondateur de la Jeune Italie ; apôtre d'une Italie unie et républicaine."
+  },
+  {
+   "id": "ernest-renan",
+   "nom": "Ernest Renan",
+   "naissance": 1823,
+   "mort": 1892,
+   "pays": "France",
+   "courants": [
+    "principe-des-nationalites"
+   ],
+   "resume": "Historien ; définit la nation par la volonté de vivre ensemble (1882)."
+  },
+  {
+   "id": "woodrow-wilson",
+   "nom": "Woodrow Wilson",
+   "naissance": 1856,
+   "mort": 1924,
+   "pays": "États-Unis",
+   "courants": [
+    "principe-des-nationalites"
+   ],
+   "influences": [
+    "edmund-burke"
+   ],
+   "resume": "Président des États-Unis ; ses Quatorze Points (1918) défendent le droit des peuples à disposer d'eux-mêmes."
+  },
+  {
+   "id": "maurice-barres",
+   "nom": "Maurice Barrès",
+   "naissance": 1862,
+   "mort": 1923,
+   "pays": "France",
+   "courants": [
+    "nationalisme-integral"
+   ],
+   "influences": [
+    "ernest-renan"
+   ],
+   "resume": "Écrivain antidreyfusard ; chantre de l'enracinement et du culte de « la terre et les morts »."
+  },
+  {
+   "id": "charles-maurras",
+   "nom": "Charles Maurras",
+   "naissance": 1868,
+   "mort": 1952,
+   "pays": "France",
+   "courants": [
+    "nationalisme-integral"
+   ],
+   "influences": [
+    "joseph-de-maistre",
+    "louis-de-bonald",
+    "maurice-barres"
+   ],
+   "resume": "Doctrinaire de l'Action française ; condamné en 1945 pour intelligence avec l'ennemi."
+  },
+  {
+   "id": "leon-daudet",
+   "nom": "Léon Daudet",
+   "naissance": 1867,
+   "mort": 1942,
+   "pays": "France",
+   "courants": [
+    "nationalisme-integral"
+   ],
+   "influences": [
+    "charles-maurras"
+   ],
+   "resume": "Journaliste et polémiste, cofondateur du quotidien L'Action française."
+  },
+  {
+   "id": "oswald-spengler",
+   "nom": "Oswald Spengler",
+   "naissance": 1880,
+   "mort": 1936,
+   "pays": "Allemagne",
+   "courants": [
+    "revolution-conservatrice"
+   ],
+   "resume": "Philosophe de l'histoire ; annonce Le Déclin de l'Occident."
+  },
+  {
+   "id": "arthur-moeller-van-den-bruck",
+   "nom": "Arthur Moeller van den Bruck",
+   "naissance": 1876,
+   "mort": 1925,
+   "pays": "Allemagne",
+   "courants": [
+    "revolution-conservatrice"
+   ],
+   "resume": "Essayiste ; son livre Le Troisième Reich (1923) fournit un slogan aux nazis."
+  },
+  {
+   "id": "ernst-junger",
+   "nom": "Ernst Jünger",
+   "naissance": 1895,
+   "mort": 1998,
+   "pays": "Allemagne",
+   "courants": [
+    "revolution-conservatrice"
+   ],
+   "resume": "Écrivain ; exalte l'expérience de la guerre dans Orages d'acier, puis prend ses distances avec le nazisme."
+  },
+  {
+   "id": "carl-schmitt",
+   "nom": "Carl Schmitt",
+   "naissance": 1888,
+   "mort": 1985,
+   "pays": "Allemagne",
+   "courants": [
+    "revolution-conservatrice"
+   ],
+   "influences": [
+    "thomas-hobbes",
+    "juan-donoso-cortes",
+    "max-weber"
+   ],
+   "resume": "Juriste ; théoricien de la souveraineté et de l'exception, rallié au nazisme en 1933."
+  },
+  {
+   "id": "benito-mussolini",
+   "nom": "Benito Mussolini",
+   "naissance": 1883,
+   "mort": 1945,
+   "pays": "Italie",
+   "courants": [
+    "fascisme"
+   ],
+   "influences": [
+    "georges-sorel",
+    "gabriele-dannunzio",
+    "nicolas-machiavel",
+    "giovanni-gentile"
+   ],
+   "resume": "Ancien socialiste, fondateur du fascisme ; chef du gouvernement italien de 1922 à 1943, dictateur à partir de 1925."
+  },
+  {
+   "id": "giovanni-gentile",
+   "nom": "Giovanni Gentile",
+   "naissance": 1875,
+   "mort": 1944,
+   "pays": "Italie",
+   "courants": [
+    "fascisme"
+   ],
+   "resume": "Philosophe néo-hégélien ; principal idéologue du fascisme et coauteur de sa Doctrine."
+  },
+  {
+   "id": "gabriele-dannunzio",
+   "nom": "Gabriele D'Annunzio",
+   "naissance": 1863,
+   "mort": 1938,
+   "pays": "Italie",
+   "courants": [
+    "fascisme",
+    "symbolisme-litteraire"
+   ],
+   "resume": "Poète nationaliste ; son occupation de Fiume (1919–1920) préfigure le style fasciste."
+  },
+  {
+   "id": "adolf-hitler",
+   "nom": "Adolf Hitler",
+   "naissance": 1889,
+   "mort": 1945,
+   "pays": "Autriche",
+   "courants": [
+    "nazisme"
+   ],
+   "influences": [
+    "benito-mussolini",
+    "alfred-rosenberg"
+   ],
+   "resume": "Chef du parti nazi, maître de l'Allemagne de 1933 à 1945 ; responsable de la guerre et de la Shoah."
+  },
+  {
+   "id": "alfred-rosenberg",
+   "nom": "Alfred Rosenberg",
+   "naissance": 1893,
+   "mort": 1946,
+   "pays": "Allemagne",
+   "courants": [
+    "nazisme"
+   ],
+   "resume": "Idéologue raciste du parti nazi ; condamné à mort à Nuremberg."
+  },
+  {
+   "id": "jean-marie-le-pen",
+   "nom": "Jean-Marie Le Pen",
+   "naissance": 1928,
+   "mort": 2025,
+   "pays": "France",
+   "courants": [
+    "national-populisme"
+   ],
+   "resume": "Fondateur du Front national, qu'il préside de 1972 à 2011."
+  },
+  {
+   "id": "jorg-haider",
+   "nom": "Jörg Haider",
+   "naissance": 1950,
+   "mort": 2008,
+   "pays": "Autriche",
+   "courants": [
+    "national-populisme"
+   ],
+   "resume": "Chef du FPÖ autrichien, qui obtient 27 % des voix en 1999 et entre au gouvernement en 2000."
+  },
+  {
+   "id": "edmund-burke",
+   "nom": "Edmund Burke",
+   "naissance": 1729,
+   "mort": 1797,
+   "pays": "Irlande",
+   "courants": [
+    "conservatisme"
+   ],
+   "influences": [
+    "montesquieu"
+   ],
+   "resume": "Député whig ; ses Réflexions sur la Révolution de France fondent le conservatisme moderne."
+  },
+  {
+   "id": "benjamin-disraeli",
+   "nom": "Benjamin Disraeli",
+   "naissance": 1804,
+   "mort": 1881,
+   "pays": "Angleterre",
+   "courants": [
+    "conservatisme"
+   ],
+   "influences": [
+    "edmund-burke"
+   ],
+   "resume": "Romancier et Premier ministre ; promoteur d'un conservatisme social, celui de la « nation unique »."
+  },
+  {
+   "id": "michael-oakeshott",
+   "nom": "Michael Oakeshott",
+   "naissance": 1901,
+   "mort": 1990,
+   "pays": "Angleterre",
+   "courants": [
+    "conservatisme"
+   ],
+   "influences": [
+    "thomas-hobbes"
+   ],
+   "resume": "Philosophe ; critique le « rationalisme en politique »."
+  },
+  {
+   "id": "roger-scruton",
+   "nom": "Roger Scruton",
+   "naissance": 1944,
+   "mort": 2020,
+   "pays": "Angleterre",
+   "courants": [
+    "conservatisme"
+   ],
+   "influences": [
+    "edmund-burke",
+    "michael-oakeshott"
+   ],
+   "resume": "Philosophe ; défend un conservatisme culturel attaché au foyer, à la nation et à la tradition."
+  },
+  {
+   "id": "joseph-de-maistre",
+   "nom": "Joseph de Maistre",
+   "naissance": 1753,
+   "mort": 1821,
+   "pays": "Savoie",
+   "courants": [
+    "contre-revolution"
+   ],
+   "influences": [
+    "edmund-burke"
+   ],
+   "resume": "Magistrat savoyard ; théoricien providentialiste de la contre-révolution."
+  },
+  {
+   "id": "louis-de-bonald",
+   "nom": "Louis de Bonald",
+   "naissance": 1754,
+   "mort": 1840,
+   "pays": "France",
+   "courants": [
+    "contre-revolution"
+   ],
+   "resume": "Philosophe et député ultra ; défenseur de la monarchie, de la religion et de la famille."
+  },
+  {
+   "id": "juan-donoso-cortes",
+   "nom": "Juan Donoso Cortés",
+   "naissance": 1809,
+   "mort": 1853,
+   "pays": "Espagne",
+   "courants": [
+    "contre-revolution"
+   ],
+   "influences": [
+    "joseph-de-maistre",
+    "louis-de-bonald"
+   ],
+   "resume": "Diplomate espagnol ; oppose le catholicisme au libéralisme et au socialisme."
+  },
+  {
+   "id": "napoleon-bonaparte",
+   "nom": "Napoléon Bonaparte",
+   "naissance": 1769,
+   "mort": 1821,
+   "pays": "France",
+   "courants": [
+    "bonapartisme"
+   ],
+   "influences": [
+    "jean-jacques-rousseau"
+   ],
+   "resume": "Général, Premier consul puis empereur des Français de 1804 à 1815.",
+   "wiki": "Napoléon Ier"
+  },
+  {
+   "id": "napoleon-iii",
+   "nom": "Napoléon III",
+   "naissance": 1808,
+   "mort": 1873,
+   "pays": "France",
+   "courants": [
+    "bonapartisme"
+   ],
+   "influences": [
+    "napoleon-bonaparte",
+    "saint-simon"
+   ],
+   "resume": "Neveu de Napoléon Iᵉʳ, président élu en 1848 puis empereur de 1852 à 1870."
+  },
+  {
+   "id": "leon-xiii",
+   "nom": "Léon XIII",
+   "naissance": 1810,
+   "mort": 1903,
+   "pays": "Italie",
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "resume": "Pape de 1878 à 1903 ; fonde la doctrine sociale de l'Église avec Rerum novarum."
+  },
+  {
+   "id": "marc-sangnier",
+   "nom": "Marc Sangnier",
+   "naissance": 1873,
+   "mort": 1950,
+   "pays": "France",
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "influences": [
+    "leon-xiii"
+   ],
+   "resume": "Fondateur du Sillon, pionnier de la démocratie chrétienne en France."
+  },
+  {
+   "id": "luigi-sturzo",
+   "nom": "Luigi Sturzo",
+   "naissance": 1871,
+   "mort": 1959,
+   "pays": "Italie",
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "influences": [
+    "leon-xiii"
+   ],
+   "resume": "Prêtre sicilien, fondateur du Parti populaire italien (1919), exilé sous le fascisme."
+  },
+  {
+   "id": "emmanuel-mounier",
+   "nom": "Emmanuel Mounier",
+   "naissance": 1905,
+   "mort": 1950,
+   "pays": "France",
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "resume": "Philosophe, fondateur de la revue Esprit (1932) et du personnalisme."
+  },
+  {
+   "id": "konrad-adenauer",
+   "nom": "Konrad Adenauer",
+   "naissance": 1876,
+   "mort": 1967,
+   "pays": "Allemagne",
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "resume": "Premier chancelier de la RFA (1949–1963), chef de la CDU."
+  },
+  {
+   "id": "alcide-de-gasperi",
+   "nom": "Alcide De Gasperi",
+   "naissance": 1881,
+   "mort": 1954,
+   "pays": "Italie",
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "influences": [
+    "luigi-sturzo"
+   ],
+   "resume": "Fondateur de la Démocratie chrétienne italienne, chef du gouvernement de 1945 à 1953."
+  },
+  {
+   "id": "robert-schuman",
+   "nom": "Robert Schuman",
+   "naissance": 1886,
+   "mort": 1963,
+   "pays": "France",
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "resume": "Ministre des Affaires étrangères ; sa déclaration du 9 mai 1950 lance la construction européenne.",
+   "wiki": "Robert Schuman"
+  },
+  {
+   "id": "charles-de-gaulle",
+   "nom": "Charles de Gaulle",
+   "naissance": 1890,
+   "mort": 1970,
+   "pays": "France",
+   "courants": [
+    "gaullisme"
+   ],
+   "resume": "Chef de la France libre, fondateur de la Vᵉ République, président de 1959 à 1969."
+  },
+  {
+   "id": "michel-debre",
+   "nom": "Michel Debré",
+   "naissance": 1912,
+   "mort": 1996,
+   "pays": "France",
+   "courants": [
+    "gaullisme"
+   ],
+   "influences": [
+    "charles-de-gaulle"
+   ],
+   "resume": "Principal rédacteur de la Constitution de 1958, Premier ministre de 1959 à 1962."
+  },
+  {
+   "id": "andre-malraux",
+   "nom": "André Malraux",
+   "naissance": 1901,
+   "mort": 1976,
+   "pays": "France",
+   "courants": [
+    "gaullisme",
+    "litterature-engagee"
+   ],
+   "influences": [
+    "charles-de-gaulle"
+   ],
+   "resume": "Écrivain, compagnon du général de Gaulle, ministre des Affaires culturelles de 1959 à 1969."
+  },
+  {
+   "id": "georges-pompidou",
+   "nom": "Georges Pompidou",
+   "naissance": 1911,
+   "mort": 1974,
+   "pays": "France",
+   "courants": [
+    "gaullisme"
+   ],
+   "influences": [
+    "charles-de-gaulle"
+   ],
+   "resume": "Premier ministre de 1962 à 1968, puis président de la République de 1969 à 1974."
+  },
+  {
+   "id": "irving-kristol",
+   "nom": "Irving Kristol",
+   "naissance": 1920,
+   "mort": 2009,
+   "pays": "États-Unis",
+   "courants": [
+    "neoconservatisme"
+   ],
+   "influences": [
+    "leon-trotski"
+   ],
+   "resume": "Ancien trotskiste devenu le « parrain » du néoconservatisme, fondateur de The Public Interest."
+  },
+  {
+   "id": "jeane-kirkpatrick",
+   "nom": "Jeane Kirkpatrick",
+   "naissance": 1926,
+   "mort": 2006,
+   "pays": "États-Unis",
+   "courants": [
+    "neoconservatisme"
+   ],
+   "resume": "Politiste, ambassadrice de Ronald Reagan à l'ONU."
+  },
+  {
+   "id": "ferdinand-lassalle",
+   "nom": "Ferdinand Lassalle",
+   "naissance": 1825,
+   "mort": 1864,
+   "pays": "Allemagne",
+   "courants": [
+    "social-democratie"
+   ],
+   "influences": [
+    "karl-marx",
+    "johann-gottlieb-fichte",
+    "david-ricardo"
+   ],
+   "resume": "Fondateur de l'Association générale des travailleurs allemands (1863), ancêtre du SPD."
+  },
+  {
+   "id": "eduard-bernstein",
+   "nom": "Eduard Bernstein",
+   "naissance": 1850,
+   "mort": 1932,
+   "pays": "Allemagne",
+   "courants": [
+    "social-democratie"
+   ],
+   "influences": [
+    "karl-marx",
+    "friedrich-engels",
+    "sidney-webb"
+   ],
+   "resume": "Théoricien du « révisionnisme » : réformer le capitalisme plutôt que l'abattre."
+  },
+  {
+   "id": "karl-kautsky",
+   "nom": "Karl Kautsky",
+   "naissance": 1854,
+   "mort": 1938,
+   "pays": "Allemagne",
+   "courants": [
+    "social-democratie"
+   ],
+   "influences": [
+    "karl-marx",
+    "friedrich-engels"
+   ],
+   "resume": "Gardien du marxisme orthodoxe au SPD ; critique de la dictature bolchevique."
+  },
+  {
+   "id": "jean-jaures",
+   "nom": "Jean Jaurès",
+   "naissance": 1859,
+   "mort": 1914,
+   "pays": "France",
+   "courants": [
+    "social-democratie"
+   ],
+   "influences": [
+    "karl-marx"
+   ],
+   "resume": "Fondateur de L'Humanité et artisan de l'unité socialiste (SFIO, 1905), assassiné à la veille de la guerre."
+  },
+  {
+   "id": "leon-blum",
+   "nom": "Léon Blum",
+   "naissance": 1872,
+   "mort": 1950,
+   "pays": "France",
+   "courants": [
+    "social-democratie"
+   ],
+   "influences": [
+    "jean-jaures"
+   ],
+   "resume": "Chef de la SFIO, président du Conseil du Front populaire (1936)."
+  },
+  {
+   "id": "clement-attlee",
+   "nom": "Clement Attlee",
+   "naissance": 1883,
+   "mort": 1967,
+   "pays": "Angleterre",
+   "courants": [
+    "social-democratie"
+   ],
+   "resume": "Premier ministre travailliste de 1945 à 1951 ; crée le National Health Service."
+  },
+  {
+   "id": "olof-palme",
+   "nom": "Olof Palme",
+   "naissance": 1927,
+   "mort": 1986,
+   "pays": "Suède",
+   "courants": [
+    "social-democratie"
+   ],
+   "resume": "Premier ministre social-démocrate suédois, assassiné en 1986."
+  },
+  {
+   "id": "beatrice-webb",
+   "nom": "Beatrice Webb",
+   "naissance": 1858,
+   "mort": 1943,
+   "pays": "Angleterre",
+   "courants": [
+    "social-democratie"
+   ],
+   "resume": "Sociologue de la Fabian Society, cofondatrice de la London School of Economics."
+  },
+  {
+   "id": "sidney-webb",
+   "nom": "Sidney Webb",
+   "naissance": 1859,
+   "mort": 1947,
+   "pays": "Angleterre",
+   "courants": [
+    "social-democratie"
+   ],
+   "influences": [
+    "john-stuart-mill"
+   ],
+   "resume": "Socialiste fabien, rédacteur du programme travailliste de 1918.",
+   "wiki": "Sidney Webb"
+  },
+  {
+   "id": "joseph-staline",
+   "nom": "Joseph Staline",
+   "naissance": 1878,
+   "mort": 1953,
+   "pays": "Géorgie",
+   "courants": [
+    "marxisme-leninisme"
+   ],
+   "influences": [
+    "lenine"
+   ],
+   "resume": "Secrétaire général du parti à partir de 1922, maître absolu de l'URSS jusqu'en 1953."
+  },
+  {
+   "id": "nikolai-boukharine",
+   "nom": "Nikolaï Boukharine",
+   "naissance": 1888,
+   "mort": 1938,
+   "pays": "Russie",
+   "courants": [
+    "marxisme-leninisme"
+   ],
+   "influences": [
+    "lenine",
+    "rudolf-hilferding"
+   ],
+   "resume": "Théoricien bolchevique de la NEP, exécuté à l'issue des procès de Moscou."
+  },
+  {
+   "id": "fidel-castro",
+   "nom": "Fidel Castro",
+   "naissance": 1926,
+   "mort": 2016,
+   "pays": "Cuba",
+   "courants": [
+    "marxisme-leninisme"
+   ],
+   "influences": [
+    "karl-marx",
+    "lenine"
+   ],
+   "resume": "Chef de la révolution cubaine (1959), dirigeant de Cuba jusqu'en 2008."
+  },
+  {
+   "id": "che-guevara",
+   "nom": "Ernesto « Che » Guevara",
+   "naissance": 1928,
+   "mort": 1967,
+   "pays": "Argentine",
+   "courants": [
+    "marxisme-leninisme"
+   ],
+   "influences": [
+    "karl-marx",
+    "lenine",
+    "mao-zedong"
+   ],
+   "resume": "Médecin argentin, compagnon de Castro ; théoricien de la guérilla, tué en Bolivie.",
+   "wiki": "Che Guevara"
+  },
+  {
+   "id": "leon-trotski",
+   "nom": "Léon Trotski",
+   "naissance": 1879,
+   "mort": 1940,
+   "pays": "Russie",
+   "courants": [
+    "trotskisme",
+    "marxisme-leninisme"
+   ],
+   "influences": [
+    "karl-marx",
+    "lenine"
+   ],
+   "resume": "Chef de l'Armée rouge, rival de Staline ; exilé puis assassiné au Mexique."
+  },
+  {
+   "id": "ernest-mandel",
+   "nom": "Ernest Mandel",
+   "naissance": 1923,
+   "mort": 1995,
+   "pays": "Belgique",
+   "courants": [
+    "trotskisme"
+   ],
+   "influences": [
+    "leon-trotski"
+   ],
+   "resume": "Économiste belge, principal dirigeant de la IVᵉ Internationale après 1945."
+  },
+  {
+   "id": "mao-zedong",
+   "nom": "Mao Zedong",
+   "naissance": 1893,
+   "mort": 1976,
+   "pays": "Chine",
+   "courants": [
+    "maoisme"
+   ],
+   "influences": [
+    "karl-marx",
+    "lenine",
+    "joseph-staline"
+   ],
+   "resume": "Fondateur de la République populaire de Chine (1949), qu'il dirige jusqu'à sa mort."
+  },
+  {
+   "id": "zhou-enlai",
+   "nom": "Zhou Enlai",
+   "naissance": 1898,
+   "mort": 1976,
+   "pays": "Chine",
+   "courants": [
+    "maoisme"
+   ],
+   "influences": [
+    "karl-marx",
+    "mao-zedong"
+   ],
+   "resume": "Premier ministre chinois de 1949 à 1976 ; diplomate de Bandung et du rapprochement avec les États-Unis."
+  },
+  {
+   "id": "georg-lukacs",
+   "nom": "Georg Lukács",
+   "naissance": 1885,
+   "mort": 1971,
+   "pays": "Hongrie",
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "influences": [
+    "karl-marx",
+    "max-weber"
+   ],
+   "resume": "Philosophe hongrois ; théoricien de la réification et de la conscience de classe."
+  },
+  {
+   "id": "antonio-gramsci",
+   "nom": "Antonio Gramsci",
+   "naissance": 1891,
+   "mort": 1937,
+   "pays": "Italie",
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "influences": [
+    "karl-marx",
+    "lenine",
+    "nicolas-machiavel"
+   ],
+   "resume": "Cofondateur du Parti communiste italien ; emprisonné par Mussolini, il pense l'hégémonie culturelle."
+  },
+  {
+   "id": "max-horkheimer",
+   "nom": "Max Horkheimer",
+   "naissance": 1895,
+   "mort": 1973,
+   "pays": "Allemagne",
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "influences": [
+    "karl-marx",
+    "georg-lukacs"
+   ],
+   "resume": "Directeur de l'Institut de recherche sociale de Francfort à partir de 1930."
+  },
+  {
+   "id": "theodor-adorno",
+   "nom": "Theodor W. Adorno",
+   "naissance": 1903,
+   "mort": 1969,
+   "pays": "Allemagne",
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "influences": [
+    "karl-marx",
+    "georg-lukacs"
+   ],
+   "resume": "Philosophe et musicologue de l'École de Francfort ; critique de l'industrie culturelle."
+  },
+  {
+   "id": "herbert-marcuse",
+   "nom": "Herbert Marcuse",
+   "naissance": 1898,
+   "mort": 1979,
+   "pays": "Allemagne",
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "influences": [
+    "karl-marx",
+    "georg-lukacs"
+   ],
+   "resume": "Philosophe de l'École de Francfort émigré aux États-Unis, inspirateur de la nouvelle gauche."
+  },
+  {
+   "id": "jurgen-habermas",
+   "nom": "Jürgen Habermas",
+   "naissance": 1929,
+   "mort": 2026,
+   "pays": "Allemagne",
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "influences": [
+    "theodor-adorno",
+    "max-horkheimer",
+    "max-weber"
+   ],
+   "resume": "Philosophe de la deuxième génération de Francfort ; théoricien de l'espace public et de la discussion démocratique."
+  },
+  {
+   "id": "max-stirner",
+   "nom": "Max Stirner",
+   "naissance": 1806,
+   "mort": 1856,
+   "pays": "Allemagne",
+   "courants": [
+    "anarchisme"
+   ],
+   "resume": "Philosophe de l'égoïsme radical ; inspire l'anarchisme individualiste."
+  },
+  {
+   "id": "mikhail-bakounine",
+   "nom": "Mikhaïl Bakounine",
+   "naissance": 1814,
+   "mort": 1876,
+   "pays": "Russie",
+   "courants": [
+    "anarchisme"
+   ],
+   "influences": [
+    "proudhon"
+   ],
+   "resume": "Révolutionnaire russe, adversaire de Marx dans la Première Internationale."
+  },
+  {
+   "id": "pierre-kropotkine",
+   "nom": "Pierre Kropotkine",
+   "naissance": 1842,
+   "mort": 1921,
+   "pays": "Russie",
+   "courants": [
+    "anarchisme"
+   ],
+   "influences": [
+    "mikhail-bakounine",
+    "proudhon"
+   ],
+   "resume": "Prince et géographe russe ; théoricien du communisme libertaire et de l'entraide."
+  },
+  {
+   "id": "elisee-reclus",
+   "nom": "Élisée Reclus",
+   "naissance": 1830,
+   "mort": 1905,
+   "pays": "France",
+   "courants": [
+    "anarchisme"
+   ],
+   "influences": [
+    "mikhail-bakounine"
+   ],
+   "resume": "Géographe et communard exilé ; associe anarchisme et réflexion sur les rapports entre l'homme et la nature."
+  },
+  {
+   "id": "errico-malatesta",
+   "nom": "Errico Malatesta",
+   "naissance": 1853,
+   "mort": 1932,
+   "pays": "Italie",
+   "courants": [
+    "anarchisme"
+   ],
+   "influences": [
+    "mikhail-bakounine"
+   ],
+   "resume": "Militant anarchiste italien, organisateur infatigable du mouvement."
+  },
+  {
+   "id": "emma-goldman",
+   "nom": "Emma Goldman",
+   "naissance": 1869,
+   "mort": 1940,
+   "pays": "États-Unis",
+   "courants": [
+    "anarchisme"
+   ],
+   "influences": [
+    "pierre-kropotkine",
+    "max-stirner"
+   ],
+   "resume": "Militante anarchiste et féministe née en Lituanie, expulsée des États-Unis en 1919."
+  },
+  {
+   "id": "fernand-pelloutier",
+   "nom": "Fernand Pelloutier",
+   "naissance": 1867,
+   "mort": 1901,
+   "pays": "France",
+   "courants": [
+    "syndicalisme-revolutionnaire"
+   ],
+   "resume": "Secrétaire de la Fédération des bourses du travail ; théoricien du syndicalisme révolutionnaire."
+  },
+  {
+   "id": "emile-pouget",
+   "nom": "Émile Pouget",
+   "naissance": 1860,
+   "mort": 1931,
+   "pays": "France",
+   "courants": [
+    "syndicalisme-revolutionnaire"
+   ],
+   "resume": "Secrétaire adjoint de la CGT, l'un des rédacteurs de la charte d'Amiens (1906)."
+  },
+  {
+   "id": "georges-sorel",
+   "nom": "Georges Sorel",
+   "naissance": 1847,
+   "mort": 1922,
+   "pays": "France",
+   "courants": [
+    "syndicalisme-revolutionnaire"
+   ],
+   "influences": [
+    "karl-marx",
+    "proudhon"
+   ],
+   "resume": "Ingénieur devenu théoricien ; fait de la grève générale un « mythe » mobilisateur."
+  },
+  {
+   "id": "rudolf-rocker",
+   "nom": "Rudolf Rocker",
+   "naissance": 1873,
+   "mort": 1958,
+   "pays": "Allemagne",
+   "courants": [
+    "syndicalisme-revolutionnaire"
+   ],
+   "influences": [
+    "pierre-kropotkine"
+   ],
+   "resume": "Théoricien de l'anarcho-syndicalisme et animateur de l'Association internationale des travailleurs (1922)."
+  },
+  {
+   "id": "buenaventura-durruti",
+   "nom": "Buenaventura Durruti",
+   "naissance": 1896,
+   "mort": 1936,
+   "pays": "Espagne",
+   "courants": [
+    "syndicalisme-revolutionnaire"
+   ],
+   "resume": "Militant de la CNT, chef d'une colonne de miliciens, tué devant Madrid en 1936."
+  },
+  {
+   "id": "olaudah-equiano",
+   "nom": "Olaudah Equiano",
+   "naissance": 1745,
+   "naissanceApprox": true,
+   "mort": 1797,
+   "pays": "Royaume-Uni",
+   "courants": [
+    "abolitionnisme"
+   ],
+   "resume": "Ancien esclave affranchi installé à Londres ; son autobiographie (1789) nourrit la campagne contre la traite."
+  },
+  {
+   "id": "william-wilberforce",
+   "nom": "William Wilberforce",
+   "naissance": 1759,
+   "mort": 1833,
+   "pays": "Angleterre",
+   "courants": [
+    "abolitionnisme"
+   ],
+   "resume": "Député évangélique ; porte au Parlement l'abolition de la traite (1807)."
+  },
+  {
+   "id": "toussaint-louverture",
+   "nom": "Toussaint Louverture",
+   "naissance": 1743,
+   "naissanceApprox": true,
+   "mort": 1803,
+   "pays": "Haïti",
+   "courants": [
+    "abolitionnisme"
+   ],
+   "resume": "Ancien esclave, chef de la révolution de Saint-Domingue ; mort en captivité en France."
+  },
+  {
+   "id": "victor-schoelcher",
+   "nom": "Victor Schœlcher",
+   "naissance": 1804,
+   "mort": 1893,
+   "pays": "France",
+   "courants": [
+    "abolitionnisme"
+   ],
+   "resume": "Sous-secrétaire d'État aux colonies, artisan du décret d'abolition de l'esclavage de 1848."
+  },
+  {
+   "id": "frederick-douglass",
+   "nom": "Frederick Douglass",
+   "naissance": 1818,
+   "naissanceApprox": true,
+   "mort": 1895,
+   "pays": "États-Unis",
+   "courants": [
+    "abolitionnisme"
+   ],
+   "influences": [
+    "william-lloyd-garrison"
+   ],
+   "resume": "Esclave évadé devenu orateur, journaliste et écrivain abolitionniste."
+  },
+  {
+   "id": "william-lloyd-garrison",
+   "nom": "William Lloyd Garrison",
+   "naissance": 1805,
+   "mort": 1879,
+   "pays": "États-Unis",
+   "courants": [
+    "abolitionnisme"
+   ],
+   "resume": "Journaliste, fondateur de The Liberator (1831) ; réclame l'abolition immédiate."
+  },
+  {
+   "id": "olympe-de-gouges",
+   "nom": "Olympe de Gouges",
+   "naissance": 1748,
+   "mort": 1793,
+   "pays": "France",
+   "courants": [
+    "feminisme-droits"
+   ],
+   "resume": "Femme de lettres ; auteure de la Déclaration des droits de la femme, guillotinée en 1793."
+  },
+  {
+   "id": "mary-wollstonecraft",
+   "nom": "Mary Wollstonecraft",
+   "naissance": 1759,
+   "mort": 1797,
+   "pays": "Angleterre",
+   "courants": [
+    "feminisme-droits"
+   ],
+   "influences": [
+    "john-locke"
+   ],
+   "resume": "Philosophe ; revendique pour les femmes l'éducation et l'égalité."
+  },
+  {
+   "id": "elizabeth-cady-stanton",
+   "nom": "Elizabeth Cady Stanton",
+   "naissance": 1815,
+   "mort": 1902,
+   "pays": "États-Unis",
+   "courants": [
+    "feminisme-droits"
+   ],
+   "influences": [
+    "mary-wollstonecraft"
+   ],
+   "resume": "Organisatrice de la convention de Seneca Falls (1848), pionnière du suffrage féminin."
+  },
+  {
+   "id": "hubertine-auclert",
+   "nom": "Hubertine Auclert",
+   "naissance": 1848,
+   "mort": 1914,
+   "pays": "France",
+   "courants": [
+    "feminisme-droits"
+   ],
+   "resume": "Suffragiste française, fondatrice du journal La Citoyenne (1881)."
+  },
+  {
+   "id": "emmeline-pankhurst",
+   "nom": "Emmeline Pankhurst",
+   "naissance": 1858,
+   "mort": 1928,
+   "pays": "Angleterre",
+   "courants": [
+    "feminisme-droits"
+   ],
+   "resume": "Fondatrice de la Women's Social and Political Union (1903), à la tête des suffragettes."
+  },
+  {
+   "id": "simone-de-beauvoir",
+   "nom": "Simone de Beauvoir",
+   "naissance": 1908,
+   "mort": 1986,
+   "pays": "France",
+   "courants": [
+    "feminismes-contemporains",
+    "litterature-engagee"
+   ],
+   "resume": "Philosophe existentialiste ; Le Deuxième Sexe fonde le féminisme contemporain."
+  },
+  {
+   "id": "betty-friedan",
+   "nom": "Betty Friedan",
+   "naissance": 1921,
+   "mort": 2006,
+   "pays": "États-Unis",
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "influences": [
+    "simone-de-beauvoir"
+   ],
+   "resume": "Journaliste, cofondatrice de la National Organization for Women (1966)."
+  },
+  {
+   "id": "kate-millett",
+   "nom": "Kate Millett",
+   "naissance": 1934,
+   "mort": 2017,
+   "pays": "États-Unis",
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "influences": [
+    "simone-de-beauvoir"
+   ],
+   "resume": "Théoricienne du patriarcat dans La Politique du mâle (1970)."
+  },
+  {
+   "id": "gisele-halimi",
+   "nom": "Gisèle Halimi",
+   "naissance": 1927,
+   "mort": 2020,
+   "pays": "France",
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "influences": [
+    "simone-de-beauvoir"
+   ],
+   "resume": "Avocate ; plaide au procès de Bobigny (1972), étape vers la légalisation de l'avortement."
+  },
+  {
+   "id": "bell-hooks",
+   "nom": "bell hooks",
+   "naissance": 1952,
+   "mort": 2021,
+   "pays": "États-Unis",
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "resume": "Essayiste afro-américaine ; lie sexisme, racisme et domination de classe."
+  },
+  {
+   "id": "kimberle-crenshaw",
+   "nom": "Kimberlé Crenshaw",
+   "naissance": 1959,
+   "mort": null,
+   "pays": "États-Unis",
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "influences": [
+    "bell-hooks"
+   ],
+   "resume": "Juriste ; forge en 1989 la notion d'intersectionnalité."
+  },
+  {
+   "id": "judith-butler",
+   "nom": "Judith Butler",
+   "naissance": 1956,
+   "mort": null,
+   "pays": "États-Unis",
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "influences": [
+    "simone-de-beauvoir"
+   ],
+   "resume": "Philosophe ; analyse le genre comme une performance dans Trouble dans le genre (1990)."
+  },
+  {
+   "id": "web-du-bois",
+   "nom": "W. E. B. Du Bois",
+   "naissance": 1868,
+   "mort": 1963,
+   "pays": "États-Unis",
+   "courants": [
+    "anticolonialisme",
+    "droits-civiques",
+    "harlem-renaissance"
+   ],
+   "influences": [
+    "frederick-douglass",
+    "gustav-von-schmoller"
+   ],
+   "resume": "Sociologue, cofondateur de la NAACP (1909) et grande figure du panafricanisme."
+  },
+  {
+   "id": "gandhi",
+   "nom": "Mohandas Gandhi",
+   "naissance": 1869,
+   "mort": 1948,
+   "pays": "Inde",
+   "courants": [
+    "anticolonialisme"
+   ],
+   "influences": [
+    "giuseppe-mazzini",
+    "leon-tolstoi"
+   ],
+   "resume": "Avocat, chef du mouvement d'indépendance indien par la non-violence ; assassiné en 1948.",
+   "wiki": "Mohandas Karamchand Gandhi"
+  },
+  {
+   "id": "jawaharlal-nehru",
+   "nom": "Jawaharlal Nehru",
+   "naissance": 1889,
+   "mort": 1964,
+   "pays": "Inde",
+   "courants": [
+    "anticolonialisme"
+   ],
+   "influences": [
+    "gandhi",
+    "karl-marx"
+   ],
+   "resume": "Premier chef du gouvernement de l'Inde indépendante (1947–1964), figure du non-alignement."
+  },
+  {
+   "id": "ho-chi-minh",
+   "nom": "Hô Chi Minh",
+   "naissance": 1890,
+   "mort": 1969,
+   "pays": "Viêt Nam",
+   "courants": [
+    "anticolonialisme",
+    "marxisme-leninisme"
+   ],
+   "influences": [
+    "lenine"
+   ],
+   "resume": "Fondateur du Parti communiste vietnamien ; proclame l'indépendance du Viêt Nam en 1945."
+  },
+  {
+   "id": "aime-cesaire",
+   "nom": "Aimé Césaire",
+   "naissance": 1913,
+   "mort": 2008,
+   "pays": "Martinique",
+   "courants": [
+    "anticolonialisme",
+    "negritude"
+   ],
+   "resume": "Poète et député de la Martinique ; cofondateur du mouvement de la négritude."
+  },
+  {
+   "id": "leopold-sedar-senghor",
+   "nom": "Léopold Sédar Senghor",
+   "naissance": 1906,
+   "mort": 2001,
+   "pays": "Sénégal",
+   "courants": [
+    "anticolonialisme",
+    "negritude"
+   ],
+   "influences": [
+    "web-du-bois"
+   ],
+   "resume": "Poète de la négritude, premier président du Sénégal (1960–1980)."
+  },
+  {
+   "id": "kwame-nkrumah",
+   "nom": "Kwame Nkrumah",
+   "naissance": 1909,
+   "mort": 1972,
+   "pays": "Ghana",
+   "courants": [
+    "anticolonialisme"
+   ],
+   "influences": [
+    "web-du-bois",
+    "gandhi",
+    "lenine"
+   ],
+   "resume": "Mène le Ghana à l'indépendance (1957) ; apôtre de l'unité africaine."
+  },
+  {
+   "id": "frantz-fanon",
+   "nom": "Frantz Fanon",
+   "naissance": 1925,
+   "mort": 1961,
+   "pays": "Martinique",
+   "courants": [
+    "anticolonialisme"
+   ],
+   "influences": [
+    "aime-cesaire"
+   ],
+   "resume": "Psychiatre engagé aux côtés du FLN algérien ; analyse la violence coloniale."
+  },
+  {
+   "id": "martin-luther-king",
+   "nom": "Martin Luther King",
+   "naissance": 1929,
+   "mort": 1968,
+   "pays": "États-Unis",
+   "courants": [
+    "droits-civiques"
+   ],
+   "influences": [
+    "gandhi"
+   ],
+   "resume": "Pasteur baptiste, chef de la lutte non violente pour les droits civiques ; prix Nobel de la paix 1964, assassiné en 1968."
+  },
+  {
+   "id": "rosa-parks",
+   "nom": "Rosa Parks",
+   "naissance": 1913,
+   "mort": 2005,
+   "pays": "États-Unis",
+   "courants": [
+    "droits-civiques"
+   ],
+   "resume": "Militante ; son refus de céder sa place dans un bus (1955) déclenche le boycott de Montgomery."
+  },
+  {
+   "id": "malcolm-x",
+   "nom": "Malcolm X",
+   "naissance": 1925,
+   "mort": 1965,
+   "pays": "États-Unis",
+   "courants": [
+    "droits-civiques"
+   ],
+   "resume": "Porte-parole de la Nation of Islam puis militant du nationalisme noir, assassiné en 1965."
+  },
+  {
+   "id": "rachel-carson",
+   "nom": "Rachel Carson",
+   "naissance": 1907,
+   "mort": 1964,
+   "pays": "États-Unis",
+   "courants": [
+    "ecologie-politique"
+   ],
+   "resume": "Biologiste ; Printemps silencieux dénonce les pesticides et éveille l'écologie moderne."
+  },
+  {
+   "id": "arne-naess",
+   "nom": "Arne Næss",
+   "naissance": 1912,
+   "mort": 2009,
+   "pays": "Norvège",
+   "courants": [
+    "ecologie-politique"
+   ],
+   "influences": [
+    "gandhi",
+    "rachel-carson"
+   ],
+   "resume": "Philosophe ; fondateur de l'« écologie profonde » (1973)."
+  },
+  {
+   "id": "ivan-illich",
+   "nom": "Ivan Illich",
+   "naissance": 1926,
+   "mort": 2002,
+   "pays": "Autriche",
+   "courants": [
+    "ecologie-politique"
+   ],
+   "resume": "Penseur critique de la société industrielle et de ses institutions (école, médecine, transports)."
+  },
+  {
+   "id": "andre-gorz",
+   "nom": "André Gorz",
+   "naissance": 1923,
+   "mort": 2007,
+   "pays": "France",
+   "courants": [
+    "ecologie-politique"
+   ],
+   "influences": [
+    "karl-marx",
+    "ivan-illich"
+   ],
+   "resume": "Journaliste et philosophe ; l'un des fondateurs de l'écologie politique."
+  },
+  {
+   "id": "rene-dumont",
+   "nom": "René Dumont",
+   "naissance": 1904,
+   "mort": 2001,
+   "pays": "France",
+   "courants": [
+    "ecologie-politique"
+   ],
+   "resume": "Agronome tiers-mondiste, premier candidat écologiste à l'élection présidentielle (1974)."
+  },
+  {
+   "id": "murray-bookchin",
+   "nom": "Murray Bookchin",
+   "naissance": 1921,
+   "mort": 2006,
+   "pays": "États-Unis",
+   "courants": [
+    "ecologie-politique",
+    "anarchisme"
+   ],
+   "influences": [
+    "pierre-kropotkine",
+    "karl-marx"
+   ],
+   "resume": "Militant libertaire américain ; théoricien de l'écologie sociale et du municipalisme."
+  },
+  {
+   "id": "hans-jonas",
+   "nom": "Hans Jonas",
+   "naissance": 1903,
+   "mort": 1993,
+   "pays": "Allemagne",
+   "courants": [
+    "ecologie-politique"
+   ],
+   "resume": "Philosophe ; fonde une éthique de la responsabilité envers les générations futures."
+  },
+  {
+   "id": "pie-xi",
+   "nom": "Pie XI",
+   "naissance": 1857,
+   "mort": 1939,
+   "pays": "Italie",
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "influences": [
+    "leon-xiii"
+   ],
+   "resume": "Pape de 1922 à 1939 ; son encyclique Quadragesimo anno (1931) précise la doctrine sociale de l'Église et le principe de subsidiarité."
+  },
+  {
+   "id": "jean-bodin",
+   "courants": [
+    "mercantilisme",
+    "absolutisme"
+   ]
+  },
+  {
+   "id": "juan-de-mariana",
+   "courants": [
+    "scolastique-salamanque",
+    "monarchomaques"
+   ],
+   "influences": [
+    "martin-de-azpilcueta"
+   ]
+  },
+  {
+   "id": "john-stuart-mill",
+   "courants": [
+    "ecole-classique",
+    "liberalisme-classique",
+    "feminisme-droits"
+   ],
+   "influences": [
+    "david-ricardo",
+    "adam-smith",
+    "alexis-de-tocqueville",
+    "saint-simon"
+   ]
+  },
+  {
+   "id": "proudhon",
+   "courants": [
+    "premiers-socialismes",
+    "anarchisme"
+   ],
+   "influences": [
+    "charles-fourier"
+   ]
+  },
+  {
+   "id": "lenine",
+   "courants": [
+    "marxisme",
+    "marxisme-leninisme"
+   ],
+   "influences": [
+    "karl-marx",
+    "friedrich-engels",
+    "karl-kautsky",
+    "john-a-hobson",
+    "rudolf-hilferding"
+   ]
+  },
+  {
+   "id": "friedrich-hayek",
+   "courants": [
+    "ecole-autrichienne",
+    "neo-autrichiens",
+    "neoliberalisme"
+   ],
+   "influences": [
+    "friedrich-von-wieser",
+    "ludwig-von-mises",
+    "carl-menger",
+    "david-hume"
+   ]
+  },
+  {
+   "id": "milton-friedman",
+   "courants": [
+    "ecole-de-chicago",
+    "monetarisme",
+    "neoliberalisme"
+   ],
+   "influences": [
+    "frank-knight",
+    "alfred-marshall",
+    "wesley-mitchell",
+    "friedrich-hayek"
+   ]
+  },
+  {
+   "id": "wilhelm-ropke",
+   "courants": [
+    "ordoliberalisme",
+    "neoliberalisme"
+   ],
+   "influences": [
+    "ludwig-von-mises"
+   ]
+  },
+  {
+   "id": "murray-rothbard",
+   "courants": [
+    "neo-autrichiens",
+    "libertarianisme"
+   ],
+   "influences": [
+    "ludwig-von-mises",
+    "gustave-de-molinari"
+   ]
+  },
+  {
+   "id": "john-maynard-keynes",
+   "courants": [
+    "keynesianisme",
+    "liberalisme-social"
+   ],
+   "influences": [
+    "alfred-marshall",
+    "thomas-malthus"
+   ]
+  },
+  {
+   "id": "ludwig-erhard",
+   "courants": [
+    "ordoliberalisme",
+    "democratie-chretienne"
+   ],
+   "influences": [
+    "walter-eucken",
+    "wilhelm-ropke",
+    "alfred-muller-armack"
+   ]
+  }
+ ],
+ "oeuvres": [
+  {
+   "id": "le-prince",
+   "titre": "Le Prince",
+   "titreOriginal": "Il Principe",
+   "annee": 1532,
+   "auteurs": [
+    "nicolas-machiavel"
+   ],
+   "courants": [
+    "realisme-politique"
+   ],
+   "note": "Écrit en 1513 et dédié à Laurent de Médicis, publié après la mort de l'auteur : comment conquérir et garder le pouvoir."
+  },
+  {
+   "id": "machiavel-discours",
+   "titre": "Discours sur la première décade de Tite-Live",
+   "titreOriginal": "Discorsi sopra la prima deca di Tito Livio",
+   "annee": 1531,
+   "auteurs": [
+    "nicolas-machiavel"
+   ],
+   "courants": [
+    "republicanisme-classique"
+   ],
+   "note": "Rédigés vers 1513–1519 : la grande œuvre républicaine de Machiavel, à partir de l'histoire de Rome."
+  },
+  {
+   "id": "botero-raison-etat",
+   "titre": "De la raison d'État",
+   "titreOriginal": "Della ragion di Stato",
+   "annee": 1589,
+   "auteurs": [
+    "giovanni-botero"
+   ],
+   "courants": [
+    "realisme-politique"
+   ],
+   "note": "Une raison d'État conciliée avec la morale chrétienne, contre Machiavel."
+  },
+  {
+   "id": "richelieu-testament",
+   "titre": "Testament politique",
+   "annee": 1688,
+   "auteurs": [
+    "richelieu"
+   ],
+   "courants": [
+    "realisme-politique",
+    "absolutisme"
+   ],
+   "note": "Conseils de gouvernement rédigés pour Louis XIII dans les années 1630, publiés en 1688."
+  },
+  {
+   "id": "morgenthau-politics",
+   "titre": "Politics Among Nations",
+   "annee": 1948,
+   "auteurs": [
+    "hans-morgenthau"
+   ],
+   "courants": [
+    "realisme-politique"
+   ],
+   "note": "« La lutte pour la puissance et la paix » : le manuel fondateur du réalisme en relations internationales."
+  },
+  {
+   "id": "kissinger-diplomatie",
+   "titre": "Diplomatie",
+   "titreOriginal": "Diplomacy",
+   "annee": 1994,
+   "auteurs": [
+    "henry-kissinger"
+   ],
+   "courants": [
+    "realisme-politique"
+   ],
+   "note": "Histoire de l'équilibre des puissances, de Richelieu à la fin de la guerre froide."
+  },
+  {
+   "id": "hotman-francogallia",
+   "titre": "Francogallia",
+   "annee": 1573,
+   "auteurs": [
+    "francois-hotman"
+   ],
+   "courants": [
+    "monarchomaques"
+   ],
+   "note": "La monarchie franque aurait été élective et limitée par les assemblées du peuple."
+  },
+  {
+   "id": "beze-droit-magistrats",
+   "titre": "Du droit des magistrats sur leurs sujets",
+   "annee": 1574,
+   "auteurs": [
+    "theodore-de-beze"
+   ],
+   "courants": [
+    "monarchomaques"
+   ],
+   "note": "Publié anonymement après la Saint-Barthélemy : les magistrats inférieurs peuvent résister au tyran."
+  },
+  {
+   "id": "vindiciae",
+   "titre": "Vindiciae contra tyrannos",
+   "annee": 1579,
+   "auteurs": [
+    "philippe-duplessis-mornay"
+   ],
+   "courants": [
+    "monarchomaques"
+   ],
+   "note": "Publié sous le pseudonyme de Junius Brutus ; attribué à Duplessis-Mornay ou à Hubert Languet."
+  },
+  {
+   "id": "buchanan-de-jure-regni",
+   "titre": "Du droit de royauté chez les Écossais",
+   "titreOriginal": "De jure regni apud Scotos",
+   "annee": 1579,
+   "auteurs": [
+    "george-buchanan"
+   ],
+   "courants": [
+    "monarchomaques"
+   ],
+   "note": "Dialogue qui justifie la déposition de Marie Stuart par ses sujets."
+  },
+  {
+   "id": "mariana-de-rege",
+   "titre": "Du roi et de l'institution royale",
+   "titreOriginal": "De rege et regis institutione",
+   "annee": 1599,
+   "auteurs": [
+    "juan-de-mariana"
+   ],
+   "courants": [
+    "monarchomaques"
+   ],
+   "note": "Admet, sous conditions, le meurtre du tyran ; brûlé à Paris en 1610 après l'assassinat d'Henri IV."
+  },
+  {
+   "id": "bodin-republique",
+   "titre": "Les Six Livres de la République",
+   "annee": 1576,
+   "auteurs": [
+    "jean-bodin"
+   ],
+   "courants": [
+    "absolutisme"
+   ],
+   "note": "Première théorie systématique de la souveraineté, une et indivisible."
+  },
+  {
+   "id": "jacques-trew-law",
+   "titre": "La Vraie Loi des monarchies libres",
+   "titreOriginal": "The Trew Law of Free Monarchies",
+   "annee": 1598,
+   "auteurs": [
+    "jacques-vi-ier"
+   ],
+   "courants": [
+    "absolutisme"
+   ],
+   "note": "Le roi, placé par Dieu au-dessus des lois, n'a de comptes à rendre qu'à lui."
+  },
+  {
+   "id": "filmer-patriarcha",
+   "titre": "Patriarcha",
+   "annee": 1680,
+   "auteurs": [
+    "robert-filmer"
+   ],
+   "courants": [
+    "absolutisme"
+   ],
+   "note": "Le pouvoir royal descend de l'autorité paternelle d'Adam ; écrit vers 1630–1640, publié en 1680 et réfuté par Locke."
+  },
+  {
+   "id": "bossuet-politique",
+   "titre": "Politique tirée des propres paroles de l'Écriture sainte",
+   "annee": 1709,
+   "auteurs": [
+    "bossuet"
+   ],
+   "courants": [
+    "absolutisme"
+   ],
+   "note": "Composée pour l'éducation du Dauphin, publiée après la mort de l'auteur : la monarchie absolue et sacrée."
+  },
+  {
+   "id": "grotius-mare-liberum",
+   "titre": "De la liberté des mers",
+   "titreOriginal": "Mare liberum",
+   "annee": 1609,
+   "auteurs": [
+    "hugo-grotius"
+   ],
+   "courants": [
+    "droit-naturel-moderne"
+   ],
+   "note": "Défend la liberté de navigation des Hollandais contre le monopole portugais."
+  },
+  {
+   "id": "grotius-droit-guerre-paix",
+   "titre": "Le Droit de la guerre et de la paix",
+   "titreOriginal": "De jure belli ac pacis",
+   "annee": 1625,
+   "auteurs": [
+    "hugo-grotius"
+   ],
+   "courants": [
+    "droit-naturel-moderne"
+   ],
+   "note": "Fondement du droit international moderne."
+  },
+  {
+   "id": "pufendorf-droit-nature",
+   "titre": "Le Droit de la nature et des gens",
+   "titreOriginal": "De jure naturae et gentium",
+   "annee": 1672,
+   "auteurs": [
+    "samuel-von-pufendorf"
+   ],
+   "courants": [
+    "droit-naturel-moderne"
+   ],
+   "note": "Traduit en français par Barbeyrac (1706), très lu au XVIIIᵉ siècle."
+  },
+  {
+   "id": "vattel-droit-gens",
+   "titre": "Le Droit des gens",
+   "annee": 1758,
+   "auteurs": [
+    "emer-de-vattel"
+   ],
+   "courants": [
+    "droit-naturel-moderne"
+   ],
+   "note": "Manuel des diplomates, cité par les révolutionnaires américains."
+  },
+  {
+   "id": "hobbes-de-cive",
+   "titre": "Du citoyen",
+   "titreOriginal": "De Cive",
+   "annee": 1642,
+   "auteurs": [
+    "thomas-hobbes"
+   ],
+   "courants": [
+    "contractualisme"
+   ],
+   "note": "Première exposition de la théorie politique de Hobbes, en latin."
+  },
+  {
+   "id": "hobbes-leviathan",
+   "titre": "Léviathan",
+   "titreOriginal": "Leviathan",
+   "annee": 1651,
+   "auteurs": [
+    "thomas-hobbes"
+   ],
+   "courants": [
+    "contractualisme"
+   ],
+   "note": "L'État, « dieu mortel », né d'un contrat pour sortir de la guerre de tous contre tous."
+  },
+  {
+   "id": "locke-deux-traites",
+   "titre": "Deux traités du gouvernement civil",
+   "titreOriginal": "Two Treatises of Government",
+   "annee": 1689,
+   "auteurs": [
+    "john-locke"
+   ],
+   "courants": [
+    "contractualisme",
+    "liberalisme-classique"
+   ],
+   "note": "Publiés anonymement à la fin de 1689 (datés de 1690) : droits naturels, consentement et droit de résistance."
+  },
+  {
+   "id": "locke-tolerance",
+   "titre": "Lettre sur la tolérance",
+   "titreOriginal": "Epistola de tolerantia",
+   "annee": 1689,
+   "auteurs": [
+    "john-locke"
+   ],
+   "courants": [
+    "liberalisme-classique"
+   ],
+   "note": "L'État n'a pas à se mêler du salut des âmes."
+  },
+  {
+   "id": "rousseau-inegalite",
+   "titre": "Discours sur l'origine et les fondements de l'inégalité parmi les hommes",
+   "annee": 1755,
+   "auteurs": [
+    "jean-jacques-rousseau"
+   ],
+   "courants": [
+    "contractualisme"
+   ],
+   "note": "L'inégalité naît de la propriété et de la société, non de la nature."
+  },
+  {
+   "id": "rousseau-contrat-social",
+   "titre": "Du contrat social",
+   "annee": 1762,
+   "auteurs": [
+    "jean-jacques-rousseau"
+   ],
+   "courants": [
+    "contractualisme",
+    "republicanisme-classique"
+   ],
+   "note": "La souveraineté du peuple et la volonté générale."
+  },
+  {
+   "id": "montesquieu-esprit-lois",
+   "titre": "De l'esprit des lois",
+   "annee": 1748,
+   "auteurs": [
+    "montesquieu"
+   ],
+   "courants": [
+    "liberalisme-classique"
+   ],
+   "note": "Séparation et équilibre des pouvoirs, à partir de l'exemple anglais."
+  },
+  {
+   "id": "voltaire-tolerance",
+   "titre": "Traité sur la tolérance",
+   "annee": 1763,
+   "auteurs": [
+    "voltaire"
+   ],
+   "courants": [
+    "liberalisme-classique"
+   ],
+   "note": "Écrit à l'occasion de l'affaire Calas."
+  },
+  {
+   "id": "stael-considerations",
+   "titre": "Considérations sur les principaux événements de la Révolution française",
+   "annee": 1818,
+   "auteurs": [
+    "germaine-de-stael"
+   ],
+   "courants": [
+    "liberalisme-classique"
+   ],
+   "note": "Publiées après sa mort : plaidoyer pour une monarchie constitutionnelle à l'anglaise."
+  },
+  {
+   "id": "constant-liberte-anciens",
+   "titre": "De la liberté des Anciens comparée à celle des Modernes",
+   "annee": 1819,
+   "auteurs": [
+    "benjamin-constant"
+   ],
+   "courants": [
+    "liberalisme-classique"
+   ],
+   "note": "Discours prononcé à l'Athénée royal de Paris."
+  },
+  {
+   "id": "guizot-gouvernement-representatif",
+   "titre": "Histoire des origines du gouvernement représentatif",
+   "annee": 1851,
+   "auteurs": [
+    "francois-guizot"
+   ],
+   "courants": [
+    "liberalisme-classique"
+   ],
+   "note": "Cours professés en 1820–1822 : la souveraineté de la raison plutôt que celle du nombre."
+  },
+  {
+   "id": "tocqueville-democratie",
+   "titre": "De la démocratie en Amérique",
+   "annee": 1835,
+   "auteurs": [
+    "alexis-de-tocqueville"
+   ],
+   "courants": [
+    "liberalisme-classique"
+   ],
+   "note": "Deux volumes (1835 et 1840) : l'égalité des conditions, ses promesses et ses dangers."
+  },
+  {
+   "id": "tocqueville-ancien-regime",
+   "titre": "L'Ancien Régime et la Révolution",
+   "annee": 1856,
+   "auteurs": [
+    "alexis-de-tocqueville"
+   ],
+   "courants": [
+    "liberalisme-classique"
+   ],
+   "note": "La centralisation administrative, héritée de la monarchie, survit à la Révolution."
+  },
+  {
+   "id": "mill-liberte",
+   "titre": "De la liberté",
+   "titreOriginal": "On Liberty",
+   "annee": 1859,
+   "auteurs": [
+    "john-stuart-mill"
+   ],
+   "courants": [
+    "liberalisme-classique"
+   ],
+   "note": "Le principe de non-nuisance et la défense de la liberté d'expression."
+  },
+  {
+   "id": "mill-assujettissement",
+   "titre": "De l'assujettissement des femmes",
+   "titreOriginal": "The Subjection of Women",
+   "annee": 1869,
+   "auteurs": [
+    "john-stuart-mill"
+   ],
+   "courants": [
+    "feminisme-droits",
+    "liberalisme-classique"
+   ],
+   "note": "Plaidoyer pour l'égalité juridique des sexes, nourri par les échanges avec Harriet Taylor."
+  },
+  {
+   "id": "green-legislation-liberale",
+   "titre": "La Législation libérale et la liberté de contrat",
+   "titreOriginal": "Liberal Legislation and Freedom of Contract",
+   "annee": 1881,
+   "auteurs": [
+    "thomas-hill-green"
+   ],
+   "courants": [
+    "liberalisme-social"
+   ],
+   "note": "Conférence : la liberté comme pouvoir positif d'agir, que la loi peut élargir."
+  },
+  {
+   "id": "hobson-imperialisme",
+   "titre": "L'Impérialisme",
+   "titreOriginal": "Imperialism: A Study",
+   "annee": 1902,
+   "auteurs": [
+    "john-a-hobson"
+   ],
+   "courants": [
+    "liberalisme-social"
+   ],
+   "note": "L'expansion coloniale naît de la sous-consommation et sert des intérêts financiers ; Lénine s'en inspirera."
+  },
+  {
+   "id": "hobhouse-liberalism",
+   "titre": "Libéralisme",
+   "titreOriginal": "Liberalism",
+   "annee": 1911,
+   "auteurs": [
+    "leonard-hobhouse"
+   ],
+   "courants": [
+    "liberalisme-social"
+   ],
+   "note": "Synthèse du nouveau libéralisme : liberté et justice sociale vont ensemble."
+  },
+  {
+   "id": "keynes-fin-laissez-faire",
+   "titre": "La Fin du laissez-faire",
+   "titreOriginal": "The End of Laissez-Faire",
+   "annee": 1926,
+   "auteurs": [
+    "john-maynard-keynes"
+   ],
+   "courants": [
+    "liberalisme-social"
+   ],
+   "note": "L'État doit faire ce que personne d'autre ne fait, sans abolir l'entreprise privée."
+  },
+  {
+   "id": "rapport-beveridge",
+   "titre": "Rapport Beveridge",
+   "titreOriginal": "Social Insurance and Allied Services",
+   "annee": 1942,
+   "auteurs": [
+    "william-beveridge"
+   ],
+   "courants": [
+    "liberalisme-social"
+   ],
+   "note": "Plan de sécurité sociale universelle, base de l'État-providence britannique d'après-guerre."
+  },
+  {
+   "id": "lippmann-cite-libre",
+   "titre": "La Cité libre",
+   "titreOriginal": "The Good Society",
+   "annee": 1937,
+   "auteurs": [
+    "walter-lippmann"
+   ],
+   "courants": [
+    "neoliberalisme"
+   ],
+   "note": "Sa traduction française est discutée au colloque de Paris de 1938."
+  },
+  {
+   "id": "hayek-constitution-liberte",
+   "titre": "La Constitution de la liberté",
+   "titreOriginal": "The Constitution of Liberty",
+   "annee": 1960,
+   "auteurs": [
+    "friedrich-hayek"
+   ],
+   "courants": [
+    "neoliberalisme"
+   ],
+   "note": "La liberté comme absence de coercition, garantie par l'État de droit."
+  },
+  {
+   "id": "rawls-theorie-justice",
+   "titre": "Théorie de la justice",
+   "titreOriginal": "A Theory of Justice",
+   "annee": 1971,
+   "auteurs": [
+    "john-rawls"
+   ],
+   "courants": [
+    "liberalisme-egalitaire"
+   ],
+   "note": "Le voile d'ignorance, la priorité des libertés et le principe de différence."
+  },
+  {
+   "id": "rawls-liberalisme-politique",
+   "titre": "Libéralisme politique",
+   "titreOriginal": "Political Liberalism",
+   "annee": 1993,
+   "auteurs": [
+    "john-rawls"
+   ],
+   "courants": [
+    "liberalisme-egalitaire"
+   ],
+   "note": "Comment des citoyens aux convictions opposées peuvent s'accorder sur des principes communs."
+  },
+  {
+   "id": "dworkin-droits",
+   "titre": "Prendre les droits au sérieux",
+   "titreOriginal": "Taking Rights Seriously",
+   "annee": 1977,
+   "auteurs": [
+    "ronald-dworkin"
+   ],
+   "courants": [
+    "liberalisme-egalitaire"
+   ],
+   "note": "Les droits individuels l'emportent sur les calculs d'utilité collective."
+  },
+  {
+   "id": "sen-idee-justice",
+   "titre": "L'Idée de justice",
+   "titreOriginal": "The Idea of Justice",
+   "annee": 2009,
+   "auteurs": [
+    "amartya-sen"
+   ],
+   "courants": [
+    "liberalisme-egalitaire"
+   ],
+   "note": "Réduire les injustices concrètes plutôt que rêver d'institutions parfaites."
+  },
+  {
+   "id": "nussbaum-capabilites",
+   "titre": "Capabilités",
+   "titreOriginal": "Creating Capabilities",
+   "annee": 2011,
+   "auteurs": [
+    "martha-nussbaum"
+   ],
+   "courants": [
+    "liberalisme-egalitaire"
+   ],
+   "note": "Dix capabilités centrales que toute société juste doit garantir."
+  },
+  {
+   "id": "rand-la-greve",
+   "titre": "La Grève",
+   "titreOriginal": "Atlas Shrugged",
+   "annee": 1957,
+   "auteurs": [
+    "ayn-rand"
+   ],
+   "courants": [
+    "libertarianisme"
+   ],
+   "note": "Roman : les créateurs se mettent en grève contre l'État redistributeur. Rand récusait pourtant l'étiquette libertarienne."
+  },
+  {
+   "id": "rothbard-nouvelle-liberte",
+   "titre": "Pour une nouvelle liberté",
+   "titreOriginal": "For a New Liberty",
+   "annee": 1973,
+   "auteurs": [
+    "murray-rothbard"
+   ],
+   "courants": [
+    "libertarianisme"
+   ],
+   "note": "Manifeste libertarien : supprimer l'État, y compris la police et la justice publiques."
+  },
+  {
+   "id": "dfriedman-machinery",
+   "titre": "Vers une société sans État",
+   "titreOriginal": "The Machinery of Freedom",
+   "annee": 1973,
+   "auteurs": [
+    "david-friedman"
+   ],
+   "courants": [
+    "libertarianisme"
+   ],
+   "note": "Une défense économique, et non morale, de l'anarcho-capitalisme."
+  },
+  {
+   "id": "nozick-anarchie",
+   "titre": "Anarchie, État et utopie",
+   "titreOriginal": "Anarchy, State, and Utopia",
+   "annee": 1974,
+   "auteurs": [
+    "robert-nozick"
+   ],
+   "courants": [
+    "libertarianisme"
+   ],
+   "note": "La réponse libertarienne à Rawls : l'État minimal, et rien de plus."
+  },
+  {
+   "id": "milton-areopagitica",
+   "titre": "Areopagitica",
+   "annee": 1644,
+   "auteurs": [
+    "john-milton"
+   ],
+   "courants": [
+    "republicanisme-classique"
+   ],
+   "note": "Plaidoyer pour la liberté d'imprimer sans censure préalable."
+  },
+  {
+   "id": "harrington-oceana",
+   "titre": "Oceana",
+   "titreOriginal": "The Commonwealth of Oceana",
+   "annee": 1656,
+   "auteurs": [
+    "james-harrington"
+   ],
+   "courants": [
+    "republicanisme-classique"
+   ],
+   "note": "Une république idéale fondée sur une loi agraire qui empêche la concentration des terres."
+  },
+  {
+   "id": "sidney-discourses",
+   "titre": "Discours sur le gouvernement",
+   "titreOriginal": "Discourses Concerning Government",
+   "annee": 1698,
+   "auteurs": [
+    "algernon-sidney"
+   ],
+   "courants": [
+    "republicanisme-classique"
+   ],
+   "note": "Publiés après l'exécution de l'auteur ; très lus dans l'Amérique révolutionnaire."
+  },
+  {
+   "id": "paine-sens-commun",
+   "titre": "Le Sens commun",
+   "titreOriginal": "Common Sense",
+   "annee": 1776,
+   "auteurs": [
+    "thomas-paine"
+   ],
+   "courants": [
+    "republicanisme-classique"
+   ],
+   "note": "Pamphlet à succès qui pousse les colons américains vers l'indépendance et la république."
+  },
+  {
+   "id": "declaration-independance",
+   "titre": "Déclaration d'indépendance des États-Unis",
+   "annee": 1776,
+   "auteurs": [
+    "thomas-jefferson"
+   ],
+   "courants": [
+    "republicanisme-classique",
+    "liberalisme-classique"
+   ],
+   "note": "Rédigée pour l'essentiel par Jefferson : égalité des hommes, droits inaliénables, droit de renverser un gouvernement tyrannique."
+  },
+  {
+   "id": "paine-droits-homme",
+   "titre": "Les Droits de l'homme",
+   "titreOriginal": "Rights of Man",
+   "annee": 1791,
+   "auteurs": [
+    "thomas-paine"
+   ],
+   "courants": [
+    "republicanisme-classique"
+   ],
+   "note": "Réponse à Burke et défense de la Révolution française."
+  },
+  {
+   "id": "lilburne-birthright",
+   "titre": "England's Birth-Right Justified",
+   "annee": 1645,
+   "auteurs": [
+    "john-lilburne"
+   ],
+   "courants": [
+    "niveleurs"
+   ],
+   "note": "Pamphlet pour les libertés des Anglais nés libres, contre l'arbitraire et les monopoles."
+  },
+  {
+   "id": "accord-du-peuple",
+   "titre": "L'Accord du peuple",
+   "titreOriginal": "An Agreement of the People",
+   "annee": 1647,
+   "auteurs": [
+    "john-lilburne",
+    "william-walwyn"
+   ],
+   "courants": [
+    "niveleurs"
+   ],
+   "note": "Projet de constitution rédigé collectivement par les Niveleurs, débattu à Putney ; nouvelles versions en 1648 et 1649."
+  },
+  {
+   "id": "le-federaliste",
+   "titre": "Le Fédéraliste",
+   "titreOriginal": "The Federalist",
+   "annee": 1788,
+   "auteurs": [
+    "alexander-hamilton",
+    "james-madison",
+    "john-jay"
+   ],
+   "courants": [
+    "federalistes"
+   ],
+   "note": "85 articles parus dans la presse new-yorkaise en 1787–1788 sous le nom de Publius."
+  },
+  {
+   "id": "saint-just-jugement-roi",
+   "titre": "Discours sur le jugement de Louis XVI",
+   "annee": 1792,
+   "auteurs": [
+    "saint-just"
+   ],
+   "courants": [
+    "jacobinisme"
+   ],
+   "note": "« On ne peut point régner innocemment » : le roi doit être jugé en ennemi."
+  },
+  {
+   "id": "robespierre-morale-politique",
+   "titre": "Sur les principes de morale politique",
+   "annee": 1794,
+   "auteurs": [
+    "maximilien-de-robespierre"
+   ],
+   "courants": [
+    "jacobinisme"
+   ],
+   "note": "Discours du 5 février 1794 à la Convention : la vertu et la terreur."
+  },
+  {
+   "id": "programme-belleville",
+   "titre": "Programme de Belleville",
+   "annee": 1869,
+   "auteurs": [
+    "leon-gambetta"
+   ],
+   "courants": [
+    "radicalisme-republicain"
+   ],
+   "note": "Le programme radical : suffrage universel, libertés publiques, séparation des Églises et de l'État."
+  },
+  {
+   "id": "buisson-dictionnaire",
+   "titre": "Dictionnaire de pédagogie et d'instruction primaire",
+   "annee": 1882,
+   "auteurs": [
+    "ferdinand-buisson"
+   ],
+   "courants": [
+    "radicalisme-republicain"
+   ],
+   "note": "La somme de l'école républicaine (1882–1887)."
+  },
+  {
+   "id": "ferry-lettre-instituteurs",
+   "titre": "Lettre aux instituteurs",
+   "annee": 1883,
+   "auteurs": [
+    "jules-ferry"
+   ],
+   "courants": [
+    "radicalisme-republicain"
+   ],
+   "note": "Sur l'enseignement moral et civique de l'école laïque."
+  },
+  {
+   "id": "bourgeois-solidarite",
+   "titre": "Solidarité",
+   "annee": 1896,
+   "auteurs": [
+    "leon-bourgeois"
+   ],
+   "courants": [
+    "radicalisme-republicain"
+   ],
+   "note": "Le solidarisme, doctrine sociale du Parti radical."
+  },
+  {
+   "id": "pocock-moment-machiavelien",
+   "titre": "Le Moment machiavélien",
+   "titreOriginal": "The Machiavellian Moment",
+   "annee": 1975,
+   "auteurs": [
+    "jga-pocock"
+   ],
+   "courants": [
+    "neo-republicanisme"
+   ],
+   "note": "De Florence aux révolutions atlantiques, l'histoire d'une tradition républicaine."
+  },
+  {
+   "id": "skinner-fondements",
+   "titre": "Les Fondements de la pensée politique moderne",
+   "titreOriginal": "The Foundations of Modern Political Thought",
+   "annee": 1978,
+   "auteurs": [
+    "quentin-skinner"
+   ],
+   "courants": [
+    "neo-republicanisme"
+   ],
+   "note": "Les idées politiques replacées dans leur contexte, de la Renaissance à la Réforme."
+  },
+  {
+   "id": "pettit-republicanisme",
+   "titre": "Républicanisme",
+   "titreOriginal": "Republicanism: A Theory of Freedom and Government",
+   "annee": 1997,
+   "auteurs": [
+    "philip-pettit"
+   ],
+   "courants": [
+    "neo-republicanisme"
+   ],
+   "note": "Une théorie de la liberté comme non-domination."
+  },
+  {
+   "id": "skinner-liberte-avant-liberalisme",
+   "titre": "La Liberté avant le libéralisme",
+   "titreOriginal": "Liberty before Liberalism",
+   "annee": 1998,
+   "auteurs": [
+    "quentin-skinner"
+   ],
+   "courants": [
+    "neo-republicanisme"
+   ],
+   "note": "La conception « néo-romaine » de la liberté des républicains anglais du XVIIᵉ siècle."
+  },
+  {
+   "id": "herder-idees",
+   "titre": "Idées sur la philosophie de l'histoire de l'humanité",
+   "titreOriginal": "Ideen zur Philosophie der Geschichte der Menschheit",
+   "annee": 1784,
+   "auteurs": [
+    "johann-gottfried-herder"
+   ],
+   "courants": [
+    "principe-des-nationalites"
+   ],
+   "note": "Quatre volumes (1784–1791) : chaque peuple contribue à l'humanité par son génie propre."
+  },
+  {
+   "id": "fichte-discours",
+   "titre": "Discours à la nation allemande",
+   "titreOriginal": "Reden an die deutsche Nation",
+   "annee": 1808,
+   "auteurs": [
+    "johann-gottlieb-fichte"
+   ],
+   "courants": [
+    "principe-des-nationalites"
+   ],
+   "note": "Prononcés à Berlin, occupé par l'armée française, durant l'hiver 1807–1808."
+  },
+  {
+   "id": "mazzini-devoirs",
+   "titre": "Des devoirs de l'homme",
+   "titreOriginal": "Dei doveri dell'uomo",
+   "annee": 1860,
+   "auteurs": [
+    "giuseppe-mazzini"
+   ],
+   "courants": [
+    "principe-des-nationalites"
+   ],
+   "note": "Devoirs envers l'humanité, la patrie et la famille : un nationalisme républicain et fraternel."
+  },
+  {
+   "id": "renan-nation",
+   "titre": "Qu'est-ce qu'une nation ?",
+   "annee": 1882,
+   "auteurs": [
+    "ernest-renan"
+   ],
+   "courants": [
+    "principe-des-nationalites"
+   ],
+   "note": "Conférence à la Sorbonne : la nation repose sur un passé partagé et sur la volonté de vivre ensemble."
+  },
+  {
+   "id": "wilson-quatorze-points",
+   "titre": "Les Quatorze Points",
+   "annee": 1918,
+   "auteurs": [
+    "woodrow-wilson"
+   ],
+   "courants": [
+    "principe-des-nationalites"
+   ],
+   "note": "Discours au Congrès du 8 janvier 1918 sur les buts de paix : autodétermination et Société des Nations."
+  },
+  {
+   "id": "maurras-enquete-monarchie",
+   "titre": "Enquête sur la monarchie",
+   "annee": 1900,
+   "auteurs": [
+    "charles-maurras"
+   ],
+   "courants": [
+    "nationalisme-integral"
+   ],
+   "note": "Le manifeste royaliste de l'Action française (1900–1901)."
+  },
+  {
+   "id": "barres-scenes-doctrines",
+   "titre": "Scènes et doctrines du nationalisme",
+   "annee": 1902,
+   "auteurs": [
+    "maurice-barres"
+   ],
+   "courants": [
+    "nationalisme-integral"
+   ],
+   "note": "Articles de l'affaire Dreyfus : l'enracinement contre l'individualisme."
+  },
+  {
+   "id": "spengler-declin",
+   "titre": "Le Déclin de l'Occident",
+   "titreOriginal": "Der Untergang des Abendlandes",
+   "annee": 1918,
+   "auteurs": [
+    "oswald-spengler"
+   ],
+   "courants": [
+    "revolution-conservatrice"
+   ],
+   "note": "Deux volumes (1918 et 1922) : les civilisations naissent, mûrissent et meurent."
+  },
+  {
+   "id": "junger-orages",
+   "titre": "Orages d'acier",
+   "titreOriginal": "In Stahlgewittern",
+   "annee": 1920,
+   "auteurs": [
+    "ernst-junger"
+   ],
+   "courants": [
+    "revolution-conservatrice"
+   ],
+   "note": "Journal de guerre d'un officier des troupes d'assaut."
+  },
+  {
+   "id": "schmitt-theologie",
+   "titre": "Théologie politique",
+   "titreOriginal": "Politische Theologie",
+   "annee": 1922,
+   "auteurs": [
+    "carl-schmitt"
+   ],
+   "courants": [
+    "revolution-conservatrice"
+   ],
+   "note": "La souveraineté se révèle dans la décision sur l'état d'exception."
+  },
+  {
+   "id": "moeller-troisieme-reich",
+   "titre": "Le Troisième Reich",
+   "titreOriginal": "Das dritte Reich",
+   "annee": 1923,
+   "auteurs": [
+    "arthur-moeller-van-den-bruck"
+   ],
+   "courants": [
+    "revolution-conservatrice"
+   ],
+   "note": "Ni libéralisme ni marxisme : un « socialisme allemand » national et autoritaire."
+  },
+  {
+   "id": "schmitt-notion-politique",
+   "titre": "La Notion de politique",
+   "titreOriginal": "Der Begriff des Politischen",
+   "annee": 1932,
+   "auteurs": [
+    "carl-schmitt"
+   ],
+   "courants": [
+    "revolution-conservatrice"
+   ],
+   "note": "Version développée d'un article de 1927 : la distinction de l'ami et de l'ennemi."
+  },
+  {
+   "id": "gentile-manifeste",
+   "titre": "Manifeste des intellectuels fascistes",
+   "titreOriginal": "Manifesto degli intellettuali fascisti",
+   "annee": 1925,
+   "auteurs": [
+    "giovanni-gentile"
+   ],
+   "courants": [
+    "fascisme"
+   ],
+   "note": "Benedetto Croce lui répond aussitôt par un contre-manifeste antifasciste."
+  },
+  {
+   "id": "doctrine-fascisme",
+   "titre": "La Doctrine du fascisme",
+   "titreOriginal": "La dottrina del fascismo",
+   "annee": 1932,
+   "auteurs": [
+    "benito-mussolini",
+    "giovanni-gentile"
+   ],
+   "courants": [
+    "fascisme"
+   ],
+   "note": "Article de l'Enciclopedia italiana signé par Mussolini, dont la partie doctrinale est due à Gentile."
+  },
+  {
+   "id": "mein-kampf",
+   "titre": "Mein Kampf",
+   "annee": 1925,
+   "auteurs": [
+    "adolf-hitler"
+   ],
+   "courants": [
+    "nazisme"
+   ],
+   "note": "Deux tomes (1925 et 1926) : programme raciste et antisémite et projet de conquête à l'Est."
+  },
+  {
+   "id": "rosenberg-mythe",
+   "titre": "Le Mythe du XXᵉ siècle",
+   "titreOriginal": "Der Mythus des 20. Jahrhunderts",
+   "annee": 1930,
+   "auteurs": [
+    "alfred-rosenberg"
+   ],
+   "courants": [
+    "nazisme"
+   ],
+   "note": "Exposé pseudo-scientifique de l'idéologie raciale nazie."
+  },
+  {
+   "id": "burke-reflexions",
+   "titre": "Réflexions sur la Révolution de France",
+   "titreOriginal": "Reflections on the Revolution in France",
+   "annee": 1790,
+   "auteurs": [
+    "edmund-burke"
+   ],
+   "courants": [
+    "conservatisme"
+   ],
+   "note": "Contre les droits abstraits, la sagesse des institutions héritées."
+  },
+  {
+   "id": "disraeli-sybil",
+   "titre": "Sybil ou les Deux Nations",
+   "titreOriginal": "Sybil, or The Two Nations",
+   "annee": 1845,
+   "auteurs": [
+    "benjamin-disraeli"
+   ],
+   "courants": [
+    "conservatisme"
+   ],
+   "note": "Roman sur la fracture entre riches et pauvres de l'Angleterre industrielle."
+  },
+  {
+   "id": "oakeshott-rationalisme",
+   "titre": "Rationalisme en politique",
+   "titreOriginal": "Rationalism in Politics",
+   "annee": 1962,
+   "auteurs": [
+    "michael-oakeshott"
+   ],
+   "courants": [
+    "conservatisme"
+   ],
+   "note": "Contre la politique des plans et des idéologies : le savoir pratique ne se met pas en formules."
+  },
+  {
+   "id": "scruton-conservateur",
+   "titre": "De l'urgence d'être conservateur",
+   "titreOriginal": "How to Be a Conservative",
+   "annee": 2014,
+   "auteurs": [
+    "roger-scruton"
+   ],
+   "courants": [
+    "conservatisme"
+   ],
+   "note": "Ce qui mérite d'être conservé : le foyer, la nation, les institutions et la culture."
+  },
+  {
+   "id": "maistre-considerations",
+   "titre": "Considérations sur la France",
+   "annee": 1796,
+   "auteurs": [
+    "joseph-de-maistre"
+   ],
+   "courants": [
+    "contre-revolution"
+   ],
+   "note": "La Révolution comme châtiment providentiel ; une constitution ne s'invente pas."
+  },
+  {
+   "id": "bonald-theorie-pouvoir",
+   "titre": "Théorie du pouvoir politique et religieux",
+   "annee": 1796,
+   "auteurs": [
+    "louis-de-bonald"
+   ],
+   "courants": [
+    "contre-revolution"
+   ],
+   "note": "La société, fondée par Dieu, repose sur la religion, la monarchie et la famille."
+  },
+  {
+   "id": "donoso-essai",
+   "titre": "Essai sur le catholicisme, le libéralisme et le socialisme",
+   "titreOriginal": "Ensayo sobre el catolicismo, el liberalismo y el socialismo",
+   "annee": 1851,
+   "auteurs": [
+    "juan-donoso-cortes"
+   ],
+   "courants": [
+    "contre-revolution"
+   ],
+   "note": "Le libéralisme, « classe discutante », ne peut résister au socialisme ; seul le catholicisme le peut."
+  },
+  {
+   "id": "code-civil",
+   "titre": "Code civil des Français",
+   "annee": 1804,
+   "auteurs": [
+    "napoleon-bonaparte"
+   ],
+   "courants": [
+    "bonapartisme"
+   ],
+   "note": "Rédigé par une commission de juristes (Portalis, Tronchet, Bigot de Préameneu, Maleville) sous l'impulsion de Bonaparte."
+  },
+  {
+   "id": "idees-napoleoniennes",
+   "titre": "Des idées napoléoniennes",
+   "annee": 1839,
+   "auteurs": [
+    "napoleon-iii"
+   ],
+   "courants": [
+    "bonapartisme"
+   ],
+   "note": "Le futur Napoléon III présente l'Empire comme l'héritier de la Révolution."
+  },
+  {
+   "id": "extinction-pauperisme",
+   "titre": "L'Extinction du paupérisme",
+   "annee": 1844,
+   "auteurs": [
+    "napoleon-iii"
+   ],
+   "courants": [
+    "bonapartisme"
+   ],
+   "note": "Écrit en prison au fort de Ham : des colonies agricoles pour les ouvriers sans travail."
+  },
+  {
+   "id": "rerum-novarum",
+   "titre": "Rerum novarum",
+   "annee": 1891,
+   "auteurs": [
+    "leon-xiii"
+   ],
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "note": "Encyclique sur la condition des ouvriers : salaire juste, droit d'association, refus de la lutte des classes."
+  },
+  {
+   "id": "sturzo-appel",
+   "titre": "Appel aux hommes libres et forts",
+   "titreOriginal": "Appello ai liberi e forti",
+   "annee": 1919,
+   "auteurs": [
+    "luigi-sturzo"
+   ],
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "note": "Manifeste fondateur du Parti populaire italien."
+  },
+  {
+   "id": "quadragesimo-anno",
+   "titre": "Quadragesimo anno",
+   "annee": 1931,
+   "auteurs": [
+    "pie-xi"
+   ],
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "note": "Encyclique pour les quarante ans de Rerum novarum ; formule le principe de subsidiarité."
+  },
+  {
+   "id": "mounier-manifeste",
+   "titre": "Manifeste au service du personnalisme",
+   "annee": 1936,
+   "auteurs": [
+    "emmanuel-mounier"
+   ],
+   "courants": [
+    "democratie-chretienne"
+   ],
+   "note": "Ni individualisme ni collectivisme : la personne au centre."
+  },
+  {
+   "id": "de-gaulle-fil-epee",
+   "titre": "Le Fil de l'épée",
+   "annee": 1932,
+   "auteurs": [
+    "charles-de-gaulle"
+   ],
+   "courants": [
+    "gaullisme"
+   ],
+   "note": "Réflexion sur le caractère du chef et l'autorité dans l'action."
+  },
+  {
+   "id": "discours-bayeux",
+   "titre": "Discours de Bayeux",
+   "annee": 1946,
+   "auteurs": [
+    "charles-de-gaulle"
+   ],
+   "courants": [
+    "gaullisme"
+   ],
+   "note": "Esquisse des institutions de la future Vᵉ République : un chef de l'État arbitre au-dessus des partis."
+  },
+  {
+   "id": "memoires-de-guerre",
+   "titre": "Mémoires de guerre",
+   "annee": 1954,
+   "auteurs": [
+    "charles-de-gaulle"
+   ],
+   "courants": [
+    "gaullisme"
+   ],
+   "note": "Trois tomes (1954–1959) qui s'ouvrent sur « une certaine idée de la France »."
+  },
+  {
+   "id": "kirkpatrick-dictatures",
+   "titre": "Dictatorships and Double Standards",
+   "annee": 1979,
+   "auteurs": [
+    "jeane-kirkpatrick"
+   ],
+   "courants": [
+    "neoconservatisme"
+   ],
+   "note": "Article de la revue Commentary remarqué par Ronald Reagan."
+  },
+  {
+   "id": "kristol-reflections",
+   "titre": "Reflections of a Neoconservative",
+   "annee": 1983,
+   "auteurs": [
+    "irving-kristol"
+   ],
+   "courants": [
+    "neoconservatisme"
+   ],
+   "note": "Un néoconservateur serait « un progressiste agressé par la réalité »."
+  },
+  {
+   "id": "lassalle-programme",
+   "titre": "Programme ouvrier",
+   "titreOriginal": "Arbeiterprogramm",
+   "annee": 1862,
+   "auteurs": [
+    "ferdinand-lassalle"
+   ],
+   "courants": [
+    "social-democratie"
+   ],
+   "note": "Le suffrage universel et l'aide de l'État aux coopératives ouvrières."
+  },
+  {
+   "id": "essais-fabiens",
+   "titre": "Essais fabiens",
+   "titreOriginal": "Fabian Essays in Socialism",
+   "annee": 1889,
+   "auteurs": [
+    "sidney-webb"
+   ],
+   "courants": [
+    "social-democratie"
+   ],
+   "note": "Recueil dirigé par George Bernard Shaw : un socialisme graduel, municipal et parlementaire."
+  },
+  {
+   "id": "webb-democratie-industrielle",
+   "titre": "La Démocratie industrielle",
+   "titreOriginal": "Industrial Democracy",
+   "annee": 1897,
+   "auteurs": [
+    "sidney-webb",
+    "beatrice-webb"
+   ],
+   "courants": [
+    "social-democratie"
+   ],
+   "note": "Étude classique des syndicats britanniques et de la négociation collective."
+  },
+  {
+   "id": "bernstein-presupposes",
+   "titre": "Les Présupposés du socialisme",
+   "titreOriginal": "Die Voraussetzungen des Sozialismus",
+   "annee": 1899,
+   "auteurs": [
+    "eduard-bernstein"
+   ],
+   "courants": [
+    "social-democratie"
+   ],
+   "note": "Le manifeste du révisionnisme : réformer le capitalisme plutôt qu'attendre son effondrement."
+  },
+  {
+   "id": "luxemburg-reforme-revolution",
+   "titre": "Réforme sociale ou révolution ?",
+   "titreOriginal": "Sozialreform oder Revolution?",
+   "annee": 1899,
+   "auteurs": [
+    "rosa-luxemburg"
+   ],
+   "courants": [
+    "marxisme"
+   ],
+   "note": "Réponse à Bernstein : les réformes ne suffiront pas à abolir le capitalisme."
+  },
+  {
+   "id": "jaures-histoire-socialiste",
+   "titre": "Histoire socialiste de la Révolution française",
+   "annee": 1901,
+   "auteurs": [
+    "jean-jaures"
+   ],
+   "courants": [
+    "social-democratie"
+   ],
+   "note": "Quatre volumes (1901–1904) : le socialisme comme accomplissement de la Révolution."
+  },
+  {
+   "id": "kautsky-dictature",
+   "titre": "La Dictature du prolétariat",
+   "titreOriginal": "Die Diktatur des Proletariats",
+   "annee": 1918,
+   "auteurs": [
+    "karl-kautsky"
+   ],
+   "courants": [
+    "social-democratie"
+   ],
+   "note": "Critique de la dictature bolchevique ; Lénine lui répond par « La Révolution prolétarienne et le renégat Kautsky »."
+  },
+  {
+   "id": "blum-congres-tours",
+   "titre": "Discours au congrès de Tours",
+   "annee": 1920,
+   "auteurs": [
+    "leon-blum"
+   ],
+   "courants": [
+    "social-democratie"
+   ],
+   "note": "Refuse l'adhésion à l'Internationale communiste et choisit de « garder la vieille maison »."
+  },
+  {
+   "id": "lenine-que-faire",
+   "titre": "Que faire ?",
+   "annee": 1902,
+   "auteurs": [
+    "lenine"
+   ],
+   "courants": [
+    "marxisme-leninisme"
+   ],
+   "note": "Le parti d'avant-garde de révolutionnaires professionnels."
+  },
+  {
+   "id": "lenine-etat-revolution",
+   "titre": "L'État et la révolution",
+   "annee": 1917,
+   "auteurs": [
+    "lenine"
+   ],
+   "courants": [
+    "marxisme-leninisme"
+   ],
+   "note": "Écrit à la veille d'Octobre : briser l'État bourgeois, instaurer la dictature du prolétariat."
+  },
+  {
+   "id": "abc-communisme",
+   "titre": "L'ABC du communisme",
+   "annee": 1919,
+   "auteurs": [
+    "nikolai-boukharine"
+   ],
+   "courants": [
+    "marxisme-leninisme"
+   ],
+   "note": "Manuel du parti bolchevique, écrit avec Evgueni Préobrajensky."
+  },
+  {
+   "id": "staline-principes-leninisme",
+   "titre": "Des principes du léninisme",
+   "annee": 1924,
+   "auteurs": [
+    "joseph-staline"
+   ],
+   "courants": [
+    "marxisme-leninisme"
+   ],
+   "note": "Conférences qui codifient la doctrine après la mort de Lénine."
+  },
+  {
+   "id": "castro-histoire-acquittera",
+   "titre": "L'histoire m'acquittera",
+   "titreOriginal": "La historia me absolverá",
+   "annee": 1953,
+   "auteurs": [
+    "fidel-castro"
+   ],
+   "courants": [
+    "marxisme-leninisme"
+   ],
+   "note": "Plaidoirie à son procès après l'attaque de la caserne de la Moncada."
+  },
+  {
+   "id": "guevara-guerilla",
+   "titre": "La Guerre de guérilla",
+   "titreOriginal": "La guerra de guerrillas",
+   "annee": 1960,
+   "auteurs": [
+    "che-guevara"
+   ],
+   "courants": [
+    "marxisme-leninisme"
+   ],
+   "note": "Un petit foyer de guérilla peut créer les conditions de la révolution."
+  },
+  {
+   "id": "trotski-revolution-permanente",
+   "titre": "La Révolution permanente",
+   "annee": 1930,
+   "auteurs": [
+    "leon-trotski"
+   ],
+   "courants": [
+    "trotskisme"
+   ],
+   "note": "Développe une thèse esquissée dès 1906 : la révolution doit dépasser les frontières nationales."
+  },
+  {
+   "id": "trotski-revolution-trahie",
+   "titre": "La Révolution trahie",
+   "annee": 1936,
+   "auteurs": [
+    "leon-trotski"
+   ],
+   "courants": [
+    "trotskisme"
+   ],
+   "note": "Analyse de la bureaucratie stalinienne."
+  },
+  {
+   "id": "programme-de-transition",
+   "titre": "Programme de transition",
+   "annee": 1938,
+   "auteurs": [
+    "leon-trotski"
+   ],
+   "courants": [
+    "trotskisme"
+   ],
+   "note": "Programme fondateur de la IVᵉ Internationale."
+  },
+  {
+   "id": "mandel-traite",
+   "titre": "Traité d'économie marxiste",
+   "annee": 1962,
+   "auteurs": [
+    "ernest-mandel"
+   ],
+   "courants": [
+    "trotskisme",
+    "marxisme"
+   ],
+   "note": "Synthèse de l'analyse marxiste du capitalisme contemporain."
+  },
+  {
+   "id": "mao-rapport-hunan",
+   "titre": "Rapport sur l'enquête menée dans le Hunan à propos du mouvement paysan",
+   "annee": 1927,
+   "auteurs": [
+    "mao-zedong"
+   ],
+   "courants": [
+    "maoisme"
+   ],
+   "note": "La paysannerie pauvre comme force principale de la révolution chinoise."
+  },
+  {
+   "id": "mao-guerre-prolongee",
+   "titre": "De la guerre prolongée",
+   "annee": 1938,
+   "auteurs": [
+    "mao-zedong"
+   ],
+   "courants": [
+    "maoisme"
+   ],
+   "note": "Stratégie de la guerre contre le Japon : retraite, équilibre, puis contre-offensive."
+  },
+  {
+   "id": "petit-livre-rouge",
+   "titre": "Citations du président Mao Zedong",
+   "annee": 1964,
+   "auteurs": [
+    "mao-zedong"
+   ],
+   "courants": [
+    "maoisme"
+   ],
+   "note": "Le « Petit Livre rouge », diffusé massivement pendant la Révolution culturelle."
+  },
+  {
+   "id": "lukacs-histoire-conscience",
+   "titre": "Histoire et conscience de classe",
+   "titreOriginal": "Geschichte und Klassenbewusstsein",
+   "annee": 1923,
+   "auteurs": [
+    "georg-lukacs"
+   ],
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "note": "La réification et la conscience de classe du prolétariat."
+  },
+  {
+   "id": "horkheimer-theorie-critique",
+   "titre": "Théorie traditionnelle et théorie critique",
+   "titreOriginal": "Traditionelle und kritische Theorie",
+   "annee": 1937,
+   "auteurs": [
+    "max-horkheimer"
+   ],
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "note": "Le programme de l'École de Francfort : une théorie qui vise l'émancipation."
+  },
+  {
+   "id": "dialectique-raison",
+   "titre": "La Dialectique de la raison",
+   "titreOriginal": "Dialektik der Aufklärung",
+   "annee": 1947,
+   "auteurs": [
+    "max-horkheimer",
+    "theodor-adorno"
+   ],
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "note": "Écrite en exil aux États-Unis : comment la raison des Lumières se retourne en domination."
+  },
+  {
+   "id": "gramsci-cahiers",
+   "titre": "Cahiers de prison",
+   "titreOriginal": "Quaderni del carcere",
+   "annee": 1948,
+   "auteurs": [
+    "antonio-gramsci"
+   ],
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "note": "Rédigés en prison de 1929 à 1935 et publiés après la guerre : hégémonie, intellectuels, société civile."
+  },
+  {
+   "id": "habermas-espace-public",
+   "titre": "L'Espace public",
+   "titreOriginal": "Strukturwandel der Öffentlichkeit",
+   "annee": 1962,
+   "auteurs": [
+    "jurgen-habermas"
+   ],
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "note": "Naissance et transformation de la sphère publique bourgeoise."
+  },
+  {
+   "id": "marcuse-homme-unidimensionnel",
+   "titre": "L'Homme unidimensionnel",
+   "titreOriginal": "One-Dimensional Man",
+   "annee": 1964,
+   "auteurs": [
+    "herbert-marcuse"
+   ],
+   "courants": [
+    "marxisme-occidental"
+   ],
+   "note": "La société industrielle avancée absorbe toute opposition ; le livre devient une bible de la nouvelle gauche."
+  },
+  {
+   "id": "stirner-unique",
+   "titre": "L'Unique et sa propriété",
+   "titreOriginal": "Der Einzige und sein Eigentum",
+   "annee": 1844,
+   "auteurs": [
+    "max-stirner"
+   ],
+   "courants": [
+    "anarchisme"
+   ],
+   "note": "Contre l'État, la morale et toutes les idées qui asservissent l'individu."
+  },
+  {
+   "id": "proudhon-principe-federatif",
+   "titre": "Du principe fédératif",
+   "annee": 1863,
+   "auteurs": [
+    "proudhon"
+   ],
+   "courants": [
+    "anarchisme"
+   ],
+   "note": "Le contrat fédératif entre communes et régions, contre l'État centralisé."
+  },
+  {
+   "id": "bakounine-etatisme-anarchie",
+   "titre": "Étatisme et anarchie",
+   "annee": 1873,
+   "auteurs": [
+    "mikhail-bakounine"
+   ],
+   "courants": [
+    "anarchisme"
+   ],
+   "note": "Critique de l'« État populaire » des marxistes, qui deviendrait une nouvelle tyrannie."
+  },
+  {
+   "id": "malatesta-anarchie",
+   "titre": "L'Anarchie",
+   "titreOriginal": "L'anarchia",
+   "annee": 1891,
+   "auteurs": [
+    "errico-malatesta"
+   ],
+   "courants": [
+    "anarchisme"
+   ],
+   "note": "Brochure de vulgarisation largement traduite."
+  },
+  {
+   "id": "kropotkine-conquete-pain",
+   "titre": "La Conquête du pain",
+   "annee": 1892,
+   "auteurs": [
+    "pierre-kropotkine"
+   ],
+   "courants": [
+    "anarchisme"
+   ],
+   "note": "Le communisme libertaire : « prise au tas » et organisation volontaire."
+  },
+  {
+   "id": "kropotkine-entraide",
+   "titre": "L'Entraide, un facteur de l'évolution",
+   "titreOriginal": "Mutual Aid: A Factor of Evolution",
+   "annee": 1902,
+   "auteurs": [
+    "pierre-kropotkine"
+   ],
+   "courants": [
+    "anarchisme"
+   ],
+   "note": "Contre le darwinisme social : la coopération est une loi de la nature."
+  },
+  {
+   "id": "reclus-homme-terre",
+   "titre": "L'Homme et la Terre",
+   "annee": 1905,
+   "auteurs": [
+    "elisee-reclus"
+   ],
+   "courants": [
+    "anarchisme"
+   ],
+   "note": "Six volumes publiés de 1905 à 1908, en partie après sa mort : une géographie sociale."
+  },
+  {
+   "id": "goldman-anarchisme",
+   "titre": "L'Anarchisme et autres essais",
+   "titreOriginal": "Anarchism and Other Essays",
+   "annee": 1910,
+   "auteurs": [
+    "emma-goldman"
+   ],
+   "courants": [
+    "anarchisme"
+   ],
+   "note": "Anarchisme, émancipation des femmes, critique du patriotisme."
+  },
+  {
+   "id": "pelloutier-bourses",
+   "titre": "Histoire des Bourses du travail",
+   "annee": 1902,
+   "auteurs": [
+    "fernand-pelloutier"
+   ],
+   "courants": [
+    "syndicalisme-revolutionnaire"
+   ],
+   "note": "Publiée après sa mort : les Bourses, embryon de la société future."
+  },
+  {
+   "id": "sorel-violence",
+   "titre": "Réflexions sur la violence",
+   "annee": 1908,
+   "auteurs": [
+    "georges-sorel"
+   ],
+   "courants": [
+    "syndicalisme-revolutionnaire"
+   ],
+   "note": "La grève générale comme « mythe » qui mobilise les ouvriers."
+  },
+  {
+   "id": "pouget-sabotage",
+   "titre": "Le Sabotage",
+   "annee": 1910,
+   "auteurs": [
+    "emile-pouget"
+   ],
+   "courants": [
+    "syndicalisme-revolutionnaire"
+   ],
+   "note": "L'action directe des travailleurs sur le lieu de production."
+  },
+  {
+   "id": "rocker-anarcho-syndicalisme",
+   "titre": "Anarcho-syndicalisme",
+   "titreOriginal": "Anarcho-Syndicalism: Theory and Practice",
+   "annee": 1938,
+   "auteurs": [
+    "rudolf-rocker"
+   ],
+   "courants": [
+    "syndicalisme-revolutionnaire"
+   ],
+   "note": "Synthèse doctrinale écrite pendant la guerre d'Espagne."
+  },
+  {
+   "id": "equiano-recit",
+   "titre": "Le Récit de la vie d'Olaudah Equiano",
+   "titreOriginal": "The Interesting Narrative of the Life of Olaudah Equiano",
+   "annee": 1789,
+   "auteurs": [
+    "olaudah-equiano"
+   ],
+   "courants": [
+    "abolitionnisme"
+   ],
+   "note": "Autobiographie d'un ancien esclave, best-seller de la campagne contre la traite."
+  },
+  {
+   "id": "garrison-liberator",
+   "titre": "The Liberator",
+   "annee": 1831,
+   "auteurs": [
+    "william-lloyd-garrison"
+   ],
+   "courants": [
+    "abolitionnisme"
+   ],
+   "note": "Hebdomadaire abolitionniste publié à Boston jusqu'en 1865."
+  },
+  {
+   "id": "schoelcher-colonies",
+   "titre": "Des colonies françaises : abolition immédiate de l'esclavage",
+   "annee": 1842,
+   "auteurs": [
+    "victor-schoelcher"
+   ],
+   "courants": [
+    "abolitionnisme"
+   ],
+   "note": "Enquête dans les Antilles et plaidoyer pour une abolition sans délai."
+  },
+  {
+   "id": "douglass-recit",
+   "titre": "Récit de la vie de Frederick Douglass, esclave américain",
+   "titreOriginal": "Narrative of the Life of Frederick Douglass, an American Slave",
+   "annee": 1845,
+   "auteurs": [
+    "frederick-douglass"
+   ],
+   "courants": [
+    "abolitionnisme"
+   ],
+   "note": "Le témoignage d'un esclave évadé, devenu un classique."
+  },
+  {
+   "id": "declaration-droits-femme",
+   "titre": "Déclaration des droits de la femme et de la citoyenne",
+   "annee": 1791,
+   "auteurs": [
+    "olympe-de-gouges"
+   ],
+   "courants": [
+    "feminisme-droits"
+   ],
+   "note": "Réécriture de la Déclaration de 1789 au féminin."
+  },
+  {
+   "id": "wollstonecraft-defense",
+   "titre": "Défense des droits de la femme",
+   "titreOriginal": "A Vindication of the Rights of Woman",
+   "annee": 1792,
+   "auteurs": [
+    "mary-wollstonecraft"
+   ],
+   "courants": [
+    "feminisme-droits"
+   ],
+   "note": "L'infériorité des femmes vient de leur éducation, non de leur nature."
+  },
+  {
+   "id": "declaration-sentiments",
+   "titre": "Déclaration de sentiments",
+   "titreOriginal": "Declaration of Sentiments",
+   "annee": 1848,
+   "auteurs": [
+    "elizabeth-cady-stanton"
+   ],
+   "courants": [
+    "feminisme-droits"
+   ],
+   "note": "Adoptée à Seneca Falls, sur le modèle de la Déclaration d'indépendance."
+  },
+  {
+   "id": "auclert-citoyenne",
+   "titre": "La Citoyenne",
+   "annee": 1881,
+   "auteurs": [
+    "hubertine-auclert"
+   ],
+   "courants": [
+    "feminisme-droits"
+   ],
+   "note": "Journal suffragiste (1881–1891)."
+  },
+  {
+   "id": "pankhurst-histoire",
+   "titre": "Ma propre histoire",
+   "titreOriginal": "My Own Story",
+   "annee": 1914,
+   "auteurs": [
+    "emmeline-pankhurst"
+   ],
+   "courants": [
+    "feminisme-droits"
+   ],
+   "note": "Autobiographie de la cheffe des suffragettes."
+  },
+  {
+   "id": "beauvoir-deuxieme-sexe",
+   "titre": "Le Deuxième Sexe",
+   "annee": 1949,
+   "auteurs": [
+    "simone-de-beauvoir"
+   ],
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "note": "La femme construite comme « l'Autre » de l'homme."
+  },
+  {
+   "id": "friedan-femme-mystifiee",
+   "titre": "La Femme mystifiée",
+   "titreOriginal": "The Feminine Mystique",
+   "annee": 1963,
+   "auteurs": [
+    "betty-friedan"
+   ],
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "note": "Le malaise des femmes au foyer de l'Amérique d'après-guerre."
+  },
+  {
+   "id": "millett-politique-male",
+   "titre": "La Politique du mâle",
+   "titreOriginal": "Sexual Politics",
+   "annee": 1970,
+   "auteurs": [
+    "kate-millett"
+   ],
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "note": "Le patriarcat comme système politique de domination."
+  },
+  {
+   "id": "halimi-cause-femmes",
+   "titre": "La Cause des femmes",
+   "annee": 1973,
+   "auteurs": [
+    "gisele-halimi"
+   ],
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "note": "Récit du combat pour le droit à l'avortement, du procès de Bobigny à la loi."
+  },
+  {
+   "id": "hooks-femme",
+   "titre": "Ne suis-je pas une femme ?",
+   "titreOriginal": "Ain't I a Woman?",
+   "annee": 1981,
+   "auteurs": [
+    "bell-hooks"
+   ],
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "note": "Les femmes noires, oubliées du féminisme blanc comme du mouvement noir."
+  },
+  {
+   "id": "crenshaw-intersection",
+   "titre": "Demarginalizing the Intersection of Race and Sex",
+   "annee": 1989,
+   "auteurs": [
+    "kimberle-crenshaw"
+   ],
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "note": "Article juridique qui introduit la notion d'intersectionnalité."
+  },
+  {
+   "id": "butler-trouble-genre",
+   "titre": "Trouble dans le genre",
+   "titreOriginal": "Gender Trouble",
+   "annee": 1990,
+   "auteurs": [
+    "judith-butler"
+   ],
+   "courants": [
+    "feminismes-contemporains"
+   ],
+   "note": "Le genre comme performance répétée plutôt que comme essence."
+  },
+  {
+   "id": "dubois-ames",
+   "titre": "Les Âmes du peuple noir",
+   "titreOriginal": "The Souls of Black Folk",
+   "annee": 1903,
+   "auteurs": [
+    "web-du-bois"
+   ],
+   "courants": [
+    "anticolonialisme",
+    "droits-civiques"
+   ],
+   "note": "« Le problème du XXᵉ siècle est celui de la ligne de partage des couleurs »."
+  },
+  {
+   "id": "gandhi-hind-swaraj",
+   "titre": "Hind Swaraj",
+   "annee": 1909,
+   "auteurs": [
+    "gandhi"
+   ],
+   "courants": [
+    "anticolonialisme"
+   ],
+   "note": "L'autonomie de l'Inde par la non-violence et le refus de la civilisation industrielle."
+  },
+  {
+   "id": "ho-chi-minh-proces",
+   "titre": "Le Procès de la colonisation française",
+   "annee": 1925,
+   "auteurs": [
+    "ho-chi-minh"
+   ],
+   "courants": [
+    "anticolonialisme"
+   ],
+   "note": "Publié à Paris sous le nom de Nguyen Ai Quoc."
+  },
+  {
+   "id": "cesaire-cahier",
+   "titre": "Cahier d'un retour au pays natal",
+   "annee": 1939,
+   "auteurs": [
+    "aime-cesaire"
+   ],
+   "courants": [
+    "anticolonialisme",
+    "negritude"
+   ],
+   "note": "Le poème fondateur de la négritude."
+  },
+  {
+   "id": "nehru-decouverte",
+   "titre": "La Découverte de l'Inde",
+   "titreOriginal": "The Discovery of India",
+   "annee": 1946,
+   "auteurs": [
+    "jawaharlal-nehru"
+   ],
+   "courants": [
+    "anticolonialisme"
+   ],
+   "note": "Écrite en prison de 1942 à 1946 : l'histoire de l'Inde comme fondement d'une nation."
+  },
+  {
+   "id": "senghor-anthologie",
+   "titre": "Anthologie de la nouvelle poésie nègre et malgache de langue française",
+   "annee": 1948,
+   "auteurs": [
+    "leopold-sedar-senghor"
+   ],
+   "courants": [
+    "anticolonialisme",
+    "negritude"
+   ],
+   "note": "Préfacée par Jean-Paul Sartre (« Orphée noir »)."
+  },
+  {
+   "id": "cesaire-discours-colonialisme",
+   "titre": "Discours sur le colonialisme",
+   "annee": 1950,
+   "auteurs": [
+    "aime-cesaire"
+   ],
+   "courants": [
+    "anticolonialisme"
+   ],
+   "note": "La colonisation « décivilise » le colonisateur lui-même."
+  },
+  {
+   "id": "fanon-peau-noire",
+   "titre": "Peau noire, masques blancs",
+   "annee": 1952,
+   "auteurs": [
+    "frantz-fanon"
+   ],
+   "courants": [
+    "anticolonialisme"
+   ],
+   "note": "Les effets psychologiques du racisme colonial."
+  },
+  {
+   "id": "fanon-damnes",
+   "titre": "Les Damnés de la terre",
+   "annee": 1961,
+   "auteurs": [
+    "frantz-fanon"
+   ],
+   "courants": [
+    "anticolonialisme"
+   ],
+   "note": "Préfacé par Sartre : la décolonisation comme lutte, y compris armée."
+  },
+  {
+   "id": "nkrumah-neocolonialisme",
+   "titre": "Le Néo-colonialisme, dernier stade de l'impérialisme",
+   "titreOriginal": "Neo-Colonialism: The Last Stage of Imperialism",
+   "annee": 1965,
+   "auteurs": [
+    "kwame-nkrumah"
+   ],
+   "courants": [
+    "anticolonialisme"
+   ],
+   "note": "L'indépendance politique ne suffit pas si l'économie reste dominée."
+  },
+  {
+   "id": "king-lettre-birmingham",
+   "titre": "Lettre de la prison de Birmingham",
+   "titreOriginal": "Letter from Birmingham Jail",
+   "annee": 1963,
+   "auteurs": [
+    "martin-luther-king"
+   ],
+   "courants": [
+    "droits-civiques"
+   ],
+   "note": "Justification de la désobéissance civile non violente face aux lois injustes."
+  },
+  {
+   "id": "malcolm-x-autobiographie",
+   "titre": "L'Autobiographie de Malcolm X",
+   "titreOriginal": "The Autobiography of Malcolm X",
+   "annee": 1965,
+   "auteurs": [
+    "malcolm-x"
+   ],
+   "courants": [
+    "droits-civiques"
+   ],
+   "note": "Écrite avec le journaliste Alex Haley, parue peu après son assassinat."
+  },
+  {
+   "id": "carson-printemps",
+   "titre": "Printemps silencieux",
+   "titreOriginal": "Silent Spring",
+   "annee": 1962,
+   "auteurs": [
+    "rachel-carson"
+   ],
+   "courants": [
+    "ecologie-politique"
+   ],
+   "note": "Les ravages des pesticides : le livre qui éveille l'écologie moderne."
+  },
+  {
+   "id": "illich-convivialite",
+   "titre": "La Convivialité",
+   "titreOriginal": "Tools for Conviviality",
+   "annee": 1973,
+   "auteurs": [
+    "ivan-illich"
+   ],
+   "courants": [
+    "ecologie-politique"
+   ],
+   "note": "Des outils maîtrisés par ceux qui s'en servent, contre la démesure industrielle."
+  },
+  {
+   "id": "dumont-utopie-mort",
+   "titre": "L'Utopie ou la mort !",
+   "annee": 1973,
+   "auteurs": [
+    "rene-dumont"
+   ],
+   "courants": [
+    "ecologie-politique"
+   ],
+   "note": "Le pillage du tiers-monde et l'impasse écologique de la croissance."
+  },
+  {
+   "id": "naess-ecologie-profonde",
+   "titre": "The Shallow and the Deep, Long-Range Ecology Movement",
+   "annee": 1973,
+   "auteurs": [
+    "arne-naess"
+   ],
+   "courants": [
+    "ecologie-politique"
+   ],
+   "note": "Article qui oppose écologie superficielle et écologie profonde."
+  },
+  {
+   "id": "gorz-ecologie-politique",
+   "titre": "Écologie et politique",
+   "annee": 1975,
+   "auteurs": [
+    "andre-gorz"
+   ],
+   "courants": [
+    "ecologie-politique"
+   ],
+   "note": "L'écologie comme critique du capitalisme et projet d'autonomie."
+  },
+  {
+   "id": "jonas-principe-responsabilite",
+   "titre": "Le Principe responsabilité",
+   "titreOriginal": "Das Prinzip Verantwortung",
+   "annee": 1979,
+   "auteurs": [
+    "hans-jonas"
+   ],
+   "courants": [
+    "ecologie-politique"
+   ],
+   "note": "Une éthique pour la civilisation technologique, tournée vers les générations futures."
+  },
+  {
+   "id": "bookchin-ecologie-liberte",
+   "titre": "L'Écologie de la liberté",
+   "titreOriginal": "The Ecology of Freedom",
+   "annee": 1982,
+   "auteurs": [
+    "murray-bookchin"
+   ],
+   "courants": [
+    "ecologie-politique",
+    "anarchisme"
+   ],
+   "note": "La domination de la nature prolonge la domination entre humains."
+  },
+  {
+   "id": "hayek-route",
+   "courants": [
+    "ecole-autrichienne",
+    "neoliberalisme"
+   ]
+  },
+  {
+   "id": "friedman-capitalisme-liberte",
+   "courants": [
+    "ecole-de-chicago",
+    "neoliberalisme"
+   ]
+  },
+  {
+   "id": "lenine-imperialisme",
+   "courants": [
+    "marxisme",
+    "marxisme-leninisme"
+   ]
+  },
+  {
+   "id": "proudhon-propriete",
+   "courants": [
+    "premiers-socialismes",
+    "anarchisme"
+   ]
+  },
+  {
+   "id": "meadows-limites",
+   "courants": [
+    "economie-ecologique",
+    "ecologie-politique"
+   ]
+  }
+ ],
+ "evenements": [
+  {
+   "id": "saint-barthelemy",
+   "titre": "Massacre de la Saint-Barthélemy",
+   "debut": 1572,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "À partir du 24 août 1572, des milliers de protestants sont massacrés à Paris puis en province. Le choc pousse des penseurs protestants à contester le pouvoir absolu des rois."
+  },
+  {
+   "id": "revolution-anglaise",
+   "titre": "Révolution anglaise",
+   "debut": 1642,
+   "fin": 1651,
+   "domaine": "politique",
+   "lieu": "Angleterre",
+   "description": "Guerres civiles entre Charles Iᵉʳ et le Parlement ; le roi est exécuté en 1649 et une république proclamée, bientôt dominée par Cromwell. Les débats des Niveleurs et le Léviathan de Hobbes en sont issus."
+  },
+  {
+   "id": "traites-westphalie",
+   "titre": "Traités de Westphalie",
+   "debut": 1648,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Münster et Osnabrück (Allemagne)",
+   "description": "Les traités qui mettent fin à la guerre de Trente Ans installent un ordre européen d'États souverains, maîtres de leur religion."
+  },
+  {
+   "id": "glorieuse-revolution",
+   "titre": "Glorieuse Révolution",
+   "debut": 1688,
+   "fin": 1689,
+   "domaine": "politique",
+   "lieu": "Londres",
+   "description": "Jacques II est renversé au profit de Guillaume d'Orange et de Marie ; la Déclaration des droits (Bill of Rights, 1689) soumet la couronne au Parlement. Locke en devient le théoricien."
+  },
+  {
+   "id": "convention-philadelphie",
+   "titre": "Convention de Philadelphie",
+   "debut": 1787,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Philadelphie",
+   "description": "Les délégués des treize États rédigent la Constitution fédérale des États-Unis, toujours en vigueur ; une Déclaration des droits y est ajoutée en 1791."
+  },
+  {
+   "id": "revolution-haitienne",
+   "titre": "Révolution haïtienne",
+   "debut": 1791,
+   "fin": 1804,
+   "domaine": "politique",
+   "lieu": "Saint-Domingue (Haïti)",
+   "description": "Révolte des esclaves de la colonie française de Saint-Domingue, menée par Toussaint Louverture puis Dessalines. Elle impose l'abolition de l'esclavage et aboutit en 1804 à l'indépendance d'Haïti, première république noire."
+  },
+  {
+   "id": "terreur",
+   "titre": "La Terreur",
+   "debut": 1793,
+   "fin": 1794,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "Sous l'autorité du Comité de salut public, la Convention suspend les libertés et multiplie les exécutions au nom du salut de la République en guerre. Elle prend fin avec la chute de Robespierre en juillet 1794."
+  },
+  {
+   "id": "dix-huit-brumaire",
+   "titre": "Coup d'État du 18 Brumaire",
+   "debut": 1799,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Saint-Cloud et Paris",
+   "description": "Les 9 et 10 novembre 1799, le général Bonaparte renverse le Directoire et devient Premier consul ; il est sacré empereur en 1804."
+  },
+  {
+   "id": "congres-de-vienne",
+   "titre": "Congrès de Vienne",
+   "debut": 1814,
+   "fin": 1815,
+   "domaine": "politique",
+   "lieu": "Vienne",
+   "description": "Après la chute de Napoléon, les monarchies victorieuses redessinent la carte de l'Europe et s'entendent pour contenir les révolutions."
+  },
+  {
+   "id": "abolition-esclavage-1848",
+   "titre": "Abolition de l'esclavage dans les colonies françaises",
+   "debut": 1848,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "Le décret du 27 avril 1848, préparé par Victor Schœlcher, abolit l'esclavage dans les colonies françaises ; une première abolition, votée en 1794, avait été annulée par Bonaparte en 1802."
+  },
+  {
+   "id": "seneca-falls",
+   "titre": "Convention de Seneca Falls",
+   "debut": 1848,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Seneca Falls (États-Unis)",
+   "description": "Première convention pour les droits des femmes aux États-Unis ; sa Déclaration de sentiments réclame notamment le droit de vote."
+  },
+  {
+   "id": "guerre-de-secession",
+   "titre": "Guerre de Sécession",
+   "debut": 1861,
+   "fin": 1865,
+   "domaine": "politique",
+   "lieu": "États-Unis",
+   "description": "Guerre civile entre l'Union et les États esclavagistes du Sud ; la victoire du Nord entraîne l'abolition de l'esclavage (13ᵉ amendement, 1865)."
+  },
+  {
+   "id": "royaume-italie",
+   "titre": "Proclamation du royaume d'Italie",
+   "debut": 1861,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Turin",
+   "description": "Aboutissement du Risorgimento mené par Cavour, Garibaldi et Victor-Emmanuel II ; Rome devient la capitale en 1871."
+  },
+  {
+   "id": "congres-de-gotha",
+   "titre": "Congrès de Gotha",
+   "debut": 1875,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Gotha",
+   "description": "Les partisans de Lassalle et ceux de Bebel et Liebknecht fusionnent en un parti ouvrier socialiste, futur SPD ; Marx critique son programme."
+  },
+  {
+   "id": "lois-ferry",
+   "titre": "Lois Jules Ferry",
+   "debut": 1881,
+   "fin": 1882,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "L'école primaire devient gratuite (1881), puis obligatoire et laïque (1882)."
+  },
+  {
+   "id": "affaire-dreyfus",
+   "titre": "Affaire Dreyfus",
+   "debut": 1894,
+   "fin": 1906,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "Condamné à tort pour espionnage, le capitaine juif Alfred Dreyfus devient l'enjeu d'un affrontement entre dreyfusards, défenseurs des droits de l'individu, et antidreyfusards nationalistes ; il est réhabilité en 1906."
+  },
+  {
+   "id": "separation-eglises-etat",
+   "titre": "Loi de séparation des Églises et de l'État",
+   "debut": 1905,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "La République garantit la liberté de conscience et le libre exercice des cultes, mais n'en reconnaît ni n'en salarie aucun."
+  },
+  {
+   "id": "congres-amiens",
+   "titre": "Congrès d'Amiens de la CGT",
+   "debut": 1906,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Amiens",
+   "description": "La CGT adopte la charte d'Amiens, qui affirme l'indépendance des syndicats à l'égard des partis et fait de la grève générale l'outil de l'émancipation."
+  },
+  {
+   "id": "traite-de-versailles",
+   "titre": "Traité de Versailles",
+   "debut": 1919,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Versailles",
+   "description": "La paix avec l'Allemagne crée la Société des Nations ; avec les autres traités, elle redessine l'Europe selon le principe des nationalités. Le ressentiment qu'elle suscite nourrit le nationalisme allemand."
+  },
+  {
+   "id": "marche-sur-rome",
+   "titre": "Marche sur Rome",
+   "debut": 1922,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Rome",
+   "description": "Fin octobre 1922, les chemises noires fascistes menacent de marcher sur Rome ; le roi Victor-Emmanuel III appelle Mussolini à la tête du gouvernement."
+  },
+  {
+   "id": "marche-du-sel",
+   "titre": "Marche du sel",
+   "debut": 1930,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Dandi (Inde)",
+   "description": "Gandhi conduit une marche de près de 400 km jusqu'à la mer pour produire du sel en violation du monopole britannique : un sommet de la désobéissance civile non violente."
+  },
+  {
+   "id": "hitler-chancelier",
+   "titre": "Hitler chancelier",
+   "debut": 1933,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Berlin",
+   "description": "Nommé chancelier le 30 janvier 1933, Hitler détruit la démocratie de Weimar en quelques mois : pleins pouvoirs, interdiction des partis et des syndicats, premiers camps de concentration."
+  },
+  {
+   "id": "front-populaire",
+   "titre": "Front populaire",
+   "debut": 1936,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "Coalition des socialistes, des radicaux et des communistes ; après de grandes grèves, le gouvernement de Léon Blum accorde les congés payés et la semaine de 40 heures."
+  },
+  {
+   "id": "guerre-espagne",
+   "titre": "Guerre d'Espagne",
+   "debut": 1936,
+   "fin": 1939,
+   "domaine": "politique",
+   "lieu": "Espagne",
+   "description": "Le soulèvement du général Franco contre la République déclenche une guerre civile ; anarchistes de la CNT et communistes s'affrontent aussi dans le camp républicain, vaincu en 1939."
+  },
+  {
+   "id": "appel-18-juin",
+   "titre": "Appel du 18 juin",
+   "debut": 1940,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Londres",
+   "description": "Depuis la BBC, le général de Gaulle appelle les Français à poursuivre le combat : l'acte fondateur de la France libre."
+  },
+  {
+   "id": "shoah",
+   "titre": "Shoah",
+   "debut": 1941,
+   "fin": 1945,
+   "domaine": "politique",
+   "lieu": "Pologne, Allemagne",
+   "description": "Génocide d'environ six millions de Juifs d'Europe par l'Allemagne nazie et ses complices, par des fusillades de masse puis dans des centres de mise à mort comme Auschwitz-Birkenau. Les Tsiganes sont aussi victimes d'un génocide."
+  },
+  {
+   "id": "vote-femmes-france",
+   "titre": "Droit de vote des femmes en France",
+   "debut": 1944,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "France",
+   "description": "L'ordonnance du 21 avril 1944, prise à Alger par le gouvernement provisoire du général de Gaulle, accorde le droit de vote aux Françaises ; elles votent pour la première fois en 1945."
+  },
+  {
+   "id": "creation-onu",
+   "titre": "Création de l'ONU",
+   "debut": 1945,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "San Francisco (États-Unis)",
+   "description": "La Charte des Nations unies fonde une organisation chargée de maintenir la paix et affirme le droit des peuples à disposer d'eux-mêmes."
+  },
+  {
+   "id": "independance-inde",
+   "titre": "Indépendance de l'Inde",
+   "debut": 1947,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "New Delhi",
+   "description": "La domination britannique prend fin le 15 août 1947 ; la partition entre l'Inde et le Pakistan s'accompagne de violences et de déplacements massifs."
+  },
+  {
+   "id": "declaration-universelle",
+   "titre": "Déclaration universelle des droits de l'homme",
+   "debut": 1948,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "Adoptée par l'Assemblée générale des Nations unies au palais de Chaillot ; René Cassin et Eleanor Roosevelt comptent parmi ses artisans."
+  },
+  {
+   "id": "chine-populaire",
+   "titre": "Proclamation de la République populaire de Chine",
+   "debut": 1949,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Pékin",
+   "description": "Vainqueur de la guerre civile, Mao Zedong proclame la République populaire le 1ᵉʳ octobre 1949 ; le Parti communiste gouverne depuis sans partage."
+  },
+  {
+   "id": "declaration-schuman",
+   "titre": "Déclaration Schuman",
+   "debut": 1950,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "Le 9 mai 1950, Robert Schuman propose de mettre en commun le charbon et l'acier français et allemands : la CECA (1951) est la première étape de la construction européenne."
+  },
+  {
+   "id": "conference-bandung",
+   "titre": "Conférence de Bandung",
+   "debut": 1955,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Bandung",
+   "description": "29 pays d'Asie et d'Afrique condamnent le colonialisme et refusent de choisir entre les deux blocs : la naissance politique du tiers-monde."
+  },
+  {
+   "id": "boycott-montgomery",
+   "titre": "Boycott des bus de Montgomery",
+   "debut": 1955,
+   "fin": 1956,
+   "domaine": "politique",
+   "lieu": "Montgomery",
+   "description": "Après l'arrestation de Rosa Parks, les Afro-Américains de Montgomery boycottent les bus pendant 381 jours, jusqu'à ce que la ségrégation y soit déclarée inconstitutionnelle ; Martin Luther King s'y révèle."
+  },
+  {
+   "id": "traite-de-rome",
+   "titre": "Traités de Rome",
+   "debut": 1957,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Rome",
+   "description": "Six pays fondent la Communauté économique européenne (CEE) et l'Euratom."
+  },
+  {
+   "id": "independance-ghana",
+   "titre": "Indépendance du Ghana",
+   "debut": 1957,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Accra",
+   "description": "La Gold Coast britannique devient le Ghana indépendant, sous la conduite de Kwame Nkrumah : l'une des premières colonies d'Afrique subsaharienne à se libérer."
+  },
+  {
+   "id": "ve-republique",
+   "titre": "Naissance de la Vᵉ République",
+   "debut": 1958,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "Rappelé au pouvoir pendant la guerre d'Algérie, de Gaulle fait adopter par référendum une constitution qui renforce l'exécutif ; il est élu président en décembre 1958."
+  },
+  {
+   "id": "revolution-cubaine",
+   "titre": "Révolution cubaine",
+   "debut": 1959,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "La Havane (Cuba)",
+   "description": "Les guérilleros de Fidel Castro et de Che Guevara renversent la dictature de Batista ; le nouveau régime s'aligne bientôt sur l'URSS."
+  },
+  {
+   "id": "independance-algerie",
+   "titre": "Indépendance de l'Algérie",
+   "debut": 1962,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Alger",
+   "description": "Après près de huit ans de guerre, les accords d'Évian et un référendum d'autodétermination conduisent à l'indépendance de l'Algérie, le 5 juillet 1962."
+  },
+  {
+   "id": "marche-sur-washington",
+   "titre": "Marche sur Washington",
+   "debut": 1963,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Washington",
+   "description": "250 000 personnes manifestent pour l'emploi et la liberté ; Martin Luther King y prononce son discours « I Have a Dream ». Le Civil Rights Act (1964) et le Voting Rights Act (1965) suivent."
+  },
+  {
+   "id": "revolution-culturelle",
+   "titre": "Révolution culturelle",
+   "debut": 1966,
+   "fin": 1976,
+   "domaine": "politique",
+   "lieu": "Pékin",
+   "description": "Mao mobilise la jeunesse, les gardes rouges, contre les cadres du parti accusés de révisionnisme ; persécutions et violences font des centaines de milliers, peut-être des millions, de victimes."
+  },
+  {
+   "id": "mai-68",
+   "titre": "Mai 68",
+   "debut": 1968,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "Révolte étudiante puis grève générale de millions de salariés ; elle inspire la nouvelle gauche, le féminisme et l'écologie, mais les gaullistes remportent les élections de juin."
+  },
+  {
+   "id": "fondation-front-national",
+   "titre": "Fondation du Front national",
+   "debut": 1972,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "Jean-Marie Le Pen fédère plusieurs groupes d'extrême droite ; le parti perce aux élections européennes de 1984 et, rebaptisé Rassemblement national en 2018, devient l'un des premiers partis de France."
+  },
+  {
+   "id": "loi-veil",
+   "titre": "Loi Veil",
+   "debut": 1975,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Paris",
+   "description": "Défendue par la ministre Simone Veil, la loi dépénalise l'interruption volontaire de grossesse en France."
+  },
+  {
+   "id": "fondation-verts-allemands",
+   "titre": "Fondation des Verts allemands",
+   "debut": 1980,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Karlsruhe (Allemagne)",
+   "description": "Issus des mouvements antinucléaires, pacifistes et féministes, Die Grünen entrent au Bundestag en 1983 et inspirent les partis verts d'Europe."
+  },
+  {
+   "id": "guerre-irak",
+   "titre": "Guerre d'Irak",
+   "debut": 2003,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Irak",
+   "description": "Les États-Unis de George W. Bush renversent Saddam Hussein au nom de la lutte contre le terrorisme et de la démocratisation du Moyen-Orient : le grand projet néoconservateur, qui tourne à l'enlisement."
+  },
+  {
+   "id": "metoo",
+   "titre": "Mouvement #MeToo",
+   "debut": 2017,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "États-Unis",
+   "description": "Après des révélations sur des violences sexuelles dans le cinéma américain, des millions de femmes témoignent sur les réseaux sociaux des violences qu'elles ont subies."
+  }
+ ]
+}

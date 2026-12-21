@@ -1,1 +1,47 @@
-# atlas-des-courants
+# Atlas des courants
+
+Un atlas interactif pour apprendre l'histoire par ses courants : écoles de pensée économique, doctrines et régimes politiques, mouvements de la peinture, de la sculpture, de la musique et de la littérature.
+
+**[Ouvrir l'atlas](https://benja00-git.github.io/atlas-des-courants/)**
+
+L'atlas contient aujourd'hui 183 courants, 665 personnes, 832 œuvres et 122 événements.
+
+## Ce qu'on peut y faire
+
+- **Frise** : suivre les courants famille par famille, et poser le curseur sur une année pour voir tout ce qui se passait alors.
+- **Graphe** : voir qui a influencé qui, entre courants ou entre personnes.
+- **Carte** : retrouver les courants à leur lieu de naissance, avec les frontières de l'époque.
+- **Fiches** : lire l'essentiel sur un courant, une personne, une œuvre ou un événement, et savoir où voir les œuvres d'art.
+- **Parcours** : cocher ce qu'on a lu, vu ou écouté, garder ses notes et sa liste « À approfondir ».
+
+Le suivi de lecture reste dans le navigateur de chaque visiteur : rien n'en est envoyé. Il disparaît si l'on efface les données de navigation. Le bouton « Données » permet d'en garder une copie ou de le reprendre sur un autre appareil.
+
+## Fiabilité
+
+Les fiches ont été rédigées avec Claude, l'assistant d'Anthropic, et n'ont pas été vérifiées une à une. Les dates de début et de fin d'un courant sont des repères, souvent discutés. Mieux vaut vérifier avant de citer.
+
+## Ouvrir l'atlas sur son ordinateur
+
+Avec Node, sans rien d'autre à installer :
+
+```
+node tools/serve.js
+```
+
+La page s'ouvre alors à l'adresse http://localhost:5178. Ouvrir `index.html` d'un double-clic ne suffit pas : le navigateur refuse alors de lire les fiches.
+
+## Fichiers
+
+| Chemin | Rôle |
+|---|---|
+| `index.html`, `app.js` | la page |
+| `web.js` | charge les fiches et garde le suivi de lecture dans le navigateur |
+| `data/` | les fiches, un fichier par domaine |
+| `cartes/` | les fonds de carte, de 1500 à 2012 |
+| `tools/` | vérification des fiches (`check.js`), fabrication des cartes (`cartes.js`) et petit serveur local (`serve.js`) |
+
+## Crédits et licences
+
+Les frontières de `cartes/` viennent de [historical-basemaps](https://github.com/aourednik/historical-basemaps), d'André Ourednik. Elles ont été simplifiées et traduites pour l'atlas, et restent sous licence GPL-3.0 comme l'original : voir [cartes/README.md](cartes/README.md).
+
+Le reste du projet, code et fiches, n'a pas encore de licence : demandez avant de le réutiliser.
