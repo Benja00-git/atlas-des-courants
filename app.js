@@ -196,6 +196,8 @@ const wtypeLabel = (t) => WSHORT[t] || (WTYPES.find((x) => x[0] === t) || [t, t]
 const arr = (v) => (Array.isArray(v) ? v : []);
 const num = (v, d) => (Number.isFinite(v) ? v : d);
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+// Texte d'une fiche : pas de coupure de ligne entre un mot et la ponctuation qui le suit, ni juste après un guillemet ouvrant.
+const escFr = (v) => esc(v).replace(/ (?=[»?!;:])/g, '\u00a0').replace(/« /g, '«\u00a0');
 const norm = (s) => String(s ?? '').toLowerCase().replace(/œ/g, 'oe').replace(/æ/g, 'ae').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, ' ').replace(/\s+/g, ' ').trim();
 const slugify = (s) => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60).replace(/-+$/, '') || 'element';
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -2390,16 +2392,16 @@ function placesText(lieux) {
 function filRow(label, list, tag = tagC, none = 'aucun renseigné', why = null) {
   const bare = [];
   const told = [];
-  for (const x of list) { const t = why && why(x); if (t) told.push(`<div class="why">${tag(x)}<p>${esc(t)}</p></div>`); else bare.push(tag(x)); }
+  for (const x of list) { const t = why && why(x); if (t) told.push(`<div class="why">${tag(x)}<p>${escFr(t)}</p></div>`); else bare.push(tag(x)); }
   return `<dt>${esc(label)}</dt><dd><div class="tags">${list.length ? bare.join('') + told.join('') : `<span class="hint">${esc(none)}</span>`}</div></dd>`;
 }
 // Ce qui est débattu, puis les sources d'une fiche : une liste de { texte, url }. L'adresse est facultative ; seules
 // celles qui commencent par http deviennent des liens.
 const okUrl = (u) => typeof u === 'string' && /^https?:\/\/[^\s"<>]+$/i.test(u);
 const srcsOf = (r) => arr(r.sources).filter((x) => x && typeof x.texte === 'string' && x.texte.trim());
-const debatBlock = (r) => (typeof r.debat === 'string' && r.debat.trim() ? `<h3>Ce qui est débattu</h3><p class="debat">${esc(r.debat.trim())}</p>` : '');
+const debatBlock = (r) => (typeof r.debat === 'string' && r.debat.trim() ? `<h3>Ce qui est débattu</h3><p class="debat">${escFr(r.debat.trim())}</p>` : '');
 function srcBlock(r) {
-  const l = srcsOf(r).map((x) => `<li>${okUrl(x.url) ? `<a href="${esc(x.url)}">${esc(x.texte)}</a>` : esc(x.texte)}</li>`);
+  const l = srcsOf(r).map((x) => `<li>${okUrl(x.url) ? `<a href="${esc(x.url)}">${escFr(x.texte)}</a>` : escFr(x.texte)}</li>`);
   return l.length ? `<h3>Sources</h3><ul class="srcs">${l.join('')}</ul>` : '';
 }
 // Raison d'un lien, écrite dans la fiche qui porte ce lien (« raisons » : identifiant → phrase).
@@ -2530,10 +2532,10 @@ function ficheCourant(c) {
   return `<div class="tags">${fams.length ? fams.map(tagF).join('') : '<span class="tag">Sans famille</span>'}</div>
 <h2 id="ph2" tabindex="-1">${esc(nameOf(c))}</h2>
 <p class="meta">${esc(period(c.debut, c.debutApprox, c.fin, c.finApprox))}${lieux ? ` · ${esc(lieux)}` : ''}</p>
-${c.resume ? `<p class="lead">${esc(c.resume)}</p>` : ''}
+${c.resume ? `<p class="lead">${escFr(c.resume)}</p>` : ''}
 ${actions(c.debut, (pg || ui.view === 'carte' || ui.view === 'parcours' ? '' : lineageBtn()) + (arr(c.lieux).some(geoOf) ? MAP_BTN : ''))}
 ${homesBlock(c)}
-${arr(c.idees).length ? `<h3>${civ ? 'Traits marquants' : 'Idées clés'}</h3><ul class="ideas">${arr(c.idees).map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}
+${arr(c.idees).length ? `<h3>${civ ? 'Traits marquants' : 'Idées clés'}</h3><ul class="ideas">${arr(c.idees).map((i) => `<li>${escFr(i)}</li>`).join('')}</ul>` : ''}
 ${debatBlock(c)}
 <h3>Figures (${figs.length})</h3>${lifeList(figs, num(c.debut, NOW), endC(c), colC(c))}
 <button type="button" class="add" data-act="new" data-coll="personnes" data-edit>+ Ajouter une figure</button>
@@ -2565,7 +2567,7 @@ function fichePersonne(p) {
   return `<div class="tags">${cs.length ? cs.map(tagC).join('') : '<span class="hint">Aucun courant renseigné</span>'}</div>
 <h2 id="ph2" tabindex="-1">${esc(nameOf(p))}</h2>
 <p class="meta">${esc(life(p))}${age != null ? ` · environ ${plural(age, 'an', 'ans')}` : ''}${p.pays ? ` · ${esc(p.pays)}` : ''}</p>
-${p.resume ? `<p class="lead">${esc(p.resume)}</p>` : ''}
+${p.resume ? `<p class="lead">${escFr(p.resume)}</p>` : ''}
 ${actions(gy, (pg ? lineageBtn() : '') + filterBtn)}
 <h3>Œuvres (${ws.length})</h3>${worksList(ws)}
 <button type="button" class="add" data-act="new" data-coll="oeuvres" data-edit>+ Ajouter une œuvre</button>
@@ -2585,7 +2587,7 @@ function ficheOeuvre(w) {
 <p class="meta">${esc(fya(w.annee, w.anneeApprox))}${au.length ? ` · ${esc(au.map((p) => nameOf(p)).join(', '))}` : att ? ` · ${esc(att)}` : ''}${w.type ? ` · ${esc(wtypeLabel(w.type))}` : ''}</p>
 ${w.titreOriginal ? `<p class="meta"><i>${esc(w.titreOriginal)}</i></p>` : ''}
 ${where ? `<p class="where"><b>Où la voir</b>${esc(where)}</p>` : ''}
-${w.note ? `<p class="lead">${esc(w.note)}</p>` : ''}
+${w.note ? `<p class="lead">${escFr(w.note)}</p>` : ''}
 ${actions(w.annee)}
 ${au.length ? `<h3>${au.length > 1 ? 'Auteurs' : 'Auteur'}</h3>${lifeList(au, num(w.annee, NOW), num(w.annee, NOW), 'var(--ink)')}` : `<h3>Auteur</h3><p class="empty">${esc(att || 'Aucun auteur renseigné.')}</p>`}
 ${ficheEnd('oeuvres', w, w.titreOriginal || nameOf(w))}`;
@@ -2600,7 +2602,7 @@ function ficheEvenement(e) {
   return `<div class="tags"><span class="tag">${esc(e.domaine ? domLabel(e.domaine) : 'Événement')}</span></div>
 <h2 id="ph2" tabindex="-1">${esc(nameOf(e))}</h2>
 <p class="meta">${esc(evPeriod(e))}${e.lieu ? ` · ${esc(e.lieu)}` : ''}</p>
-${e.description ? `<p class="lead">${esc(e.description)}</p>` : ''}
+${e.description ? `<p class="lead">${escFr(e.description)}</p>` : ''}
 ${actions(Y, evPlaces(e).length ? MAP_BTN : '')}
 <h3>${d === 'civilisations' ? 'Civilisations' : 'Courants actifs'} en ${esc(fy(Y))} (${act.length})</h3><div class="tags">${act.map((c) => (d === ui.domain ? tagC(c) : tagD(c))).join('') || '<span class="hint">aucun</span>'}</div>
 <h3>Œuvres autour de ${esc(fy(Y))}</h3>${worksList(ws)}
@@ -2616,7 +2618,7 @@ function ficheFamille(f) {
   return `<div class="tags">${manyDoms() ? `<span class="tag">${esc(domLabel(famDom(f)))}</span>` : ''}<span class="tag" style="--c:var(--s${slot})"><i></i>${esc(SLOTS[slot])}</span></div>
 <h2 id="ph2" tabindex="-1">${esc(nameOf(f))}</h2>
 <p class="meta">${plural(cs.length, 'courant', 'courants')}${span}</p>
-${f.description ? `<p class="lead">${esc(f.description)}</p>` : ''}
+${f.description ? `<p class="lead">${escFr(f.description)}</p>` : ''}
 <div class="acts"><button type="button" class="btn sm" data-act="solo">${solo ? 'Montrer toutes les familles' : 'Ne montrer que cette famille'}</button><button type="button" class="btn ghost sm" data-act="edit" data-edit>Modifier</button></div>
 <h3>Courants</h3>${cs.length ? `<ul class="items">${cs.map((c) => `<li><button type="button" data-open="courants:${esc(c.id)}" style="--c:${colC(c)}"><i></i><span>${esc(nameOf(c))}${rdI('courants', c.id)}</span><small>${esc(period(c.debut, c.debutApprox, c.fin, c.finApprox))}${esc(rdVh('courants', c.id))}</small></button></li>`).join('')}</ul>` : '<p class="empty">Aucun courant dans cette famille.</p>'}
 <button type="button" class="add" data-act="new" data-coll="courants" data-edit>+ Ajouter un courant</button>`;
