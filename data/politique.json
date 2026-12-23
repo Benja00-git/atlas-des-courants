@@ -96,6 +96,7 @@
     "La raison d'État justifie des moyens exceptionnels (Botero, 1589 ; Richelieu)",
     "Entre États sans arbitre, la puissance et l'équilibre des forces décident (Morgenthau, 1948)"
    ],
+   "debat": "Machiavel est-il un maître du mal, un républicain masqué ou le premier savant de la politique ? La querelle dure depuis le XVIᵉ siècle ; la dernière lecture a perdu du terrain. Faire de Thucydide le père du « réalisme » moderne est aussi discuté.",
    "influences": [],
    "oppositions": [],
    "wiki": "Machiavélisme",
@@ -104,7 +105,17 @@
    ],
    "raisons": {
     "etats-unis": "Morgenthau, réfugié d'Allemagne, fait du réalisme une théorie des relations internationales, à Chicago (1948)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Niccolò Machiavelli », par Cary Nederman (en anglais)",
+     "url": "https://plato.stanford.edu/entries/machiavelli/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Political Realism in International Relations », par W. Julian Korab-Karpowicz (en anglais)",
+     "url": "https://plato.stanford.edu/entries/realism-intl-relations/"
+    }
+   ]
   },
   {
    "id": "monarchomaques",
@@ -143,6 +154,7 @@
     "Une ancienne constitution limite la monarchie (Hotman, Francogallia, 1573)",
     "Le tyrannicide peut être légitime (Mariana, De rege, 1599)"
    ],
+   "debat": "Le nom leur vient d'un adversaire, William Barclay, qui le forge en 1600 pour les accuser de vouloir détruire la monarchie. Or ils visaient le tyran, non le roi : faut-il voir en eux des précurseurs de la démocratie ou des défenseurs des ordres anciens ?",
    "influences": [
     "francs-merovingiens"
    ],
@@ -160,7 +172,16 @@
     "francs-merovingiens": "François Hotman soutient en 1573 que les Francs élisaient leurs rois (Franco-Gallia).",
     "royaume-france": "Après les massacres de 1572, des protestants français, souvent réfugiés à Genève, justifient la résistance au roi.",
     "empire-espagnol": "Le jésuite Mariana admet en 1599 que l'on puisse tuer un tyran."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Paul-Alexis Mellet, Les Traités monarchomaques. Confusion des temps, résistance armée et monarchie parfaite (1560-1600), Droz, 2007"
+    },
+    {
+     "texte": "Compte rendu du livre de Paul-Alexis Mellet, The Journal of Ecclesiastical History (en anglais)",
+     "url": "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/les-traites-monarchomaques-confusion-des-temps-resistance-armee-et-monarchie-parfaite-15601600-by-paulalexis-mellet-travaux-dhumanisme-et-renaissance-434-pp-568-incl-17-tables-and-graphs-geneva-librairie-droz-2007-978-2-600-01139-6-0082-6081/018938B5F17BE85AF06509C5A3BFB3B8"
+    }
+   ]
   },
   {
    "id": "absolutisme",
@@ -198,6 +219,7 @@
     "Le roi tient son pouvoir de Dieu seul et n'en répond qu'à lui (droit divin)",
     "Le monarque reste soumis aux lois de Dieu, de la nature et aux lois fondamentales du royaume"
    ],
+   "debat": "Le mot, péjoratif, naît à la fin du XVIIIᵉ siècle pour discréditer la monarchie. La chose elle-même est débattue : ces rois composaient avec la noblesse et les provinces, au point que l'historien Nicholas Henshall parle d'un « mythe ».",
    "influences": [
     "empire-romain"
    ],
@@ -213,7 +235,17 @@
     "empire-romain": "Les juristes reprennent les formules d'Ulpien : « ce qui plaît au prince a force de loi ».",
     "royaume-france": "Bodin écrit en pleine guerre de Religion : seule une autorité souveraine peut, selon lui, rétablir la paix (1576).",
     "royaume-angleterre": "Jacques Iᵉʳ et Filmer défendent en Angleterre le droit divin des rois."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Absolutisme », par Jacques Ellul",
+     "url": "https://www.universalis.fr/encyclopedie/absolutisme/"
+    },
+    {
+     "texte": "Nicholas Henshall, The Myth of Absolutism, Longman, 1992 (en anglais)",
+     "url": "https://www.routledge.com/The-Myth-of-Absolutism-Change--Continuity-in-Early-Modern-European-Monarchy/Henshall/p/book/9780582056176"
+    }
+   ]
   },
   {
    "id": "droit-naturel-moderne",
@@ -252,6 +284,7 @@
     "Les États sont liés par un droit des gens, y compris dans la guerre",
     "Nul ne peut s'approprier l'océan : liberté des mers (Grotius, 1609)"
    ],
+   "debat": "Grotius fonde-t-il un droit sans Dieu ? Il écrit que ses principes vaudraient « même si » Dieu n'existait pas, mais l'hypothèse est plus ancienne que lui. Faut-il dater la rupture de lui, ou remonter à Thomas d'Aquin ? Les spécialistes en discutent.",
    "influences": [
     "scolastique-salamanque",
     "stoicisme"
@@ -271,7 +304,17 @@
     "royaume-france": "Grotius, évadé de sa prison des Provinces-Unies, publie à Paris Le Droit de la guerre et de la paix (1625).",
     "provinces-unies": "En 1609, Grotius défend la liberté des mers au profit des navires hollandais.",
     "saint-empire": "Pufendorf enseigne le droit de la nature et des gens à Heidelberg."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Hugo Grotius », par Jon Miller (en anglais)",
+     "url": "https://plato.stanford.edu/entries/grotius/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Droit naturel », par Marie-Odile Métral-Stiker",
+     "url": "https://www.universalis.fr/encyclopedie/droit-naturel/"
+    }
+   ]
   },
   {
    "id": "contractualisme",
@@ -311,6 +354,7 @@
     "Un gouvernement qui viole les droits naturels peut être renversé (Locke, 1689)",
     "Chacun s'unit à tous et n'obéit pourtant qu'à lui-même : la volonté générale (Rousseau, 1762)"
    ],
+   "debat": "Le contrat est-il un fait, une possibilité ou une pure hypothèse ? Hume objectait déjà que l'accord des ancêtres n'oblige pas leurs descendants. Des critiques, dont Carole Pateman et Charles Mills, soulignent aussi ceux que ce contrat excluait.",
    "influences": [
     "droit-naturel-moderne"
    ],
@@ -327,7 +371,17 @@
    ],
    "raisons": {
     "royaume-france": "Rousseau achève Du contrat social à Montmorency, près de Paris (1762)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Contractarianism », par Ann Cudd, Seena Eftekhari (en anglais)",
+     "url": "https://plato.stanford.edu/entries/contractarianism/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Social Contract Theory », par Celeste Friend (en anglais)",
+     "url": "https://iep.utm.edu/soc-cont/"
+    }
+   ]
   },
   {
    "id": "liberalisme-classique",
@@ -366,6 +420,7 @@
     "La liberté des Modernes est la jouissance paisible de l'indépendance privée (Constant, 1819)",
     "Le seul motif légitime de contraindre quelqu'un est d'empêcher qu'il nuise à autrui (Mill, 1859)"
    ],
+   "debat": "Le libéralisme repose-t-il d'abord sur la propriété ? Les « classiques » le soutiennent, les libéraux « nouveaux » le nient : un même mot couvre donc des doctrines rivales. On débat aussi de sa portée : une politique, ou toute une morale ?",
    "influences": [
     "contractualisme",
     "droit-naturel-moderne",
@@ -386,7 +441,17 @@
    "raisons": {
     "utilitarisme": "John Stuart Mill fonde la liberté sur son utilité, non sur un droit naturel (De la liberté, 1859).",
     "provinces-unies": "Locke vit en exil en Hollande de 1683 à 1689 et y écrit la Lettre sur la tolérance."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Liberalism », par Shane D. Courtland, Gerald Gaus, David Schmidtz (en anglais)",
+     "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Libéralisme », par Francis Balle",
+     "url": "https://www.universalis.fr/encyclopedie/liberalisme/"
+    }
+   ]
   },
   {
    "id": "liberalisme-social",
@@ -419,6 +484,7 @@
     "Impôt progressif et assurances sociales (réformes libérales britanniques, 1906–1914)",
     "Vaincre les « cinq géants » : besoin, maladie, ignorance, taudis, oisiveté (Beveridge, 1942)"
    ],
+   "debat": "Est-ce encore du libéralisme ? Thomas Hill Green et Leonard Hobhouse tiennent que la liberté exige des moyens réels, que l'État peut garantir ; les libéraux classiques répondent qu'elle suppose d'abord la propriété privée.",
    "influences": [
     "liberalisme-classique",
     "idealisme-allemand"
@@ -430,7 +496,17 @@
    ],
    "raisons": {
     "idealisme-allemand": "Thomas Hill Green, lecteur de Kant et de Hegel, définit la liberté comme un pouvoir d'agir que l'État peut aider."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Liberalism », par Shane D. Courtland, Gerald Gaus, David Schmidtz (en anglais)",
+     "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Thomas Hill Green », par David Brink (en anglais)",
+     "url": "https://plato.stanford.edu/entries/green/"
+    }
+   ]
   },
   {
    "id": "neoliberalisme",
@@ -468,6 +544,7 @@
     "Liberté économique et liberté politique vont de pair (Friedman, 1962)",
     "L'État doit garantir la concurrence, le droit et une monnaie stable plutôt que produire lui-même"
    ],
+   "debat": "Le mot sert souvent de reproche, et peu de gens s'en réclament. Les spécialistes ne s'accordent pas sur son sens : une doctrine précise, née autour de Hayek et de la Société du Mont-Pèlerin, ou le nom de toute politique favorable au marché ?",
    "influences": [
     "liberalisme-classique",
     "ecole-autrichienne",
@@ -489,7 +566,13 @@
     "rationalisme-critique": "Popper participe avec Hayek à la fondation de la Société du Mont-Pèlerin (1947).",
     "ecole-de-chicago": "Milton Friedman porte le néolibéralisme devant le grand public (Capitalisme et liberté, 1962).",
     "keynesianisme": "Au plein-emploi par la dépense publique, les néolibéraux préfèrent une monnaie stable et des règles."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Neoliberalism », par Kevin Vallier (en anglais)",
+     "url": "https://plato.stanford.edu/entries/neoliberalism/"
+    }
+   ]
   },
   {
    "id": "liberalisme-egalitaire",
@@ -522,6 +605,7 @@
     "Principe de différence : une inégalité n'est juste que si elle profite aux plus défavorisés",
     "Juger la justice aux « capabilités », les libertés réelles de chacun (Sen, Nussbaum)"
    ],
+   "debat": "La théorie de Rawls est attaquée de deux côtés : Robert Nozick lui oppose le droit de propriété, les « communautariens » comme Michael Sandel un individu trop abstrait. Des philosophes de l'égalité jugent à l'inverse qu'il tolère trop d'inégalités.",
    "influences": [
     "contractualisme",
     "liberalisme-social",
@@ -531,7 +615,7 @@
     "libertarianisme",
     "utilitarisme"
    ],
-   "wiki": "Libéralisme égalitaire",
+   "wiki": "Théorie de la justice",
    "autresFamilles": [
     "ph-analytique"
    ],
@@ -541,7 +625,17 @@
    "raisons": {
     "criticisme": "Rawls reprend à Kant l'idée que chaque personne est une fin, jamais un simple moyen.",
     "utilitarisme": "Rawls refuse que l'on sacrifie quelques-uns au bonheur du plus grand nombre."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « John Rawls », par Leif Wenar (en anglais)",
+     "url": "https://plato.stanford.edu/entries/rawls/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Rawls, John », par Henry S. Richardson (en anglais)",
+     "url": "https://iep.utm.edu/rawls/"
+    }
+   ]
   },
   {
    "id": "libertarianisme",
@@ -574,6 +668,7 @@
     "L'impôt redistributif s'apparente à du travail forcé",
     "Anarcho-capitalisme : confier même la sécurité et la justice au marché (Rothbard, D. Friedman)"
    ],
+   "debat": "Peut-on être libertarien et de gauche ? Certains tirent de la propriété de soi un partage égal des ressources naturelles ; d'autres, comme Nozick, le refusent. Le point le plus disputé est l'origine juste de la première appropriation.",
    "influences": [
     "liberalisme-classique",
     "neo-autrichiens"
@@ -587,7 +682,17 @@
    ],
    "raisons": {
     "neo-autrichiens": "Rothbard, élève de Mises, pousse l'école autrichienne jusqu'à un marché sans État."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Libertarianism », par Bas van der Vossen, Billy Christmas (en anglais)",
+     "url": "https://plato.stanford.edu/entries/libertarianism/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Libertarianism », par Matt Zwolinski (en anglais)",
+     "url": "https://iep.utm.edu/libertar/"
+    }
+   ]
   },
   {
    "id": "republicanisme-classique",
@@ -627,6 +732,7 @@
     "Les conflits entre le peuple et les grands peuvent fortifier la république (Machiavel)",
     "La stabilité d'une république dépend d'une répartition équilibrée de la propriété (Harrington, 1656)"
    ],
+   "debat": "Quel idéal vient de Rome et de Machiavel : participer à la vie de la cité, comme le lisent J. G. A. Pocock et Hans Baron, ou n'être soumis à aucun maître, comme le veut Quentin Skinner ? James Hankins a rouvert le dossier pour l'Italie.",
    "influences": [
     "rome-republique",
     "republique-venise",
@@ -644,7 +750,17 @@
     "rome-republique": "Machiavel commente l'histoire de Rome par Tite-Live pour penser la république.",
     "republique-venise": "Harrington tient Venise, son Sénat et ses scrutins secrets, pour un modèle de république durable (Oceana, 1656).",
     "humanisme-renaissance": "La lecture des Anciens rend aux Florentins le goût de la vie civique."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Republicanism », par Frank Lovett (en anglais)",
+     "url": "https://plato.stanford.edu/entries/republicanism/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Civic Humanism », par Cary Nederman (en anglais)",
+     "url": "https://plato.stanford.edu/entries/humanism-civic/"
+    }
+   ]
   },
   {
    "id": "niveleurs",
@@ -678,6 +794,7 @@
     "Égalité devant la loi et droit de vote élargi",
     "Liberté de conscience et tolérance religieuse"
    ],
+   "debat": "Voulaient-ils vraiment le suffrage pour tous ? C. B. Macpherson a soutenu en 1962 qu'ils en excluaient serviteurs et mendiants ; d'autres historiens, comme Keith Thomas, leur prêtent un programme plus large. Le nom vient de leurs adversaires : ils refusaient de niveler les fortunes.",
    "influences": [],
    "oppositions": [
     "absolutisme"
@@ -685,6 +802,16 @@
    "wiki": "Niveleurs",
    "berceaux": [
     "royaume-angleterre"
+   ],
+   "sources": [
+    {
+     "texte": "C. B. Macpherson, La Théorie politique de l'individualisme possessif, de Hobbes à Locke, Gallimard, 2004 (édition anglaise de 1962)",
+     "url": "https://www.espacestemps.net/articles/la-source-de-la-democratie-liberale/?output=pdf"
+    },
+    {
+     "texte": "« The Levellers and Foundational Ideas », Liberty Matters, Online Library of Liberty, 2019 (en anglais)",
+     "url": "https://oll.libertyfund.org/publications/liberty-matters/2019-11-04-the-levellers-and-foundational-ideas"
+    }
    ]
   },
   {
@@ -718,6 +845,7 @@
     "Un pouvoir fédéral fort au-dessus des États, mais aux compétences énumérées",
     "Les juges, pouvoir « le moins dangereux », contrôlent la conformité des lois (Hamilton, n° 78)"
    ],
+   "debat": "Hamilton et Madison ont tous deux revendiqué une douzaine des articles ; en 1964, deux statisticiens, en comptant les mots, les ont attribués à Madison. On discute aussi de leur statut : propagande du moment, ou clé pour lire la Constitution ?",
    "influences": [
     "republicanisme-classique",
     "liberalisme-classique",
@@ -735,7 +863,17 @@
     "philosophie-des-lumieres": "Madison cite Montesquieu comme l'autorité sur la séparation des pouvoirs.",
     "lumieres-ecossaises": "Pour l'historien Douglass Adair, Madison doit à Hume l'idée qu'une grande république résiste mieux aux factions ; d'autres en doutent.",
     "etats-unis": "Les quatre-vingt-cinq articles du Fédéraliste défendent la Constitution de 1787 devant les électeurs de New York."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « The Federalist Papers », par Marie-France Toinet",
+     "url": "https://www.universalis.fr/encyclopedie/the-federalist-papers/"
+    },
+    {
+     "texte": "Frederick Mosteller et David L. Wallace, Inference and Disputed Authorship: The Federalist, Addison-Wesley, 1964 (en anglais)",
+     "url": "https://web.stanford.edu/group/cslipublications/cslipublications/site/1575865521.shtml"
+    }
+   ]
   },
   {
    "id": "jacobinisme",
@@ -761,6 +899,7 @@
     "La vertu sans la terreur est impuissante, la terreur sans la vertu est funeste (Robespierre, 1794)",
     "Suffrage universel masculin et droit à l'assistance (Constitution de 1793)"
    ],
+   "debat": "La Terreur est-elle au cœur du jacobinisme ou un accident de la guerre ? Les historiens s'opposent sur ce point depuis deux siècles. Le sens actuel du mot, « centralisme », tient lui aussi en partie du cliché, pour des spécialistes de la Révolution.",
    "influences": [
     "contractualisme",
     "republicanisme-classique"
@@ -775,7 +914,17 @@
    ],
    "raisons": {
     "royaume-france": "Les Jacobins naissent en 1789 sous la monarchie ; la royauté est abolie le 21 septembre 1792."
-   }
+   },
+   "sources": [
+    {
+     "texte": "François Furet et Mona Ozouf (dir.), Dictionnaire critique de la Révolution française, Flammarion, 1988",
+     "url": "https://cambridge.org/core/journals/annales-histoire-sciences-sociales/article/francois-furet-mona-ozouf-dictionnaire-critique-de-la-revolution-francaise-paris-flammarion-1988-1122-p-albert-soboul-dictionnaire-historique-de-la-revolution-francaise-paris-puf-1989-1132-p/4CB1BFB15EFE3CC56307BDF55F5EAF61"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Club des Jacobins »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/club_des_Jacobins/125450"
+    }
+   ]
   },
   {
    "id": "radicalisme-republicain",
@@ -801,6 +950,7 @@
     "Séparation des Églises et de l'État (1905)",
     "Solidarisme : chacun a une dette envers la société, qui justifie l'impôt et l'assurance (Bourgeois, 1896)"
    ],
+   "debat": "À gauche ou au centre ? Né à l'extrême gauche, le radicalisme finit au gouvernement, allié aux socialistes ou aux modérés. Pour l'historien Serge Berstein, c'est moins une doctrine fixe que la culture politique de la République du début du XXᵉ siècle.",
    "influences": [
     "jacobinisme",
     "liberalisme-classique",
@@ -814,7 +964,13 @@
    "wiki": "Radicalisme",
    "raisons": {
     "positivisme": "Jules Ferry, marqué par Auguste Comte, attend de l'école laïque le progrès par la science."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Radicalisme, politique », par Serge Berstein",
+     "url": "https://www.universalis.fr/encyclopedie/radicalisme-politique/"
+    }
+   ]
   },
   {
    "id": "neo-republicanisme",
@@ -846,17 +1002,24 @@
     "Une loi non arbitraire protège la liberté au lieu de la restreindre",
     "Retrouver la tradition de Machiavel et des révolutions atlantiques (Pocock, 1975)"
    ],
+   "debat": "La liberté comme « non-domination » se distingue-t-elle vraiment de la liberté des libéraux ? Des critiques jugent la différence mince. On discute aussi de la fidélité de cette philosophie à la tradition romaine dont elle se réclame.",
    "influences": [
     "republicanisme-classique"
    ],
    "oppositions": [],
-   "wiki": "Néo-républicanisme",
+   "wiki": "Républicanisme",
    "foyers": [
     "etats-unis"
    ],
    "raisons": {
     "etats-unis": "Pocock publie Le Moment machiavélien à Princeton en 1975."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Republicanism », par Frank Lovett (en anglais)",
+     "url": "https://plato.stanford.edu/entries/republicanism/"
+    }
+   ]
   },
   {
    "id": "principe-des-nationalites",
@@ -894,6 +1057,7 @@
     "La nation est « un plébiscite de tous les jours » (Renan, 1882)",
     "Nation, république et fraternité des peuples vont ensemble (Mazzini, Jeune Italie, 1831)"
    ],
+   "debat": "Qu'est-ce qui fait une nation : la volonté de ses membres, ou une langue et une histoire communes ? La première idée vient de la Révolution française, la seconde de penseurs allemands comme Fichte. Les deux s'affrontent encore.",
    "influences": [
     "jacobinisme",
     "idealisme-allemand",
@@ -913,7 +1077,17 @@
     "romantisme-litteraire": "Byron meurt à Missolonghi en 1824, venu aider les Grecs révoltés.",
     "empire-ottoman": "La Grèce obtient son indépendance en 1830 ; d'autres peuples des Balkans suivent.",
     "etats-unis": "Les Quatorze Points du président Wilson (janvier 1918) promettent l'autonomie aux peuples d'Autriche-Hongrie et de l'Empire ottoman."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Principe des nationalités », par André Thépot",
+     "url": "https://www.universalis.fr/encyclopedie/principe-des-nationalites/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Nationalism », par David Miller (en anglais)",
+     "url": "https://plato.stanford.edu/entries/nationalism/"
+    }
+   ]
   },
   {
    "id": "nationalisme-integral",
@@ -939,6 +1113,7 @@
     "Rejet de la démocratie parlementaire, de l'individualisme et de l'héritage de 1789",
     "Xénophobie et antisémitisme érigés en doctrine"
    ],
+   "debat": "Est-ce un fascisme ? L'historien Ernst Nolte l'a soutenu ; la plupart de ses confrères y voient une droite monarchiste et contre-révolutionnaire. L'antisémitisme de Maurras et son soutien à Vichy pèsent toujours sur la lecture de l'œuvre.",
    "influences": [
     "contre-revolution",
     "royaume-france",
@@ -951,7 +1126,16 @@
    "raisons": {
     "royaume-france": "Maurras et l'Action française veulent rétablir le roi.",
     "positivisme": "Maurras admire Auguste Comte et prétend fonder la monarchie sur l'observation des faits."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « L'Action française »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/l_Action_fran%C3%A7aise/103989"
+    },
+    {
+     "texte": "Ernst Nolte, Le Fascisme dans son époque, t. 1 : L'Action française, Julliard, 1970"
+    }
+   ]
   },
   {
    "id": "revolution-conservatrice",
@@ -983,6 +1167,7 @@
     "Le politique repose sur la distinction de l'ami et de l'ennemi (Schmitt, 1932)",
     "Rejet de Weimar, du libéralisme et de la démocratie parlementaire"
    ],
+   "debat": "A-t-elle existé ? Armin Mohler, lui-même proche de ces auteurs, en a fait en 1949 un courant distinct du nazisme ; Stefan Breuer lui refuse toute unité et préfère parler de « nouveau nationalisme ». Sa part dans la montée du nazisme reste au cœur du débat.",
    "influences": [
     "contre-revolution",
     "saint-empire",
@@ -992,12 +1177,22 @@
     "liberalisme-classique",
     "marxisme"
    ],
-   "wiki": "Révolution conservatrice (Allemagne)",
+   "wiki": "Révolution conservatrice (Weimar)",
    "raisons": {
     "saint-empire": "Moeller van den Bruck appelle Troisième Reich (1923) l'héritier du Saint-Empire et de l'Empire de Bismarck.",
     "philosophies-vie": "Spengler et Jünger lisent Nietzsche : la vie et la volonté plutôt que la raison.",
     "marxisme": "Spengler et les siens opposent la nation à la lutte des classes."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Gilbert Merlio, « Y a-t-il eu une “Révolution conservatrice” sous la République de Weimar ? », Revue française d'histoire des idées politiques, 2003",
+     "url": "https://shs.cairn.info/article/RFHIP_017_0123/pdf?lang=fr"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Carl Schmitt », par Lars Vinx (en anglais)",
+     "url": "https://plato.stanford.edu/entries/schmitt/"
+    }
+   ]
   },
   {
    "id": "fascisme",
@@ -1029,6 +1224,7 @@
     "Corporatisme : patrons et ouvriers encadrés par l'État, syndicats libres interdits",
     "Nationalisme expansionniste et exaltation de la guerre"
    ],
+   "debat": "Le nazisme est-il un fascisme ? Les historiens tendent à les distinguer, à cause de la place du racisme. On débat aussi des origines françaises de cette idéologie, défendues par Zeev Sternhell, et des causes de son succès.",
    "influences": [
     "nationalisme-integral",
     "futurisme-litteraire"
@@ -1041,7 +1237,17 @@
    "raisons": {
     "futurisme-litteraire": "Marinetti fonde un parti futuriste en 1918 et rejoint Mussolini en 1919.",
     "marxisme": "Les escouades fascistes s'en prennent d'abord aux syndicats et aux socialistes."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Fascisme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/fascisme/51294"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Fascisme », par Raoul Girardet",
+     "url": "https://www.universalis.fr/encyclopedie/fascisme/"
+    }
+   ]
   },
   {
    "id": "nazisme",
@@ -1073,6 +1279,7 @@
     "Principe du chef (Führerprinzip) : tout pouvoir procède du Führer",
     "Conquête d'un « espace vital » à l'Est par la guerre"
    ],
+   "debat": "Hitler avait-il programmé le génocide, ou celui-ci est-il né d'une surenchère entre services rivaux ? Ce débat entre « intentionnalistes » et « fonctionnalistes » a dominé les années 1970-1980. Beaucoup d'historiens combinent aujourd'hui les deux lectures.",
    "influences": [
     "fascisme",
     "revolution-conservatrice"
@@ -1084,7 +1291,17 @@
    "wiki": "Nazisme",
    "raisons": {
     "marxisme": "Les communistes et les socialistes sont parmi les premiers internés dans les camps, en 1933."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Nazisme », par Johann Chapoutot",
+     "url": "https://www.universalis.fr/encyclopedie/nazisme/"
+    },
+    {
+     "texte": "Ian Kershaw, Qu'est-ce que le nazisme ? Problèmes et perspectives d'interprétation, Gallimard, 1992",
+     "url": "https://www.herodote.net/Le_nazisme_entre_fonctionnalisme_et_intentionnalisme-synthese-1990.php"
+    }
+   ]
   },
   {
    "id": "national-populisme",
@@ -1116,12 +1333,26 @@
     "Souveraineté nationale face à l'Union européenne et à la mondialisation",
     "Appel au référendum et à un chef charismatique, par-dessus les corps intermédiaires"
    ],
+   "debat": "Catégorie savante ou étiquette ? Pierre-André Taguieff l'applique au Front national en 1984. Des critiques, dont Annie Collovald, lui reprochent d'adoucir ce qui relève de l'extrême droite et de jeter le soupçon sur les classes populaires.",
    "influences": [
     "nationalisme-integral",
     "bonapartisme"
    ],
    "oppositions": [],
-   "wiki": "National-populisme"
+   "wiki": "National-populisme",
+   "sources": [
+    {
+     "texte": "Pierre-André Taguieff, « La rhétorique du national-populisme. Les règles élémentaires de la propagande xénophobe », Mots, n° 9, 1984"
+    },
+    {
+     "texte": "Annie Collovald, Le « Populisme du FN », un dangereux contresens, Éditions du Croquant, 2004",
+     "url": "https://nantilus.univ-nantes.fr/vufind/Record/PPN081550316/TOC?lng=en"
+    },
+    {
+     "texte": "« Le “populisme” du FN : retour sur une invention médiatique », entretien avec Annie Collovald, Acrimed",
+     "url": "https://www.acrimed.org/IMG/article_PDF/article_a4625.pdf"
+    }
+   ]
   },
   {
    "id": "conservatisme",
@@ -1147,6 +1378,7 @@
     "Réformer pour conserver : changer prudemment, par petites touches",
     "Valeur des institutions héritées : famille, religion, propriété, monarchie"
    ],
+   "debat": "Idéologie ou tournure d'esprit ? Beaucoup de conservateurs refusent le mot de doctrine et parlent d'une disposition à garder ce qui a fait ses preuves. Faire de Burke, un whig, leur fondateur est une lecture du début du XXᵉ siècle.",
    "influences": [],
    "oppositions": [
     "jacobinisme"
@@ -1154,6 +1386,16 @@
    "wiki": "Conservatisme",
    "berceaux": [
     "empire-britannique"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Conservatism », par Andy Hamilton (en anglais)",
+     "url": "https://plato.stanford.edu/entries/conservatism/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Conservatisme », par Jacques Ellul",
+     "url": "https://www.universalis.fr/encyclopedie/conservatisme/"
+    }
    ]
   },
   {
@@ -1193,6 +1435,7 @@
     "La société précède l'individu ; la famille et la religion la fondent (Bonald)",
     "Restaurer la monarchie légitime et l'alliance du trône et de l'autel"
    ],
+   "debat": "Y eut-il un « génocide » en Vendée ? Reynald Secher l'a soutenu en 1986 ; la plupart des historiens, dont Jean-Clément Martin, parlent de massacres sans projet d'exterminer un peuple. Autre question : ce que les révoltes paysannes doivent aux idées de Burke ou de Maistre.",
    "influences": [
     "royaume-france"
    ],
@@ -1211,7 +1454,21 @@
     "philosophie-des-lumieres": "Maistre accuse les philosophes du XVIIIᵉ siècle d'avoir préparé la Révolution.",
     "empire-espagnol": "Donoso Cortés, député à Madrid, réclame en 1849 une dictature contre la révolution.",
     "russie-tsars": "Joseph de Maistre représente le roi de Sardaigne à Saint-Pétersbourg de 1803 à 1817."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Contre-révolution », par Jean Tulard",
+     "url": "https://www.universalis.fr/encyclopedie/contre-revolution/"
+    },
+    {
+     "texte": "Jean-Clément Martin, Contre-Révolution, Révolution et Nation en France, 1789-1799, Seuil, 1998",
+     "url": "https://en.wikipedia.org/wiki/Jean-Cl%C3%A9ment_Martin"
+    },
+    {
+     "texte": "Hugh Gough, « Genocide and the Bicentenary: the French Revolution and the Revenge of the Vendée », The Historical Journal, 1987 (en anglais)",
+     "url": "https://www.cambridge.org/core/journals/historical-journal/article/genocide-and-the-bicentenary-the-french-revolution-and-the-revenge-of-the-vendee/5E8117DDF03FA450975A67C70491FF92"
+    }
+   ]
   },
   {
    "id": "bonapartisme",
@@ -1237,6 +1494,7 @@
     "Gouverner au-dessus des partis et des factions",
     "Moderniser l'économie et combattre la pauvreté (Louis-Napoléon Bonaparte, 1844)"
    ],
+   "debat": "De droite ou de gauche ? René Rémond en a fait l'une des trois droites françaises ; d'autres rappellent ses rameaux « rouges » et son héritage révolutionnaire. Des marxistes y ont cherché un ancêtre du fascisme.",
    "influences": [
     "empire-romain"
    ],
@@ -1244,7 +1502,13 @@
    "wiki": "Bonapartisme",
    "raisons": {
     "empire-romain": "Napoléon, consul puis empereur, prend pour emblème l'aigle des légions."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Bonapartisme », par Jean-Pierre Rioux",
+     "url": "https://www.universalis.fr/encyclopedie/bonapartisme/"
+    }
+   ]
   },
   {
    "id": "democratie-chretienne",
@@ -1282,6 +1546,7 @@
     "La personne passe avant l'État et le marché (personnalisme)",
     "Réconciliation franco-allemande et construction européenne après 1945"
    ],
+   "debat": "De droite, du centre ou de gauche ? Sa place varie selon les pays. Ses origines se discutent aussi : l'expression apparaît dès 1791, mais le mouvement ne prend forme qu'après l'encyclique Rerum novarum, en 1891.",
    "influences": [
     "thomisme",
     "personnalisme"
@@ -1293,7 +1558,13 @@
    "raisons": {
     "thomisme": "Léon XIII relance l'étude de Thomas d'Aquin (1879), puis traite de la question ouvrière (Rerum novarum, 1891).",
     "personnalisme": "Mounier et la revue Esprit, fondée en 1932, inspirent une partie des démocrates-chrétiens."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Démocratie chrétienne »",
+     "url": "https://www.universalis.fr/encyclopedie/democratie-chretienne/"
+    }
+   ]
   },
   {
    "id": "gaullisme",
@@ -1331,11 +1602,22 @@
     "Lien direct entre le chef de l'État et le peuple par le référendum",
     "Une « Europe des nations » plutôt qu'une Europe fédérale"
    ],
+   "debat": "Doctrine ou fidélité à un homme ? Les uns y voient moins une pensée originale que l'histoire d'un chef d'exception, les autres un ensemble d'idées cohérent. Sa parenté avec le bonapartisme, soutenue par René Rémond, est elle aussi discutée.",
    "influences": [
     "bonapartisme"
    ],
    "oppositions": [],
-   "wiki": "Gaullisme"
+   "wiki": "Gaullisme",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Gaullisme », par Serge Berstein",
+     "url": "https://www.universalis.fr/encyclopedie/gaullisme/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Gaullisme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/gaullisme/54752"
+    }
+   ]
   },
   {
    "id": "neoconservatisme",
@@ -1367,6 +1649,7 @@
     "Exporter la démocratie, au besoin par la force",
     "Fermeté face à l'URSS : distinguer dictatures autoritaires et régimes totalitaires (Kirkpatrick, 1979)"
    ],
+   "debat": "L'étiquette fut d'abord une injure, lancée à des « renégats » de la gauche ; Irving Kristol fut l'un des rares à l'accepter. Leur dette envers Leo Strauss et leur part dans la guerre d'Irak de 2003 restent très disputées.",
    "influences": [
     "conservatisme"
    ],
@@ -1374,6 +1657,12 @@
    "wiki": "Néoconservatisme",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Néoconservatisme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/n%C3%A9oconservatisme/184945"
+    }
    ]
   },
   {
@@ -1412,6 +1701,7 @@
     "Économie mixte et État-providence (modèle suédois, travaillisme britannique)",
     "Accepter l'économie de marché et renoncer au marxisme (Bad Godesberg, 1959)"
    ],
+   "debat": "Réformer le capitalisme ou le renverser ? Depuis Eduard Bernstein, la querelle du « révisionnisme » traverse le mouvement. Révolutionnaire jusque dans l'entre-deux-guerres, il est devenu modéré : a-t-il réussi, ou perdu son projet ?",
    "influences": [
     "marxisme",
     "premiers-socialismes",
@@ -1431,7 +1721,13 @@
     "keynesianisme": "Après 1945, les gouvernements sociaux-démocrates adoptent la politique keynésienne de plein-emploi.",
     "neokantisme": "Bernstein emprunte aux néokantiens un socialisme fondé sur la morale, non sur une loi de l'histoire.",
     "empire-britannique": "La Société fabienne, fondée à Londres en 1884, prépare la naissance du Parti travailliste."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Socialisme - Social-démocratie », par Philippe Marlière",
+     "url": "https://www.universalis.fr/encyclopedie/socialisme-social-democratie/"
+    }
+   ]
   },
   {
    "id": "marxisme-leninisme",
@@ -1463,6 +1759,7 @@
     "Dictature du prolétariat et centralisme démocratique",
     "Socialisme dans un seul pays, planification et collectivisation (Staline)"
    ],
+   "debat": "Staline a-t-il codifié Lénine ou l'a-t-il trahi ? Pour les uns, il a figé en dogmes des directives de circonstance ; pour les autres, le parti unique et la répression, dès 1917-1918, annoncent la suite. Le débat divise historiens et militants.",
    "influences": [
     "marxisme"
    ],
@@ -1477,7 +1774,13 @@
    "raisons": {
     "marxisme": "Lénine ajoute à Marx un parti de révolutionnaires professionnels (Que faire ?, 1902).",
     "russie-tsars": "Né dans la clandestinité contre le tsar, le parti de Lénine prend le pouvoir en octobre 1917, huit mois après la chute de Nicolas II."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Léninisme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/l%C3%A9ninisme/65470"
+    }
+   ]
   },
   {
    "id": "trotskisme",
@@ -1515,11 +1818,18 @@
     "Démocratie ouvrière contre la dictature du parti-État",
     "Une IVᵉ Internationale pour coordonner la révolution mondiale (1938)"
    ],
+   "debat": "Qu'était l'URSS de Staline ? Un « État ouvrier dégénéré », disait Trotski ; des dissidents y ont vu un « capitalisme d'État » ou le règne d'une nouvelle classe. La question a provoqué une grande scission dès 1940.",
    "influences": [
     "marxisme-leninisme"
    ],
    "oppositions": [],
-   "wiki": "Trotskisme"
+   "wiki": "Trotskisme",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Trotski (Léon) et trotskisme », par Michel Lequenne",
+     "url": "https://www.universalis.fr/encyclopedie/trotski-et-trotskisme/"
+    }
+   ]
   },
   {
    "id": "maoisme",
@@ -1551,6 +1861,7 @@
     "« Le pouvoir est au bout du fusil » (Mao, 1927)",
     "Mobiliser les masses contre les « révisionnistes » du parti (Révolution culturelle, 1966)"
    ],
+   "debat": "Est-ce encore du marxisme ? Mao fait des paysans, non des ouvriers, la force de la révolution. Le bilan de la famine qui suit le Grand Bond en avant, longtemps cachée, et celui de la Révolution culturelle restent des sujets brûlants.",
    "influences": [
     "marxisme-leninisme"
    ],
@@ -1560,7 +1871,13 @@
    "wiki": "Maoïsme",
    "raisons": {
     "confucianisme": "La campagne de 1973-1974 critique ensemble Lin Biao et Confucius."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Maoïsme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/mao%C3%AFsme/68086"
+    }
+   ]
   },
   {
    "id": "marxisme-occidental",
@@ -1599,6 +1916,7 @@
     "Critique de la raison instrumentale et de l'« industrie culturelle » (Horkheimer et Adorno, 1947)",
     "La société de consommation intègre et désamorce la contestation (Marcuse, 1964)"
    ],
+   "debat": "Le nom s'est imposé après coup, avec Maurice Merleau-Ponty en 1955, puis Perry Anderson en 1976. Pour ce dernier, ces philosophes se sont coupés des luttes ouvrières ; leurs défenseurs jugent le portrait injuste.",
    "influences": [
     "marxisme",
     "idealisme-allemand"
@@ -1615,7 +1933,17 @@
     "marxisme": "Lukács, Korsch et Gramsci relisent Marx après l'échec des révolutions à l'ouest de l'Europe.",
     "idealisme-allemand": "Lukács ramène Marx à Hegel dans Histoire et conscience de classe (1923).",
     "etats-unis": "L'Institut de Francfort, fermé par les nazis, s'installe à l'université Columbia de New York."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Critical Theory (Frankfurt School) », par Robin Celikates, Jeffrey Flynn (en anglais)",
+     "url": "https://plato.stanford.edu/entries/critical-theory/"
+    },
+    {
+     "texte": "Perry Anderson, Sur le marxisme occidental, Maspero, 1977",
+     "url": "https://nantilus.univ-nantes.fr/vufind/Record/PPN000611514?lng=en"
+    }
+   ]
   },
   {
    "id": "anarchisme",
@@ -1653,6 +1981,7 @@
     "Fédéralisme : libre association des individus, des communes et des métiers",
     "L'entraide est un facteur d'évolution aussi puissant que la lutte (Kropotkine, 1902)"
    ],
+   "debat": "Forme-t-il une seule famille ? Les uns veulent abolir l'État et la propriété, les autres défendent l'individu seul. Les « anarcho-capitalistes », partisans d'un marché sans État, s'en réclament aussi, ce que la plupart des anarchistes refusent.",
    "influences": [
     "premiers-socialismes",
     "jeunes-hegeliens"
@@ -1673,7 +2002,17 @@
     "russie-tsars": "Bakounine et Kropotkine, prisonniers du tsar, s'évadent, l'un en 1861, l'autre en 1876.",
     "empire-britannique": "Kropotkine s'installe à Londres en 1886 et y participe au journal Freedom.",
     "etats-unis": "À Chicago, quatre anarchistes sont pendus après l'attentat de Haymarket (1886)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Anarchism », par Andrew Fiala (en anglais)",
+     "url": "https://plato.stanford.edu/entries/anarchism/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Anarchisme », par Henri Arvon, Jean Maitron, Robert Paris",
+     "url": "https://www.universalis.fr/encyclopedie/anarchisme/"
+    }
+   ]
   },
   {
    "id": "syndicalisme-revolutionnaire",
@@ -1712,6 +2051,7 @@
     "Indépendance des syndicats à l'égard des partis politiques",
     "Gestion directe de la production par les travailleurs (collectivisations espagnoles, 1936)"
    ],
+   "debat": "Faut-il confondre les deux ? Pour la CGT d'avant 1914, non : elle mêlait anarchistes, blanquistes et socialistes allemanistes. La part de Georges Sorel, théoricien resté hors des syndicats, est aussi discutée.",
    "influences": [
     "anarchisme",
     "spiritualisme-francais"
@@ -1726,7 +2066,13 @@
    "raisons": {
     "spiritualisme-francais": "Georges Sorel, auditeur de Bergson, voit dans la grève générale un mythe qui fait agir.",
     "etats-unis": "Les Industrial Workers of the World sont fondés à Chicago en 1905."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Syndicalisme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/syndicalisme/95340"
+    }
+   ]
   },
   {
    "id": "abolitionnisme",
@@ -1770,6 +2116,7 @@
     "La parole des anciens esclaves comme arme politique (Equiano, Douglass)",
     "La liberté conquise par la révolte : la révolution haïtienne (1791–1804)"
    ],
+   "debat": "Morale ou intérêt ? Eric Williams a soutenu en 1944 que l'Angleterre avait aboli la traite parce que l'esclavage rapportait moins ; Seymour Drescher a répondu qu'il restait rentable. La part des révoltes d'esclaves est aussi réévaluée.",
    "influences": [
     "liberalisme-classique",
     "philosophie-des-lumieres"
@@ -1786,7 +2133,21 @@
    "raisons": {
     "philosophie-des-lumieres": "Condorcet dénonce l'esclavage comme un crime (Réflexions sur l'esclavage des nègres, 1781).",
     "royaume-france": "La Société des amis des Noirs est fondée à Paris en 1788."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Abolitionnisme, histoire de l'esclavage », par Jean Bruhat",
+     "url": "https://www.universalis.fr/encyclopedie/abolitionnisme/"
+    },
+    {
+     "texte": "Eric Williams, Capitalism and Slavery, University of North Carolina Press, 1944 (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Capitalism_and_Slavery"
+    },
+    {
+     "texte": "Seymour Drescher, Econocide: British Slavery in the Era of Abolition, University of Pittsburgh Press, 1977 (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Seymour_Drescher"
+    }
+   ]
   },
   {
    "id": "feminisme-droits",
@@ -1824,6 +2185,7 @@
     "Égalité civile : mariage, propriété, accès aux professions (Mill, 1869)",
     "Conquérir le droit de vote, par la persuasion ou par l'action directe des suffragettes"
    ],
+   "debat": "Quand commence le féminisme ? Le mot, attribué à tort à Fourier, ne se répand qu'après 1890 : l'appliquer à Olympe de Gouges est commode, mais discuté. Le découpage de son histoire en « vagues » l'est tout autant.",
    "influences": [
     "liberalisme-classique",
     "iroquois",
@@ -1845,7 +2207,13 @@
     "utilitarisme": "John Stuart Mill défend l'égalité des sexes au nom de l'utilité commune (De l'assujettissement des femmes, 1869).",
     "royaume-france": "Olympe de Gouges publie en 1791 sa Déclaration des droits de la femme et de la citoyenne.",
     "etats-unis": "La convention de Seneca Falls réclame le droit de vote en 1848."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Féminisme - Histoire du féminisme », par Geneviève Fraisse",
+     "url": "https://www.universalis.fr/encyclopedie/feminisme-histoire-du-feminisme/"
+    }
+   ]
   },
   {
    "id": "feminismes-contemporains",
@@ -1878,6 +2246,7 @@
     "Disposer de son corps : contraception et avortement",
     "Intersectionnalité : les dominations de sexe, de race et de classe se combinent (Crenshaw, 1989)"
    ],
+   "debat": "Peut-on parler au nom de toutes les femmes ? La race, la classe et le pays divisent ce « nous ». Judith Butler conteste même la distinction entre sexe et genre. Compter l'histoire en « vagues » est commode, mais critiqué.",
    "influences": [
     "feminisme-droits",
     "existentialisme",
@@ -1896,7 +2265,17 @@
     "existentialisme": "Simone de Beauvoir applique l'existentialisme à la condition des femmes : « On ne naît pas femme, on le devient » (1949).",
     "post-structuralisme": "Judith Butler part de Foucault pour penser le genre (Trouble dans le genre, 1990).",
     "pensee-africaine-americaine": "Angela Davis lie le sexisme, le racisme et les classes sociales (Femmes, race et classe, 1981)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Feminist Philosophy », par Noëlle McAfee, Ann Garry et al. (en anglais)",
+     "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Feminist Perspectives on Sex and Gender », par Mari Mikkola (en anglais)",
+     "url": "https://plato.stanford.edu/entries/feminism-gender/"
+    }
+   ]
   },
   {
    "id": "anticolonialisme",
@@ -1947,6 +2326,7 @@
     "Négritude et panafricanisme : revaloriser les cultures africaines et unir les peuples noirs",
     "La colonisation déshumanise le colonisé comme le colonisateur (Césaire, 1950 ; Fanon, 1961)"
    ],
+   "debat": "Faut-il la violence pour se libérer ? Frantz Fanon la juge inévitable, Gandhi la refuse. On discute aussi du lien entre anticolonialisme et nationalisme, et de ce que ces penseurs doivent au marxisme.",
    "influences": [
     "marxisme",
     "principe-des-nationalites",
@@ -1982,7 +2362,17 @@
     "pensee-africaine-americaine": "Du Bois organise en 1919, à Paris, un congrès panafricain.",
     "empire-britannique": "La première conférence panafricaine se tient à Londres en 1900 ; l'Inde (1947) et le Ghana (1957) deviennent indépendants.",
     "empire-portugais": "L'Angola, la Guinée-Bissau et le Mozambique arrachent leur indépendance par la guerre (1961-1974)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Colonialism », par Margaret Kohn, Kavita Reddy (en anglais)",
+     "url": "https://plato.stanford.edu/entries/colonialism/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Colonialisme et anticolonialisme », par Jean Bruhat",
+     "url": "https://www.universalis.fr/encyclopedie/colonialisme-et-anticolonialisme/"
+    }
+   ]
   },
   {
    "id": "droits-civiques",
@@ -2020,6 +2410,7 @@
     "Droit de vote effectif pour les Afro-Américains (Voting Rights Act, 1965)",
     "Intégration (King) ou autonomie et Black Power (Malcolm X) : un débat interne au mouvement"
    ],
+   "debat": "Quand commence le mouvement ? À la suite de Jacquelyn Dowd Hall, des historiens parlent d'un « long mouvement » né dès les années 1930 ; d'autres tiennent aux dates de 1954 et 1968. La part des femmes et du Black Power est aussi réévaluée.",
    "influences": [
     "anticolonialisme",
     "abolitionnisme",
@@ -2034,7 +2425,17 @@
    "raisons": {
     "transcendantalisme": "Martin Luther King s'inspire de La Désobéissance civile de Thoreau.",
     "pensee-africaine-americaine": "Du Bois participe en 1909 à la fondation de la NAACP, qui obtient en 1954 l'arrêt contre la ségrégation scolaire."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Civil Rights », par Robin L. West (en anglais)",
+     "url": "https://plato.stanford.edu/entries/civil-rights/"
+    },
+    {
+     "texte": "Jacquelyn Dowd Hall, « The Long Civil Rights Movement and the Political Uses of the Past », The Journal of American History, 2005 (en anglais)",
+     "url": "https://nationalhumanitiescenter.org/ows/seminars/tcentury/movinglr/longcivilrights.pdf"
+    }
+   ]
   },
   {
    "id": "ecologie-politique",
@@ -2073,6 +2474,7 @@
     "Écologie sociale : dominer la nature prolonge la domination entre humains (Bookchin)",
     "Agir de sorte que nos actes restent compatibles avec la permanence d'une vie humaine sur terre (Jonas, 1979)"
    ],
+   "debat": "Faut-il corriger la croissance ou y renoncer ? « Développement durable » et décroissance s'opposent. L'« écologie profonde » d'Arne Næss, qui donne une valeur à la nature elle-même, est accusée par d'autres d'oublier les inégalités entre les hommes.",
    "influences": [
     "economie-ecologique",
     "anarchisme"
@@ -2085,7 +2487,17 @@
    "raisons": {
     "economie-ecologique": "Le rapport Meadows sur les limites de la croissance (1972) donne à l'écologie politique ses premiers chiffres.",
     "etats-unis": "Rachel Carson dénonce les pesticides aux États-Unis dès 1962 (Printemps silencieux)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Environmental Ethics », par Andrew Brennan, Norva Y. S. Lo (en anglais)",
+     "url": "https://plato.stanford.edu/entries/ethics-environmental/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Écologie »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/%C3%A9cologie/45580"
+    }
+   ]
   },
   {
    "id": "marxisme",

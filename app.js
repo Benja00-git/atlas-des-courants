@@ -2393,6 +2393,15 @@ function filRow(label, list, tag = tagC, none = 'aucun renseigné', why = null) 
   for (const x of list) { const t = why && why(x); if (t) told.push(`<div class="why">${tag(x)}<p>${esc(t)}</p></div>`); else bare.push(tag(x)); }
   return `<dt>${esc(label)}</dt><dd><div class="tags">${list.length ? bare.join('') + told.join('') : `<span class="hint">${esc(none)}</span>`}</div></dd>`;
 }
+// Ce qui est débattu, puis les sources d'une fiche : une liste de { texte, url }. L'adresse est facultative ; seules
+// celles qui commencent par http deviennent des liens.
+const okUrl = (u) => typeof u === 'string' && /^https?:\/\/[^\s"<>]+$/i.test(u);
+const srcsOf = (r) => arr(r.sources).filter((x) => x && typeof x.texte === 'string' && x.texte.trim());
+const debatBlock = (r) => (typeof r.debat === 'string' && r.debat.trim() ? `<h3>Ce qui est débattu</h3><p class="debat">${esc(r.debat.trim())}</p>` : '');
+function srcBlock(r) {
+  const l = srcsOf(r).map((x) => `<li>${okUrl(x.url) ? `<a href="${esc(x.url)}">${esc(x.texte)}</a>` : esc(x.texte)}</li>`);
+  return l.length ? `<h3>Sources</h3><ul class="srcs">${l.join('')}</ul>` : '';
+}
 // Raison d'un lien, écrite dans la fiche qui porte ce lien (« raisons » : identifiant → phrase).
 const whyIn = (r, id) => (r.raisons && typeof r.raisons[id] === 'string' ? r.raisons[id].trim() : '');
 // Berceau ou foyer : une raison qui explique aussi une influence ou une opposition se lit dans la filiation.
@@ -2525,6 +2534,7 @@ ${c.resume ? `<p class="lead">${esc(c.resume)}</p>` : ''}
 ${actions(c.debut, (pg || ui.view === 'carte' || ui.view === 'parcours' ? '' : lineageBtn()) + (arr(c.lieux).some(geoOf) ? MAP_BTN : ''))}
 ${homesBlock(c)}
 ${arr(c.idees).length ? `<h3>${civ ? 'Traits marquants' : 'Idées clés'}</h3><ul class="ideas">${arr(c.idees).map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}
+${debatBlock(c)}
 <h3>Figures (${figs.length})</h3>${lifeList(figs, num(c.debut, NOW), endC(c), colC(c))}
 <button type="button" class="add" data-act="new" data-coll="personnes" data-edit>+ Ajouter une figure</button>
 <h3>Œuvres (${wks.length})</h3>${worksList(wks)}
@@ -2533,6 +2543,7 @@ ${bornBlock(c)}
 <h3>Filiation</h3><dl class="fil">${filRow('Hérite de', inh, tagC, 'aucun renseigné', (x) => whyIn(c, x.id))}${filRow('A influencé', kids, tagC, 'aucun renseigné', (x) => whyIn(x, c.id))}${filRow(civ ? 'Affronte' : 'S’oppose à', opp, tagC, 'aucun renseigné', whyOpp)}</dl>
 ${gbtn}
 ${near.length ? `<h3>Contexte à son apparition</h3><ul class="items">${near.map(evItem).join('')}</ul>` : ''}
+${srcBlock(c)}
 ${ficheEnd('courants', c, c.wiki || nameOf(c))}`;
 }
 
@@ -2726,11 +2737,13 @@ const SCHEMA = {
     { k: 'lieux', t: 'lieux', l: 'Lieux', hint: 'Un lieu par ligne, sous la forme « Ville, Pays ».' },
     { k: 'resume', t: 'area', l: 'Résumé' },
     { k: 'idees', t: 'lines', l: 'Idées clés', hint: 'Une idée par ligne.' },
+    { k: 'debat', t: 'area', l: 'Ce qui est débattu', hint: 'Facultatif. Le point sur lequel les spécialistes ne sont pas d’accord, en une ou deux phrases.' },
     { k: 'influences', t: 'refs', l: 'Hérite de', coll: 'courants' },
     { k: 'oppositions', t: 'refs', l: 'S’oppose à', coll: 'courants' },
     { k: 'berceaux', t: 'refs', l: 'Berceaux', coll: 'courants', civ: 1, hint: 'Pour un courant de pensée ou d’art : les civilisations ou les États où il est né.' },
     { k: 'foyers', t: 'refs', l: 'Autres foyers', coll: 'courants', civ: 1, hint: 'Les autres civilisations ou États où il s’est développé.' },
     { k: 'raisons', t: 'raisons', l: 'Raisons des liens', hint: 'Facultatif. Une par ligne, sous la forme « Nom du courant lié : raison ».' },
+    { k: 'sources', t: 'sources', l: 'Sources', hint: 'Une par ligne : la référence, puis son adresse si elle est en ligne (https://…).' },
     { k: 'wiki', t: 'text', l: 'Article Wikipédia', hint: WIKI_HINT },
   ],
   personnes: [
@@ -2813,6 +2826,7 @@ function fieldHtml(f, v) {
     case 'lines': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="4"${ad}>${esc(arr(v).join('\n'))}</textarea>${hint}</div>`;
     case 'lieux': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="3"${ad}>${esc(arr(v).map((l) => l && [l.ville, l.pays].filter(Boolean).join(', ')).filter(Boolean).join('\n'))}</textarea>${hint}</div>`;
     case 'raisons': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="5"${ad}>${esc(Object.entries(v && typeof v === 'object' ? v : {}).map(([x, t]) => `${nameOf(data.courants.get(x)) || x} : ${t}`).join('\n'))}</textarea>${hint}</div>`;
+    case 'sources': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="4"${ad}>${esc(arr(v).filter((x) => x && x.texte).map((x) => [x.texte, x.url].filter(Boolean).join(' ')).join('\n'))}</textarea>${hint}</div>`;
     case 'refs': return `<div class="f">${lab}<div class="refs"><span class="rc">${refChips(f.k, f.coll)}</span><input type="text" id="${id}" list="dl-${f.coll}${f.civ ? '-civ' : ''}" data-ref="${f.k}" data-coll="${f.coll}"${f.civ ? ' data-civ' : ''} placeholder="Taper un nom…" autocomplete="off"${ad}></div>${hint}<span class="hint" data-msg aria-live="polite"></span></div>`;
     case 'slot': return `<fieldset class="f"><legend>${esc(f.l)}</legend><div class="slots">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 0].map((s) => `<label class="sw" style="--c:var(--s${s})"><input type="radio" name="slot" value="${s}"${s === v ? ' checked' : ''} aria-label="${SLOTS[s]}"><i></i></label>`).join('')}</div>${hint}</fieldset>`;
     default: return '';
@@ -2891,6 +2905,18 @@ function parseReasons(text, rec, base) {
   }
   return { map, bad };
 }
+// « Référence https://adresse », une par ligne. Une adresse seule, ou mal écrite, est signalée (bad).
+function parseSources(text) {
+  const list = [];
+  let bad = '';
+  for (const line of text.split('\n').map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean)) {
+    const m = line.match(/^(.*?)\s*((?:https?:\/\/|www\.)\S+)$/i);
+    const x = m ? { texte: m[1].replace(/[\s|,;:–—-]+$/, ''), url: m[2] } : { texte: line };
+    if (!x.texte || (x.url && !okUrl(x.url))) { bad = bad || line; continue; }
+    list.push(x);
+  }
+  return { list, bad };
+}
 function uniqueId(coll, base) { let id = base; let i = 2; while (data[coll].has(id)) id = `${base}-${i++}`; return id; }
 
 async function submitForm(form) {
@@ -2932,6 +2958,12 @@ async function submitForm(form) {
         rec[f.k] = map;
         break;
       }
+      case 'sources': {
+        const { list, bad } = parseSources(inp.value);
+        if (bad) errs.push([f.k, `${f.l} : « ${bad.length > 60 ? `${bad.slice(0, 60)}…` : bad} » doit donner une référence, puis une adresse complète qui commence par https://.`]);
+        rec[f.k] = list;
+        break;
+      }
       case 'slot': { const c = form.querySelector('input[name="slot"]:checked'); rec[f.k] = c ? Number(c.value) : 0; break; }
       default: break;
     }
@@ -2960,7 +2992,8 @@ async function submitForm(form) {
     rec.foyers = rec.foyers.filter((x) => !rec.berceaux.includes(x));
     const linked = new Set(linkIds(rec));
     rec.raisons = Object.fromEntries(Object.entries(rec.raisons).filter(([x]) => linked.has(x)));
-    for (const k of ['berceaux', 'foyers', 'raisons']) if (!Object.keys(rec[k]).length) delete rec[k];
+    for (const k of ['berceaux', 'foyers', 'raisons', 'sources']) if (!Object.keys(rec[k]).length) delete rec[k];
+    if (!rec.debat) delete rec.debat;
     // « domaines » suit les familles, pour qu'un courant privé de famille garde son domaine.
     const ds = [...new Set(famsOf(rec).map((x) => data.familles.get(x)).filter(Boolean).map(famDom))];
     if (ds.length) rec.domaines = ds;
@@ -3427,7 +3460,7 @@ function searchIndex() {
   const box = (a) => ` ${skey(a.join(' '))} `;
   const years = (...a) => a.filter(Number.isFinite).map((y) => (y < 0 ? `${-y} av J C` : y));
   const add = (coll, r, names, by, txt) => { const nom = box([nameOf(r)]); list.push({ coll, r, nom, nu: nom.replace(/^ (?:l|le|la|les|un|une|des|the) /, ' '), ex: names.map(skey), by: box([...names, ...by]), txt: box(txt) }); };
-  for (const c of data.courants.values()) add('courants', c, namesOf('courants', c.id), years(c.debut, c.fin), [...arr(c.idees), c.resume, ...arr(c.lieux).flatMap((l) => (l ? [l.ville, l.pays] : []))]);
+  for (const c of data.courants.values()) add('courants', c, namesOf('courants', c.id), years(c.debut, c.fin), [...arr(c.idees), c.resume, c.debat, ...arr(c.lieux).flatMap((l) => (l ? [l.ville, l.pays] : []))]);
   for (const p of data.personnes.values()) add('personnes', p, namesOf('personnes', p.id), years(p.naissance, p.mort), [p.resume, p.pays]);
   for (const w of data.oeuvres.values()) add('oeuvres', w, [w.titreOriginal, ...namesOf('oeuvres', w.id)].filter(Boolean), [byline(w), ...years(w.annee), ...arr(w.auteurs).flatMap((x) => namesOf('personnes', x))], [w.note, w.conservation, w.ville]);
   for (const e of data.evenements.values()) add('evenements', e, [], years(e.debut, e.fin), [e.description, e.lieu]);

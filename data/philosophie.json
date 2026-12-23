@@ -104,6 +104,7 @@
     "L’être et le devenir : Parménide contre Héraclite",
     "Le logos, une raison à l’œuvre dans le monde"
    ],
+   "debat": "« Présocratiques » est une étiquette du XVIIIe siècle, répandue par Hermann Diels : elle range avant Socrate des penseurs dont certains furent ses contemporains, et des spécialistes l’évitent. On discute aussi de ce qui les sépare vraiment des poètes et des savants de leur temps.",
    "influences": [],
    "oppositions": [],
    "wiki": "Présocratiques",
@@ -115,7 +116,17 @@
    ],
    "raisons": {
     "perse-achemenide": "Milet et Éphèse, villes de Thalès et d’Héraclite, passent sous domination perse vers 546 av. J.-C."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Presocratic Philosophy », par Patricia Curd (en anglais)",
+     "url": "https://plato.stanford.edu/entries/presocratics/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Presocratics », par Jacob Graham (en anglais)",
+     "url": "https://iep.utm.edu/presocra/"
+    }
+   ]
   },
   {
    "id": "pythagorisme",
@@ -143,6 +154,7 @@
     "Immortalité et transmigration des âmes",
     "Une vie réglée et purifiée"
    ],
+   "debat": "Qu’est-ce qui vient de Pythagore lui-même ? La légende a tout recouvert : les historiens renoncent souvent à trancher et parlent seulement de « pythagorisme ancien ». Dire qui fut pythagoricien, et selon quel critère, est tout aussi disputé.",
    "influences": [
     "presocratiques"
    ],
@@ -153,7 +165,17 @@
    ],
    "raisons": {
     "grece-classique": "Pythagore fonde sa communauté à Crotone, cité grecque d’Italie du Sud."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Pythagore et pythagorisme », par Marcel Detienne, Daniel Saintillan",
+     "url": "https://www.universalis.fr/encyclopedie/pythagore-et-pythagorisme/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Pythagoreanism », par Carl Huffman (en anglais)",
+     "url": "https://plato.stanford.edu/entries/pythagoreanism/"
+    }
+   ]
   },
   {
    "id": "atomisme",
@@ -180,6 +202,7 @@
     "Les qualités sensibles naissent des assemblages d’atomes",
     "Un monde sans finalité ni intervention divine"
    ],
+   "debat": "De Leucippe on ne sait presque rien, et de Démocrite il ne reste que des citations : la part de chacun est impossible à fixer. Faire de leurs atomes l’ancêtre de la science moderne est une idée du XVIIe siècle (Gassendi, Boyle), que les spécialistes nuancent.",
    "influences": [
     "presocratiques"
    ],
@@ -187,6 +210,16 @@
    "wiki": "Atomisme",
    "berceaux": [
     "grece-classique"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Ancient Atomism », par Sylvia Berryman (en anglais)",
+     "url": "https://plato.stanford.edu/entries/atomism-ancient/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Atomisme », par Jean Greisch",
+     "url": "https://www.universalis.fr/encyclopedie/atomisme/"
+    }
    ]
   },
   {
@@ -215,6 +248,7 @@
     "Opposition entre nature (physis) et loi humaine (nomos)",
     "Relativisme des valeurs"
    ],
+   "debat": "On les connaît surtout par Platon, leur adversaire. Hegel, puis George Grote, qui voyait en eux des penseurs de progrès, les ont réhabilités ; le sens de « l’homme est la mesure de toutes choses » reste, lui, une controverse ouverte.",
    "influences": [
     "presocratiques"
    ],
@@ -222,6 +256,16 @@
    "wiki": "Sophiste",
    "berceaux": [
     "grece-classique"
+   ],
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Sophists », par George Duke (en anglais)",
+     "url": "https://iep.utm.edu/sophists/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « The Sophists », par C.C.W. Taylor, Mi-Kyoung Lee (en anglais)",
+     "url": "https://plato.stanford.edu/entries/sophists/"
+    }
    ]
   },
   {
@@ -250,6 +294,7 @@
     "La maïeutique : faire accoucher les esprits par le dialogue",
     "Nul n’est méchant volontairement"
    ],
+   "debat": "C’est le « problème socratique » : Socrate n’a rien écrit, et Aristophane, Xénophon et Platon en donnent des portraits si différents qu’on ne sait pas ce qui revient à l’homme réel.",
    "influences": [
     "sophistique"
    ],
@@ -262,7 +307,17 @@
    ],
    "raisons": {
     "grece-classique": "Athènes condamne Socrate à mort en 399 av. J.-C."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Socrate et écoles socratiques », par Jacques Brunschwig",
+     "url": "https://www.universalis.fr/encyclopedie/socrate-et-ecoles-socratiques/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Socrates », par Debra Nails, S. Sara Monoson (en anglais)",
+     "url": "https://plato.stanford.edu/entries/socrates/"
+    }
+   ]
   },
   {
    "id": "platonisme",
@@ -290,6 +345,7 @@
     "L’âme immortelle se ressouvient des Idées",
     "La cité juste gouvernée par les philosophes"
    ],
+   "debat": "Platon ne parle jamais en son nom : ses dialogues livrent-ils sa pensée, et celle-ci a-t-elle changé ? L’ordre des textes et la part du Socrate réel restent discutés. L’Académie elle-même finit par défendre le doute, avec Arcésilas.",
    "influences": [
     "socratisme",
     "pythagorisme",
@@ -302,6 +358,16 @@
    ],
    "foyers": [
     "monde-hellenistique"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Plato », par Richard Kraut (en anglais)",
+     "url": "https://plato.stanford.edu/entries/plato/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Plato: The Academy », par Lewis Trelawny-Cassity (en anglais)",
+     "url": "https://iep.utm.edu/plato-academy/"
+    }
    ]
   },
   {
@@ -331,6 +397,7 @@
     "Le bonheur, activité de l’âme selon la vertu",
     "L’homme est un animal politique"
    ],
+   "debat": "Ce que l’on lit d’Aristote ressemble à des notes de cours, sans cesse remaniées et destinées à ses élèves, non à des livres achevés : l’ordre et l’unité de ses traités sont donc discutés. Parler d’« aristotélisme » de son vivant est un anachronisme.",
    "influences": [
     "platonisme"
    ],
@@ -346,7 +413,17 @@
    ],
    "raisons": {
     "monde-hellenistique": "Ancien précepteur d’Alexandre, Aristote fonde le Lycée à Athènes en 335 av. J.-C."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Aristotle », par Christopher Shields (en anglais)",
+     "url": "https://plato.stanford.edu/entries/aristotle/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Aristotélisme », par Hervé Barreau",
+     "url": "https://www.universalis.fr/encyclopedie/aristotelisme/"
+    }
+   ]
   },
   {
    "id": "cynisme",
@@ -374,6 +451,7 @@
     "L’autosuffisance (autarcie)",
     "La provocation comme enseignement"
    ],
+   "debat": "Antisthène est-il le premier cynique ? Diogène Laërce l’affirme, mais Platon et Xénophon ne le désignent pas ainsi, et l’origine du nom reste incertaine. Parler d’« école » fait aussi difficulté, pour un groupe hostile à la théorie.",
    "influences": [
     "socratisme"
    ],
@@ -388,7 +466,13 @@
    ],
    "raisons": {
     "monde-hellenistique": "Selon la légende, Diogène demande à Alexandre de s’ôter de son soleil."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Cynics », par Julie Piering (en anglais)",
+     "url": "https://iep.utm.edu/cynics/"
+    }
+   ]
   },
   {
    "id": "epicurisme",
@@ -423,6 +507,7 @@
     "Le tri des désirs naturels et nécessaires",
     "L’amitié"
    ],
+   "debat": "On en a fait une école de débauche, alors qu’Épicure prône un plaisir sobre et réglé. Les spécialistes discutent encore de la nature de ses dieux, et du « clinamen », cette déviation des atomes connue surtout par Lucrèce et Cicéron.",
    "influences": [
     "atomisme"
    ],
@@ -436,6 +521,16 @@
    "foyers": [
     "rome-republique",
     "empire-romain"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Épicurisme », par Geneviève Hébert",
+     "url": "https://www.universalis.fr/encyclopedie/epicurisme/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Epicurus », par David Konstan (en anglais)",
+     "url": "https://plato.stanford.edu/entries/epicurus/"
+    }
    ]
   },
   {
@@ -470,6 +565,7 @@
     "La vertu est le seul bien",
     "Un cosmopolitisme : tous les hommes sont citoyens du monde"
    ],
+   "debat": "De plus de 150 traités attribués à Chrysippe, il ne reste que des fragments, cités par d’autres. On discute de ce qui sépare les premiers maîtres entre eux, et jusqu’à quel point leur doctrine formait un système.",
    "influences": [
     "cynisme",
     "socratisme",
@@ -483,6 +579,16 @@
    "foyers": [
     "rome-republique",
     "empire-romain"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Stoicism », par Marion Durand, Simon Shogry, Dirk Baltzly (en anglais)",
+     "url": "https://plato.stanford.edu/entries/stoicism/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Stoicism », par Massimo Pigliucci (en anglais)",
+     "url": "https://iep.utm.edu/stoicism/"
+    }
    ]
   },
   {
@@ -522,6 +628,7 @@
     "À tout argument s’oppose un argument de force égale",
     "La tranquillité de l’âme par le doute"
    ],
+   "debat": "Un sceptique peut-il vivre sans aucune croyance ? Ses adversaires le niaient déjà, et les spécialistes restent divisés sur ce qu’il suspend au juste. Les récits du voyage de Pyrrhon en Inde sont, eux, difficiles à évaluer.",
    "influences": [
     "socratisme",
     "presocratiques"
@@ -536,6 +643,16 @@
    "foyers": [
     "rome-republique",
     "empire-romain"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Ancient Skepticism », par Katja Vogt (en anglais)",
+     "url": "https://plato.stanford.edu/entries/skepticism-ancient/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Scepticisme », par Jean-Paul Dumont",
+     "url": "https://www.universalis.fr/encyclopedie/scepticisme/"
+    }
    ]
   },
   {
@@ -575,6 +692,7 @@
     "Hiérarchie : l’Un, l’Intellect, l’Âme",
     "Le retour de l’âme vers l’Un par la contemplation"
    ],
+   "debat": "Le mot est moderne et en partie trompeur : Plotin et ses successeurs se disaient simplement platoniciens. Restaurent-ils la pensée de Platon, ou en bâtissent-ils une autre, nourrie d’Aristote et des stoïciens ?",
    "influences": [
     "platonisme",
     "aristotelisme",
@@ -592,7 +710,17 @@
    "raisons": {
     "empire-byzantin": "Proclus enseigne à Athènes sous les empereurs d’Orient, mais Justinien fait cesser l’école en 529.",
     "sassanides": "Damascios et ses compagnons trouvent refuge un temps à la cour de Khosro Ier, vers 531."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Neoplatonism », par Christian Wildberg (en anglais)",
+     "url": "https://plato.stanford.edu/entries/neoplatonism/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Néo-platonisme », par Jean Trouillard",
+     "url": "https://www.universalis.fr/encyclopedie/neo-platonisme/"
+    }
+   ]
   },
   {
    "id": "upanishads",
@@ -625,6 +753,7 @@
     "Le cycle des renaissances (saṃsāra) et le karma",
     "La délivrance (mokṣa) par la connaissance"
    ],
+   "debat": "Forment-elles une doctrine unique ? Les maîtres du Vedānta l’ont soutenu, chacun pour la sienne. Les historiens y voient plutôt des textes de plusieurs auteurs, composés oralement entre 700 et 300 av. J.-C. environ, où des enseignements rivalisent.",
    "influences": [],
    "oppositions": [],
    "wiki": "Upanishad",
@@ -633,6 +762,16 @@
    ],
    "foyers": [
     "magadha"
+   ],
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Upanisads », par Brian Black (en anglais)",
+     "url": "https://iep.utm.edu/upanisad/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Upaniṣad », par Anne-Marie Esnoul",
+     "url": "https://www.universalis.fr/encyclopedie/upanisad/"
+    }
    ]
   },
   {
@@ -668,6 +807,7 @@
     "La production conditionnée",
     "Le nirvāṇa, extinction du désir"
    ],
+   "debat": "On plaçait la vie du Bouddha vers 560-480 av. J.-C. ; beaucoup de spécialistes le font aujourd’hui mourir vers 405. Ses paroles ayant été transmises oralement avant d’être écrites, la part de son enseignement propre reste discutée.",
    "influences": [
     "upanishads"
    ],
@@ -683,7 +823,17 @@
    ],
    "raisons": {
     "empire-kouchan": "Le roi Kanishka protège les moines et, selon la tradition, réunit un concile."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Buddha », par Mark Siderits (en anglais)",
+     "url": "https://plato.stanford.edu/entries/buddha/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Buddha », par Abraham Velez (en anglais)",
+     "url": "https://iep.utm.edu/buddha/"
+    }
+   ]
   },
   {
    "id": "jainisme",
@@ -710,6 +860,7 @@
     "Le pluralisme des points de vue (anekāntavāda)",
     "L’âme délivrée du karma par l’ascèse"
    ],
+   "debat": "Mahāvīra est-il un fondateur ? Pour la tradition, l’enseignement est éternel, et lui le dernier d’une lignée de maîtres. Ses dates traditionnelles (599-527 av. J.-C.) s’accordent mal avec celles qu’on donne aujourd’hui au Bouddha, son contemporain.",
    "influences": [
     "upanishads"
    ],
@@ -717,6 +868,16 @@
    "wiki": "Jaïnisme",
    "berceaux": [
     "magadha"
+   ],
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Jain Philosophy », par Mark Owen Webb (en anglais)",
+     "url": "https://iep.utm.edu/jain/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Jaina Philosophy », par Marie-Hélène Gorisse (en anglais)",
+     "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+    }
    ]
   },
   {
@@ -744,6 +905,7 @@
     "Pas d’âme distincte du corps",
     "Ni karma ni renaissance"
    ],
+   "debat": "Aucun texte doctrinal de l’école n’a survécu, et son fondateur est incertain : Cārvāka, Ajita Kesakambalin ou Bṛhaspati ? La plupart des spécialistes lui prêtent une morale égoïste du plaisir, qui n’est pourtant pas essentielle à sa doctrine.",
    "influences": [],
    "oppositions": [
     "upanishads",
@@ -752,6 +914,12 @@
    "wiki": "Charvaka",
    "berceaux": [
     "magadha"
+   ],
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Lokayata/Carvaka – Indian Materialism », par Abigail Turner-Lauck Wernicki (en anglais)",
+     "url": "https://iep.utm.edu/indmat/"
+    }
    ]
   },
   {
@@ -779,6 +947,7 @@
     "La délivrance comme isolement de la conscience",
     "Le yoga, arrêt des fluctuations du mental"
    ],
+   "debat": "Les premiers maîtres du Sāṃkhya ne sont connus que par des légendes, et son plus ancien texte complet est déjà un résumé. Le Yoga reprend son dualisme mais lui ajoute un Seigneur : une seule doctrine ou deux ? Les avis diffèrent.",
    "influences": [
     "upanishads"
    ],
@@ -789,7 +958,17 @@
    ],
    "raisons": {
     "empire-gupta": "Le traité classique du Sāṃkhya, les strophes d’Īśvarakṛṣṇa, date du IVe ou du Ve siècle."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Sankhya », par Ferenc Ruzsa (en anglais)",
+     "url": "https://iep.utm.edu/sankhya/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Yoga Sutras of Patanjali », par Edwin Bryant (en anglais)",
+     "url": "https://iep.utm.edu/yoga/"
+    }
+   ]
   },
   {
    "id": "nyaya-vaisheshika",
@@ -816,15 +995,26 @@
     "Une logique de l’inférence en cinq membres",
     "Un réalisme des catégories et des atomes"
    ],
+   "debat": "Nyāya et Vaiśeṣika sont deux écoles sœurs, dont la première a repris en grande partie les catégories de la seconde ; les traiter ensemble est une commodité. Leurs textes fondateurs sont difficiles à dater : on place les Nyāya-sūtra vers 200 apr. J.-C.",
    "influences": [
     "upanishads"
    ],
    "oppositions": [
     "bouddhisme-ancien"
    ],
-   "wiki": "Nyāya",
+   "wiki": "Nyâya",
    "foyers": [
     "empire-gupta"
+   ],
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Nyaya », par Matthew R. Dasti (en anglais)",
+     "url": "https://iep.utm.edu/nyaya/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Naturalism in Classical Indian Philosophy », par Amita Chatterjee (en anglais)",
+     "url": "https://plato.stanford.edu/entries/naturalism-india/"
+    }
    ]
   },
   {
@@ -858,6 +1048,7 @@
     "Les deux vérités, conventionnelle et ultime",
     "Réfuter toute thèse par ses propres conséquences"
    ],
+   "debat": "« Tout est vide » : l’accusation de nihilisme accompagne Nāgārjuna depuis l’Inde ancienne et garde des partisans. La division de l’école en deux branches, d’après leur manière d’argumenter, vient des commentateurs tibétains, non des Indiens eux-mêmes.",
    "influences": [
     "bouddhisme-ancien"
    ],
@@ -868,7 +1059,17 @@
    ],
    "raisons": {
     "empire-gupta": "Le grand monastère de Nalanda est fondé sous Kumaragupta Ier, au Ve siècle."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Nāgārjuna », par Jan Christoph Westerhoff (en anglais)",
+     "url": "https://plato.stanford.edu/entries/nagarjuna/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Madhyamaka », par Richard Hayes (en anglais)",
+     "url": "https://plato.stanford.edu/entries/madhyamaka/"
+    }
+   ]
   },
   {
    "id": "yogacara",
@@ -901,6 +1102,7 @@
     "La conscience-réceptacle (ālaya-vijñāna)",
     "Une logique bouddhique de la perception et de l’inférence"
    ],
+   "debat": "« Rien que l’esprit » : le monde existe-t-il hors de la conscience ? La lecture idéaliste a longtemps dominé ; d’autres y voient une thèse sur ce que nous pouvons connaître, non sur ce qui est. Le débat porte surtout sur les traités de Vasubandhu.",
    "influences": [
     "bouddhisme-ancien",
     "madhyamaka"
@@ -913,7 +1115,17 @@
    ],
    "raisons": {
     "tang": "Xuanzang rapporte d’Inde en 645 les textes du Yogācāra et les traduit à Chang’an."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Yogācāra », par Szilvia Szanyi (en anglais)",
+     "url": "https://plato.stanford.edu/entries/yogacara/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Vasubandhu », par Jonathan C. Gold (en anglais)",
+     "url": "https://plato.stanford.edu/entries/vasubandhu/"
+    }
+   ]
   },
   {
    "id": "advaita-vedanta",
@@ -946,6 +1158,7 @@
     "Le monde multiple est māyā, illusion",
     "La délivrance par la connaissance de l’identité du soi et du brahman"
    ],
+   "debat": "Les dates de Shankara varient selon les auteurs (vers 700-750, ou plus tard), et des centaines de textes lui sont attribués, dont la plupart sont sans doute l’œuvre de successeurs portant son titre.",
    "influences": [
     "upanishads",
     "madhyamaka"
@@ -959,7 +1172,17 @@
    ],
    "raisons": {
     "vijayanagara": "Vidyaranya, abbé de Sringeri, est proche des premiers rois ; la tradition en fait l’inspirateur des fondateurs."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Śaṅkara », par Neil Dalal (en anglais)",
+     "url": "https://plato.stanford.edu/entries/shankara/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Vedanta, Advaita », par Sangeetha Menon (en anglais)",
+     "url": "https://iep.utm.edu/advaita-vedanta/"
+    }
+   ]
   },
   {
    "id": "vedanta-theiste",
@@ -986,6 +1209,7 @@
     "Un Dieu personnel et aimant",
     "La délivrance par la dévotion (bhakti)"
    ],
+   "debat": "Rāmānuja et Madhva lisent les mêmes textes que Shankara et y trouvent un dieu personnel : qui leur est fidèle ? On a prêté à Madhva des influences chrétiennes ; on explique plutôt sa pensée, aujourd’hui, par les changements de sa région.",
    "influences": [
     "upanishads"
    ],
@@ -1002,7 +1226,17 @@
    "raisons": {
     "empire-chola": "Ramanuja enseigne au temple de Srirangam, en pays chola.",
     "vijayanagara": "Vyasatirtha, maître de l’école de Madhva, est le guide spirituel du roi Krishnadevaraya."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Madhva », par Valerie Stoker (en anglais)",
+     "url": "https://iep.utm.edu/madhva/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Ramanuja », par Shyam Ranganathan (en anglais)",
+     "url": "https://iep.utm.edu/ramanuja/"
+    }
+   ]
   },
   {
    "id": "renaissance-indienne",
@@ -1029,14 +1263,25 @@
     "Le Vedānta, spiritualité universelle",
     "L’unité de toutes les religions"
    ],
+   "debat": "Tradition ou invention moderne ? L’indianiste Paul Hacker a forgé le mot « néo-Vedānta » comme un reproche : cet hindouisme ouvert à tous devrait beaucoup à l’Occident. Wilhelm Halbfass, son éditeur, a nuancé ; d’autres jugent le mot lui-même trompeur.",
    "influences": [
     "advaita-vedanta",
     "upanishads"
    ],
    "oppositions": [],
-   "wiki": "Néo-Vedanta",
+   "wiki": "Néo-védanta",
    "berceaux": [
     "inde-britannique"
+   ],
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Radhakrishnan, Sarvepalli » (en anglais)",
+     "url": "https://iep.utm.edu/radhakri/"
+    },
+    {
+     "texte": "Paul Hacker, Philology and Confrontation, édité par Wilhelm Halbfass, State University of New York Press, 1995 (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Neo-Vedanta"
+    }
    ]
   },
   {
@@ -1065,6 +1310,7 @@
     "Gouverner par la vertu et l’exemple",
     "Se cultiver soi-même par l’étude"
    ],
+   "debat": "Les Entretiens ont-ils été réunis par ses disciples ? La tradition le dit, mais on ne s’y intéresse vraiment qu’aux IIe et Ier siècles av. J.-C. Des spécialistes proposent donc d’accorder autant de poids à d’autres recueils de paroles de Confucius.",
    "influences": [],
    "oppositions": [],
    "wiki": "Confucianisme",
@@ -1073,7 +1319,13 @@
    ],
    "raisons": {
     "zhou": "Confucius veut retrouver l’ordre des premiers rois Zhou."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Confucius », par Mark Csikszentmihalyi (en anglais)",
+     "url": "https://plato.stanford.edu/entries/confucius/"
+    }
+   ]
   },
   {
    "id": "taoisme",
@@ -1101,6 +1353,7 @@
     "La relativité des points de vue (Zhuangzi)",
     "Revenir à la simplicité naturelle"
    ],
+   "debat": "Laozi a-t-il existé ? Pour certains spécialistes, il est entièrement légendaire, et l’on ne s’accorde ni sur la date ni sur l’auteur du livre qui porte son nom. L’idée même d’une « école du Dao » n’est née que plus tard, sous les Han.",
    "influences": [],
    "oppositions": [
     "confucianisme"
@@ -1111,6 +1364,16 @@
    ],
    "foyers": [
     "han"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Laozi », par Alan Chan (en anglais)",
+     "url": "https://plato.stanford.edu/entries/laozi/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Daoism », par Chad Hansen (en anglais)",
+     "url": "https://plato.stanford.edu/entries/daoism/"
+    }
    ]
   },
   {
@@ -1138,6 +1401,7 @@
     "Juger les actes à leurs bienfaits pour tous",
     "Contre la guerre d’agression et le gaspillage"
    ],
+   "debat": "Mozi est-il le premier utilitariste ? La comparaison est tentante, mais il vise un ensemble de biens collectifs, non le bonheur de chacun. On cherche aussi pourquoi une école si active a disparu au début des Han.",
    "influences": [],
    "oppositions": [
     "confucianisme"
@@ -1145,6 +1409,12 @@
    "wiki": "Moïsme",
    "berceaux": [
     "zhou"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Mohism », par Chris Fraser (en anglais)",
+     "url": "https://plato.stanford.edu/entries/mohism/"
+    }
    ]
   },
   {
@@ -1173,6 +1443,7 @@
     "Renforcer l’État et l’armée",
     "La nature humaine guidée par l’intérêt"
    ],
+   "debat": "Aucun de ces penseurs ne s’est dit « légiste » : le nom de l’école vient de Sima Tan, un historien des Han. Des spécialistes rejettent aussi la traduction par « loi », qui invite à les comparer, à tort, à l’État de droit occidental.",
    "influences": [
     "confucianisme",
     "taoisme"
@@ -1183,6 +1454,12 @@
    "wiki": "Légisme",
    "berceaux": [
     "zhou"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Legalism in Chinese Philosophy », par Yuri Pines (en anglais)",
+     "url": "https://plato.stanford.edu/entries/chinese-legalism/"
+    }
    ]
   },
   {
@@ -1210,12 +1487,19 @@
     "Accorder Confucius et Laozi",
     "Les conversations pures (qingtan)"
    ],
+   "debat": "On parle souvent de « néo-taoïsme », nom commode mais ambigu : presque tous ces lettrés tenaient Confucius pour le plus grand des sages. Prolongent-ils Laozi ou l’accordent-ils avec Confucius ? La question reste discutée.",
    "influences": [
     "taoisme",
     "confucianisme"
    ],
    "oppositions": [],
-   "wiki": "Xuanxue"
+   "wiki": "Xuanxue",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Neo-Daoism », par Alan Chan (en anglais)",
+     "url": "https://plato.stanford.edu/entries/neo-daoism/"
+    }
+   ]
   },
   {
    "id": "bouddhisme-chinois",
@@ -1248,6 +1532,7 @@
     "La nature de Bouddha présente en chaque être",
     "Classer les enseignements du Bouddha en un système"
    ],
+   "debat": "Les « écoles » ont été ordonnées après coup : Dushun n’est devenu premier patriarche du Huayan qu’après sa mort. On discute surtout de ce que ces pensées doivent à l’Inde, et de ce qu’elles tirent d’idées chinoises plus anciennes.",
    "influences": [
     "madhyamaka",
     "yogacara",
@@ -1262,7 +1547,17 @@
    "raisons": {
     "empire-kouchan": "Lokakshema, moine venu du pays kouchan, traduit en chinois au IIe siècle les premiers textes du Grand Véhicule.",
     "tang": "L’âge d’or des écoles chinoises s’arrête en 845, quand l’empereur Wuzong fait fermer les monastères."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Huayan Buddhism », par Bryan Van Norden, Nicholaos Jones (en anglais)",
+     "url": "https://plato.stanford.edu/entries/buddhism-huayan/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Tiantai Buddhism », par Brook Ziporyn (en anglais)",
+     "url": "https://plato.stanford.edu/entries/buddhism-tiantai/"
+    }
+   ]
   },
   {
    "id": "chan-zen",
@@ -1296,6 +1591,7 @@
     "La méditation assise (zazen)",
     "Les énigmes (kōan) pour briser la pensée discursive"
    ],
+   "debat": "L’école se raconte comme une transmission directe depuis le Bouddha, par vingt-huit maîtres indiens jusqu’à Bodhidharma. Les historiens, comme Bernard Faure et John McRae, tiennent aujourd’hui ce récit pour une tradition inventée.",
    "influences": [
     "bouddhisme-chinois",
     "taoisme",
@@ -1310,6 +1606,12 @@
     "song",
     "silla",
     "dai-viet"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Chan Buddhism », par Peter Hershock (en anglais)",
+     "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+    }
    ]
   },
   {
@@ -1349,6 +1651,7 @@
     "L’investigation des choses pour atteindre le savoir",
     "Les Quatre Livres au cœur de l’éducation"
    ],
+   "debat": "Zhu Xi n’était, de son vivant, qu’un maître parmi d’autres : son autorité date de la fin des Song. On discute de ce que ces lettrés, critiques du bouddhisme, lui ont emprunté, et de leur fidélité à Confucius, qu’on lit encore souvent à travers eux.",
    "influences": [
     "confucianisme",
     "bouddhisme-chinois",
@@ -1366,7 +1669,13 @@
    ],
    "raisons": {
     "japon-shoguns": "Hayashi Razan conseille les premiers shoguns Tokugawa."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Song-Ming Confucianism », par Justin Tiwald (en anglais)",
+     "url": "https://plato.stanford.edu/entries/song-ming-confucianism/"
+    }
+   ]
   },
   {
    "id": "ecole-wang-yangming",
@@ -1393,6 +1702,7 @@
     "Le savoir moral inné (liangzhi)",
     "L’unité de la connaissance et de l’action"
    ],
+   "debat": "Wang a-t-il bien compris Zhu Xi, qu’il combat ? Ce n’est pas certain. Son « unité du savoir et de l’action » est lue par certains comme la thèse que personne n’agit contre ce qu’il sait vraiment.",
    "influences": [
     "neo-confucianisme",
     "chan-zen"
@@ -1406,6 +1716,12 @@
    ],
    "foyers": [
     "japon-shoguns"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Wang Yangming », par Bryan Van Norden (en anglais)",
+     "url": "https://plato.stanford.edu/entries/wang-yangming/"
+    }
    ]
   },
   {
@@ -1433,6 +1749,7 @@
     "Le mono no aware, émotion devant les choses",
     "Les anciens textes shintō comme source"
    ],
+   "debat": "Ces lettrés étudiaient des poèmes anciens ; l’État de Meiji y a puisé l’idée d’une supériorité du Japon. Jusqu’où faut-il voir en eux, surtout en Hirata Atsutane, les pères du nationalisme japonais ? La question reste sensible.",
    "influences": [
     "litterature-heian"
    ],
@@ -1445,7 +1762,13 @@
    ],
    "raisons": {
     "litterature-heian": "Motoori Norinaga cherche l’âme japonaise dans Le Dit du Genji."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « The Kokugaku (Native Japan Studies) School », par Gideon Fujiwara, Peter Nosco (en anglais)",
+     "url": "https://plato.stanford.edu/entries/kokugaku-school/"
+    }
+   ]
   },
   {
    "id": "ecole-de-kyoto",
@@ -1473,6 +1796,7 @@
     "Le néant absolu",
     "Un dialogue entre zen et philosophie occidentale"
    ],
+   "debat": "Leur rôle pendant la guerre divise encore. Après 1945, on les a accusés d’avoir servi le nationalisme japonais ; d’autres lisent aussi, dans leurs écrits de l’époque, une critique des impérialismes, y compris celui de leur pays.",
    "influences": [
     "chan-zen",
     "idealisme-allemand",
@@ -1482,6 +1806,12 @@
    "wiki": "École de Kyoto",
    "berceaux": [
     "japon-imperial"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « The Kyoto School », par Bret W. Davis (en anglais)",
+     "url": "https://plato.stanford.edu/entries/kyoto-school/"
+    }
    ]
   },
   {
@@ -1515,13 +1845,24 @@
     "Une métaphysique morale",
     "Dialogue avec Kant"
    ],
+   "debat": "Le nom désigne tantôt tout le confucianisme moderne, tantôt le seul groupe de Mou Zongsan. Celui-ci tenait la démocratie pour une suite nécessaire du confucianisme : est-ce une lecture fidèle ou une adaptation ? Le débat continue.",
    "influences": [
     "ecole-wang-yangming",
     "neo-confucianisme",
     "criticisme"
    ],
    "oppositions": [],
-   "wiki": "Nouveau confucianisme"
+   "wiki": "Nouveau confucianisme",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Modern Confucianism », par David Elstein (en anglais)",
+     "url": "https://plato.stanford.edu/entries/confucianism-modern/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Mou Zongsan », par Jason Clower (en anglais)",
+     "url": "https://iep.utm.edu/zongsan/"
+    }
+   ]
   },
   {
    "id": "patristique",
@@ -1555,6 +1896,7 @@
     "La grâce et le libre arbitre",
     "La cité de Dieu et la cité terrestre"
    ],
+   "debat": "Rencontre ou corruption ? « Qu’ont de commun Athènes et Jérusalem ? », demandait déjà Tertullien. On discute depuis de ce que la pensée des Pères doit à la philosophie grecque, surtout au platonisme, et de la manière dont elle la transforme.",
    "influences": [
     "neoplatonisme",
     "stoicisme",
@@ -1572,7 +1914,17 @@
    "raisons": {
     "empire-romain": "Justin meurt martyr à Rome vers 165 ; la liberté de culte ne vient qu’en 313.",
     "omeyyades": "Jean Damascène, issu d’une famille de hauts fonctionnaires du calife à Damas, écrit sous les Omeyyades."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Patristique », par Pierre Hadot",
+     "url": "https://www.universalis.fr/encyclopedie/patristique/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Philosophy and Christian Theology », par William Wood (en anglais)",
+     "url": "https://plato.stanford.edu/entries/christiantheology-philosophy/"
+    }
+   ]
   },
   {
    "id": "kalam",
@@ -1605,11 +1957,12 @@
     "Libre arbitre ou prédestination",
     "Un atomisme occasionnaliste : Dieu crée le monde à chaque instant"
    ],
+   "debat": "Al-Ghazālī nie-t-il que le feu brûle le coton ? Les uns lisent chez lui un monde où Dieu seul agit, à chaque instant ; d’autres pensent qu’il laisse une place aux causes naturelles, créées par Dieu. Le même doute existe pour al-Ashʿarī.",
    "influences": [
     "premiers-califes"
    ],
    "oppositions": [],
-   "wiki": "Kalam",
+   "wiki": "Kalâm",
    "berceaux": [
     "omeyyades"
    ],
@@ -1621,7 +1974,17 @@
     "premiers-califes": "La guerre entre musulmans de 656-661 pose la question : un croyant coupable d’une faute grave reste-t-il musulman ?",
     "omeyyades": "Les premiers débats du kalām prennent forme à Bassora, à la fin de l’époque omeyyade.",
     "seldjoukides": "Le vizir Nizam al-Mulk fonde des madrasas ; al-Ghazali enseigne dans celle de Bagdad."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « al-Ghazali », par Frank Griffel (en anglais)",
+     "url": "https://plato.stanford.edu/entries/al-ghazali/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Causation in Arabic and Islamic Thought », par Kara Richardson (en anglais)",
+     "url": "https://plato.stanford.edu/entries/arabic-islamic-causation/"
+    }
+   ]
   },
   {
    "id": "falsafa",
@@ -1661,6 +2024,7 @@
     "L’intellect agent",
     "La cité vertueuse gouvernée par le philosophe-prophète (al-Fārābī)"
    ],
+   "debat": "Est-elle née de la traduction des Grecs ou du Coran lui-même ? La plupart des spécialistes retiennent les traductions ; d’autres jugent la tradition islamique première. On discute aussi de l’idée, longtemps reçue en Europe, qu’elle s’éteint avec Averroès.",
    "influences": [
     "aristotelisme",
     "neoplatonisme",
@@ -1678,7 +2042,17 @@
    ],
    "raisons": {
     "almoravides-almohades": "Averroès est juge et médecin des Almohades, avant d’être exilé en 1195."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Greek Sources in Arabic and Islamic Philosophy », par Cristina D’Ancona (en anglais)",
+     "url": "https://plato.stanford.edu/entries/arabic-islamic-greek/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Islam (La civilisation islamique) - La philosophie », par Christian Jambet, Jean Jolivet",
+     "url": "https://www.universalis.fr/encyclopedie/islam-la-civilisation-islamique-la-philosophie/"
+    }
+   ]
   },
   {
    "id": "philosophie-juive-medievale",
@@ -1717,6 +2091,7 @@
     "Une théologie négative : on ne dit de Dieu que ce qu’il n’est pas",
     "Lire allégoriquement les Écritures"
    ],
+   "debat": "Faut-il lire Maïmonide au pied de la lettre ? Depuis la parution du Guide des égarés, on discute s’il y cache, sous des contradictions voulues, un sens réservé aux savants ; Leo Strauss l’a soutenu au XXe siècle.",
    "influences": [
     "falsafa",
     "kalam",
@@ -1737,7 +2112,17 @@
     "abbassides": "Saadia Gaon dirige l’académie de Soura, en Irak, à partir de 928.",
     "omeyyades-cordoue": "Hasdaï ibn Shaprut, médecin du calife, protège les lettrés juifs de Cordoue.",
     "ayyoubides": "Maïmonide est médecin à la cour de Saladin, au Caire."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Maimonides », par Kenneth Seeskin (en anglais)",
+     "url": "https://plato.stanford.edu/entries/maimonides/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Influence of Arabic and Islamic Philosophy on Judaic Thought », par Mauro Zonta, Charles Manekin (en anglais)",
+     "url": "https://plato.stanford.edu/entries/arabic-islamic-judaic/"
+    }
+   ]
   },
   {
    "id": "scolastique",
@@ -1771,6 +2156,7 @@
     "La preuve ontologique de l’existence de Dieu",
     "La philosophie, servante de la théologie"
    ],
+   "debat": "Les réformateurs l’ont rejetée en bloc, et le mot a longtemps servi de reproche. Désigne-t-il une méthode, un milieu ou une doctrine ? Ses bornes aussi se discutent : la « scolastique baroque », après la Renaissance, commence seulement à être étudiée.",
    "influences": [
     "patristique",
     "falsafa",
@@ -1785,6 +2171,16 @@
    "foyers": [
     "royaume-angleterre",
     "saint-empire"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Scolastique », par Jean Jolivet",
+     "url": "https://www.universalis.fr/encyclopedie/scolastique/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Medieval Philosophy », par John Marenbon (en anglais)",
+     "url": "https://plato.stanford.edu/entries/medieval-philosophy/"
+    }
    ]
   },
   {
@@ -1819,6 +2215,7 @@
     "La loi naturelle",
     "L’être comme acte"
    ],
+   "debat": "Thomas d’Aquin est-il philosophe ou théologien ? Ses grandes œuvres sont des traités de théologie. Dans les années 1930, un débat célèbre a opposé Étienne Gilson, défenseur d’une « philosophie chrétienne », à Émile Bréhier, qui en niait l’existence.",
    "influences": [
     "scolastique",
     "aristotelisme",
@@ -1835,7 +2232,17 @@
    ],
    "raisons": {
     "empire-espagnol": "Vitoria fait de la Somme de Thomas d’Aquin le livre de cours de Salamanque."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Thomas Aquinas », par Robert Pasnau (en anglais)",
+     "url": "https://plato.stanford.edu/entries/aquinas/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Christian Philosophy: The 1930s French Debates », par Greg Sadler (en anglais)",
+     "url": "https://iep.utm.edu/christian-philosophy-1930s-french-debate/"
+    }
+   ]
   },
   {
    "id": "averroisme-latin",
@@ -1868,6 +2275,7 @@
     "L’unicité de l’intellect pour tous les hommes",
     "L’éternité du monde"
    ],
+   "debat": "Le nom est-il bien choisi ? Popularisé par Ernest Renan au XIXe siècle, il réunit des maîtres dont les avis diffèrent ; aucun terme proposé pour le remplacer n’a pourtant convaincu. Au Moyen Âge, « averroïste » était d’abord un reproche.",
    "influences": [
     "falsafa",
     "aristotelisme"
@@ -1884,7 +2292,17 @@
    ],
    "raisons": {
     "republique-venise": "Padoue, où l’on commente Averroès jusqu’au XVIe siècle, appartient à Venise à partir de 1405."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Averroïsme », par Jean Jolivet",
+     "url": "https://www.universalis.fr/encyclopedie/averroisme/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Ibn Rushd [Averroes] », par Fouad Ben Ahmed, Robert Pasnau (en anglais)",
+     "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+    }
+   ]
   },
   {
    "id": "nominalisme",
@@ -1918,6 +2336,7 @@
     "Le rasoir d’Ockham : ne pas multiplier les entités sans nécessité",
     "La toute-puissance de Dieu"
    ],
+   "debat": "Ockham voulait-il vraiment réduire le monde aux seuls individus et le langage à une grammaire de l’esprit ? Des spécialistes ont conclu que ce « programme nominaliste » échouait ; d’autres doutent qu’il l’ait jamais poursuivi.",
    "influences": [
     "scolastique"
    ],
@@ -1934,7 +2353,17 @@
    ],
    "raisons": {
     "saint-empire": "Ockham, excommunié, trouve refuge à Munich auprès de l’empereur Louis de Bavière."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « William of Ockham », par Paul Vincent Spade, Claude Panaccio, Jenny Pelletier (en anglais)",
+     "url": "https://plato.stanford.edu/entries/ockham/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Nominalisme », par Paul Vignaux",
+     "url": "https://www.universalis.fr/encyclopedie/nominalisme/"
+    }
+   ]
   },
   {
    "id": "mystique-rhenane",
@@ -1961,6 +2390,7 @@
     "La naissance de Dieu dans l’âme",
     "Une théologie négative : Dieu au-delà de tout nom"
    ],
+   "debat": "Eckhart est-il un mystique ? L’étiquette est moderne : elle a conduit les savants à négliger le philosophe, et le grand public à chercher en lui un maître secret. Sa condamnation posthume, en 1329, nourrit encore le débat sur son orthodoxie.",
    "influences": [
     "neoplatonisme",
     "scolastique"
@@ -1969,6 +2399,12 @@
    "wiki": "Mystique rhénane",
    "berceaux": [
     "saint-empire"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Meister Eckhart », par Amber L. Griffioen (en anglais)",
+     "url": "https://plato.stanford.edu/entries/meister-eckhart/"
+    }
    ]
   },
   {
@@ -2003,12 +2439,13 @@
     "Le primat de l’existence sur l’essence (Mullā Ṣadrā)",
     "La connaissance par présence"
    ],
+   "debat": "Pour Henry Corbin, Sohrawardī ressuscite la sagesse de la Perse ancienne ; d’autres savants en doutent et voient surtout en lui un critique d’Avicenne. L’« école d’Ispahan » est elle-même un nom donné au XXe siècle par Corbin et Seyyed Hossein Nasr.",
    "influences": [
     "falsafa",
     "neoplatonisme"
    ],
    "oppositions": [],
-   "wiki": "Ishraq",
+   "wiki": "Shihab al-Din Sohrawardi",
    "berceaux": [
     "ayyoubides"
    ],
@@ -2018,7 +2455,17 @@
    "raisons": {
     "ayyoubides": "Sohrawardi est exécuté à Alep en 1191, sur ordre de Saladin.",
     "safavides": "Molla Sadra et l’école d’Ispahan renouvellent la pensée de Sohrawardi au XVIIe siècle."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Suhrawardi », par Roxanne Marcotte (en anglais)",
+     "url": "https://plato.stanford.edu/entries/suhrawardi/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Mulla Sadra », par Sajjad Rizvi (en anglais)",
+     "url": "https://plato.stanford.edu/entries/mulla-sadra/"
+    }
+   ]
   },
   {
    "id": "port-royal",
@@ -2052,6 +2499,7 @@
     "Le cœur a ses raisons que la raison ne connaît point",
     "Une logique de l’art de penser"
    ],
+   "debat": "Les cinq propositions condamnées par Rome en 1653 se trouvaient-elles dans le livre de Jansénius ? Port-Royal les disait hérétiques, mais absentes de l’ouvrage. Savoir si le « jansénisme » fut une doctrine ou un parti divise encore.",
    "influences": [
     "patristique",
     "rationalisme"
@@ -2065,7 +2513,17 @@
    ],
    "raisons": {
     "royaume-france": "Louis XIV fait disperser les religieuses de Port-Royal en 1709, puis raser l’abbaye."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Antoine Arnauld », par Elmar Kremer (en anglais)",
+     "url": "https://plato.stanford.edu/entries/arnauld/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Jansénisme », par Louis Cognet, Jean Delumeau, Maurice Vaussard",
+     "url": "https://www.universalis.fr/encyclopedie/jansenisme/"
+    }
+   ]
   },
   {
    "id": "reformisme-musulman",
@@ -2092,6 +2550,7 @@
     "L’islam compatible avec la raison et la science",
     "Unir les musulmans contre la domination coloniale"
    ],
+   "debat": "Ces réformateurs sont-ils les pères du salafisme ? On l’a longtemps écrit à la suite de l’orientaliste Louis Massignon. L’historien Henri Lauzière a montré en 2010 qu’al-Afghani et Abduh ne se disaient pas salafistes et n’ont fondé aucun mouvement de ce nom.",
    "influences": [
     "falsafa",
     "kalam",
@@ -2100,7 +2559,7 @@
    "oppositions": [
     "empire-britannique"
    ],
-   "wiki": "Réformisme musulman",
+   "wiki": "Salafisme moderniste",
    "berceaux": [
     "empire-ottoman"
    ],
@@ -2112,7 +2571,13 @@
     "empire-britannique": "Al-Afghani et Abduh publient à Paris, en 1884, un journal que les Britanniques interdisent en Égypte et en Inde.",
     "empire-ottoman": "L’Égypte de Mohamed Abduh dépend encore, en droit, du sultan ottoman.",
     "inde-britannique": "Mohamed Iqbal repense la tradition musulmane à Lahore."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Henri Lauzière, « The Construction of Salafiyya: Reconsidering Salafism from the Perspective of Conceptual History », International Journal of Middle East Studies, 2010 (en anglais)",
+     "url": "https://www.cambridge.org/core/product/66CCD646C4CF983740ADC9FD6DC354FA/core-reader"
+    }
+   ]
   },
   {
    "id": "personnalisme",
@@ -2139,12 +2604,23 @@
     "L’engagement",
     "Une troisième voie entre libéralisme et totalitarisme"
    ],
+   "debat": "Une école ou un simple mot ? Jacques Maritain comptait dès 1947 au moins une douzaine de doctrines personnalistes, qui n’avaient parfois en commun que le mot « personne ». Le rôle de certains de ses partisans sous Vichy est aussi discuté.",
    "influences": [
     "thomisme",
     "philosophie-du-dialogue"
    ],
    "oppositions": [],
-   "wiki": "Personnalisme"
+   "wiki": "Personnalisme",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Personalism », par Thomas D. Williams, Jan Olof Bengtsson (en anglais)",
+     "url": "https://plato.stanford.edu/entries/personalism/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Personnalisme », par Lucien Jerphagnon",
+     "url": "https://www.universalis.fr/encyclopedie/personnalisme/"
+    }
+   ]
   },
   {
    "id": "platonisme-renaissance",
@@ -2177,6 +2653,7 @@
     "Accorder Platon et le christianisme",
     "Un univers infini et vivant (Bruno)"
    ],
+   "debat": "L’« Académie platonicienne » de Florence, longtemps décrite comme une école fondée par les Médicis, n’a pas laissé trace d’une institution régulière : on sait surtout que Cosme donna à Ficin, en 1463, une petite propriété à Careggi.",
    "influences": [
     "neoplatonisme",
     "platonisme",
@@ -2185,14 +2662,24 @@
    "oppositions": [
     "scolastique"
    ],
-   "wiki": "Néoplatonisme de la Renaissance",
+   "wiki": "Académie platonicienne de Florence",
    "foyers": [
     "empire-espagnol"
    ],
    "raisons": {
     "empire-byzantin": "Venu au concile de Florence en 1439, Gémiste Pléthon y fait redécouvrir Platon.",
     "empire-espagnol": "Telesio, Bruno et Campanella viennent du royaume de Naples, alors espagnol."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Marsilio Ficino », par Christopher S. Celenza (en anglais)",
+     "url": "https://plato.stanford.edu/entries/ficino/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Giordano Bruno », par Dilwyn Knox (en anglais)",
+     "url": "https://plato.stanford.edu/entries/bruno/"
+    }
+   ]
   },
   {
    "id": "rationalisme",
@@ -2232,6 +2719,7 @@
     "La substance : une (Spinoza), deux (Descartes) ou une infinité (Leibniz)",
     "Le principe de raison suffisante"
    ],
+   "debat": "Descartes, Spinoza et Leibniz ne formaient pas une école : c’est au XIXe siècle seulement, à la suite de Kant, qu’on a pris l’habitude de classer les philosophes en « rationalistes » et « empiristes ». Cette double étiquette est aujourd’hui discutée.",
    "influences": [
     "scolastique",
     "platonisme",
@@ -2252,7 +2740,17 @@
    "raisons": {
     "qing": "Leibniz correspond avec les jésuites de Pékin et publie Novissima Sinica (1697).",
     "provinces-unies": "Descartes vit vingt ans en Hollande et fait imprimer à Leyde le Discours de la méthode (1637)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Rationalisme », par Gilles Gaston Granger",
+     "url": "https://www.universalis.fr/encyclopedie/rationalisme/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Empirisme »",
+     "url": "https://www.universalis.fr/encyclopedie/empirisme/"
+    }
+   ]
   },
   {
    "id": "empirisme",
@@ -2286,6 +2784,7 @@
     "Être, c’est être perçu (Berkeley)",
     "La causalité comme habitude (Hume)"
    ],
+   "debat": "Opposer des empiristes anglais à des rationalistes du continent est une habitude du XIXe siècle, née d’une lecture de Kant. Elle force les traits : Locke admirait Descartes, tout en critiquant ce qu’il a de rationaliste.",
    "influences": [
     "nominalisme",
     "scepticisme-antique"
@@ -2299,6 +2798,16 @@
    ],
    "foyers": [
     "empire-britannique"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Empirisme »",
+     "url": "https://www.universalis.fr/encyclopedie/empirisme/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « John Locke », par William Uzgalis (en anglais)",
+     "url": "https://plato.stanford.edu/entries/locke/"
+    }
    ]
   },
   {
@@ -2334,6 +2843,7 @@
     "Le progrès de l’esprit humain",
     "Matérialisme et athéisme chez certains"
    ],
+   "debat": "La raison des Lumières a-t-elle libéré ou asservi ? Adorno et Horkheimer ont vu dans la « dialectique de la raison » un chemin qui mène aux camps nazis ; d’autres défendent un héritage inachevé. L’unité du mouvement est aussi discutée.",
    "influences": [
     "empirisme",
     "rationalisme"
@@ -2344,6 +2854,16 @@
    "wiki": "Lumières (philosophie)",
    "berceaux": [
     "royaume-france"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Enlightenment », par William Bristow (en anglais)",
+     "url": "https://plato.stanford.edu/entries/enlightenment/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Lumières », par Jean Marie Goulemot",
+     "url": "https://www.universalis.fr/encyclopedie/lumieres/"
+    }
    ]
   },
   {
@@ -2378,6 +2898,7 @@
     "L’histoire de la société civile",
     "La philosophie du sens commun (Reid)"
    ],
+   "debat": "Un même mouvement réunit-il Hume et ses adversaires ? L’école du « sens commun » de Thomas Reid s’est construite contre lui. Ce que Hume doit à Francis Hutcheson, tenu pour le père de ces Lumières, est très disputé.",
    "influences": [
     "empirisme"
    ],
@@ -2385,6 +2906,12 @@
    "wiki": "Lumières écossaises",
    "berceaux": [
     "empire-britannique"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Scottish Philosophy in the 18th Century », par Alexander Broadie, Craig Smith (en anglais)",
+     "url": "https://plato.stanford.edu/entries/scottish-18th/"
+    }
    ]
   },
   {
@@ -2414,6 +2941,7 @@
     "Traiter l’humanité toujours comme une fin",
     "L’autonomie de la volonté"
    ],
+   "debat": "Que sont les « choses en soi » ? Pour les uns, Kant sépare deux mondes d’objets, les apparences et la réalité ; pour les autres, il distingue deux façons de considérer les mêmes objets. La querelle dure depuis la parution de la Critique.",
    "influences": [
     "rationalisme",
     "empirisme",
@@ -2422,7 +2950,13 @@
    "oppositions": [
     "empirisme"
    ],
-   "wiki": "Criticisme"
+   "wiki": "Criticisme",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Immanuel Kant », par Michael Rohlf (en anglais)",
+     "url": "https://plato.stanford.edu/entries/kant/"
+    }
+   ]
   },
   {
    "id": "idealisme-allemand",
@@ -2463,6 +2997,7 @@
     "Le moi pose le monde (Fichte)",
     "La nature comme esprit endormi (Schelling)"
    ],
+   "debat": "Kant ouvre-t-il ce mouvement, qui s’achèverait avec Hegel ? C’est le récit courant. On débat encore du sens de l’idéalisme de Hegel : thèse sur la réalité tout entière, ou, depuis Klaus Hartmann et Robert Pippin, analyse de nos concepts ?",
    "influences": [
     "criticisme",
     "rationalisme"
@@ -2473,6 +3008,16 @@
    "wiki": "Idéalisme allemand",
    "berceaux": [
     "saint-empire"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Georg Wilhelm Friedrich Hegel », par Paul Redding (en anglais)",
+     "url": "https://plato.stanford.edu/entries/hegel/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Idéalisme allemand », par Jacques d’Hondt",
+     "url": "https://www.universalis.fr/encyclopedie/idealisme-allemand/"
+    }
    ]
   },
   {
@@ -2500,13 +3045,24 @@
     "La critique comme arme",
     "Remettre la dialectique de Hegel sur ses pieds"
    ],
+   "debat": "On les a longtemps lus à travers Marx, qui les raillait. Les travaux récents leur rendent une pensée propre : Bruno Bauer y apparaît comme un républicain lecteur de Hegel, et non comme une simple étape vers le marxisme.",
    "influences": [
     "idealisme-allemand"
    ],
    "oppositions": [
     "idealisme-allemand"
    ],
-   "wiki": "Jeunes hégéliens"
+   "wiki": "Jeunes hégéliens",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Bruno Bauer », par Douglas Moggach, Gabriele Schimmenti (en anglais)",
+     "url": "https://plato.stanford.edu/entries/bauer/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Ludwig Andreas Feuerbach », par Todd Gooch (en anglais)",
+     "url": "https://plato.stanford.edu/entries/ludwig-feuerbach/"
+    }
+   ]
   },
   {
    "id": "philosophies-vie",
@@ -2547,6 +3103,7 @@
     "La volonté de puissance et le surhomme",
     "La généalogie des valeurs morales"
    ],
+   "debat": "La Volonté de puissance n’est pas un livre de Nietzsche : sa sœur Elisabeth a tiré ce choix de ses carnets, qui donne une image trompeuse de sa pensée. Réunir Schopenhauer, Nietzsche, Dilthey et Bergson sous un seul nom est aussi une commodité.",
    "influences": [
     "idealisme-allemand",
     "criticisme",
@@ -2556,7 +3113,17 @@
    "oppositions": [
     "idealisme-allemand"
    ],
-   "wiki": "Philosophie de la vie"
+   "wiki": "Philosophie de la vie",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Friedrich Nietzsche », par R. Lanier Anderson (en anglais)",
+     "url": "https://plato.stanford.edu/entries/nietzsche/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Henri Bergson », par Leonard Lawlor, Valentine Moulard-Leonard (en anglais)",
+     "url": "https://plato.stanford.edu/entries/bergson/"
+    }
+   ]
   },
   {
    "id": "positivisme",
@@ -2590,6 +3157,7 @@
     "Une science de la société : la sociologie",
     "Ordre et progrès"
    ],
+   "debat": "Y a-t-il deux Auguste Comte ? John Stuart Mill et Émile Littré admiraient le philosophe des sciences, mais ont renié l’auteur du Système de politique positive et sa religion de l’Humanité. D’autres tiennent son œuvre pour un tout.",
    "influences": [
     "philosophie-des-lumieres",
     "empirisme",
@@ -2605,7 +3173,17 @@
    "raisons": {
     "premiers-socialismes": "Auguste Comte est le secrétaire de Saint-Simon de 1817 à 1824.",
     "empire-britannique": "John Stuart Mill fait connaître Auguste Comte en Angleterre."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Auguste Comte », par Michel Bourdeau (en anglais)",
+     "url": "https://plato.stanford.edu/entries/comte/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Positivisme », par Angèle Kremer-Marietti",
+     "url": "https://www.universalis.fr/encyclopedie/positivisme/"
+    }
+   ]
   },
   {
    "id": "spiritualisme-francais",
@@ -2633,6 +3211,7 @@
     "L’intuition plutôt que l’analyse",
     "L’élan vital"
    ],
+   "debat": "Une école, ou un nom commode ? Maine de Biran, Victor Cousin et Bergson sont rangés ensemble, mais ils n’employaient guère ce mot pour eux-mêmes. « Spiritualisme » a d’abord eu un sens péjoratif.",
    "influences": [
     "philosophie-des-lumieres",
     "rationalisme"
@@ -2640,7 +3219,13 @@
    "oppositions": [
     "positivisme"
    ],
-   "wiki": "Spiritualisme (philosophie)"
+   "wiki": "Spiritualisme (philosophie)",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Spiritualisme », par Dominique Janicaud",
+     "url": "https://www.universalis.fr/encyclopedie/spiritualisme/"
+    }
+   ]
   },
   {
    "id": "neokantisme",
@@ -2674,6 +3259,7 @@
     "Les formes symboliques de la culture (Cassirer)",
     "Sciences de la nature et sciences de la culture"
    ],
+   "debat": "Marbourg et l’école du Sud-Ouest formaient-elles un seul mouvement ? À leurs débuts, elles ne se présentaient guère ainsi. On discute aussi de leur part dans la philosophie du XXe siècle, qui s’est souvent définie contre elles.",
    "influences": [
     "criticisme"
    ],
@@ -2681,7 +3267,17 @@
     "idealisme-allemand",
     "positivisme"
    ],
-   "wiki": "Néokantisme"
+   "wiki": "Néokantisme",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Neo-Kantianism », par Jeremy Heis (en anglais)",
+     "url": "https://plato.stanford.edu/entries/neo-kantianism/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Neo-Kantianism », par Anthony K. Jensen (en anglais)",
+     "url": "https://iep.utm.edu/neo-kant/"
+    }
+   ]
   },
   {
    "id": "phenomenologie",
@@ -2722,13 +3318,24 @@
     "Le corps propre et la perception (Merleau-Ponty)",
     "Le visage d’autrui (Levinas)"
    ],
+   "debat": "Vers 1913, Husserl se tourne vers un « idéalisme transcendantal » que plusieurs élèves, comme Roman Ingarden, refusent de suivre ; Heidegger prend une autre voie. Ce tournant accomplit-il son projet ou le trahit-il ? On en discute encore.",
    "influences": [
     "neokantisme",
     "criticisme",
     "rationalisme"
    ],
    "oppositions": [],
-   "wiki": "Phénoménologie (philosophie)"
+   "wiki": "Phénoménologie (philosophie)",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Phenomenology », par David Woodruff Smith (en anglais)",
+     "url": "https://plato.stanford.edu/entries/phenomenology/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Phénoménologie », par Renaud Barbaras, Jean Greisch",
+     "url": "https://www.universalis.fr/encyclopedie/phenomenologie/"
+    }
+   ]
   },
   {
    "id": "existentialisme",
@@ -2763,12 +3370,23 @@
     "L’absurde et la révolte (Camus)",
     "L’être-pour-la-mort (Heidegger)"
    ],
+   "debat": "Presque seul Sartre a revendiqué le nom : Camus et Heidegger l’ont refusé. Qu’ont en commun des croyants comme Gabriel Marcel et des athées, des penseurs de la liberté radicale et d’autres qui la contestent ? Les avis divergent.",
    "influences": [
     "phenomenologie",
     "philosophies-vie"
    ],
    "oppositions": [],
-   "wiki": "Existentialisme"
+   "wiki": "Existentialisme",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Existentialism », par Kevin Aho (en anglais)",
+     "url": "https://plato.stanford.edu/entries/existentialism/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Existentialisme », par Yves Stalloni",
+     "url": "https://www.universalis.fr/encyclopedie/existentialisme/"
+    }
+   ]
   },
   {
    "id": "philosophie-du-dialogue",
@@ -2795,6 +3413,7 @@
     "La parole et la rencontre",
     "La responsabilité pour autrui"
    ],
+   "debat": "Buber oppose le « Je-Tu » au « Je-Cela » : son ami Rosenzweig lui reprochait déjà d’avoir caricaturé ce second terme. Gershom Scholem a contesté, lui, ses récits hassidiques, plus littéraires qu’historiques.",
    "influences": [
     "philosophie-juive-medievale",
     "philosophies-vie"
@@ -2802,7 +3421,17 @@
    "oppositions": [
     "idealisme-allemand"
    ],
-   "wiki": "Philosophie du dialogue"
+   "wiki": "Je et Tu",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Martin Buber », par Michael Zank, Zachary Braiterman (en anglais)",
+     "url": "https://plato.stanford.edu/entries/buber/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Emmanuel Levinas », par Bettina Bergo (en anglais)",
+     "url": "https://plato.stanford.edu/entries/levinas/"
+    }
+   ]
   },
   {
    "id": "hermeneutique",
@@ -2836,12 +3465,23 @@
     "La fusion des horizons",
     "L’identité narrative (Ricœur)"
    ],
+   "debat": "Tout comprendre est-il interpréter, et au nom de quelle vérité ? Jürgen Habermas puis Jacques Derrida ont chacun reproché à Gadamer de trop se fier à la tradition et au dialogue. L’âge de la discipline est lui-même discuté.",
    "influences": [
     "phenomenologie",
     "philosophies-vie"
    ],
    "oppositions": [],
-   "wiki": "Herméneutique"
+   "wiki": "Herméneutique",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Hermeneutics », par Theodore George (en anglais)",
+     "url": "https://plato.stanford.edu/entries/hermeneutics/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Herméneutique », par Jean Greisch",
+     "url": "https://www.universalis.fr/encyclopedie/hermeneutique/"
+    }
+   ]
   },
   {
    "id": "epistemologie-historique",
@@ -2869,6 +3509,7 @@
     "Le normal et le pathologique",
     "L’histoire des sciences comme histoire de concepts"
    ],
+   "debat": "La science avance-t-elle par ruptures ? Gaston Bachelard et Alexandre Koyré l’affirment ; Pierre Duhem voyait au contraire Galilée préparé par les savants du Moyen Âge. Beaucoup d’historiens jugent aujourd’hui la coupure difficile à situer.",
    "influences": [
     "neokantisme",
     "positivisme"
@@ -2876,7 +3517,17 @@
    "oppositions": [
     "positivisme"
    ],
-   "wiki": "Épistémologie historique"
+   "wiki": "Épistémologie historique",
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Scientific Revolutions », par Thomas Nickles (en anglais)",
+     "url": "https://plato.stanford.edu/entries/scientific-revolutions/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Épistémologie »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/%C3%A9pist%C3%A9mologie/48862"
+    }
+   ]
   },
   {
    "id": "structuralisme",
@@ -2904,6 +3555,7 @@
     "La mort de l’homme comme sujet souverain",
     "La lecture « scientifique » de Marx (Althusser)"
    ],
+   "debat": "Méthode, philosophie ou mode ? Michel Foucault a refusé l’étiquette que tous lui donnaient. La querelle a marqué les années 1960 : Claude Lévi-Strauss s’en prend à Jean-Paul Sartre dès 1962 ; Sartre reproche au mouvement d’effacer l’histoire.",
    "influences": [
     "phenomenologie",
     "epistemologie-historique"
@@ -2911,7 +3563,17 @@
    "oppositions": [
     "existentialisme"
    ],
-   "wiki": "Structuralisme"
+   "wiki": "Structuralisme",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Structuralisme », par Jean-Louis Chiss, Michel Izard, Christian Puech",
+     "url": "https://www.universalis.fr/encyclopedie/structuralisme/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Structuralisme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/structuralisme/94130"
+    }
+   ]
   },
   {
    "id": "post-structuralisme",
@@ -2939,6 +3601,7 @@
     "La différence et le rhizome (Deleuze)",
     "La fin des grands récits (Lyotard)"
    ],
+   "debat": "L’étiquette vient surtout du monde anglophone, et plusieurs de ceux qu’elle réunit l’ont rejetée. Le débat porte aussi sur le fond : pour ses adversaires, la déconstruction ruine l’idée même de vérité ; ses défenseurs contestent cette lecture.",
    "influences": [
     "structuralisme",
     "philosophies-vie",
@@ -2953,7 +3616,21 @@
    ],
    "raisons": {
     "etats-unis": "En 1966, un colloque de l’université Johns-Hopkins, à Baltimore, fait connaître Derrida en Amérique."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Postmodernism », par Gary Aylesworth (en anglais)",
+     "url": "https://plato.stanford.edu/entries/postmodernism/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Jacques Derrida », par Leonard Lawlor (en anglais)",
+     "url": "https://plato.stanford.edu/entries/derrida/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Deconstruction », par Nancy J. Holland (en anglais)",
+     "url": "https://iep.utm.edu/deconstruction/"
+    }
+   ]
   },
   {
    "id": "utilitarisme",
@@ -2981,6 +3658,7 @@
     "Le calcul des plaisirs et des peines",
     "Chacun compte pour un"
    ],
+   "debat": "Tous les plaisirs se valent-ils ? Bentham ne les distingue que par la quantité, John Stuart Mill aussi par la qualité : fidélité ou abandon de la doctrine ? On discute encore de ses origines, religieuses chez certains, comme William Paley.",
    "influences": [
     "lumieres-ecossaises",
     "philosophie-des-lumieres",
@@ -2992,6 +3670,16 @@
    "wiki": "Utilitarisme",
    "berceaux": [
     "empire-britannique"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « The History of Utilitarianism », par Julia Driver (en anglais)",
+     "url": "https://plato.stanford.edu/entries/utilitarianism-history/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Utilitarisme », par Philippe Devaux",
+     "url": "https://www.universalis.fr/encyclopedie/utilitarisme/"
+    }
    ]
   },
   {
@@ -3026,6 +3714,7 @@
     "Le faillibilisme : toute croyance peut être révisée",
     "L’éducation par l’expérience et la démocratie"
    ],
+   "debat": "Dès l’origine, Peirce et William James s’opposent sur la vérité, au point que Peirce rebaptise sa doctrine « pragmaticisme », nom « assez laid » pour qu’on ne le lui vole pas. Le « néopragmatisme » de Richard Rorty en est-il l’héritier ? On en débat.",
    "influences": [
     "empirisme",
     "utilitarisme",
@@ -3037,6 +3726,16 @@
    "wiki": "Pragmatisme",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Pragmatism », par Catherine Legg, Christopher Hookway (en anglais)",
+     "url": "https://plato.stanford.edu/entries/pragmatism/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Pragmatisme », par Gérard Deledalle",
+     "url": "https://www.universalis.fr/encyclopedie/pragmatisme/"
+    }
    ]
   },
   {
@@ -3072,6 +3771,7 @@
     "Clarifier les problèmes par l’analyse du langage",
     "« Ce dont on ne peut parler, il faut le taire »"
    ],
+   "debat": "Qui l’a fondée, et comment la définir ? Michael Dummett la fait naître avec Frege et son étude du langage ; d’autres préfèrent Russell et Moore, en révolte contre l’idéalisme. Aucune thèse n’est commune à tous ceux qu’on dit « analytiques ».",
    "influences": [
     "criticisme",
     "empirisme",
@@ -3083,6 +3783,20 @@
    "wiki": "Philosophie analytique",
    "foyers": [
     "empire-britannique"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Bertrand Russell », par Andrew David Irvine (en anglais)",
+     "url": "https://plato.stanford.edu/entries/russell/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Analysis », par Michael Beaney, Thomas Raysmith (en anglais)",
+     "url": "https://plato.stanford.edu/entries/analysis/"
+    },
+    {
+     "texte": "Michael Dummett, Les Origines de la philosophie analytique, Gallimard, 1991",
+     "url": "https://erudit.org/en/journals/philoso/1991-v18-n2-philoso1793/027153ar"
+    }
    ]
   },
   {
@@ -3117,6 +3831,7 @@
     "L’unité de la science",
     "Un langage logique pour toutes les sciences"
    ],
+   "debat": "Le Cercle n’était pas uni : Carnap et Neurath s’y opposaient sur plusieurs points. Depuis une quarantaine d’années, les historiens corrigent l’image d’une école étroite, que Quine et Popper auraient réfutée une fois pour toutes.",
    "influences": [
     "analytique-fondateurs",
     "positivisme",
@@ -3134,7 +3849,17 @@
    "raisons": {
     "empire-britannique": "Ayer présente en anglais les idées du Cercle de Vienne (Langage, vérité et logique, 1936).",
     "etats-unis": "Carnap émigre aux États-Unis en 1935, fuyant la montée du nazisme."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Vienna Circle », par Thomas Uebel (en anglais)",
+     "url": "https://plato.stanford.edu/entries/vienna-circle/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Cercle de Vienne »",
+     "url": "https://www.universalis.fr/encyclopedie/cercle-de-vienne/"
+    }
+   ]
   },
   {
    "id": "langage-ordinaire",
@@ -3168,6 +3893,7 @@
     "Les actes de langage : dire, c’est faire",
     "Dissoudre les faux problèmes nés des abus de langage"
    ],
+   "debat": "Wittgenstein n’a jamais accepté cette étiquette, et n’aurait sans doute pas approuvé tout ce que l’on a tiré de lui. L’attention aux mots de tous les jours règle-t-elle des problèmes de philosophie, ou les évite-t-elle ? Les avis restent partagés.",
    "influences": [
     "analytique-fondateurs"
    ],
@@ -3177,6 +3903,12 @@
    "wiki": "Philosophie du langage ordinaire",
    "berceaux": [
     "empire-britannique"
+   ],
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Ordinary Language Philosophy », par Sally Parker-Ryan (en anglais)",
+     "url": "https://iep.utm.edu/ord-lang/"
+    }
    ]
   },
   {
@@ -3211,6 +3943,7 @@
     "La société ouverte contre les historicismes",
     "Paradigmes et révolutions scientifiques (Kuhn)"
    ],
+   "debat": "Peut-on critiquer jusqu’au principe de la critique ? Les héritiers de Popper, dont William Bartley et Joseph Agassi, se sont divisés sur ce point.",
    "influences": [
     "cercle-de-vienne",
     "criticisme"
@@ -3226,7 +3959,13 @@
    "raisons": {
     "marxisme": "Popper reproche au marxisme de ne pas pouvoir être réfuté et de croire à des lois de l’histoire.",
     "empire-britannique": "Popper enseigne à la London School of Economics à partir de 1946."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Popper: Critical Rationalism », par John R. Wettersten (en anglais)",
+     "url": "https://iep.utm.edu/cr-ratio/"
+    }
+   ]
   },
   {
    "id": "philosophie-esprit-langage",
@@ -3260,6 +3999,7 @@
     "Les mondes possibles et la nécessité",
     "L’esprit comme ordinateur, et ses limites"
    ],
+   "debat": "La conscience se réduit-elle au cerveau ? David Chalmers y voit un « problème difficile », Daniel Dennett une illusion bien construite. Depuis Quine, on discute aussi de la frontière entre vérités de langage et vérités de fait.",
    "influences": [
     "cercle-de-vienne",
     "langage-ordinaire",
@@ -3269,6 +4009,16 @@
    "wiki": "Philosophie de l'esprit",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Consciousness », par Robert Van Gulick (en anglais)",
+     "url": "https://plato.stanford.edu/entries/consciousness/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « The Analytic/Synthetic Distinction », par Georges Rey (en anglais)",
+     "url": "https://plato.stanford.edu/entries/analytic-synthetic/"
+    }
    ]
   },
   {
@@ -3303,6 +4053,7 @@
     "L’éthique appliquée : bioéthique, animaux, environnement",
     "L’éthique du care"
    ],
+   "debat": "Faut-il juger les actes ou le caractère ? Les adversaires de l’éthique des vertus lui reprochent de ne pas dire quoi faire, et citent des expériences où la situation compte plus que la personnalité. Ses défenseurs contestent la portée de ces expériences.",
    "influences": [
     "aristotelisme",
     "utilitarisme",
@@ -3312,6 +4063,16 @@
    "wiki": "Éthique",
    "foyers": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Virtue Ethics », par Rosalind Hursthouse, Glen Pettigrove (en anglais)",
+     "url": "https://plato.stanford.edu/entries/ethics-virtue/"
+    },
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Virtue Ethics », par Nafsika Athanassoulis (en anglais)",
+     "url": "https://iep.utm.edu/virtue/"
+    }
    ]
   },
   {
@@ -3345,6 +4106,7 @@
     "La poésie, « fleur et chant », comme voie de vérité",
     "Chercher un fondement stable dans un monde changeant"
    ],
+   "debat": "Les textes nous viennent d’après la conquête, par des religieux espagnols et des descendants de la noblesse aztèque : que reste-t-il de la pensée d’origine ? Et peut-on parler de « philosophie » ? James Maffie, comme Miguel León-Portilla, répond oui.",
    "influences": [],
    "oppositions": [],
    "wiki": "Philosophie aztèque",
@@ -3356,7 +4118,13 @@
    ],
    "raisons": {
     "empire-espagnol": "Après la conquête, le franciscain Sahagún recueille la parole des anciens du Mexique."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Internet Encyclopedia of Philosophy, « Aztec Philosophy », par James Maffie (en anglais)",
+     "url": "https://iep.utm.edu/aztec/"
+    }
+   ]
   },
   {
    "id": "philosophie-ethiopienne",
@@ -3383,12 +4151,13 @@
      "lon": 37.47
     }
    ],
-   "resume": "Au XVIIe siècle, Zera Yacob, réfugié dans une grotte pour fuir les persécutions religieuses, écrit en guèze un traité où il soumet toutes les religions au jugement de la raison naturelle ; son disciple Walda Heywat prolonge cette pensée.",
+   "resume": "Au XVIIe siècle, selon un traité en guèze qui porte son nom, Zera Yacob, réfugié dans une grotte pour fuir les persécutions religieuses, soumet toutes les religions au jugement de la raison naturelle ; son disciple Walda Heywat prolonge cette pensée. L’authenticité de ces textes est contestée.",
    "idees": [
     "La raison naturelle comme juge des croyances",
     "Dieu a créé tous les hommes égaux",
     "La critique des religions établies"
    ],
+   "debat": "Zera Yacob a-t-il existé ? Dès 1920, l’orientaliste Carlo Conti Rossini attribue son traité au missionnaire italien qui l’avait fait connaître, Giusto da Urbino ; Anaïs Wion, manuscrits à l’appui, lui donne raison. D’autres savants, éthiopiens notamment, le tiennent pour authentique.",
    "influences": [
     "patristique"
    ],
@@ -3396,6 +4165,16 @@
    "wiki": "Zera Yacob",
    "berceaux": [
     "ethiopie-salomonide"
+   ],
+   "sources": [
+    {
+     "texte": "Anaïs Wion, « L’histoire d’un vrai faux traité philosophique », épisode 2, Afriques, 2021",
+     "url": "https://journals.openedition.org/afriques/3188"
+    },
+    {
+     "texte": "« An Ethiopian Lucretius? Giusto da Urbino and the Origins of the Ḥatäta Zärʾa Yaʿɘqob Controversy », Journal of the History of Ideas (en anglais)",
+     "url": "https://www.repository.cam.ac.uk/items/d5c5469f-1334-4aaa-95cd-c786a5b8cf03"
+    }
    ]
   },
   {
@@ -3430,6 +4209,7 @@
     "Une vie simple, loin du conformisme",
     "La désobéissance civile"
    ],
+   "debat": "Une école ou une génération d’amis ? Ces auteurs doivent à Kant leur nom, mais pris dans un sens très libre, et sont issus du christianisme unitarien, contre lequel ils se retournent. Leurs positions politiques diffèrent aussi.",
    "influences": [
     "idealisme-allemand",
     "platonisme",
@@ -3437,13 +4217,19 @@
     "romantisme-litteraire"
    ],
    "oppositions": [],
-   "wiki": "Transcendantalisme",
+   "wiki": "Transcendantalisme (États-Unis)",
    "berceaux": [
     "etats-unis"
    ],
    "raisons": {
     "romantisme-litteraire": "Emerson rend visite à Coleridge, à Wordsworth et à Carlyle en 1833."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Transcendentalism », par Russell Goodman (en anglais)",
+     "url": "https://plato.stanford.edu/entries/transcendentalism/"
+    }
+   ]
   },
   {
    "id": "pensee-africaine-americaine",
@@ -3477,6 +4263,7 @@
     "Le contrat racial",
     "Pragmatisme et prophétie"
    ],
+   "debat": "Faut-il s’adapter ou exiger l’égalité ? Le débat entre Booker T. Washington et W. E. B. Du Bois a longtemps partagé cette pensée. On discute aussi du nom de « philosophie africana », qui réunit l’Afrique et ses diasporas.",
    "influences": [
     "pragmatisme",
     "idealisme-allemand",
@@ -3484,14 +4271,24 @@
     "abolitionnisme"
    ],
    "oppositions": [],
-   "wiki": "Philosophie africaine-américaine",
+   "wiki": "W. E. B. Du Bois",
    "berceaux": [
     "etats-unis"
    ],
    "raisons": {
     "marxisme": "Du Bois relit l’après-guerre de Sécession en termes de classes (Black Reconstruction, 1935).",
     "abolitionnisme": "Du Bois prolonge Frederick Douglass, contre les concessions de Booker T. Washington (1903)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « W.E.B. Du Bois », par Robert Gooding-Williams (en anglais)",
+     "url": "https://plato.stanford.edu/entries/dubois/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Africana Philosophy », par Lucius T. Outlaw Jr. (en anglais)",
+     "url": "https://plato.stanford.edu/entries/africana/"
+    }
+   ]
   },
   {
    "id": "philosophie-africaine",
@@ -3538,6 +4335,7 @@
     "Ubuntu : « je suis parce que nous sommes »",
     "La philosophie des sages traditionnels (Oruka)"
    ],
+   "debat": "Une philosophie peut-elle être celle d’un peuple entier ? Paulin Hountondji le nie et parle d’« ethnophilosophie ». La méthode d’Odera Oruka, qui interroge des sages, est discutée à son tour : qui est l’auteur, le sage ou le philosophe ?",
    "influences": [
     "negritude",
     "phenomenologie",
@@ -3550,7 +4348,13 @@
     "negritude": "Senghor fait de la négritude une pensée ; Paulin Hountondji la critique.",
     "marxisme": "Nkrumah veut unir le matérialisme et les valeurs africaines (Le Consciencisme, 1964).",
     "anticolonialisme": "Nkrumah, philosophe de formation, est aussi le premier président du Ghana."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « African Sage Philosophy », par Dismas Masolo (en anglais)",
+     "url": "https://plato.stanford.edu/entries/african-sage/"
+    }
+   ]
   },
   {
    "id": "philosophie-liberation",
@@ -3590,6 +4394,7 @@
     "L’éducation comme pratique de la liberté",
     "La critique de la modernité européenne comme centre"
    ],
+   "debat": "Existe-t-il une philosophie latino-américaine ? Augusto Salazar Bondy, qui en doutait, et Leopoldo Zea ont lancé le débat à la fin des années 1960. On distingue aussi un sens strict du mouvement, né en Argentine, et un sens large.",
    "influences": [
     "marxisme",
     "phenomenologie",
@@ -3602,7 +4407,13 @@
    "raisons": {
     "marxisme": "La théologie de la libération emprunte à Marx l’analyse de la domination, non l’athéisme.",
     "theorie-dependance": "Gutiérrez reprend l’idée que la pauvreté du Sud vient de sa dépendance (Théologie de la libération, 1971)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Philosophy of Liberation », par Eduardo Mendieta (en anglais)",
+     "url": "https://plato.stanford.edu/entries/liberation/"
+    }
+   ]
   },
   {
    "id": "postcolonialisme",
@@ -3636,6 +4447,7 @@
     "L’hybridité culturelle",
     "La colonialité du pouvoir et du savoir"
    ],
+   "debat": "Edward Said reprochait aux savants d’Europe d’avoir inventé un Orient à leur mesure. À son tour, il est critiqué ; des marxistes jugent que ces études négligent l’économie. Leur place est particulièrement discutée en anthropologie.",
    "influences": [
     "post-structuralisme",
     "marxisme-occidental",
@@ -3651,7 +4463,17 @@
     "marxisme-occidental": "Edward Said reprend à Gramsci l’idée d’hégémonie culturelle (L’Orientalisme, 1978).",
     "anticolonialisme": "Fanon et Césaire, acteurs des luttes, sont les premières références de la pensée postcoloniale.",
     "etats-unis": "Edward Said enseigne à l’université Columbia, à New York."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Colonialism », par Margaret Kohn, Kavita Reddy (en anglais)",
+     "url": "https://plato.stanford.edu/entries/colonialism/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Études postcoloniales (anthropologie) », par Julien Bondaz",
+     "url": "https://www.universalis.fr/encyclopedie/etudes-postcoloniales-anthropologie/"
+    }
+   ]
   },
   {
    "id": "humanisme-renaissance",
@@ -6983,7 +7805,7 @@
    "courants": [
     "philosophie-ethiopienne"
    ],
-   "resume": "Penseur éthiopien qui vécut deux ans caché dans une grotte."
+   "resume": "Penseur éthiopien, connu par un traité à l’authenticité contestée ; il y raconte avoir vécu deux ans caché dans une grotte."
   },
   {
    "id": "ralph-waldo-emerson",
@@ -10074,7 +10896,7 @@
    "courants": [
     "philosophie-ethiopienne"
    ],
-   "note": "Traité autobiographique et rationaliste, en guèze."
+   "note": "Traité autobiographique et rationaliste, en guèze ; son authenticité est contestée."
   },
   {
    "id": "emerson-nature",

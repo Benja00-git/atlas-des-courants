@@ -108,6 +108,7 @@
     "L'afflux d'or américain fait monter les prix : quand la monnaie abonde, elle vaut moins (Azpilcueta, 1556)",
     "Altérer la monnaie est un impôt déguisé (Mariana, 1609)"
    ],
+   "debat": "Ces penseurs sont-ils les ancêtres du libéralisme économique ? On les a souvent dits précurseurs de l'école autrichienne, parce qu'ils tirent le prix de l'estime des acheteurs. Mais ce sont d'abord des théologiens et des juristes, qui jugent le commerce au nom de la morale.",
    "influences": [
     "scolastique-economique",
     "thomisme"
@@ -120,7 +121,17 @@
    "raisons": {
     "thomisme": "Vitoria commente la Somme de Thomas d'Aquin et la donne à étudier.",
     "empire-espagnol": "L'or et l'argent d'Amérique font monter les prix en Espagne : l'école y voit l'effet de l'abondance de monnaie."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « School of Salamanca », par Thomas Izbicki, Matthias Kaufmann (en anglais)",
+     "url": "https://plato.stanford.edu/entries/school-salamanca/"
+    },
+    {
+     "texte": "The History of Economic Thought, « Salamanca School » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/salamanca.htm"
+    }
+   ]
   },
   {
    "id": "mercantilisme",
@@ -160,6 +171,7 @@
     "Protéger et subventionner les manufactures nationales (colbertisme)",
     "Le commerce est un jeu à somme nulle entre nations rivales"
    ],
+   "debat": "Le mot est inventé après coup : Adam Smith réunit en 1776, sous le nom de « système mercantile », des politiques qu'il voulait réfuter. Sans chef de file ni disciples, était-ce une doctrine, ou une étiquette posée sur des pratiques diverses ?",
    "influences": [
     "absolutisme"
    ],
@@ -172,7 +184,17 @@
    ],
    "raisons": {
     "absolutisme": "Colbert met les manufactures et le commerce au service de Louis XIV."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Mercantilisme », par François Etner",
+     "url": "https://www.universalis.fr/encyclopedie/mercantilisme/"
+    },
+    {
+     "texte": "The History of Economic Thought, « Mercantilism » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/mercant.htm"
+    }
+   ]
   },
   {
    "id": "cameralisme",
@@ -205,6 +227,7 @@
     "Une population nombreuse fait la force de l'État",
     "Former les fonctionnaires dans des chaires universitaires dédiées"
    ],
+   "debat": "Simple version allemande du mercantilisme, ou science de l'administration à part entière ? L'historien Andre Wakefield y voit plutôt une vitrine : les beaux traités cachaient des finances princières bien plus désordonnées.",
    "influences": [
     "mercantilisme",
     "absolutisme"
@@ -216,7 +239,21 @@
    ],
    "raisons": {
     "absolutisme": "Le caméralisme forme les fonctionnaires des princes absolus d'Allemagne."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Théorie du caméralisme », par Marcel Thomann",
+     "url": "https://www.universalis.fr/encyclopedie/theorie-du-cameralisme/"
+    },
+    {
+     "texte": "The History of Economic Thought, « The Cameralists » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/cameral.htm"
+    },
+    {
+     "texte": "Andre Wakefield, The Disordered Police State: German Cameralism as Science and Practice, University of Chicago Press, 2009 (en anglais)",
+     "url": "https://ideas.repec.org/b/ucp/bkecon/9780226870229.html"
+    }
+   ]
   },
   {
    "id": "physiocratie",
@@ -250,6 +287,7 @@
     "Un ordre naturel que le pouvoir doit respecter : « laissez faire, laissez passer »",
     "Un impôt unique sur le revenu de la terre"
    ],
+   "debat": "Libéraux ou autoritaires ? Ils réclament la liberté du commerce des grains, mais en confient la garde à un « despotisme légal ». Leurs contemporains se divisaient déjà : l'abbé Galiani les traitait de « secte d'illuminés ».",
    "influences": [
     "qing",
     "philosophie-des-lumieres"
@@ -264,7 +302,17 @@
    "raisons": {
     "qing": "Quesnay donne en modèle le gouvernement et l'agriculture de la Chine (Despotisme de la Chine, 1767).",
     "philosophie-des-lumieres": "Quesnay publie ses premiers textes d'économie dans l'Encyclopédie : « Fermiers » (1756) et « Grains » (1757)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Physiocrates », par Abel Poitrineau",
+     "url": "https://www.universalis.fr/encyclopedie/physiocrates/"
+    },
+    {
+     "texte": "The History of Economic Thought, « The Physiocrats » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/physioc.htm"
+    }
+   ]
   },
   {
    "id": "ecole-classique",
@@ -305,6 +353,7 @@
     "L'avantage comparatif justifie le libre-échange (Ricardo, 1817)",
     "La population tend à croître plus vite que les subsistances (Malthus, 1798)"
    ],
+   "debat": "Qui en fait partie ? Marx la limite aux tenants de la valeur travail, ce qui écarte Say et Bastiat ; Schumpeter préfère une période, de 1790 à 1870, et y range Marx. Le mot recouvre donc des frontières très différentes.",
    "influences": [
     "physiocratie",
     "lumieres-ecossaises",
@@ -320,7 +369,17 @@
    "raisons": {
     "lumieres-ecossaises": "Adam Smith, élève de Hutcheson, enseigne la philosophie morale à Glasgow.",
     "utilitarisme": "John Stuart Mill appartient aux deux écoles (Principes d'économie politique, 1848)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « École classique en économie »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/%C3%A9cole_classique_en_%C3%A9conomie/187107"
+    },
+    {
+     "texte": "Joseph Schumpeter, Histoire de l'analyse économique, Gallimard, 1983 (édition anglaise de 1954)",
+     "url": "https://bibliotheques-numeriques.defense.gouv.fr/document/463e9945-fa74-4532-89a8-7697e1e435bb"
+    }
+   ]
   },
   {
    "id": "liberalisme-francais",
@@ -348,13 +407,24 @@
     "« Ce qu'on voit et ce qu'on ne voit pas » : juger une mesure par tous ses effets (Bastiat, 1850)",
     "Le protectionnisme spolie les consommateurs (pétition des fabricants de chandelles, 1845)"
    ],
+   "debat": "Bastiat est-il un grand économiste ? Schumpeter le tenait pour le plus brillant des journalistes de l'économie, sans apport à la théorie. Ses défenseurs répondent que sa clarté, et son attention aux effets « qu'on ne voit pas », en sont un.",
    "influences": [
     "ecole-classique"
    ],
    "oppositions": [
     "premiers-socialismes"
    ],
-   "wiki": "École libérale française"
+   "wiki": "École libérale française",
+   "sources": [
+    {
+     "texte": "The Concise Encyclopedia of Economics (Econlib), « Frédéric Bastiat » (en anglais)",
+     "url": "https://www.econlib.org/library/Enc/bios/Bastiat.html"
+    },
+    {
+     "texte": "The History of Economic Thought, « French Liberal School » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/frenchlib.htm"
+    }
+   ]
   },
   {
    "id": "marginalisme",
@@ -394,6 +464,7 @@
     "Raisonner « à la marge » : le choix porte sur la dernière unité",
     "Les mathématiques deviennent l'outil de l'économiste (Jevons, Walras)"
    ],
+   "debat": "Révolution ou lente évolution ? Trois livres paraissent presque ensemble, entre 1871 et 1874, sans que leurs auteurs se connaissent. Mais Jules Dupuit et Hermann Gossen avaient déjà raisonné ainsi des années plus tôt.",
    "influences": [
     "utilitarisme"
    ],
@@ -407,7 +478,17 @@
    "raisons": {
     "utilitarisme": "Jevons se place dans la lignée de Bentham : la valeur vient du plaisir et de la peine.",
     "empire-britannique": "Jevons publie à Londres en 1871, la même année que Menger à Vienne ; Walras suit à Lausanne en 1874."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Économie (Histoire de la pensée économique) - Marginalisme », par Jean-Sébastien Lenfant",
+     "url": "https://www.universalis.fr/encyclopedie/economie-histoire-de-la-pensee-economique-marginalisme/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Marginalisme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/marginalisme/68246"
+    }
+   ]
   },
   {
    "id": "ecole-lausanne",
@@ -435,11 +516,18 @@
     "L'optimum de Pareto, critère d'efficacité qui ne compare pas les utilités",
     "L'économie pure, science mathématique"
    ],
+   "debat": "Peut-on parler d'une seule école ? Léon Walras et son successeur Vilfredo Pareto partagent la même théorie de l'équilibre, mais non les mêmes questions : Walras veut démontrer que cet équilibre existe, Pareto juger s'il est efficace.",
    "influences": [
     "marginalisme"
    ],
    "oppositions": [],
-   "wiki": "École de Lausanne"
+   "wiki": "École de Lausanne",
+   "sources": [
+    {
+     "texte": "The History of Economic Thought, « Lausanne School » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/lausanne.htm"
+    }
+   ]
   },
   {
    "id": "economie-neoclassique",
@@ -467,6 +555,7 @@
     "Élasticité-prix et surplus du consommateur",
     "Externalités et taxe correctrice (Pigou, 1920)"
    ],
+   "debat": "Que vaut son point de départ, un individu calculateur et des marchés où nul n'a de pouvoir ? Dès 1926, Piero Sraffa attaque la théorie de l'entreprise d'Alfred Marshall ; la Théorie générale de Keynes, élève de la maison, porte le coup suivant.",
    "influences": [
     "marginalisme",
     "ecole-classique"
@@ -475,6 +564,16 @@
    "wiki": "Économie néoclassique",
    "berceaux": [
     "empire-britannique"
+   ],
+   "sources": [
+    {
+     "texte": "The History of Economic Thought, « Cambridge Neoclassicals » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/english.htm"
+    },
+    {
+     "texte": "The Concise Encyclopedia of Economics (Econlib), « Alfred Marshall » (en anglais)",
+     "url": "https://www.econlib.org/library/Enc/bios/Marshall.html"
+    }
    ]
   },
   {
@@ -509,6 +608,7 @@
     "Inefficacité des politiques de relance anticipées",
     "Cycles réels : des chocs technologiques expliquent les fluctuations (1982)"
    ],
+   "debat": "Le chômage de masse est-il volontaire ? Cette école suppose des marchés toujours en équilibre ; beaucoup d'économistes doutent que cela explique les fortes récessions. Sa thèse la plus contestée : la politique monétaire serait sans effet.",
    "influences": [
     "monetarisme",
     "ecole-lausanne"
@@ -519,6 +619,12 @@
    "wiki": "Nouvelle économie classique",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "The Concise Encyclopedia of Economics (Econlib), « New Classical Macroeconomics » (en anglais)",
+     "url": "https://www.econlib.org/library/Enc/NewClassicalMacroeconomics.html"
+    }
    ]
   },
   {
@@ -553,6 +659,7 @@
     "Biais d'ancrage, de cadrage et de statu quo",
     "Les « nudges » orientent les choix sans les contraindre"
    ],
+   "debat": "Ses « coups de pouce » (nudges) marchent-ils ? En 2022, une équipe a montré que leur effet moyen disparaît presque quand on corrige le tri des résultats publiés ; d'autres jugent qu'il varie selon les cas. On débat aussi du droit d'orienter les choix.",
    "influences": [],
    "oppositions": [
     "nouvelle-economie-classique"
@@ -560,6 +667,16 @@
    "wiki": "Économie comportementale",
    "foyers": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "The Concise Encyclopedia of Economics (Econlib), « Behavioral Economics » (en anglais)",
+     "url": "https://www.econlib.org/library/Enc/BehavioralEconomics.html"
+    },
+    {
+     "texte": "Maximilian Maier et al., « No evidence for nudging after adjusting for publication bias », PNAS, 2022 (en anglais)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9351501/"
+    }
    ]
   },
   {
@@ -601,6 +718,7 @@
     "Sans prix de marché, pas de calcul économique rationnel (Mises, 1920)",
     "Les prix transmettent une connaissance dispersée que personne ne possède en entier (Hayek, 1945)"
    ],
+   "debat": "Existe-t-il encore une école autrichienne ? L'étiquette, lancée avec mépris par des économistes allemands, a longtemps désigné un vrai groupe. Ses idées sur les prix sont passées dans la théorie commune, et l'on peut douter que le mot garde un sens.",
    "influences": [
     "marginalisme",
     "scolastique-salamanque"
@@ -616,7 +734,17 @@
    ],
    "raisons": {
     "empire-britannique": "Hayek enseigne à la London School of Economics à partir de 1931."
-   }
+   },
+   "sources": [
+    {
+     "texte": "The Concise Encyclopedia of Economics (Econlib), « Austrian School of Economics » (en anglais)",
+     "url": "https://www.econlib.org/library/Enc/AustrianSchoolofEconomics.html"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « École autrichienne, économie », par Pierre Garrouste",
+     "url": "https://www.universalis.fr/encyclopedie/ecole-autrichienne-economie/"
+    }
+   ]
   },
   {
    "id": "neo-autrichiens",
@@ -650,6 +778,7 @@
     "La concurrence comme procédure de découverte (Hayek, 1968)",
     "Monnaie saine et critique des banques centrales"
    ],
+   "debat": "Peut-on déduire l'économie de principes certains, sans la soumettre aux faits ? Ludwig von Mises le croyait ; la plupart des économistes le refusent. L'école est elle-même partagée entre ses héritiers et ceux de Friedrich Hayek.",
    "influences": [
     "ecole-autrichienne",
     "liberalisme-francais"
@@ -663,7 +792,17 @@
    ],
    "raisons": {
     "etats-unis": "Mises, réfugié à New York, publie L'Action humaine en 1949."
-   }
+   },
+   "sources": [
+    {
+     "texte": "The Concise Encyclopedia of Economics (Econlib), « Austrian School of Economics » (en anglais)",
+     "url": "https://www.econlib.org/library/Enc/AustrianSchoolofEconomics.html"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « École autrichienne, économie », par Pierre Garrouste",
+     "url": "https://www.universalis.fr/encyclopedie/ecole-autrichienne-economie/"
+    }
+   ]
   },
   {
    "id": "keynesianisme",
@@ -698,6 +837,7 @@
     "Préférence pour la liquidité et incertitude radicale",
     "Une politique budgétaire active pour stabiliser l'économie"
    ],
+   "debat": "L'État peut-il vraiment relancer l'activité ? Robert Barro soutient que financer la dépense par l'emprunt ou par l'impôt revient au même ; les keynésiens répondent que la dépense publique compte quand la demande manque.",
    "influences": [
     "economie-neoclassique",
     "analytique-fondateurs"
@@ -714,7 +854,17 @@
    ],
    "raisons": {
     "analytique-fondateurs": "Keynes, étudiant à Cambridge, est marqué pour longtemps par les Principia Ethica de G. E. Moore."
-   }
+   },
+   "sources": [
+    {
+     "texte": "The Concise Encyclopedia of Economics (Econlib), « Keynesian Economics » (en anglais)",
+     "url": "https://www.econlib.org/library/Enc/KeynesianEconomics.html"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Économie (Histoire de la pensée économique) - Keynésianisme », par Olivier Brossard",
+     "url": "https://www.universalis.fr/encyclopedie/economie-histoire-de-la-pensee-economique-keynesianisme/"
+    }
+   ]
   },
   {
    "id": "synthese-neoclassique",
@@ -748,6 +898,7 @@
     "La courbe de Phillips : moins de chômage contre plus d'inflation",
     "Le modèle de croissance de Solow (1956) : le progrès technique comme moteur"
    ],
+   "debat": "Est-elle fidèle à Keynes ? Axel Leijonhufvud a soutenu en 1968 qu'elle trahissait sa pensée. À Cambridge, Joan Robinson et Nicholas Kaldor ont tiré du même livre une tout autre théorie, sans passer par le schéma de John Hicks.",
    "influences": [
     "keynesianisme",
     "economie-neoclassique",
@@ -760,6 +911,12 @@
    ],
    "foyers": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "The History of Economic Thought, « Neo-Keynesian Synthesis » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/synthesis.htm"
+    }
    ]
   },
   {
@@ -788,6 +945,7 @@
     "La répartition entre salaires et profits commande la croissance (Kalecki, Kaldor)",
     "Hypothèse d'instabilité financière : la stabilité engendre l'instabilité (Minsky)"
    ],
+   "debat": "Forment-ils une école ou un refus commun ? Kaleckiens, disciples de Minsky, héritiers de Sraffa : l'un d'eux, Marc Lavoie, écrivait en 1992 qu'aucune méthode unique ne les réunit. La place des « sraffiens » dans la famille reste la plus discutée.",
    "influences": [
     "keynesianisme",
     "marxisme",
@@ -796,7 +954,17 @@
    "oppositions": [
     "synthese-neoclassique"
    ],
-   "wiki": "Économie post-keynésienne"
+   "wiki": "Post-keynésianisme",
+   "sources": [
+    {
+     "texte": "The History of Economic Thought, « Post Keynesians » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/postkeynes.htm"
+    },
+    {
+     "texte": "Marc Lavoie, « Éléments d'analyse d'une synthèse post-classique », L'Actualité économique, vol. 68, n° 4, 1992",
+     "url": "https://www.erudit.org/en/journals/ae/1992-v68-n4-ae2735/"
+    }
+   ]
   },
   {
    "id": "nouveaux-keynesiens",
@@ -824,6 +992,7 @@
     "Asymétries d'information : le marché des « tacots » (Akerlof, 1970)",
     "La politique monétaire garde des effets réels à court terme"
    ],
+   "debat": "Pourquoi les prix et les salaires tardent-ils à s'ajuster ? Changer une étiquette coûte peu : les économistes ne s'accordent pas pour y voir une cause des récessions. Le désaccord avec la nouvelle économie classique porte sur la vitesse de cet ajustement.",
    "influences": [
     "keynesianisme",
     "synthese-neoclassique"
@@ -834,6 +1003,12 @@
    "wiki": "Nouvelle économie keynésienne",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "The Concise Encyclopedia of Economics (Econlib), « New Keynesian Economics » (en anglais)",
+     "url": "https://www.econlib.org/library/Enc/NewKeynesianEconomics.html"
+    }
    ]
   },
   {
@@ -862,6 +1037,7 @@
     "Stabilité de la monnaie et des règles avant tout",
     "Économie sociale de marché (Müller-Armack, 1947)"
    ],
+   "debat": "Est-ce une branche du néolibéralisme ? Michel Foucault l'a soutenu dans son cours de 1979, et beaucoup d'auteurs le suivent. D'autres insistent sur ce qui l'en sépare : un État fort qui fixe les règles et empêche les monopoles.",
    "influences": [
     "ecole-classique",
     "phenomenologie"
@@ -873,7 +1049,17 @@
    "wiki": "Ordolibéralisme",
    "raisons": {
     "phenomenologie": "Eucken emprunte à Husserl la recherche des formes pures, cette fois celles de l'économie."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Neoliberalism », par Kevin Vallier (en anglais)",
+     "url": "https://plato.stanford.edu/entries/neoliberalism/"
+    },
+    {
+     "texte": "Michel Foucault, Naissance de la biopolitique. Cours au Collège de France, 1978-1979, Gallimard-Seuil, 2004",
+     "url": "https://college-de-france.fr/en/agenda/lecture/the-birth-of-biopolitics"
+    }
+   ]
   },
   {
    "id": "ecole-de-chicago",
@@ -901,6 +1087,7 @@
     "La capture de la réglementation par les intérêts régulés (Stigler, 1971)",
     "Analyse économique du droit : coûts de transaction et droits de propriété (Coase, 1960)"
    ],
+   "debat": "Une école ou deux ? Celle de Frank Knight, avant 1945, et celle de Milton Friedman n'ont pas la même méthode. Le rôle de ses élèves chiliens, les « Chicago Boys », sous la dictature de Pinochet, nourrit une autre controverse.",
    "influences": [
     "economie-neoclassique"
    ],
@@ -910,6 +1097,12 @@
    "wiki": "École de Chicago (économie)",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "The History of Economic Thought, « Chicago School » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/chicago.htm"
+    }
    ]
   },
   {
@@ -938,6 +1131,7 @@
     "Le taux de chômage naturel : pas d'arbitrage durable entre inflation et chômage (1968)",
     "La Grande Dépression, fruit d'une contraction monétaire"
    ],
+   "debat": "L'expérience de la banque centrale américaine, de 1979 à 1982, a terni sa réputation. A-t-elle réfuté la doctrine ? Des monétaristes répondent que la banque ne l'a pas vraiment appliquée et s'en est servie pour faire accepter des taux d'intérêt très élevés.",
    "influences": [
     "ecole-de-chicago",
     "ecole-classique"
@@ -949,6 +1143,16 @@
    "wiki": "Monétarisme",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "The Concise Encyclopedia of Economics (Econlib), « Monetarism » (en anglais)",
+     "url": "https://www.econlib.org/library/Enc/Monetarism.html"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Économie (Histoire de la pensée économique) - Monétarisme », par Jean-Marc Daniel",
+     "url": "https://www.universalis.fr/encyclopedie/economie-histoire-de-la-pensee-economique-monetarisme/"
+    }
    ]
   },
   {
@@ -977,6 +1181,7 @@
     "Les petits groupes organisés l'emportent sur les grands (Olson, 1965)",
     "Encadrer la politique par des règles constitutionnelles"
    ],
+   "debat": "Voir les élus et les électeurs comme des calculateurs éclaire-t-il la politique, ou sert-il à discréditer l'État ? Ses critiques y voient un outil idéologique contre les services publics ; ses partisans, un regard sans illusions, déjà présent chez Madison.",
    "influences": [
     "ecole-de-chicago",
     "contractualisme"
@@ -990,7 +1195,17 @@
    ],
    "raisons": {
     "contractualisme": "Buchanan cherche les règles que des citoyens libres accepteraient à l'unanimité."
-   }
+   },
+   "sources": [
+    {
+     "texte": "The Concise Encyclopedia of Economics (Econlib), « Public Choice » (en anglais)",
+     "url": "https://www.econlib.org/library/Enc/PublicChoice.html"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Public choice »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/public_choice/84208"
+    }
+   ]
   },
   {
    "id": "ecole-historique-allemande",
@@ -1024,6 +1239,7 @@
     "Protéger les industries naissantes (List, 1841)",
     "Un rôle actif de l'État dans la réforme sociale"
    ],
+   "debat": "Faut-il partir de l'histoire ou de la déduction ? La « querelle des méthodes » oppose Gustav Schmoller à l'Autrichien Carl Menger dans les années 1880. On y voit souvent un dialogue de sourds ; la question, elle, n'est toujours pas close.",
    "influences": [
     "cameralisme",
     "principe-des-nationalites"
@@ -1035,7 +1251,17 @@
    "wiki": "École historique allemande",
    "raisons": {
     "principe-des-nationalites": "Friedrich List veut protéger l'industrie naissante pour faire de l'Allemagne une nation (1841)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « École historique allemande »",
+     "url": "https://www.universalis.fr/encyclopedie/ecole-historique-allemande/"
+    },
+    {
+     "texte": "The History of Economic Thought, « German Historical School » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/historic.htm"
+    }
+   ]
   },
   {
    "id": "institutionnalisme",
@@ -1069,6 +1295,7 @@
     "Une économie évolutionniste, inspirée de Darwin plutôt que de la mécanique",
     "Mesurer avant de théoriser : l'étude statistique des cycles (Mitchell)"
    ],
+   "debat": "Une théorie, ou une collection de faits ? En 1947, Tjalling Koopmans reproche aux élèves de Wesley Mitchell de « mesurer sans théorie ». Leurs défenseurs répondent que Veblen propose bien une théorie : celle d'institutions qui évoluent.",
    "influences": [
     "ecole-historique-allemande",
     "pragmatisme"
@@ -1082,7 +1309,21 @@
    ],
    "raisons": {
     "pragmatisme": "Veblen, lecteur de Peirce et de James, étudie l'économie comme un ensemble d'habitudes de pensée."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Institutionnalisme, économie », par Jean-Jacques Gislain",
+     "url": "https://www.universalis.fr/encyclopedie/institutionnalisme-economie/"
+    },
+    {
+     "texte": "The History of Economic Thought, « American Institutionalist School » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/institutional.htm"
+    },
+    {
+     "texte": "Tjalling Koopmans, « Measurement Without Theory », The Review of Economics and Statistics, 1947 (en anglais)",
+     "url": "https://cambridge.org/core/books/foundations-of-econometric-analysis/measurement-without-theory-debate-review-of-economics-and-statistics-vol-29-1947-pp-16172-cut-vol-31-1949-pp-7793-cut-and-journal-of-the-american-statistical-association-vol-46-1951-pp-38890/D3E95E61861A157C83285593783DEB68"
+    }
+   ]
   },
   {
    "id": "nouvelle-economie-institutionnelle",
@@ -1122,6 +1363,7 @@
     "Les institutions sont les règles du jeu d'une société (North, 1990)",
     "Les communs peuvent être bien gérés sans État ni marché (Ostrom, 1990)"
    ],
+   "debat": "Les institutions existent-elles parce qu'elles sont efficaces ? Douglass North, qui le pensait d'abord, a ensuite insisté sur le poids du passé et du pouvoir. Le sociologue Mark Granovetter reproche à Oliver Williamson d'oublier les relations sociales.",
    "influences": [
     "institutionnalisme",
     "ecole-de-chicago"
@@ -1130,6 +1372,20 @@
    "wiki": "Nouvelle économie institutionnelle",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Économie (Histoire de la pensée économique) - Néo-institutionnalisme », par Claude Ménard",
+     "url": "https://www.universalis.fr/encyclopedie/economie-histoire-de-la-pensee-economique-neo-institutionnalisme/"
+    },
+    {
+     "texte": "The History of Economic Thought, « New Institutionalists » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/newinstitut.htm"
+    },
+    {
+     "texte": "Mark Granovetter, « Economic Action and Social Structure: The Problem of Embeddedness », American Journal of Sociology, 1985 (en anglais)",
+     "url": "https://sociology.stanford.edu/publications/economic-action-and-social-structure-problem-embeddedness"
+    }
    ]
   },
   {
@@ -1164,6 +1420,7 @@
     "Cinq formes institutionnelles : monnaie, rapport salarial, concurrence, État, insertion internationale",
     "Les crises naissent de l'épuisement d'un mode de régulation"
    ],
+   "debat": "Le capitalisme a-t-il vraiment connu ces « régimes » successifs ? Robert Brenner et Mark Glick ont contesté en 1991 ce récit pour les États-Unis. Et qu'est-ce qui a remplacé le fordisme ? Même au sein de l'école, les réponses divergent.",
    "influences": [
     "marxisme",
     "keynesianisme",
@@ -1174,7 +1431,17 @@
    "wiki": "École de la régulation",
    "raisons": {
     "structuralisme": "Alain Lipietz a raconté comment l'école de la régulation est partie d'Althusser, pour s'en écarter."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Michel Aglietta (1938-2025) », par Yamina Tadjeddine",
+     "url": "https://www.universalis.fr/encyclopedie/michel-aglietta/"
+    },
+    {
+     "texte": "Robert Brenner et Mark Glick, « The Regulation Approach: Theory and History », New Left Review, n° 188, 1991 (en anglais)",
+     "url": "https://newleftreview.org/issues/i188/articles/robert-brenner-mark-glick-the-regulation-approach-theory-and-history"
+    }
+   ]
   },
   {
    "id": "structuralisme-cepal",
@@ -1202,13 +1469,24 @@
     "L'industrialisation par substitution aux importations",
     "Des blocages structurels : terre, inflation, dépendance aux exportations"
    ],
+   "debat": "Les matières premières perdent-elles vraiment de la valeur face aux produits industriels ? La thèse de Raúl Prebisch et Hans Singer est contestée depuis 1950 : selon les données et les dates choisies, on trouve une lente baisse, une cassure en 1921 ou rien.",
    "influences": [
     "keynesianisme"
    ],
    "oppositions": [
     "ecole-classique"
    ],
-   "wiki": "Structuralisme latino-américain"
+   "wiki": "Économie structuraliste",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « CEPAL (Commission économique pour l'Amérique latine) », par Alain-Pierre Rodet",
+     "url": "https://www.universalis.fr/encyclopedie/cepal-commission-economique-pour-l-amerique-latine/"
+    },
+    {
+     "texte": "Chakraborty et Sarkar, « From the Classical to Empiricists: A Review of the Terms of Trade Controversy », PERI, université du Massachusetts, 2019 (en anglais)",
+     "url": "https://peri.umass.edu/publication/from-the-classical-to-empiricists-a-review-of-the-terms-of-trade-controversy/"
+    }
+   ]
   },
   {
    "id": "economie-ecologique",
@@ -1242,6 +1520,7 @@
     "L'économie stationnaire : prospérer sans croître (Daly)",
     "Soutenabilité forte : le capital naturel n'est pas substituable"
    ],
+   "debat": "Faut-il renoncer à la croissance ? Les partisans de la décroissance l'affirment à la suite de Nicholas Georgescu-Roegen. Le philosophe Dominique Bourg répond qu'elle n'a pas plus de sens que la croissance à tout prix, et qu'elle empêcherait de réduire la pauvreté.",
    "influences": [
     "ecole-classique",
     "bouddhisme-ancien"
@@ -1255,7 +1534,17 @@
    ],
    "raisons": {
     "bouddhisme-ancien": "Schumacher tire d'un séjour en Birmanie (1955) l'idée d'une « économie bouddhiste », sobre et locale."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Décroissance », par Fabrice Flipo",
+     "url": "https://www.universalis.fr/encyclopedie/decroissance/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Développement durable », par Dominique Bourg",
+     "url": "https://www.universalis.fr/encyclopedie/developpement-durable/"
+    }
+   ]
   },
   {
    "id": "premiers-socialismes",
@@ -1295,6 +1584,7 @@
     "« La propriété, c'est le vol » (Proudhon, 1840)",
     "Organiser l'industrie au profit de la classe la plus pauvre (Saint-Simon)"
    ],
+   "debat": "« Utopiques » ? Le mot est une arme : Friedrich Engels le popularise en 1880 pour leur opposer le socialisme « scientifique » de Marx. Leurs défenseurs rappellent les coopératives et les communautés bien réelles nées de Robert Owen ou de Charles Fourier.",
    "influences": [],
    "oppositions": [
     "ecole-classique",
@@ -1308,7 +1598,17 @@
    "raisons": {
     "empire-britannique": "Robert Owen fait de sa filature de New Lanark, en Écosse, un village modèle.",
     "etats-unis": "Robert Owen fonde en 1825 la communauté de New Harmony, dans l'Indiana."
-   }
+   },
+   "sources": [
+    {
+     "texte": "The History of Economic Thought, « Utopians and Socialists » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/utopia.htm"
+    },
+    {
+     "texte": "Friedrich Engels, Socialisme utopique et socialisme scientifique, 1880",
+     "url": "https://www.marxists.org/francais/marx/80-utopi/utopi-0.htm"
+    }
+   ]
   },
   {
    "id": "marxisme",
@@ -1343,6 +1643,7 @@
     "Baisse tendancielle du taux de profit et crises de surproduction",
     "Le capital financier et l'impérialisme (Hilferding, Lénine)"
    ],
+   "debat": "Le progrès des techniques commande-t-il l'histoire, ou la lutte des classes ? La première lecture, celle de Gerald Cohen, est loin d'être admise par tous. Passer de la valeur travail aux prix du marché reste aussi une grande controverse.",
    "influences": [
     "ecole-classique",
     "premiers-socialismes",
@@ -1362,7 +1663,17 @@
     "jeunes-hegeliens": "Marx et Engels sortent des Jeunes hégéliens, avec lesquels ils rompent en 1845-1846.",
     "empire-britannique": "Le Manifeste est imprimé à Londres en février 1848 ; Marx, exilé dans cette ville, y écrit Le Capital.",
     "russie-tsars": "Le Capital est traduit en russe avant toute autre langue, à Saint-Pétersbourg, en 1872."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Karl Marx », par Jonathan Wolff, David Leopold (en anglais)",
+     "url": "https://plato.stanford.edu/entries/marx/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Exploitation », par Matt Zwolinski, Benjamin Ferguson, Alan Wertheimer (en anglais)",
+     "url": "https://plato.stanford.edu/entries/exploitation/"
+    }
+   ]
   },
   {
    "id": "socialisme-de-marche",
@@ -1396,6 +1707,7 @@
     "Les prix comme instruments de calcul, même sans propriété privée",
     "Débat sur le calcul socialiste avec Mises et Hayek (1920–1945)"
    ],
+   "debat": "Un plan peut-il imiter le marché ? Oskar Lange voulait que l'État fixe les prix par tâtonnements ; Friedrich Hayek répondait qu'une concurrence imitée vaut moins qu'une vraie. Entre socialistes, on discute aussi de la place à laisser au profit.",
    "influences": [
     "ecole-lausanne",
     "marxisme"
@@ -1409,7 +1721,17 @@
    ],
    "raisons": {
     "etats-unis": "Oskar Lange défend le socialisme de marché aux États-Unis, où il enseigne à Chicago jusqu'en 1945."
-   }
+   },
+   "sources": [
+    {
+     "texte": "The Concise Encyclopedia of Economics (Econlib), « Oskar Ryszard Lange » (en anglais)",
+     "url": "https://www.econlib.org/library/Enc/bios/Lange.html"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Socialism », par Pablo Gilabert, Martin O'Neill (en anglais)",
+     "url": "https://plato.stanford.edu/entries/socialism/"
+    }
+   ]
   },
   {
    "id": "theorie-dependance",
@@ -1443,13 +1765,24 @@
     "La déconnexion des pays du Sud (Amin)",
     "L'économie-monde capitaliste (Wallerstein, 1974)"
    ],
+   "debat": "Le retard vient-il du dehors ou du dedans ? Ses critiques reprochent à la théorie d'être trop générale et d'oublier la part des élites locales. La réussite des « dragons » d'Asie, tournés vers l'exportation, lui est souvent opposée.",
    "influences": [
     "structuralisme-cepal",
     "marxisme",
     "pionniers-developpement"
    ],
    "oppositions": [],
-   "wiki": "Théorie de la dépendance"
+   "wiki": "Théorie de la dépendance",
+   "sources": [
+    {
+     "texte": "The History of Economic Thought, « Development Economics » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/develop.htm"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Tiers-monde »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/tiers-monde/97289"
+    }
+   ]
   },
   {
    "id": "oikonomia-grecque",
@@ -1477,6 +1810,7 @@
     "Valeur d'usage et valeur d'échange (Aristote)",
     "La condamnation de la chrématistique et de l'intérêt, « argent né de l'argent »"
    ],
+   "debat": "Les Grecs pensaient-ils l'économie ? Moses Finley a soutenu que non : ils réglaient la vie de la maison, sans voir dans les échanges un domaine à part. D'autres relèvent chez Aristote une vraie réflexion sur le marché, la monnaie et le juste prix.",
    "influences": [
     "socratisme"
    ],
@@ -1487,7 +1821,17 @@
    ],
    "raisons": {
     "socratisme": "Xénophon, disciple de Socrate, fait dialoguer son maître sur la conduite d'un domaine (L'Économique)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "The History of Economic Thought, « The Ancients » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/ancients.htm"
+    },
+    {
+     "texte": "Moses I. Finley, L'Économie antique, Minuit, 1975",
+     "url": "https://en.wikipedia.org/wiki/The_Ancient_Economy"
+    }
+   ]
   },
   {
    "id": "arthashastra",
@@ -1515,6 +1859,7 @@
     "Le contrôle des marchés, des prix, des poids et des mesures",
     "Des greniers publics contre la famine"
    ],
+   "debat": "Un auteur ou plusieurs ? La tradition l'attribue au ministre du premier empereur maurya, vers 300 av. J.-C. En comparant le style des livres, Thomas Trautmann y a reconnu plusieurs mains ; beaucoup de spécialistes datent le texte de siècles plus récents.",
    "influences": [],
    "oppositions": [],
    "wiki": "Arthashastra",
@@ -1523,7 +1868,17 @@
    ],
    "raisons": {
     "empire-maurya": "La tradition attribue le traité à Kautilya, ministre de Chandragupta ; le texte est remanié jusqu'aux premiers siècles de notre ère."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Arthaśāstra », par Charles Malamoud",
+     "url": "https://www.universalis.fr/encyclopedie/arthasastra/"
+    },
+    {
+     "texte": "Thomas R. Trautmann, The Structure and Composition of the Kauṭilīya Arthaśāstra, thèse, SOAS, 1968 (en anglais)",
+     "url": "https://eprints.soas.ac.uk/29462"
+    }
+   ]
   },
   {
    "id": "pensee-economique-chinoise",
@@ -1556,19 +1911,20 @@
      "lon": 114.307
     }
    ],
-   "resume": "Le Guanzi, recueil placé sous le nom de Guan Zhong, ministre de l'État de Qi, veut que l'État achète les grains quand ils abondent et les revende en disette pour tenir les prix. Sous les Han, le ministre Sang Hongyang instaure les monopoles du sel et du fer ; le débat de 81 av. J.-C. l'oppose aux lettrés confucéens, partisans de la frugalité et du commerce privé. La querelle renaît au XIe siècle avec les réformes de Wang Anshi.",
+   "resume": "Le Guanzi, recueil placé sous le nom de Guan Zhong, ministre de l'État de Qi, veut que l'État achète les grains quand ils abondent et les revende en disette pour tenir les prix. Sous les Han, le ministre Sang Hongyang instaure les monopoles du sel et du fer ; le débat de 81 av. J.-C. l'oppose aux lettrés confucéens, partisans de la frugalité et du commerce privé. La querelle renaît au XIᵉ siècle avec les réformes de Wang Anshi.",
    "idees": [
     "Le « léger et le lourd » : l'État achète bon marché et revend cher pour tenir les prix",
     "Des greniers publics pour régulariser les cours du grain",
     "Les monopoles d'État du sel, du fer et de l'alcool",
     "Le débat entre l'État marchand des légistes et la vertu frugale des confucéens"
    ],
+   "debat": "Le Guanzi est-il de Guan Zhong ? Non : c'est un recueil d'essais anonymes, écrits du IVᵉ au IIᵉ siècle av. J.-C. Mais les savants divergent sur la date de chaque chapitre : certains ne dateraient que des Han.",
    "influences": [
     "legisme",
     "confucianisme"
    ],
    "oppositions": [],
-   "wiki": "Guanzi",
+   "wiki": "Histoire de la pensée économique dans la Chine ancienne",
    "berceaux": [
     "zhou"
    ],
@@ -1580,7 +1936,17 @@
     "legisme": "Pour Shang Yang, l'économie sert la puissance : une agriculture prospère, une armée forte.",
     "confucianisme": "En 81 av. J.-C., des lettrés confucéens réclament à la cour des Han la fin des monopoles du sel et du fer.",
     "song": "À partir de 1069, le ministre Wang Anshi crée des prêts d'État aux paysans et réforme l'impôt."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Legalism in Chinese Philosophy », par Yuri Pines (en anglais)",
+     "url": "https://plato.stanford.edu/entries/chinese-legalism/"
+    },
+    {
+     "texte": "W. Allyn Rickett, Guanzi: Political, Economic, and Philosophical Essays from Early China, Princeton University Press, 1985-1998 (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Guanzi_(text)"
+    }
+   ]
   },
   {
    "id": "pensee-economique-islamique",
@@ -1621,6 +1987,7 @@
     "Trop d'impôt tue l'impôt : les recettes baissent quand les taux montent",
     "La monnaie de cuivre, cause de la hausse des prix (al-Maqrizi)"
    ],
+   "debat": "Joseph Schumpeter voyait un « grand vide » de cinq siècles entre les Grecs et Thomas d'Aquin : des historiens comme S. M. Ghazanfar y placent au contraire les auteurs musulmans. Faire d'Ibn Khaldoun le père de l'économie moderne reste discuté.",
    "influences": [],
    "oppositions": [],
    "wiki": "Ibn Khaldoun",
@@ -1632,7 +1999,17 @@
    ],
    "raisons": {
     "mamelouks": "Au Caire, Ibn Khaldoun finit sa vie comme juge et al-Maqrizi étudie l'inflation."
-   }
+   },
+   "sources": [
+    {
+     "texte": "The History of Economic Thought, « Islamic Economics » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/islamic.htm"
+    },
+    {
+     "texte": "S. M. Ghazanfar (dir.), Medieval Islamic Economic Thought: Filling the « Great Gap » in European Economics, RoutledgeCurzon, 2003 (en anglais)",
+     "url": "https://cambridge.org/core/journals/journal-of-the-history-of-economic-thought/article/s-m-ghazanfar-ed-medieval-islamic-economic-thought-filling-the-great-gap-in-european-economics-london-and-new-york-routledgecurzon-2003-pp-xv-284-isbn-0415297788/A3EC14AD8BF8ED5959DD8CD5BCE00563"
+    }
+   ]
   },
   {
    "id": "scolastique-economique",
@@ -1672,6 +2049,7 @@
     "Une valeur liée à l'utilité, à la rareté et au désir (Olivi)",
     "La monnaie appartient à la communauté : contre les mutations monétaires (Oresme)"
    ],
+   "debat": "Le juste prix était-il le prix du marché ? R. H. Tawney l'a cru fondé sur le coût du travail et des matières ; en 1958, Raymond de Roover a soutenu que, pour la plupart des scolastiques, c'était le prix courant, sauf si l'autorité en fixait un autre.",
    "influences": [
     "oikonomia-grecque",
     "aristotelisme",
@@ -1686,7 +2064,17 @@
     "aristotelisme": "Thomas d'Aquin reprend à Aristote la justice dans les échanges et la condamnation de l'usure.",
     "scolastique": "Le juste prix et l'usure sont des questions de théologiens.",
     "royaume-france": "Thomas d'Aquin enseigne à Paris quand il traite du juste prix et de l'usure."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Raymond de Roover, « The Concept of the Just Price: Theory and Economic Policy », The Journal of Economic History, 1958 (en anglais)",
+     "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/concept-of-the-just-price-theory-and-economic-policy/12B1813EB9C22BCD6448A4970DB005A4"
+    },
+    {
+     "texte": "The History of Economic Thought, « The Ancients » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/ancients.htm"
+    }
+   ]
   },
   {
    "id": "pionniers-developpement",
@@ -1720,6 +2108,7 @@
     "L'économie duale : un secteur moderne nourri par la main-d'œuvre agricole (Lewis, 1954)",
     "Les effets d'entraînement en amont et en aval (Hirschman)"
    ],
+   "debat": "Faut-il investir partout à la fois ou dans quelques secteurs ? Ragnar Nurkse et Paul Rosenstein-Rodan défendent la « croissance équilibrée », Albert Hirschman les déséquilibres qui entraînent le reste. On leur reproche surtout d'avoir confondu développement et croissance.",
    "influences": [
     "keynesianisme"
    ],
@@ -1727,6 +2116,16 @@
    "wiki": "Économie du développement",
    "berceaux": [
     "empire-britannique"
+   ],
+   "sources": [
+    {
+     "texte": "The History of Economic Thought, « Development Economics » (en anglais)",
+     "url": "https://www.hetwebsite.net/het/schools/develop.htm"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Développement économique, notion de », par Emmanuelle Bénicourt",
+     "url": "https://www.universalis.fr/encyclopedie/developpement-economique-notion-de/"
+    }
    ]
   },
   {
@@ -1756,6 +2155,7 @@
     "Une économie de la permanence, à l'image de la nature (Kumarappa)",
     "La tutelle : le riche n'est que le gérant de sa fortune"
    ],
+   "debat": "Programme sérieux ou rêve du passé ? Socialistes et marxistes l'ont jugée tournée vers un village idéal, et l'Inde indépendante a choisi l'industrie lourde. Des historiens la relisent aujourd'hui comme une pensée de l'autonomie et de la nature.",
    "influences": [
     "anticolonialisme"
    ],
@@ -1767,7 +2167,13 @@
    "raisons": {
     "anticolonialisme": "Le rouet et le village sont les armes économiques de la lutte pour l'indépendance.",
     "inde-britannique": "Gandhi oppose le rouet et le tissu fait au village aux cotonnades venues d'Angleterre."
-   }
+   },
+   "sources": [
+    {
+     "texte": "« Gandhian economics revisited », Business Standard, 2016, sur le livre de V. M. Govindu et D. Malghan, The Web of Freedom (en anglais)",
+     "url": "https://www.business-standard.com/article/beyond-business/gandhian-economics-revisited-116101901346_1.html"
+    }
+   ]
   },
   {
    "id": "etat-developpeur",
@@ -1801,6 +2207,7 @@
     "Le vol d'oies sauvages : imiter, puis monter en gamme (Akamatsu)",
     "« Retirer l'échelle » : les pays riches refusent aux pauvres les politiques qui les ont enrichis (Chang)"
    ],
+   "debat": "À qui revient le « miracle » asiatique ? Chalmers Johnson, Alice Amsden et Robert Wade l'attribuent à des administrations qui guident l'industrie ; la Banque mondiale, en 1993, insistait plutôt sur l'épargne, l'école et l'exportation.",
    "influences": [
     "ecole-historique-allemande",
     "japon-imperial"
@@ -1812,7 +2219,17 @@
    "raisons": {
     "japon-imperial": "Le politologue Chalmers Johnson fait remonter la politique industrielle japonaise aux années 1920 et à la guerre.",
     "neoliberalisme": "L'État développeur guide l'industrie, quand le néolibéralisme laisse faire le marché."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stephan Haggard, Developmental States, Cambridge University Press, 2018 (en anglais)",
+     "url": "https://www.cambridge.org/core/books/developmental-states/1C537B3DBDDA2F1674C4C6F34E90B600"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Dragons asiatiques »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/Dragons_asiatiques/179197"
+    }
+   ]
   },
   {
    "id": "ujamaa",
@@ -1852,6 +2269,7 @@
     "Les villages ujamaa : produire et vivre en commun",
     "Nationaliser les grandes entreprises et les banques"
    ],
+   "debat": "Échec d'une idée ou d'une méthode ? D'abord volontaire, le regroupement en villages devient forcé dans les années 1970. James C. Scott y voit l'exemple d'un plan imposé d'en haut ; d'autres soulignent les progrès de l'école et de l'unité du pays.",
    "influences": [
     "anticolonialisme",
     "marxisme",
@@ -1862,7 +2280,17 @@
    "raisons": {
     "anticolonialisme": "Après l'indépendance, la Tanzanie de Nyerere cherche une voie qui ne soit ni coloniale, ni soviétique.",
     "cites-swahilies": "Le mot ujamaa, qui dit la famille élargie, vient du swahili, dont Nyerere fait une langue officielle."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Tanzanie »",
+     "url": "https://www.larousse.fr/encyclopedie/pays/Tanzanie/145955"
+    },
+    {
+     "texte": "James C. Scott, L'Œil de l'État. Moderniser, uniformiser, détruire, La Découverte, 2021 (édition anglaise de 1998)",
+     "url": "https://legrandcontinent.eu/fr/2021/01/30/loeil-de-james-scott/"
+    }
+   ]
   },
   {
    "id": "developpement-humain",
@@ -1896,20 +2324,27 @@
     "L'IDH : revenu, espérance de vie et instruction",
     "Les famines viennent moins du manque de nourriture que de la perte des moyens d'y accéder (Sen, 1981)"
    ],
+   "debat": "Faut-il dresser la liste des libertés qui comptent ? Martha Nussbaum en propose une, valable partout ; Amartya Sen préfère la laisser à la discussion de chaque société. On craint d'un côté le flou, de l'autre une morale imposée.",
    "influences": [
     "liberalisme-egalitaire",
     "pionniers-developpement",
     "aristotelisme"
    ],
    "oppositions": [],
-   "wiki": "Approche par les capabilités",
+   "wiki": "Capabilité",
    "foyers": [
     "etats-unis"
    ],
    "raisons": {
     "liberalisme-egalitaire": "Amartya Sen discute Rawls : l'égalité porte sur ce que chacun peut réellement faire.",
     "aristotelisme": "Martha Nussbaum part d'Aristote : que faut-il à une vie pleinement humaine ?"
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « The Capability Approach », par Ingrid Robeyns, Morten Fibieger Byskov (en anglais)",
+     "url": "https://plato.stanford.edu/entries/capability-approach/"
+    }
+   ]
   },
   {
    "id": "microcredit",
@@ -1943,9 +2378,20 @@
     "Prêter d'abord aux femmes",
     "L'entreprise sociale, qui sert un but plutôt que le profit"
    ],
+   "debat": "Fait-il sortir de la pauvreté ? Des essais menés dans six pays, publiés en 2015, trouvent des effets positifs mais modestes, qui ne transforment pas les vies. Ses critiques craignent aussi le surendettement des familles.",
    "influences": [],
    "oppositions": [],
-   "wiki": "Microcrédit"
+   "wiki": "Microcrédit",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Microcrédit », par Marie Godquin, Solène Morvant-Roux",
+     "url": "https://www.universalis.fr/encyclopedie/microcredit/"
+    },
+    {
+     "texte": "Abhijit Banerjee, Dean Karlan et Jonathan Zinman, « Six Randomized Evaluations of Microcredit: Introduction and Further Steps », American Economic Journal: Applied Economics, 2015 (en anglais)",
+     "url": "https://dspace.mit.edu/handle/1721.1/95940"
+    }
+   ]
   }
  ],
  "personnes": [

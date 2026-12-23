@@ -1,6 +1,6 @@
 // Vérifie le corpus réuni (tous les fichiers de data/, ou un seul fichier donné en argument) :
 // identifiants uniques et valides, références existantes, dates cohérentes, couleurs par domaine, œuvres en double,
-// et les autres noms de la recherche (noms.json).
+// débats et sources de chaque courant, et les autres noms de la recherche (noms.json).
 const fs = require('fs');
 const path = require('path');
 const { loadCorpus } = require('./corpus');
@@ -137,6 +137,22 @@ for (const r of d.evenements) if (r.fin != null && r.fin < r.debut) err(`événe
     }
     for (const x of inf) { const o = byId.get(x); if (o && o.debut > (c.fin ?? Infinity)) err(`courant ${c.id} (${dates(c)}) influencé par ${x} (${dates(o)}), qui n'existe pas encore`); }
     for (const x of [...inf, ...opp]) { const o = byId.get(x); if (o && dom(o) !== dom(c) && !c.raisons?.[x]) console.log('NOTE', c.id, '/', x, ': lien entre deux domaines sans raison'); }
+  }
+}
+// Ce qui est débattu, et les sources : chaque courant a l'un et l'autre. L'adresse d'une source est facultative.
+for (const c of d.courants) {
+  if (!c.nom) continue; // complément d'une fiche tenue dans un autre fichier
+  typed('courant', c, ['debat'], 'string');
+  const t = typeof c.debat === 'string' ? c.debat.trim() : '';
+  if (!t) err(`courant ${c.id}: rien sur ce qui est débattu`);
+  else if (t.length < 60 || t.length > 330) console.log('NOTE', c.id, ':', t.length, 'caractères pour ce qui est débattu (60 à 330 attendus)');
+  if (!Array.isArray(c.sources) || !c.sources.length) { err(`courant ${c.id}: aucune source`); continue; }
+  const lus = new Set();
+  for (const s of c.sources) {
+    if (!s || typeof s.texte !== 'string' || !s.texte.trim()) { err(`courant ${c.id}: source sans référence`); continue; }
+    if (s.url != null && !(typeof s.url === 'string' && /^https?:\/\/[^\s"<>]+$/i.test(s.url))) err(`courant ${c.id}: adresse de source mal écrite ${s.url}`);
+    for (const x of Object.keys(s)) if (x !== 'texte' && x !== 'url') err(`courant ${c.id}: champ de source inconnu ${x}`);
+    for (const x of [s.texte, s.url].filter(Boolean)) { if (lus.has(x)) err(`courant ${c.id}: source en double ${x}`); lus.add(x); }
   }
 }
 // Courants sans figure ni œuvre

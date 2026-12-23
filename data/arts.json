@@ -84,9 +84,20 @@
     "Pigments minéraux et charbon, appliqués au doigt, au tampon ou soufflés",
     "Le sens reste débattu : magie de la chasse, chamanisme, récits mythiques"
    ],
+   "debat": "Que voulaient dire ces images ? La « magie de la chasse » ne convainc plus : on y voit rarement les animaux que l'on mangeait. Jean Clottes et David Lewis-Williams parlent de visions de chamanes, une idée très contestée. Des peintures d'Espagne sont-elles de Néandertal ? On en discute.",
    "influences": [],
    "oppositions": [],
-   "wiki": "Art pariétal"
+   "wiki": "Art pariétal",
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Art pariétal »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/art_pari%C3%A9tal/77042"
+    },
+    {
+     "texte": "Jean Clottes et David Lewis-Williams, Les Chamanes de la préhistoire, Seuil, 1996",
+     "url": "https://bibliotheques.paris.fr/2019/doc/SYRACUSE/101848"
+    }
+   ]
   },
   {
    "id": "peinture-egyptienne",
@@ -125,6 +136,7 @@
     "Hiérarchie des tailles : le pharaon ou le défunt domine la scène",
     "Des couleurs symboliques : le vert de la renaissance, le noir du limon fertile, l'or de la chair des dieux"
    ],
+   "debat": "Était-ce de l'art ? Ces images devaient agir par magie pour le mort, non être admirées, et beaucoup restaient enfermées dans la tombe. L'œil de face sur un visage de profil n'est pas une maladresse : on montrait chaque partie sous son aspect le plus clair.",
    "influences": [],
    "oppositions": [],
    "wiki": "Peinture de l'Égypte antique",
@@ -135,6 +147,16 @@
     "egypte-moyen-empire",
     "egypte-nouvel-empire",
     "egypte-ptolemaique"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Égypte : art de l'Égypte ancienne »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/%C3%89gypte_art_de_l%C3%89gypte_ancienne/187009"
+    },
+    {
+     "texte": "Heinrich Schäfer, Principles of Egyptian Art, Clarendon Press, 1974 (en anglais ; édition allemande de 1919)",
+     "url": "https://www.cambridge.org/core/journals/antiquaries-journal/article/principles-of-egyptian-art-by-heinrich-schafer-edited-with-an-epilogue-by-emma-brunnertraut-translated-and-edited-with-an-introduction-by-john-baines-235-15-cm-pp-470-109-pls-330-figs-oxford-clarendon-press-1974-10oo/3F2F4565C9AD9CCF96A9DD6E68C4AB6C"
+    }
    ]
   },
   {
@@ -193,6 +215,7 @@
     "Les quatre styles pompéiens, du faux marbre aux architectures fictives",
     "Portraits du Fayoum : des visages individuels peints à la cire"
    ],
+   "debat": "Les fresques romaines copient-elles des chefs-d'œuvre grecs perdus ? On l'a longtemps pensé ; on souligne aujourd'hui la liberté des ateliers romains. Depuis 1977, les tombes royales de Macédoine montrent enfin de grandes peintures grecques originales.",
    "influences": [
     "peinture-egyptienne"
    ],
@@ -208,7 +231,17 @@
    ],
    "raisons": {
     "etrusques": "Les tombes peintes de Tarquinia comptent parmi les rares ensembles conservés d'avant l'époque romaine."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Vergina »",
+     "url": "https://www.larousse.fr/encyclopedie/ville/Vergina/183655"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Pompéi »",
+     "url": "https://www.larousse.fr/encyclopedie/ville/Pomp%C3%A9i/138675"
+    }
+   ]
   },
   {
    "id": "art-byzantin",
@@ -252,6 +285,7 @@
     "Iconoclasme (726-843) : faut-il représenter le divin ?",
     "Transmission à l'art russe : Théophane le Grec, Roublev"
    ],
+   "debat": "Un art figé ? Les historiens y distinguent au contraire des styles et des retours à l'antique. Autre débat, les deux crises où l'Empire interdit les images : Leslie Brubaker pense que les destructions furent moins massives que ne l'ont écrit les vainqueurs.",
    "influences": [
     "peinture-antique",
     "patristique"
@@ -274,7 +308,17 @@
     "omeyyades-cordoue": "L'empereur Nicéphore II envoie des mosaïstes décorer le mihrab de Cordoue, vers 965.",
     "rus-de-kiev": "La cathédrale Sainte-Sophie de Kiev se couvre de mosaïques et de fresques au XIᵉ siècle.",
     "republique-venise": "La basilique Saint-Marc suit le modèle des églises de Constantinople."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Empire byzantin : art et architecture byzantins »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/Empire_byzantin_art_et_architecture_byzantins/187701"
+    },
+    {
+     "texte": "Leslie Brubaker, Inventing Byzantine Iconoclasm, Bristol Classical Press, 2012 (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Leslie_Brubaker"
+    }
+   ]
   },
   {
    "id": "peinture-gothique",
@@ -332,6 +376,7 @@
     "L'enluminure des livres d'heures pour les princes",
     "Gothique international : élégance des lignes, luxe des couleurs, détail observé"
    ],
+   "debat": "Giotto a-t-il peint la vie de saint François à Assise ? La tradition le dit, et beaucoup d'Italiens la suivent ; d'autres historiens, surtout anglais et américains, y voient d'autres mains. Tout le récit des débuts de la peinture moderne en dépend.",
    "influences": [
     "art-byzantin"
    ],
@@ -342,7 +387,17 @@
    ],
    "raisons": {
     "royaume-france": "Les frères de Limbourg peignent les Très Riches Heures pour le duc de Berry, vers 1411-1416."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Giotto (1266 env.-1337) », par Daniel Russo",
+     "url": "https://www.universalis.fr/encyclopedie/giotto/"
+    },
+    {
+     "texte": "Larousse, Dictionnaire de la peinture, « Giotto »",
+     "url": "https://www.larousse.fr/encyclopedie/peinture/Giotto/152356"
+    }
+   ]
   },
   {
    "id": "primitifs-flamands",
@@ -394,6 +449,7 @@
     "Le symbolisme caché dans les objets du quotidien",
     "Le portrait bourgeois, pour une clientèle marchande"
    ],
+   "debat": "Les objets du quotidien cachent-ils un sens ? Erwin Panofsky y lisait en 1953 un « symbolisme déguisé », que beaucoup jugent aujourd'hui trop systématique. Et Van Eyck n'a pas inventé la peinture à l'huile, comme on l'a cru : il l'a portée à sa perfection.",
    "influences": [
     "peinture-gothique"
    ],
@@ -406,7 +462,21 @@
    "raisons": {
     "royaume-france": "Bruges et Gand sont en Flandre, que le duc de Bourgogne tient du roi de France.",
     "saint-empire": "Bruxelles et Bois-le-Duc sont en Brabant, terre d'Empire."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la peinture, « Les primitifs »",
+     "url": "https://www.larousse.fr/encyclopedie/peinture/les_primitifs/153968"
+    },
+    {
+     "texte": "Erwin Panofsky, Les Primitifs flamands, Hazan, 1992 (édition anglaise de 1953)",
+     "url": "https://bibliotheques.paris.fr/2017/doc/SYRACUSE/424329"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Van Eyck (Hubert et Jan) : une technique maîtrisée », par Jean-Pierre Cuzin",
+     "url": "https://www.universalis.fr/encyclopedie/j-van-eyck-h-et/4-une-technique-maitrisee/"
+    }
+   ]
   },
   {
    "id": "premiere-renaissance",
@@ -446,6 +516,7 @@
     "L'humanisme en peinture : l'homme au centre",
     "Le mécénat des Médicis et des cours princières"
    ],
+   "debat": "Une vraie rupture ? Jacob Burckhardt y voyait, en 1860, la naissance de l'homme moderne. Les médiévistes rappellent que le Moyen Âge avait connu d'autres « renaissances » ; Erwin Panofsky les admet, mais tient celle-ci pour différente par nature.",
    "influences": [
     "peinture-gothique",
     "platonisme-renaissance"
@@ -454,7 +525,17 @@
    "wiki": "Quattrocento",
    "raisons": {
     "platonisme-renaissance": "Botticelli fréquente les Médicis et le cercle de Marsile Ficin ; on lit souvent Le Printemps à cette lumière."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Renaissance »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/Renaissance/184289"
+    },
+    {
+     "texte": "Erwin Panofsky, La Renaissance et ses avant-courriers dans l'art d'Occident, Flammarion, 1976",
+     "url": "https://nantilus.univ-nantes.fr/vufind/Record/in00000056268?sid=987496"
+    }
+   ]
   },
   {
    "id": "haute-renaissance",
@@ -498,6 +579,7 @@
     "L'harmonie de Raphaël, modèle académique pour trois siècles",
     "Venise : la couleur (colorito) face au dessin florentin (disegno)"
    ],
+   "debat": "Faut-il restaurer Michel-Ange ? Le nettoyage de la chapelle Sixtine, dans les années 1980 et 1990, a révélé des couleurs vives : redécouverte pour les uns, décapage pour d'autres, comme James Beck. L'idée d'un « sommet » de l'art, elle, vient de Vasari, admirateur du peintre.",
    "influences": [
     "premiere-renaissance",
     "primitifs-flamands"
@@ -510,7 +592,17 @@
    ],
    "raisons": {
     "royaume-france": "Invité par François Iᵉʳ, Léonard de Vinci passe ses dernières années à Amboise (1516-1519)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Chapelle Sixtine »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/chapelle_Sixtine/144517"
+    },
+    {
+     "texte": "James Beck et Michael Daley, Art Restoration: The Culture, the Business and the Scandal, John Murray, 1993 (en anglais)",
+     "url": "https://www.nybooks.com/articles/1993/11/18/restoration-or-ruination/"
+    }
+   ]
   },
   {
    "id": "renaissance-nordique",
@@ -556,6 +648,7 @@
     "La Réforme raréfie les images dans les églises protestantes",
     "Bruegel : paysages et scènes paysannes à hauteur d'homme"
    ],
+   "debat": "Renaissance ou fin du Moyen Âge ? Johan Huizinga décrivait plutôt, dans ces pays, l'« automne » d'un monde. Bruegel divise aussi : on en a fait un humaniste savant, ou un simple peintre des paysans. Les preuves manquent pour trancher.",
    "influences": [
     "primitifs-flamands",
     "haute-renaissance"
@@ -570,7 +663,17 @@
    ],
    "raisons": {
     "royaume-angleterre": "Holbein devient le peintre du roi Henri VIII."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la peinture, « Les Bruegel »",
+     "url": "https://www.larousse.fr/encyclopedie/peinture/les_Bruegel/151325"
+    },
+    {
+     "texte": "Johan Huizinga, L'Automne du Moyen Âge, Payot, 1975 (édition néerlandaise de 1919)",
+     "url": "https://cir.nii.ac.jp/crid/1130282269415927168?lang=en"
+    }
+   ]
   },
   {
    "id": "manierisme",
@@ -622,6 +725,7 @@
     "Un art de cour, raffiné et érudit",
     "Le Greco : des corps de flamme tendus vers le ciel"
    ],
+   "debat": "Art de crise ou art de cour ? Méprisé longtemps comme une imitation affectée, il est réhabilité au XXᵉ siècle. On y a lu l'angoisse d'un monde bousculé par la Réforme ; John Shearman y voit l'idéal raffiné des courtisans. Le mot, étendu à tout, perd de son sens.",
    "influences": [
     "haute-renaissance"
    ],
@@ -634,7 +738,17 @@
    "raisons": {
     "royaume-france": "Rosso et Primatice décorent le château de Fontainebleau pour François Iᵉʳ.",
     "empire-espagnol": "Le Greco s'installe à Tolède en 1577."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Maniérisme », par Sylvie Béguin, Marie-Alice Debout",
+     "url": "https://www.universalis.fr/encyclopedie/manierisme/"
+    },
+    {
+     "texte": "John Shearman, Mannerism, Penguin, 1967 (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/John_Shearman"
+    }
+   ]
   },
   {
    "id": "peinture-baroque",
@@ -679,6 +793,7 @@
     "L'art au service de la foi catholique et du pouvoir des rois",
     "Le caravagisme se répand dans toute l'Europe"
    ],
+   "debat": "Le mot n'est pas de l'époque : il servit d'abord à se moquer. Heinrich Wölfflin en a fait, en 1915, l'exact contraire du classique. On discute encore son lien avec la Contre-Réforme : le même art a servi les papes, les rois et des princes protestants.",
    "influences": [
     "manierisme",
     "haute-renaissance"
@@ -690,7 +805,17 @@
    ],
    "raisons": {
     "empire-espagnol": "Vélasquez est peintre du roi à Madrid ; Rubens travaille à Anvers, alors sous domination espagnole."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « L'art baroque »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/l_art_baroque/25737"
+    },
+    {
+     "texte": "Heinrich Wölfflin, Principes fondamentaux de l'histoire de l'art, 1915",
+     "url": "https://en.wikipedia.org/wiki/Heinrich_W%C3%B6lfflin"
+    }
+   ]
   },
   {
    "id": "siecle-or-neerlandais",
@@ -736,19 +861,30 @@
     "Vanités : le rappel de la mort au cœur de la prospérité",
     "La lumière douce et l'intimité des intérieurs"
    ],
+   "debat": "Y a-t-il une morale cachée dans ces scènes de tous les jours ? Eddy de Jongh les lit comme des énigmes à déchiffrer ; Svetlana Alpers, en 1983, y voit surtout le plaisir de décrire le monde visible. L'expression « siècle d'or » est elle-même critiquée.",
    "influences": [
     "peinture-baroque",
     "renaissance-nordique",
     "moghols"
    ],
    "oppositions": [],
-   "wiki": "Peinture néerlandaise du siècle d'or",
+   "wiki": "Âge d'or de la peinture néerlandaise",
    "berceaux": [
     "provinces-unies"
    ],
    "raisons": {
     "moghols": "Rembrandt copie une vingtaine de miniatures mogholes, vers 1650."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la peinture, « Johannes Vermeer »",
+     "url": "https://www.larousse.fr/encyclopedie/peinture/Johannes_Vermeer/154795"
+    },
+    {
+     "texte": "Svetlana Alpers, L'Art de dépeindre. La peinture hollandaise au XVIIᵉ siècle, Gallimard, 1990",
+     "url": "https://assets.erudit.tech/fr/revues/va/1992-v37-n147-va1148459/53662ac.pdf"
+    }
+   ]
   },
   {
    "id": "peinture-classique",
@@ -788,6 +924,7 @@
     "Le paysage composé, idéal et antique",
     "L'Académie royale de peinture et de sculpture (1648) fixe des règles"
    ],
+   "debat": "Le dessin ou la couleur ? À partir de 1671, la querelle du coloris oppose à l'Académie les partisans de Poussin et ceux de Rubens, défendus par Roger de Piles. Quant au mot « classicisme », il ne s'impose qu'au XIXᵉ siècle : l'opposition au baroque est en partie reconstruite.",
    "influences": [
     "haute-renaissance",
     "peinture-baroque",
@@ -800,7 +937,17 @@
    ],
    "raisons": {
     "absolutisme": "Charles Le Brun, premier peintre de Louis XIV, dirige le décor de Versailles."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Querelle entre rubénistes et poussinistes », par Guy Belouet",
+     "url": "https://www.universalis.fr/encyclopedie/querelle-entre-rubenistes-et-poussinistes/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Classicisme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/classicisme/34375"
+    }
+   ]
   },
   {
    "id": "ukiyo-e",
@@ -834,6 +981,7 @@
     "Du monde des plaisirs au paysage de voyage",
     "Le japonisme influence Monet, Van Gogh, Degas et l'Art nouveau"
    ],
+   "debat": "Grand art ou marchandise ? Le Japon trouvait ces images vulgaires, et c'est l'Occident qui en fit des chefs-d'œuvre : jamais artiste, dit-on de Hokusai, ne fut plus admiré au loin et plus contesté chez lui. L'identité de Sharaku, actif dix mois à peine, reste discutée.",
    "influences": [],
    "oppositions": [],
    "wiki": "Ukiyo-e",
@@ -842,6 +990,16 @@
    ],
    "foyers": [
     "japon-imperial"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Hokusai Katsushika (1760-1849) », par Chantal Kozyreff",
+     "url": "https://www.universalis.fr/encyclopedie/hokusai/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Tōshūsai Sharaku (actif 1794-1795) », par Daisy Lion-Goldschmidt",
+     "url": "https://www.universalis.fr/encyclopedie/sharaku-toshusai-actif-1794-1795/"
+    }
    ]
   },
   {
@@ -882,6 +1040,7 @@
     "Le décor des hôtels particuliers et des palais",
     "Critiqué par les Lumières pour sa frivolité"
    ],
+   "debat": "Fin du baroque ou style à part ? Les savants se partagent depuis les années 1950. Le mot était une moquerie : il garde une réputation de frivolité, que des historiens corrigent en étudiant le goût, les objets et la clientèle de l'époque.",
    "influences": [
     "peinture-baroque",
     "qing"
@@ -901,7 +1060,13 @@
     "qing": "Boucher et les décorateurs mettent à la mode les chinoiseries.",
     "philosophie-des-lumieres": "Diderot reproche à Boucher de tout avoir, « excepté la vérité » (Salon de 1761).",
     "saint-empire": "Tiepolo couvre de fresques la résidence de Wurtzbourg (1750-1753)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Rococo », par Georges Brunel, François H. Dowley, Pierre-Paul Lacas",
+     "url": "https://www.universalis.fr/encyclopedie/rococo/"
+    }
+   ]
   },
   {
    "id": "peinture-neoclassique",
@@ -935,6 +1100,7 @@
     "La ligne et le dessin plutôt que la touche",
     "Un art au service de la Révolution puis de l'Empire"
    ],
+   "debat": "Le Serment des Horaces (1785) annonce-t-il la Révolution ? On l'a lu ainsi après coup. Mais c'est une commande du roi, bien reçue par l'administration ; Thomas Crow pense pourtant qu'une partie du public y vit déjà une peinture d'opposition.",
    "influences": [
     "peinture-classique",
     "peinture-antique",
@@ -953,7 +1119,21 @@
     "rome-republique": "David peint Le Serment des Horaces, tiré des légendes de Rome (1784).",
     "empire-romain": "On fouille Herculanum à partir de 1738 et Pompéi à partir de 1748.",
     "jacobinisme": "David, député jacobin, peint Marat assassiné en 1793."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Le Serment des Horaces »",
+     "url": "https://www.larousse.fr/encyclopedie/oeuvre/le_Serment_des_Horaces/181323"
+    },
+    {
+     "texte": "Thomas Crow, La Peinture et son public à Paris au XVIIIᵉ siècle, Macula, 2000 (édition anglaise de 1985)",
+     "url": "https://bibliotheques-numeriques.defense.gouv.fr/document/5930639a-3003-400f-abbc-b977efae487f"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « La Peinture et son public à Paris au XVIIIᵉ siècle, de Thomas Crow (fiche de lecture) », par Barthélémy Jobert",
+     "url": "https://www.universalis.fr/encyclopedie/la-peinture-et-son-public-a-paris-au-xviiie-siecle/"
+    }
+   ]
   },
   {
    "id": "peinture-romantique",
@@ -999,6 +1179,7 @@
     "L'actualité et l'histoire tragiques comme sujets",
     "L'exotisme et l'Orient rêvé"
    ],
+   "debat": "L'Orient de ces peintres est-il un regard curieux ou dominateur ? Depuis Edward Said, en 1978, et Linda Nochlin, on y lit aussi les rêves d'une Europe conquérante. D'autres défendent en Delacroix un témoin attentif du Maroc, qu'il visita en 1832.",
    "influences": [
     "peinture-baroque",
     "romantisme-litteraire",
@@ -1015,7 +1196,17 @@
    "raisons": {
     "empire-ottoman": "Delacroix peint la guerre d'indépendance des Grecs (Scènes des massacres de Scio, 1824).",
     "empire-espagnol": "Goya peint à Madrid la guerre contre les troupes de Napoléon."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Le romantisme dans l'art »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/le_romantisme_dans_lart/185880"
+    },
+    {
+     "texte": "Linda Nochlin, « The Imaginary Orient », Art in America, 1983 (en anglais)",
+     "url": "https://agorha.inha.fr/ark:/54721/4e1ad5e7-dcd8-4b3e-a784-72ba3d5015de"
+    }
+   ]
   },
   {
    "id": "academisme",
@@ -1049,11 +1240,22 @@
     "Un fini lisse, sans trace de touche",
     "Réhabilité depuis l'ouverture du musée d'Orsay (1986)"
    ],
+   "debat": "Fallait-il les réhabiliter ? Méprisés pendant un siècle, ces peintres reviennent dans les années 1970, puis au musée d'Orsay, en 1986. Justice rendue, ou revanche contre l'art moderne ? Jacques Thuillier se demandait si le mot « pompier » avait seulement un sens.",
    "influences": [
     "peinture-neoclassique"
    ],
    "oppositions": [],
-   "wiki": "Art pompier"
+   "wiki": "Art pompier",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Pompier, art », par Jacques Thuillier",
+     "url": "https://www.universalis.fr/encyclopedie/pompier-art/"
+    },
+    {
+     "texte": "Jacques Thuillier, Peut-on parler d'une peinture « pompier » ?, PUF, 1984",
+     "url": "https://www.centrechastel.sorbonne-universite.fr/print/pdf/node/9560"
+    }
+   ]
   },
   {
    "id": "peinture-realiste",
@@ -1092,6 +1294,7 @@
     "Le paysage peint sur le motif (Barbizon)",
     "Le pavillon du Réalisme de Courbet (1855) : l'artiste expose seul, contre le Salon"
    ],
+   "debat": "Un art politique ? T. J. Clark lie Courbet à la révolution de 1848 ; Michael Fried s'attache plutôt à la place du peintre et du spectateur dans le tableau. Courbet, lui, disait que le titre de réaliste lui avait été imposé.",
    "influences": [
     "peinture-romantique",
     "siecle-or-neerlandais",
@@ -1103,7 +1306,17 @@
    "wiki": "Réalisme (peinture)",
    "raisons": {
     "anarchisme": "Courbet est l'ami de Proudhon, dont il peint le portrait en 1865."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la peinture, « Réalisme »",
+     "url": "https://www.larousse.fr/encyclopedie/peinture/r%C3%A9alisme/154037"
+    },
+    {
+     "texte": "T. J. Clark, Une image du peuple. Gustave Courbet et la révolution de 1848, Presses du réel, 2007 (édition anglaise de 1973)",
+     "url": "https://lespressesdureel.com/EN/ouvrage.php?id=944"
+    }
+   ]
   },
   {
    "id": "impressionnisme",
@@ -1148,6 +1361,7 @@
     "Touches fragmentées, couleurs claires, ombres colorées",
     "La vie moderne : boulevards, gares, loisirs"
    ],
+   "debat": "Des peintres de la seule lumière ? On les a longtemps admirés comme de purs regards. T. J. Clark et Robert Herbert ont montré ce qu'ils disent du Paris moderne, de ses loisirs et de ses classes. Et tout n'était pas peint dehors : Degas préférait l'atelier.",
    "influences": [
     "peinture-realiste",
     "ukiyo-e"
@@ -1155,7 +1369,17 @@
    "oppositions": [
     "academisme"
    ],
-   "wiki": "Impressionnisme"
+   "wiki": "Impressionnisme",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Impressionnisme », par Jean Cassou",
+     "url": "https://www.universalis.fr/encyclopedie/impressionnisme/"
+    },
+    {
+     "texte": "Robert L. Herbert, L'Impressionnisme. Les plaisirs et les jours, Flammarion, 1988",
+     "url": "https://www.nybooks.com/articles/1989/09/28/fleeting-impressionism/"
+    }
+   ]
   },
   {
    "id": "postimpressionnisme",
@@ -1206,12 +1430,23 @@
     "Traiter la nature par le cylindre, la sphère et le cône (Cézanne)",
     "Couleur arbitraire et aplats cernés (Gauguin, Van Gogh)"
    ],
+   "debat": "Un mouvement, vraiment ? Le nom ne s'impose qu'avec l'exposition montée à Londres en 1910 par le critique Roger Fry : ces peintres n'ont jamais formé un groupe. Quant à Gauguin, son Tahiti rêvé est relu aujourd'hui à la lumière de la colonisation.",
    "influences": [
     "impressionnisme",
     "ukiyo-e"
    ],
    "oppositions": [],
-   "wiki": "Postimpressionnisme"
+   "wiki": "Postimpressionnisme",
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la peinture, « Les Nabis »",
+     "url": "https://www.larousse.fr/encyclopedie/peinture/les_Nabis/153546"
+    },
+    {
+     "texte": "« Postimpressionnisme », Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Postimpressionnisme"
+    }
+   ]
   },
   {
    "id": "peinture-symboliste",
@@ -1257,12 +1492,19 @@
     "L'or décoratif et l'œuvre d'art totale (Sécession viennoise)",
     "Munch : l'angoisse moderne mise en image"
    ],
+   "debat": "Impasse littéraire ou source de l'art moderne ? Oublié derrière l'impressionnisme, ce courant est redécouvert à partir des années 1970. Jean-Paul Bouillon met en garde contre l'excès inverse : à y ranger trop d'artistes, la notion risque de se dissoudre.",
    "influences": [
     "peinture-romantique",
     "symbolisme-litteraire"
    ],
    "oppositions": [],
-   "wiki": "Symbolisme (art)"
+   "wiki": "Symbolisme (art)",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Symbolisme - Arts », par Jean-Paul Bouillon",
+     "url": "https://www.universalis.fr/encyclopedie/symbolisme-arts/"
+    }
+   ]
   },
   {
    "id": "fauvisme",
@@ -1295,11 +1537,18 @@
     "L'été 1905 à Collioure : Matisse et Derain",
     "L'expression avant la vraisemblance"
    ],
+   "debat": "Une école ? Pas de manifeste, pas de théorie commune : le nom vient d'une boutade du critique Louis Vauxcelles, au Salon d'automne de 1905. On discute de ce qu'il doit à Van Gogh et à Gauguin, et de ce que Matisse y a seul poursuivi.",
    "influences": [
     "postimpressionnisme"
    ],
    "oppositions": [],
-   "wiki": "Fauvisme"
+   "wiki": "Fauvisme",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Fauvisme », par Michel Hoog",
+     "url": "https://www.universalis.fr/encyclopedie/fauvisme/"
+    }
+   ]
   },
   {
    "id": "expressionnisme",
@@ -1344,6 +1593,7 @@
     "La grande ville, la guerre et l'angoisse moderne",
     "Die Brücke (Dresde, 1905) et Der Blaue Reiter (Munich, 1911)"
    ],
+   "debat": "Des victimes du nazisme, toujours ? Leur art fut déclaré « dégénéré ». Mais Emil Nolde, membre du parti nazi, espérait en être le peintre : une exposition de Berlin a défait sa légende en 2019. Le mot, très large, rassemble aussi des artistes fort différents.",
    "influences": [
     "postimpressionnisme",
     "peinture-symboliste",
@@ -1354,7 +1604,17 @@
    "wiki": "Expressionnisme",
    "raisons": {
     "philosophies-vie": "Le groupe Die Brücke (« Le Pont ») tire son nom d'une phrase du Zarathoustra de Nietzsche."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Expressionnisme », par Jérôme Bindé, Lotte H. Eisner, Lionel Richard",
+     "url": "https://www.universalis.fr/encyclopedie/expressionnisme/"
+    },
+    {
+     "texte": "« Emil Nolde. A German Legend », Nationalgalerie, Berlin, 2019 (en anglais)",
+     "url": "https://www.smb.museum/en/exhibitions/detail/emil-nolde-a-german-legend-the-artist-during-the-nazi-regime/"
+    }
+   ]
   },
   {
    "id": "cubisme",
@@ -1381,11 +1641,22 @@
     "Cubisme analytique (1909-1912), puis synthétique et papiers collés",
     "La fin de l'illusion de la profondeur"
    ],
+   "debat": "Picasso et Braque seuls ? Leur marchand, Daniel-Henry Kahnweiler, a longtemps imposé ce récit ; on a redécouvert depuis les cubistes des Salons, comme Gleizes et Metzinger. La part exacte de l'art africain est un autre sujet de discussion.",
    "influences": [
     "postimpressionnisme"
    ],
    "oppositions": [],
-   "wiki": "Cubisme"
+   "wiki": "Cubisme",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Cubisme », par Georges T. Noszlopy, Paul-Louis Rinuy",
+     "url": "https://www.universalis.fr/encyclopedie/cubisme/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Cubisme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/cubisme/38918"
+    }
+   ]
   },
   {
    "id": "futurisme",
@@ -1424,12 +1695,23 @@
     "Haine du passé, des musées et des académies",
     "Exaltation de la guerre, rapprochement avec le fascisme"
    ],
+   "debat": "Peut-on séparer l'art du fascisme ? Marinetti s'y rallia et le mouvement chercha à en devenir l'art officiel ; d'autres futuristes s'en écartèrent. Ce lien a longtemps fait ignorer les œuvres des années 1920 et 1930, étudiées depuis pour elles-mêmes.",
    "influences": [
     "cubisme",
     "futurisme-litteraire"
    ],
    "oppositions": [],
-   "wiki": "Futurisme"
+   "wiki": "Futurisme",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Futurisme », par Jean-Louis Comolli, Claude Frontisi, Claude Kastler",
+     "url": "https://www.universalis.fr/encyclopedie/futurisme/"
+    },
+    {
+     "texte": "« Futurisme », Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Futurisme"
+    }
+   ]
   },
   {
    "id": "abstraction",
@@ -1480,6 +1762,7 @@
     "Suprématisme : le carré noir, degré zéro de la peinture (1915)",
     "Néoplasticisme : droites, angles droits et couleurs primaires (De Stijl)"
    ],
+   "debat": "Qui fut le premier ? Kandinsky a daté de 1910 une aquarelle que la plupart des historiens placent en 1913. Hilma af Klint peignait sans figures dès 1906. Raphael Rosenberg objecte qu'on en trouve bien avant elle, et que la question du « premier » est mal posée.",
    "influences": [
     "expressionnisme",
     "cubisme",
@@ -1492,7 +1775,17 @@
    ],
    "raisons": {
     "russie-tsars": "Malevitch expose son Carré noir à Petrograd en décembre 1915."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Art abstrait », par Denys Riout",
+     "url": "https://www.universalis.fr/encyclopedie/art-abstrait/"
+    },
+    {
+     "texte": "Raphael Rosenberg, « Hilma af Klint's amimetic images and Kandinsky's abstract art », 2020 (en anglais)",
+     "url": "https://archiv.ub.uni-heidelberg.de/artdok/9351/1/Rosenberg_Hilma_af_Klints_amimetic_images_and_Kandinskys_abstract_art_2020.pdf"
+    }
+   ]
   },
   {
    "id": "dada",
@@ -1537,6 +1830,7 @@
     "Ready-made : l'objet choisi devient œuvre (Duchamp)",
     "Collage, photomontage, poésie sonore"
    ],
+   "debat": "Qui a fait Fontaine, l'urinoir de 1917 ? Quelques auteurs l'attribuent à Elsa von Freytag-Loringhoven, d'après une lettre de Duchamp à sa sœur ; la plupart des spécialistes jugent la preuve insuffisante. Quant au mot « dada », ses fondateurs s'en disputaient l'invention.",
    "influences": [
     "cubisme",
     "futurisme"
@@ -1548,7 +1842,17 @@
    ],
    "raisons": {
     "etats-unis": "Duchamp propose son urinoir, Fontaine, à une exposition de New York en 1917."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Dada », par Henri Béhar, Catherine Vasseur",
+     "url": "https://www.universalis.fr/encyclopedie/dada/"
+    },
+    {
+     "texte": "« Did Duchamp Steal Credit for “The Fountain” from a Woman Artist? », Artnet News, 2023 (en anglais)",
+     "url": "https://news.artnet.com/art-world/duchamp-fountain-dispute-2379304"
+    }
+   ]
   },
   {
    "id": "peinture-surrealiste",
@@ -1587,6 +1891,7 @@
     "Rapprocher des réalités éloignées pour créer le trouble",
     "L'exil à New York pendant la guerre"
    ],
+   "debat": "Une peinture surréaliste est-elle possible ? Pierre Naville le niait dès 1925 ; Breton lui répondit par Le Surréalisme et la Peinture. On a redécouvert depuis les créatrices du groupe, comme Leonora Carrington, longtemps présentées comme de simples muses.",
    "influences": [
     "dada",
     "peinture-symboliste",
@@ -1599,7 +1904,21 @@
    ],
    "raisons": {
     "etats-unis": "Breton, Ernst et Masson s'exilent à New York en 1941."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Surréalisme - Histoire », par Ferdinand Alquié, Pierre Dubrunquez",
+     "url": "https://www.universalis.fr/encyclopedie/surrealisme-histoire/"
+    },
+    {
+     "texte": "Whitney Chadwick, Les Femmes dans le mouvement surréaliste, Chêne, 1986",
+     "url": "https://ci.nii.ac.jp/ncid/BA06995092?l=en"
+    },
+    {
+     "texte": "Antoine Poisson, « D'une “plastique surréaliste” », Fabula, Colloques en ligne",
+     "url": "https://www.fabula.org/colloques/document13999.php"
+    }
+   ]
   },
   {
    "id": "muralisme",
@@ -1638,6 +1957,7 @@
     "Une peinture militante, souvent marxiste",
     "Une influence sur les commandes publiques du New Deal"
    ],
+   "debat": "Art du peuple ou art d'État ? Octavio Paz reprochait à Rivera et à Siqueiros d'avoir donné au gouvernement la légende dont il avait besoin. L'historien David Craven et d'autres répondent que leurs murs critiquaient souvent ce même pouvoir.",
    "influences": [
     "haute-renaissance",
     "marxisme",
@@ -1652,7 +1972,17 @@
     "marxisme": "Rivera et Siqueiros, membres du Parti communiste, peignent la lutte des classes.",
     "azteques": "Rivera peint la capitale aztèque et son marché au Palais national de Mexico (1945).",
     "etats-unis": "Rivera peint les usines automobiles sur les murs du musée de Detroit (1932-1933)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Muralisme », par Claude Fell",
+     "url": "https://www.universalis.fr/encyclopedie/muralisme/"
+    },
+    {
+     "texte": "David Craven, « Recent Literature on Diego Rivera and Mexican Muralism », Latin American Research Review, 2001 (en anglais)",
+     "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/recent-literature-on-diego-rivera-and-mexican-muralism/8C98AB853324E437A612CEEC8CF60C24"
+    }
+   ]
   },
   {
    "id": "expressionnisme-abstrait",
@@ -1680,6 +2010,7 @@
     "Le grand format enveloppe le spectateur",
     "L'héritage de l'automatisme surréaliste"
    ],
+   "debat": "Une arme de la guerre froide ? Eva Cockcroft, en 1974, puis Serge Guilbaut ont montré comment musées et services américains, CIA comprise, l'ont promu face à l'Union soviétique. D'autres rappellent que les peintres l'ignoraient et que leur succès a d'autres causes.",
    "influences": [
     "peinture-surrealiste",
     "abstraction"
@@ -1688,6 +2019,16 @@
    "wiki": "Expressionnisme abstrait",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la peinture, « Expressionnisme abstrait »",
+     "url": "https://www.larousse.fr/encyclopedie/peinture/expressionnisme_abstrait/152103"
+    },
+    {
+     "texte": "Serge Guilbaut, Comment New York vola l'idée d'art moderne, Jacqueline Chambon, 1989",
+     "url": "https://bibliotheques.paris.fr/doc/SYRACUSE/583855"
+    }
    ]
   },
   {
@@ -1721,6 +2062,7 @@
     "L'artiste-star et la Factory de Warhol",
     "Ironie ou célébration de la société de consommation ?"
    ],
+   "debat": "Célébration ou critique de la consommation ? Les artistes britanniques y mettent plus d'ironie ; Warhol, lui, entretenait le doute. Longtemps jugé facile et méprisé des intellectuels, le pop art est aujourd'hui tenu pour l'une des sources de l'art qui a suivi.",
    "influences": [
     "dada"
    ],
@@ -1730,6 +2072,12 @@
    "wiki": "Pop art",
    "foyers": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Pop art », par Bertrand Rougé",
+     "url": "https://www.universalis.fr/encyclopedie/pop-art/"
+    }
    ]
   },
   {
@@ -1775,6 +2123,7 @@
     "De l'illégalité au marché de l'art",
     "Un art éphémère, souvent politique"
    ],
+   "debat": "Art ou vandalisme ? La loi punit souvent ce que les musées exposent et que les ventes s'arrachent. Entré au musée, un art illégal et éphémère perd-il son sens ? On discute aussi de son lieu de naissance : Philadelphie, à la fin des années 1960, avant New York.",
    "influences": [
     "pop-art",
     "expressionnisme-abstrait"
@@ -1783,6 +2132,16 @@
    "wiki": "Art urbain",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Graffiti », par Glen D. Curry, Scott H. Decker, William P. McLean",
+     "url": "https://www.universalis.fr/encyclopedie/graffiti/"
+    },
+    {
+     "texte": "« Art urbain », Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Art_urbain"
+    }
    ]
   },
   {
@@ -1823,9 +2182,20 @@
     "L'Homme-lion : la plus ancienne figure imaginaire connue",
     "Des objets souvent petits, transportables, parfois percés pour être portés"
    ],
+   "debat": "Que représentent les « Vénus » ? On y a longtemps vu des déesses de la fécondité. LeRoy McDermott a proposé en 1996 d'y reconnaître des femmes sculptant leur propre corps, tel qu'elles le voyaient. Rien ne permet de trancher ; même leur nom, moderne, est trompeur.",
    "influences": [],
    "oppositions": [],
-   "wiki": "Art paléolithique"
+   "wiki": "Art paléolithique",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Art préhistorique », par Laurence Denès, Jean-Loïc Le Quellec et al.",
+     "url": "https://www.universalis.fr/encyclopedie/art-prehistorique/"
+    },
+    {
+     "texte": "LeRoy McDermott, « Self-Representation in Upper Paleolithic Female Figurines », Current Anthropology, 1996 (en anglais)",
+     "url": "https://www.journals.uchicago.edu/doi/10.1086/204491"
+    }
+   ]
   },
   {
    "id": "sculpture-neolithique",
@@ -1865,11 +2235,22 @@
     "Figurines de terre cuite des cultures villageoises d'Europe",
     "La sculpture au service des cultes, des ancêtres et de la fertilité"
    ],
+   "debat": "Une Grande Déesse ? Marija Gimbutas l'affirmait d'après les figurines ; ses critiques rappellent que beaucoup sont masculines ou sans sexe. Autre débat : Klaus Schmidt voyait à Göbekli Tepe un temple plus ancien que l'agriculture, E. B. Banning y voit peut-être des maisons.",
    "influences": [
     "sculpture-paleolithique"
    ],
    "oppositions": [],
-   "wiki": "Néolithique"
+   "wiki": "Néolithique",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Néolithique », par Jean Vaquer",
+     "url": "https://www.universalis.fr/encyclopedie/neolithique/"
+    },
+    {
+     "texte": "E. B. Banning, « So Fair a House: Göbekli Tepe and the Identification of Temples », Current Anthropology, 2011 (en anglais)",
+     "url": "https://www.journals.uchicago.edu/doi/10.1086/661207"
+    }
+   ]
   },
   {
    "id": "sculpture-mesopotamienne",
@@ -1914,11 +2295,12 @@
     "Lamassu : taureaux ailés à tête humaine, gardiens des palais",
     "Les reliefs assyriens racontent chasses et campagnes militaires"
    ],
+   "debat": "Toutes les statues du prince Gudea sont-elles anciennes ? Les fouilles de Tello en ont livré, mais d'autres, apparues chez des marchands à partir de 1924 et vendues à de grands musées, ont été soupçonnées d'être des faux. Le dossier n'est pas clos.",
    "influences": [
     "sculpture-neolithique"
    ],
    "oppositions": [],
-   "wiki": "Art de la Mésopotamie antique",
+   "wiki": "Art de Mésopotamie",
    "berceaux": [
     "sumer"
    ],
@@ -1927,6 +2309,15 @@
     "babylone-ancienne",
     "assyrie",
     "neo-babylonien"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Mésopotamie : art et archéologie »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/M%C3%A9sopotamie_art_et_arch%C3%A9ologie/187669"
+    },
+    {
+     "texte": "Flemming Johansen, Statues of Gudea, Ancient and Modern, Akademisk Forlag, 1978 (en anglais)"
+    }
    ]
   },
   {
@@ -1972,6 +2363,7 @@
     "Frontalité, immobilité, pierre dure : défier le temps",
     "La parenthèse amarnienne, plus naturaliste (vers 1350 av. J.-C.)"
    ],
+   "debat": "Le buste de Néfertiti doit-il quitter Berlin ? L'Égypte reproche à Ludwig Borchardt d'avoir caché sa valeur lors du partage des fouilles, en 1913 ; le musée répond que ce partage fut légal. Portrait ou idéal ? On discute aussi de ce que ces visages montrent.",
    "influences": [],
    "oppositions": [],
    "wiki": "Art de l'Égypte antique",
@@ -1980,6 +2372,16 @@
     "egypte-moyen-empire",
     "egypte-nouvel-empire",
     "egypte-ptolemaique"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Égypte antique (Civilisation) - L'art », par Annie Forgeau",
+     "url": "https://www.universalis.fr/encyclopedie/egypte-antique-civilisation-l-art/"
+    },
+    {
+     "texte": "« Discovery and Partage », Musée égyptien de Berlin (en anglais)",
+     "url": "https://www.smb.museum/en/museums-institutions/aegyptisches-museum-und-papyrussammlung/collection-research/bust-of-nefertiti/discovery-and-partage/"
+    }
    ]
   },
   {
@@ -2019,6 +2421,7 @@
     "L'armée de terre cuite : production en série et visages individuels",
     "Le mobilier funéraire reproduit le monde des vivants"
    ],
+   "debat": "L'armée de terre cuite doit-elle quelque chose à la Grèce ? Lukas Nickel l'a proposé en 2013 : la Chine n'avait guère sculpté d'hommes grandeur nature avant elle. Beaucoup de spécialistes restent sceptiques, faute de preuve directe d'un contact.",
    "influences": [],
    "oppositions": [],
    "wiki": "Art chinois",
@@ -2029,6 +2432,16 @@
     "zhou",
     "qin",
     "han"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Chine : art de la Chine ancienne »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/Chine_art_de_la_Chine_ancienne/186042"
+    },
+    {
+     "texte": "Lukas Nickel, « The First Emperor and sculpture in China », Bulletin of the School of Oriental and African Studies, 2013 (en anglais)",
+     "url": "https://eprints.soas.ac.uk/17311"
+    }
    ]
   },
   {
@@ -2068,6 +2481,7 @@
     "Le canon de Polyclète : un système de proportions",
     "Des marbres et des bronzes peints, connus surtout par des copies romaines"
    ],
+   "debat": "Faut-il rendre à Athènes les marbres du Parthénon, emportés par lord Elgin au début du XIXᵉ siècle et gardés à Londres ? La Grèce les réclame depuis des décennies. Autre surprise : ces statues, qu'on admire blanches, étaient peintes de couleurs vives.",
    "influences": [
     "sculpture-egyptienne"
    ],
@@ -2075,6 +2489,16 @@
    "wiki": "Sculpture grecque antique",
    "berceaux": [
     "grece-classique"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Parthénon »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/Parth%C3%A9non/137145"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Polychromie, histoire de l'art », par Adeline Grand-Clément",
+     "url": "https://www.universalis.fr/encyclopedie/polychromie-histoire-de-l-art/"
+    }
    ]
   },
   {
@@ -2113,6 +2537,7 @@
     "Vieillards, enfants, barbares : la variété des corps",
     "Rome copie et collectionne massivement"
    ],
+   "debat": "Déclin ou second sommet ? Pline l'Ancien passait cette époque sous silence, et on l'a longtemps jugée décadente. Le Laocoon résume les doutes : œuvre grecque, copie ou création faite pour des Romains ? Les dates proposées vont de 200 av. J.-C. à 70 apr. J.-C.",
    "influences": [
     "sculpture-grecque"
    ],
@@ -2123,6 +2548,16 @@
    ],
    "foyers": [
     "egypte-ptolemaique"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Laocoon »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/Laocoon/128775"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Vénus de Milo »",
+     "url": "https://www.larousse.fr/encyclopedie/oeuvre/V%C3%A9nus_de_Milo/181457"
+    }
    ]
   },
   {
@@ -2151,6 +2586,7 @@
     "L'image de l'empereur, outil de propagande",
     "Copier les chefs-d'œuvre grecs pour orner les villas"
    ],
+   "debat": "Simples copistes ? Depuis Adolf Furtwängler, en 1893, on étudiait les statues romaines pour retrouver les chefs-d'œuvre grecs perdus. Miranda Marvin et Ellen Perry y voient un art à part entière, qui cite et rivalise plus qu'il ne copie.",
    "influences": [
     "sculpture-hellenistique"
    ],
@@ -2161,6 +2597,16 @@
    ],
    "foyers": [
     "empire-romain"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Art de la Rome antique »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/art_de_la_Rome_antique/187135"
+    },
+    {
+     "texte": "Ellen Perry, The Aesthetics of Emulation in the Visual Arts of Ancient Rome, Cambridge University Press, 2005 (en anglais)",
+     "url": "https://assets.cambridge.org/97805218/31659/excerpt/9780521831659_excerpt.pdf"
+    }
    ]
   },
   {
@@ -2213,6 +2659,7 @@
     "Sanctuaires taillés dans la falaise, de l'Afghanistan à la Chine",
     "Les colosses de Bâmiyân, détruits par les talibans en 2001"
    ],
+   "debat": "Où est née l'image du Bouddha ? Alfred Foucher la disait grecque, née au Gandhara ; Ananda Coomaraswamy la faisait naître à Mathura, d'une tradition indienne. On discute aussi de l'époque d'avant : refusait-on vraiment de montrer le Bouddha ?",
    "influences": [
     "sculpture-hellenistique",
     "bouddhisme-ancien"
@@ -2233,7 +2680,17 @@
    "raisons": {
     "bouddhisme-ancien": "Les statues et les reliefs racontent la vie du Bouddha.",
     "empire-kouchan": "C'est sous les Kouchans, au Gandhara et à Mathura, que se multiplient les premières images du Bouddha."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Gréco-bouddhique »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/gr%C3%A9co-bouddhique/56490"
+    },
+    {
+     "texte": "Ananda K. Coomaraswamy, « The Origin of the Buddha Image », The Art Bulletin, 1927 (en anglais)",
+     "url": "https://courtauld.ac.uk/wp-content/uploads/2022/06/Coomaraswamy-The-Origin-of-the-Buddha-Image.pdf"
+    }
+   ]
   },
   {
    "id": "sculpture-romane",
@@ -2285,6 +2742,7 @@
     "Le Jugement dernier, entre promesse du ciel et peur de l'enfer",
     "Un bestiaire fantastique hérité de l'Orient et des manuscrits"
    ],
+   "debat": "Qui était Gislebertus, dont le nom est gravé au tympan d'Autun ? On en a fait le premier grand sculpteur connu du Moyen Âge. Linda Seidel pense qu'il s'agit plutôt d'un ancêtre des ducs, honoré comme bienfaiteur. L'idée du génie roman en sort ébranlée.",
    "influences": [
     "sculpture-romaine"
    ],
@@ -2292,6 +2750,16 @@
    "wiki": "Sculpture romane",
    "berceaux": [
     "royaume-france"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Art roman »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/art_roman/88880"
+    },
+    {
+     "texte": "Linda Seidel, Legends in Limestone: Lazarus, Gislebertus, and the Cathedral of Autun, University of Chicago Press, 1999 (en anglais)",
+     "url": "https://press.uchicago.edu/ucp/books/book/chicago/L/bo3646297.html"
+    }
    ]
   },
   {
@@ -2344,6 +2812,7 @@
     "Feuillages et fleurs observés dans la nature",
     "Tombeaux et retables à la fin du Moyen Âge"
    ],
+   "debat": "Faut-il rendre leurs couleurs aux cathédrales ? À Chartres, le nettoyage a éclairci les murs et la Vierge noire : « scandale », a écrit le critique Martin Filler en 2014 ; retour prudent au décor du XIIIᵉ siècle, répondent les restaurateurs.",
    "influences": [
     "sculpture-romane"
    ],
@@ -2354,6 +2823,16 @@
    ],
    "foyers": [
     "saint-empire"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Gothique »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/gothique/55987"
+    },
+    {
+     "texte": "« Architect Defends Controversial Chartres Cathedral Restoration », Artnet News (en anglais)",
+     "url": "https://news.artnet.com/art-world/architect-defends-controversial-chartres-cathedral-restoration-203623"
+    }
    ]
   },
   {
@@ -2393,6 +2872,7 @@
     "Le bronze et le marbre rivalisent avec l'antique",
     "Michel-Ange : libérer la figure prisonnière du bloc"
    ],
+   "debat": "Michel-Ange a-t-il voulu laisser ses Esclaves inachevés ? Les uns y lisent un choix, l'esprit luttant contre la matière ; les autres, l'abandon d'un tombeau trop vaste ou l'incapacité de finir. Pour d'autres statues, le « non finito » paraît bien voulu.",
    "influences": [
     "sculpture-romaine",
     "sculpture-gothique"
@@ -2401,6 +2881,16 @@
    "wiki": "Renaissance italienne",
    "foyers": [
     "royaume-france"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Non finito, art », par Guy Belouet",
+     "url": "https://www.universalis.fr/encyclopedie/non-finito-art/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Sculpture »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/sculpture/90787"
+    }
    ]
   },
   {
@@ -2441,6 +2931,7 @@
     "L'œuvre totale : sculpture, architecture, lumière",
     "Fontaines et places : la sculpture dans la ville"
    ],
+   "debat": "Extase sacrée ou trouble trop humain ? La Sainte Thérèse du Bernin fait sourire dès le XVIIIᵉ siècle le président de Brosses : « Si c'est ici l'amour divin, je le connais. » Les historiens rappellent que la sainte décrivait elle-même Dieu avec les mots de l'amour.",
    "influences": [
     "sculpture-renaissance",
     "sculpture-hellenistique"
@@ -2449,6 +2940,20 @@
    "wiki": "Sculpture baroque",
    "foyers": [
     "royaume-france"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « L'art baroque »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/l_art_baroque/25737"
+    },
+    {
+     "texte": "Charles de Brosses, Lettres familières écrites d'Italie en 1739 et 1740",
+     "url": "https://archive.org/download/lettresfamilir01brosuoft/lettresfamilir01brosuoft.pdf"
+    },
+    {
+     "texte": "« Le Bernin et Michel-Ange. Une lecture eucharistique du bel composto de la chapelle Cornaro », Revue des sciences religieuses, 2019",
+     "url": "https://hal.archives-ouvertes.fr/hal-02384293/file/Le%20Bernin%20et%20Michel-Ange.pdf"
+    }
    ]
   },
   {
@@ -2489,6 +2994,7 @@
     "Le portrait des grands hommes (Houdon)",
     "Héros et dieux antiques, figures de l'Empire"
    ],
+   "debat": "Un idéal bâti sur une erreur ? Ces sculpteurs aimaient le marbre blanc parce qu'ils croyaient l'Antiquité blanche, comme l'enseignait Winckelmann. Or les statues antiques étaient peintes : la question a divisé les savants dès le XIXᵉ siècle.",
    "influences": [
     "sculpture-grecque",
     "sculpture-hellenistique"
@@ -2499,6 +3005,16 @@
    "wiki": "Néo-classicisme",
    "foyers": [
     "royaume-france"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Néo-classicisme, arts », par Mario Praz, Daniel Rabreau",
+     "url": "https://www.universalis.fr/encyclopedie/neo-classicisme-arts/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Polychromie, histoire de l'art », par Adeline Grand-Clément",
+     "url": "https://www.universalis.fr/encyclopedie/polychromie-histoire-de-l-art/"
+    }
    ]
   },
   {
@@ -2527,6 +3043,7 @@
     "La sculpture animalière (Barye)",
     "Le bronze édité en série pour la bourgeoisie"
    ],
+   "debat": "Une sculpture romantique est-elle possible ? En 1846, Baudelaire jugeait cet art « ennuyeux », trop brutal et trop positif pour l'esprit moderne. Barye et Carpeaux l'ont démenti, au prix de refus et de scandales, comme celui de La Danse à l'Opéra, en 1869.",
    "influences": [
     "sculpture-baroque",
     "romantisme-litteraire"
@@ -2534,7 +3051,21 @@
    "oppositions": [
     "sculpture-neoclassique"
    ],
-   "wiki": "Romantisme"
+   "wiki": "Romantisme",
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la peinture, « Jean-Baptiste Carpeaux »",
+     "url": "https://www.larousse.fr/encyclopedie/peinture/Jean-Baptiste_Carpeaux/151470"
+    },
+    {
+     "texte": "Charles Baudelaire, « Pourquoi la sculpture est ennuyeuse », Salon de 1846",
+     "url": "https://fr.wikisource.org/wiki/Curiosit%C3%A9s_esth%C3%A9tiques/Salon_de_1846"
+    },
+    {
+     "texte": "« La Danse », notice du musée d'Orsay",
+     "url": "https://www.musee-orsay.fr/fr/oeuvres/la-danse-1704"
+    }
+   ]
   },
   {
    "id": "sculpture-moderne-naissante",
@@ -2568,6 +3099,7 @@
     "Exprimer la vie intérieure par le mouvement du corps",
     "Maillol et Bourdelle : le retour à la masse et à la synthèse"
    ],
+   "debat": "Qu'est-ce qu'un « original » de Rodin ? Son musée a continué de fondre des bronzes après sa mort : Rosalind Krauss en a fait, au début des années 1980, un exemple des illusions de l'art moderne. On réévalue aussi la part de Camille Claudel dans l'atelier.",
    "influences": [
     "sculpture-romantique",
     "sculpture-renaissance"
@@ -2575,7 +3107,17 @@
    "oppositions": [
     "academisme"
    ],
-   "wiki": "Auguste Rodin"
+   "wiki": "Auguste Rodin",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Camille Claudel (1864-1943) »",
+     "url": "https://www.universalis.fr/encyclopedie/camille-claudel/"
+    },
+    {
+     "texte": "Rosalind Krauss, L'Originalité de l'avant-garde et autres mythes modernistes, Macula, 1993",
+     "url": "https://nantilus.univ-nantes.fr/vufind/Record/PPN002998610"
+    }
+   ]
   },
   {
    "id": "sculpture-avant-garde",
@@ -2614,6 +3156,7 @@
     "Le vide et l'espace deviennent matériaux",
     "Constructivisme : un art utile à la société nouvelle (Russie, 1917-1932)"
    ],
+   "debat": "Est-ce encore de la sculpture ? La douane américaine taxait L'Oiseau dans l'espace de Brancusi comme un objet de métal. En 1928, un tribunal de New York lui donna tort : une œuvre d'art n'est pas tenue de ressembler à quelque chose.",
    "influences": [
     "cubisme",
     "futurisme",
@@ -2628,7 +3171,17 @@
    "raisons": {
     "marxisme-leninisme": "Tatline dessine en 1919-1920 une tour géante pour la Troisième Internationale, jamais construite.",
     "russie-tsars": "Tatline montre à Moscou, en 1914, ses premiers reliefs abstraits."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Constructivisme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/constructivisme/36517"
+    },
+    {
+     "texte": "« But Is It Art? Constantin Brancusi vs. the United States », MoMA, 2014 (en anglais)",
+     "url": "https://www.moma.org/explore/inside_out/2014/07/24/but-is-it-art-constantin-brancusi-vs-the-united-states/"
+    }
+   ]
   },
   {
    "id": "sculpture-moderne",
@@ -2668,6 +3221,7 @@
     "La figure humaine réduite à l'essentiel (Giacometti)",
     "La sculpture monumentale dans l'espace public"
    ],
+   "debat": "Giacometti, sculpteur de l'angoisse ? Sartre l'a rattaché à l'existentialisme en 1948, et ses silhouettes sont devenues l'image de l'après-guerre. Des poètes qui l'ont connu, comme Jacques Dupin et Yves Bonnefoy, y voient plutôt la recherche obstinée d'une présence.",
    "influences": [
     "sculpture-avant-garde",
     "peinture-surrealiste",
@@ -2681,7 +3235,21 @@
    ],
    "raisons": {
     "mayas": "Henry Moore part du Chac Mool de Chichén Itzá, vu en moulage à Paris, pour ses figures couchées."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la peinture, « Alberto Giacometti »",
+     "url": "https://www.larousse.fr/encyclopedie/peinture/Alberto_Giacometti/152332"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « La Recherche de l'absolu, de Jean-Paul Sartre (fiche de lecture) », par Marianne Jakobi",
+     "url": "https://www.universalis.fr/encyclopedie/la-recherche-de-l-absolu-situations-iii/"
+    },
+    {
+     "texte": "Yves Bonnefoy, Alberto Giacometti. Biographie d'une œuvre, Flammarion, 1991",
+     "url": "https://nantilus.univ-nantes.fr/vufind/Record/PPN002425920"
+    }
+   ]
   },
   {
    "id": "art-minimal",
@@ -2721,6 +3289,7 @@
     "L'idée prime sur l'objet (art conceptuel)",
     "Land art : l'œuvre dans le paysage, soumise au temps"
    ],
+   "debat": "Michael Fried a attaqué cet art dès 1967 : ces objets, disait-il, attendent le spectateur comme un théâtre et ne sont plus des œuvres. Pour ses défenseurs, c'est justement leur force. Peut-on, de même, exposer ou vendre une idée ?",
    "influences": [
     "sculpture-avant-garde",
     "dada"
@@ -2729,6 +3298,16 @@
    "wiki": "Art minimal",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Art minimal et conceptuel », par Jacinto Lageira, Catherine Millet, Erik Verhagen",
+     "url": "https://www.universalis.fr/encyclopedie/art-minimal-et-conceptuel/"
+    },
+    {
+     "texte": "Michael Fried, « Art and Objecthood », Artforum, 1967 (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Michael_Fried"
+    }
    ]
   },
   {
@@ -2768,6 +3347,7 @@
     "L'œuvre comme acte politique ou mémoriel",
     "Un marché mondial, des biennales et des fondations privées"
    ],
+   "debat": "Offrande ou publicité ? Le Bouquet de tulipes de Jeff Koons, donné à Paris après les attentats de 2015, a dressé une partie du monde de l'art contre lui. Le débat est plus large : que vaut un art très cher, commandé par des mécènes et des marques ?",
    "influences": [
     "art-minimal",
     "pop-art"
@@ -2776,6 +3356,20 @@
    "wiki": "Art contemporain",
    "foyers": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Art contemporain », par Yves Michaud, Raymonde Moulin",
+     "url": "https://www.universalis.fr/encyclopedie/art-contemporain/"
+    },
+    {
+     "texte": "Nathalie Heinich, Le Paradigme de l'art contemporain, Gallimard, 2014",
+     "url": "https://laviedesidees.fr/Comment-definir-l-art-contemporain.html"
+    },
+    {
+     "texte": "« Faut-il avoir honte d'aimer les “Tulipes” de Jeff Koons ? », Slate.fr",
+     "url": "https://www.slate.fr/story/182544/art-contemporain-bouquet-tulipes-jeff-koons"
+    }
    ]
   },
   {
@@ -2809,11 +3403,22 @@
     "Les plaques du Bénin, archives en relief de la cour de l'oba",
     "Pillage colonial de 1897 et débat sur les restitutions"
    ],
+   "debat": "À qui rendre les bronzes pillés en 1897 ? L'Allemagne en a cédé plus de mille au Nigeria en 2022. Un décret de 2023 les confie à l'oba, le roi du Bénin, et non aux musées, ce qui a troublé certains donateurs. D'autres musées refusent encore de rendre les leurs.",
    "influences": [],
    "oppositions": [],
    "wiki": "Bronzes du Bénin",
    "berceaux": [
     "ife-benin"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Ife »",
+     "url": "https://www.larousse.fr/encyclopedie/ville/Ife/124743"
+    },
+    {
+     "texte": "« Nigeria debates the fate of returning Benin bronzes », New Lines Magazine (en anglais)",
+     "url": "https://newlinesmag.com/reportage/nigeria-debates-the-fate-of-returning-benin-bronzes/"
+    }
    ]
   },
   {
@@ -2854,9 +3459,20 @@
     "Chant, rythme et danse, liés aux rites et à la vie du groupe",
     "Des gammes déjà construites : les flûtes de Jiahu jouent plusieurs notes justes"
    ],
+   "debat": "Néandertal était-il musicien ? Un os d'ours percé, trouvé en 1995 à Divje Babe, en Slovénie, serait selon Ivan Turk une flûte vieille de plus de 40 000 ans. Francesco d'Errico et d'autres n'y voient que des marques de dents de carnivores. Les flûtes sûres viennent d'Homo sapiens.",
    "influences": [],
    "oppositions": [],
-   "wiki": "Musique préhistorique"
+   "wiki": "Musique préhistorique",
+   "sources": [
+    {
+     "texte": "Francesco d'Errico et al., « A Middle Palaeolithic origin of music? Using cave-bear bone accumulations to assess the Divje Babe I bone 'flute' », Antiquity, 1998 (en anglais)",
+     "url": "https://www.cambridge.org/core/journals/antiquity/article/a-middle-palaeolithic-origin-of-music-using-cave-bear-bone-accumulations-to-assess-the-divje-babe-i-bone-flute/BBC06D3F89468C9ECE4F0DF8CB6E9A00"
+    },
+    {
+     "texte": "« Was “Earliest Musical Instrument” Just a Chewed-Up Bone? », National Geographic, 2015 (en anglais)",
+     "url": "https://www.nationalgeographic.com/science/article/150331-neanderthals-music-oldest-instrument-bones-flutes-archaeology-science"
+    }
+   ]
   },
   {
    "id": "musique-antique",
@@ -2908,6 +3524,7 @@
     "Les modes grecs (dorien, phrygien, lydien…) et leur caractère moral supposé",
     "Pythagore : consonances et rapports numériques simples"
    ],
+   "debat": "À quoi ressemblait-elle ? L'hymne hourrite d'Ougarit a reçu au moins cinq déchiffrements rivaux, qui donnent cinq musiques différentes. Les mélodies grecques se lisent mieux, mais elles sont rares, presque toujours incomplètes, et l'on devine à peine le jeu des instruments.",
    "influences": [
     "musique-prehistorique",
     "pythagorisme"
@@ -2926,7 +3543,17 @@
     "pythagorisme": "Les pythagoriciens expliquent les intervalles par des rapports de nombres simples.",
     "sumer": "Des lyres vieilles de 4 500 ans ont été trouvées dans les tombes royales d'Ur.",
     "egypte-ptolemaique": "Ctésibios invente l'orgue hydraulique à Alexandrie, au IIIᵉ siècle av. J.-C."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la musique, « Aulos »",
+     "url": "https://www.larousse.fr/encyclopedie/musdico/aulos/165968"
+    },
+    {
+     "texte": "« Hurrian songs », Wikipedia (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Hurrian_songs"
+    }
+   ]
   },
   {
    "id": "chant-gregorien",
@@ -2972,6 +3599,7 @@
     "Les neumes, puis la portée de Guido d'Arezzo (vers 1025)",
     "Ut, ré, mi, fa, sol, la : des noms tirés de l'hymne à saint Jean"
    ],
+   "debat": "Le pape Grégoire le Grand n'a pas composé ce chant : c'est une légende. Vient-il de Rome, ou d'un mélange des chants romain et gallican, fait au nord des Alpes ? La plupart des spécialistes penchent pour le mélange, peu après 750. Mais Rome chantait encore autrement, en « vieux-romain ».",
    "influences": [
     "musique-antique"
    ],
@@ -2986,7 +3614,17 @@
    "raisons": {
     "empire-carolingien": "Pépin le Bref puis Charlemagne imposent le chant de Rome dans leurs églises.",
     "saint-empire": "Hildegarde de Bingen compose au bord du Rhin, au XIIᵉ siècle."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Plain-chant », par Jean Jeanneteau, Pierre-Paul Lacas",
+     "url": "https://www.universalis.fr/encyclopedie/plain-chant/"
+    },
+    {
+     "texte": "Larousse, Dictionnaire de la musique, « Chant grégorien »",
+     "url": "https://www.larousse.fr/encyclopedie/musdico/chant_gr%C3%A9gorien/167980"
+    }
+   ]
   },
   {
    "id": "troubadours",
@@ -3026,6 +3664,7 @@
     "Langue d'oc au sud, langue d'oïl au nord",
     "Une influence arabo-andalouse souvent supposée, toujours débattue"
    ],
+   "debat": "D'où vient l'amour courtois ? Des poètes arabes d'Andalousie, comme l'ont soutenu Julián Ribera et Alois Nykl, de la liturgie latine ou des chansons du peuple ? On admet aujourd'hui plutôt un mélange. L'expression « amour courtois », elle, a été lancée par Gaston Paris en 1883.",
    "influences": [],
    "oppositions": [],
    "wiki": "Troubadour",
@@ -3037,7 +3676,17 @@
    ],
    "raisons": {
     "saint-empire": "Les Minnesänger, comme Walther von der Vogelweide, chantent l'amour courtois en allemand."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Troubadour »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/troubadour/99641"
+    },
+    {
+     "texte": "Éric Brogniet, « L'influence des poètes arabes préislamiques sur la naissance de l'amour courtois chez les troubadours de langue d'oc », Académie royale de langue et de littérature françaises de Belgique, 2011",
+     "url": "https://www.arllfb.be/ebibliotheque/communications/brogniet09042011.pdf"
+    }
+   ]
   },
   {
    "id": "polyphonie-medievale",
@@ -3077,6 +3726,7 @@
     "L'Ars nova (vers 1320) : rythmes plus variés, notation nouvelle",
     "Le motet, qui superpose des textes différents, parfois sacrés et profanes"
    ],
+   "debat": "Voix seules, ou voix et instruments ? On a longtemps fait accompagner ces chants. Dans les années 1980, Christopher Page et l'ensemble Gothic Voices ont imposé les voix seules. Daniel Leech-Wilkinson montre que ces certitudes doivent autant au goût de chaque époque qu'aux preuves.",
    "influences": [
     "chant-gregorien"
    ],
@@ -3084,6 +3734,16 @@
    "wiki": "Ars nova",
    "berceaux": [
     "royaume-france"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Ars nova », par Roger Blanchard",
+     "url": "https://www.universalis.fr/encyclopedie/ars-nova/"
+    },
+    {
+     "texte": "Daniel Leech-Wilkinson, The Modern Invention of Medieval Music, Cambridge University Press, 2002 (en anglais)",
+     "url": "https://www.classical.net/music/books/reviews/0521037042a.php"
+    }
    ]
   },
   {
@@ -3136,6 +3796,7 @@
     "Chanson française, madrigal italien : la musique profane s'épanouit",
     "L'imprimerie musicale (Petrucci, Venise, 1501)"
    ],
+   "debat": "Qu'a vraiment écrit Josquin ? Son nom faisait vendre : sur 346 œuvres qui lui ont été attribuées, Joshua Rifkin et Jesse Rodin n'en gardent qu'une centaine. Autre légende corrigée : Palestrina n'a pas « sauvé » la polyphonie devant le concile de Trente avec sa Messe du pape Marcel.",
    "influences": [
     "polyphonie-medievale",
     "humanisme-renaissance"
@@ -3152,7 +3813,17 @@
    "raisons": {
     "saint-empire": "Dufay est chanoine de Cambrai, alors ville d'Empire ; Lassus sert le duc de Bavière à Munich.",
     "republique-venise": "Willaert dirige la musique de Saint-Marc à partir de 1527."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la musique, « Giovanni Pierluigi da Palestrina »",
+     "url": "https://www.larousse.fr/encyclopedie/musdico/Giovanni_Pierluigi_da_Palestrina/169451"
+    },
+    {
+     "texte": "« Stanford professor of music unravels centuries-old authorship mystery », Stanford News, 2022 (en anglais)",
+     "url": "https://news.stanford.edu/stories/2022/07/stanford-professor-music-unravels-centuries-old-authorship-mystery"
+    }
+   ]
   },
   {
    "id": "musique-baroque",
@@ -3202,6 +3873,7 @@
     "Concerto, sonate, suite, fugue, oratorio",
     "Les « affects » : la musique doit émouvoir"
    ],
+   "debat": "Faut-il la jouer comme en 1700 ? Depuis les années 1950, Nikolaus Harnoncourt et d'autres ont repris les instruments anciens. Richard Taruskin répond que cette « authenticité » est surtout un goût moderne. Le mot « baroque », lui aussi, a été emprunté après coup aux beaux-arts.",
    "influences": [
     "musique-renaissance"
    ],
@@ -3216,7 +3888,21 @@
    ],
    "raisons": {
     "empire-britannique": "Haendel s'installe à Londres en 1712."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « La musique baroque »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/la_musique_baroque/187098"
+    },
+    {
+     "texte": "Larousse, Dictionnaire de la musique, « Nikolaus Harnoncourt »",
+     "url": "https://www.larousse.fr/encyclopedie/musdico/Nikolaus_Harnoncourt/168220"
+    },
+    {
+     "texte": "Richard Taruskin, Text and Act: Essays on Music and Performance, Oxford University Press, 1995 (en anglais)",
+     "url": "https://academic.oup.com/book/54084"
+    }
+   ]
   },
   {
    "id": "classicisme-viennois",
@@ -3255,6 +3941,7 @@
     "Clarté, équilibre, contrastes maîtrisés",
     "Le piano-forte remplace le clavecin"
    ],
+   "debat": "Quelle part du Requiem est de Mozart ? Il l'a laissé inachevé en 1791 ; Süssmayr l'a terminé, et d'autres versions ont paru depuis les années 1960. L'étiquette aussi se discute : pourquoi « classiques » les seuls Viennois, et Beethoven l'est-il encore après sa troisième symphonie ?",
    "influences": [
     "musique-baroque",
     "lumieres-litteraires",
@@ -3269,7 +3956,17 @@
    "raisons": {
     "empire-ottoman": "Mozart imite la musique des janissaires dans L'Enlèvement au sérail (1782).",
     "philosophie-des-lumieres": "Mozart, franc-maçon, chante dans La Flûte enchantée (1791) la victoire de la sagesse sur l'obscurité."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Le classicisme en musique »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/le_classicisme_en_musique/185984"
+    },
+    {
+     "texte": "Simon P. Keefe, Mozart's Requiem: Reception, Work, Completion, Cambridge University Press, 2012 (en anglais)",
+     "url": "https://www.cambridge.org/core/books/mozarts-requiem/1B1468BC76F82F428E263945803D2260"
+    }
+   ]
   },
   {
    "id": "musique-romantique",
@@ -3321,6 +4018,7 @@
     "La musique à programme : raconter une histoire sans paroles",
     "Le drame musical de Wagner, « œuvre d'art totale »"
    ],
+   "debat": "La musique doit-elle raconter quelque chose ? Liszt et Wagner la voulaient unie à la poésie ; le critique viennois Eduard Hanslick répondait, en 1854, que le beau musical tient à l'œuvre même. Autre débat, toujours vif : que faire de l'antisémitisme de Wagner quand on écoute ses opéras ?",
    "influences": [
     "classicisme-viennois",
     "romantisme-litteraire",
@@ -3334,7 +4032,17 @@
     "vikings": "Wagner tire des Eddas et des sagas une partie de L'Anneau du Nibelung.",
     "egypte-nouvel-empire": "Verdi compose Aïda (Le Caire, 1871) sur une intrigue de l'égyptologue Mariette, au temps des pharaons.",
     "philosophies-vie": "Wagner lit Schopenhauer en 1854 ; Tristan et Isolde en porte la marque."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la musique, « Eduard Hanslick »",
+     "url": "https://www.larousse.fr/encyclopedie/musdico/Eduard_Hanslick/168207"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Le romantisme en musique »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/le_romantisme_en_musique/185881"
+    }
+   ]
   },
   {
    "id": "ecoles-nationales",
@@ -3380,13 +4088,14 @@
     "Le groupe des Cinq contre l'académisme à l'allemande",
     "La musique au service de l'identité nationale"
    ],
+   "debat": "Voix d'un peuple ou couleur locale ? Béla Bartók reprochait à Liszt d'avoir attribué aux Tsiganes la musique populaire hongroise. Richard Taruskin critique l'étiquette même d'« école nationale » : elle fait comme si la musique allemande, elle, n'avait rien de national.",
    "influences": [
     "musique-romantique",
     "principe-des-nationalites",
     "rus-de-kiev"
    ],
    "oppositions": [],
-   "wiki": "Musique nationaliste",
+   "wiki": "Nationalisme romantique",
    "berceaux": [
     "russie-tsars"
    ],
@@ -3394,7 +4103,24 @@
     "principe-des-nationalites": "Chaque peuple veut sa musique, tirée de ses chants et de ses légendes.",
     "rus-de-kiev": "Borodine tire Le Prince Igor de l'épopée d'un prince russe du XIIᵉ siècle (créé en 1890).",
     "russie-tsars": "Glinka ouvre la voie avec l'opéra Une vie pour le tsar (1836)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la musique, « Groupe des cinq »",
+     "url": "https://www.larousse.fr/encyclopedie/musdico/Groupe_des_cinq/168001"
+    },
+    {
+     "texte": "Richard Taruskin, Defining Russia Musically, Princeton University Press, 1997 (en anglais)",
+     "url": "https://press.princeton.edu/books/ebook/9780691219370/defining-russia-musically"
+    },
+    {
+     "texte": "Bálint Sárosi, « Gypsy Musicians and Hungarian Peasant Music », Yearbook of the International Folk Music Council, 1970 (en anglais)",
+     "url": "https://cambridge.org/core/journals/yearbook-of-the-international-folk-music-council/article/gypsy-musicians-and-hungarian-peasant-music/F34A6052B9B548C17CD142B7E35C33EF"
+    },
+    {
+     "texte": "Richard Taruskin, « Nationalism », The New Grove Dictionary of Music and Musicians, 2001 (en anglais)"
+    }
+   ]
   },
   {
    "id": "impressionnisme-musical",
@@ -3422,6 +4148,7 @@
     "La couleur des timbres d'orchestre",
     "Le gamelan javanais entendu à l'Exposition universelle de 1889"
    ],
+   "debat": "Debussy refusait ce mot. En 1908, il écrit à son éditeur que des « imbéciles » appellent « impressionnisme » ce qu'il cherche, terme « aussi mal employé que possible ». Beaucoup le rapprochent plutôt des poètes symbolistes, mais l'étiquette est restée.",
    "influences": [
     "symbolisme-litteraire",
     "ecoles-nationales"
@@ -3429,7 +4156,17 @@
    "oppositions": [
     "musique-romantique"
    ],
-   "wiki": "Impressionnisme musical"
+   "wiki": "Musique impressionniste",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Debussy, la musique et les arts (exposition) », par Jean-Yves Bosseur",
+     "url": "https://www.universalis.fr/encyclopedie/debussy-la-musique-et-les-arts/"
+    },
+    {
+     "texte": "Larousse, Dictionnaire de la musique, « Claude Debussy »",
+     "url": "https://www.larousse.fr/encyclopedie/musdico/Claude_Debussy/167142"
+    }
+   ]
   },
   {
    "id": "modernisme-musical",
@@ -3474,13 +4211,24 @@
     "Le rythme libéré : Le Sacre du printemps",
     "Néoclassicisme et folklore savant, autres voies hors du romantisme"
    ],
+   "debat": "Fallait-il quitter la tonalité ? Adorno, en 1949, voyait le progrès chez Schoenberg et un retour en arrière chez Stravinsky ; ce partage paraît aujourd'hui trop simple. Quant au scandale du Sacre, en 1913, il tenait sans doute plus à la danse qu'à la musique.",
    "influences": [
     "musique-romantique",
     "impressionnisme-musical",
     "expressionnisme"
    ],
    "oppositions": [],
-   "wiki": "Musique moderne"
+   "wiki": "Musique moderne",
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la musique, « Igor Stravinski »",
+     "url": "https://www.larousse.fr/encyclopedie/musdico/Igor_Stravinski/170230"
+    },
+    {
+     "texte": "Theodor W. Adorno, Philosophie de la nouvelle musique, Gallimard, 1962",
+     "url": "https://catalogue.bnf.fr/ark:/12148/cb34624607d"
+    }
+   ]
   },
   {
    "id": "avant-garde-musicale",
@@ -3526,6 +4274,7 @@
     "Hasard et indétermination (Cage)",
     "La musique contemporaine s'institutionnalise : Darmstadt, l'Ircam (1977)"
    ],
+   "debat": "Conquête ou impasse ? Vingt ans après 1945, la série stricte était déjà abandonnée par ses propres auteurs. En 2012, au Collège de France, le pianiste Jérôme Ducros a soutenu que l'atonalité, jadis révolte, était devenue une norme imposée ; sa conférence a fait scandale.",
    "influences": [
     "modernisme-musical",
     "dada",
@@ -3538,7 +4287,17 @@
    ],
    "raisons": {
     "chan-zen": "John Cage suit à New York les cours de D. T. Suzuki sur le zen et compose en 1952 la pièce silencieuse 4′33″."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Musique contemporaine - Vue d'ensemble », par Michel Chion",
+     "url": "https://www.universalis.fr/encyclopedie/musique-contemporaine-vue-d-ensemble/"
+    },
+    {
+     "texte": "Jérôme Ducros, « L'atonalisme. Et après ? », conférence au Collège de France, 20 décembre 2012",
+     "url": "https://www.college-de-france.fr/en/agenda/seminar/music-art-technique-knowledge/atonalism-and-after"
+    }
+   ]
   },
   {
    "id": "minimalisme-musical",
@@ -3576,6 +4335,7 @@
     "Le déphasage : des boucles identiques qui se décalent (Reich)",
     "Influences du jazz modal, des musiques africaines, indiennes et balinaises"
    ],
+   "debat": "Une école, ou une étiquette ? Ceux qu'on dit « minimalistes », Steve Reich et Philip Glass en tête, n'aiment guère ce mot. On discute aussi l'acte de naissance : le Trio à cordes de La Monte Young, en 1958, ou In C de Terry Riley, en 1964 ? Ses détracteurs n'y entendent que répétition.",
    "influences": [
     "avant-garde-musicale",
     "jazz-moderne"
@@ -3584,6 +4344,16 @@
    "wiki": "Musique minimaliste",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Minimalisme, musique »",
+     "url": "https://www.universalis.fr/encyclopedie/minimalisme-musique/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Musique répétitive », par Juliette Garrigues",
+     "url": "https://www.universalis.fr/encyclopedie/musique-repetitive/"
+    }
    ]
   },
   {
@@ -3623,11 +4393,22 @@
     "Un chant de la douleur et de la résistance afro-américaines",
     "Du delta acoustique au Chicago blues électrique"
    ],
+   "debat": "Cri du Delta ou musique de spectacle ? Pour Elijah Wald, le blues fut d'abord une musique à succès, faite pour un public noir et populaire. Ce sont des amateurs blancs, bien après sa mort, qui ont fait de Robert Johnson, peu connu de son vivant, le modèle du bluesman maudit.",
    "influences": [],
    "oppositions": [],
    "wiki": "Blues",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Blues », par Francis Hofstein",
+     "url": "https://www.universalis.fr/encyclopedie/blues/"
+    },
+    {
+     "texte": "Elijah Wald, Escaping the Delta: Robert Johnson and the Invention of the Blues, Amistad, 2004 (en anglais)",
+     "url": "https://openlibrary.org/books/OL7277785M/Escaping_the_Delta"
+    }
    ]
   },
   {
@@ -3679,6 +4460,7 @@
     "Des fanfares aux big bands de l'ère du swing",
     "Le disque et la radio diffusent le jazz dans le monde entier"
    ],
+   "debat": "On s'accorde sur La Nouvelle-Orléans comme berceau, mais presque tout le reste se discute : l'origine du mot, ou le fait que le premier disque, en 1917, soit celui d'un orchestre blanc, alors que ses créateurs sont noirs. Adorno, lui, n'y voyait qu'un produit de l'industrie culturelle.",
    "influences": [
     "blues"
    ],
@@ -3686,6 +4468,16 @@
    "wiki": "Jazz",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire de la musique, « Jazz »",
+     "url": "https://www.larousse.fr/encyclopedie/musdico/jazz/168496"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Jazz », par Philippe Carles, Jean-Louis Chautemps et al.",
+     "url": "https://www.universalis.fr/encyclopedie/jazz/"
+    }
    ]
   },
   {
@@ -3718,6 +4510,7 @@
     "Le free jazz (1960) : liberté de forme et de tonalité",
     "Le jazz comme art et comme affirmation afro-américaine"
    ],
+   "debat": "Révolution ou évolution ? On a fait du bebop une révolte de musiciens noirs contre un swing devenu commerce. Scott DeVeaux y voit plutôt des professionnels qui, écartés des meilleurs engagements au profit de Blancs, inventent une musique bien à eux à proposer au public.",
    "influences": [
     "jazz",
     "blues",
@@ -3730,7 +4523,17 @@
    ],
    "raisons": {
     "droits-civiques": "Coltrane enregistre Alabama en 1963, après l'attentat qui tue quatre fillettes à Birmingham."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Be-bop », par Eugène Lledo",
+     "url": "https://www.universalis.fr/encyclopedie/be-bop/"
+    },
+    {
+     "texte": "Scott DeVeaux, The Birth of Bebop: A Social and Musical History, University of California Press, 1997 (en anglais)",
+     "url": "https://www.ucpress.edu/books/the-birth-of-bebop/paper"
+    }
+   ]
   },
   {
    "id": "rock",
@@ -3774,6 +4577,7 @@
     "L'album comme œuvre (Sgt. Pepper, 1967)",
     "Du rock'n'roll au punk, au métal et au rock alternatif"
    ],
+   "debat": "Quel est le premier disque de rock ? On cite souvent Rocket 88, en 1951, mais aussi Rock the Joint ou Sister Rosetta Tharpe. Derrière cette question, une autre : Elvis Presley et d'autres Blancs ont-ils fait fortune avec la musique d'artistes noirs restés dans l'ombre ?",
    "influences": [
     "blues",
     "droits-civiques"
@@ -3785,7 +4589,17 @@
    ],
    "raisons": {
     "droits-civiques": "Bob Dylan chante à la Marche sur Washington, en 1963."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Rock »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/rock/88800"
+    },
+    {
+     "texte": "« Rock », Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Rock"
+    }
+   ]
   },
   {
    "id": "soul-funk",
@@ -3824,19 +4638,34 @@
     "Le funk : le rythme et le groove avant tout",
     "Une bande-son de la fierté noire et des droits civiques"
    ],
+   "debat": "Musique noire ou musique pour tous ? Motown visait aussi la jeunesse blanche, avec son slogan « The Sound of Young America » ; on lui a souvent opposé Stax, à Memphis, jugé plus authentique. L'universitaire Mark Anthony Neal trouve cette comparaison injuste.",
    "influences": [
     "blues",
     "jazz",
     "droits-civiques"
    ],
    "oppositions": [],
-   "wiki": "Soul (musique)",
+   "wiki": "Musique soul",
    "berceaux": [
     "etats-unis"
    ],
    "raisons": {
     "droits-civiques": "Sam Cooke (A Change Is Gonna Come, 1964) et James Brown (Say It Loud, 1968) accompagnent le mouvement des droits civiques."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Soul », par Eugène Lledo",
+     "url": "https://www.universalis.fr/encyclopedie/soul/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Soul music »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/soul_music/92867"
+    },
+    {
+     "texte": "« 1967's Summer of Soul, Part II », NPR, 2007 (en anglais)",
+     "url": "https://www.npr.org/transcripts/12297607"
+    }
+   ]
   },
   {
    "id": "reggae",
@@ -3862,6 +4691,7 @@
     "Sound systems et dub : le studio comme instrument",
     "Une influence directe sur la naissance du hip-hop"
    ],
+   "debat": "Trahi ou révélé ? Pour gagner le public du rock, le producteur Chris Blackwell a fait retoucher à Londres Catch a Fire, des Wailers ; on en discute encore. Autre débat, plus grave : des chansons de dancehall, héritier du reggae, ont appelé à la haine des homosexuels.",
    "influences": [
     "soul-funk",
     "ethiopie-salomonide",
@@ -3872,7 +4702,21 @@
    "raisons": {
     "ethiopie-salomonide": "Les rastas voient le Messie dans Haïlé Sélassié, couronné en 1930.",
     "neo-babylonien": "« Babylone », la ville où les Juifs furent exilés, désigne dans les chansons l'ordre qui opprime."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Reggae, musique », par Eugène Lledo",
+     "url": "https://www.universalis.fr/encyclopedie/reggae-musique/"
+    },
+    {
+     "texte": "« Catch a Fire », Wikipedia (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Catch_a_Fire"
+    },
+    {
+     "texte": "« Stop Murder Music », Wikipedia (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Stop_Murder_Music"
+    }
+   ]
   },
   {
    "id": "chanson-francaise",
@@ -3905,11 +4749,22 @@
     "Une voix, une guitare ou un piano",
     "Des poètes mis en musique : Villon, Hugo, Baudelaire, Aragon"
    ],
+   "debat": "Art majeur ou mineur ? À la télévision, en décembre 1986, Serge Gainsbourg la dit « mineure », et Guy Béart s'en indigne. L'Académie française avait pourtant donné son grand prix de poésie à Georges Brassens, en 1967, non sans protestations d'écrivains.",
    "influences": [
     "jazz"
    ],
    "oppositions": [],
-   "wiki": "Chanson française"
+   "wiki": "Chanson française",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Chanson française », par Hélène Hazera",
+     "url": "https://www.universalis.fr/encyclopedie/chanson-francaise/"
+    },
+    {
+     "texte": "« Spectacles », Journal de l'année 1967, Larousse",
+     "url": "https://www.larousse.fr/archives/journaux_annee/1967/217/spectacles"
+    }
+   ]
   },
   {
    "id": "musique-electronique",
@@ -3954,6 +4809,7 @@
     "House (Chicago) et techno (Detroit), nées dans les communautés noires",
     "Le DJ comme musicien"
    ],
+   "debat": "Nées à Chicago, à Detroit ou à Düsseldorf ? Des DJ noirs américains ont créé la house et la techno, en puisant aussi chez les Allemands de Kraftwerk. Autre débat : la destruction de disques disco dans un stade de Chicago, en 1979, fut-elle un geste raciste et homophobe ? Son organisateur le nie.",
    "influences": [
     "avant-garde-musicale",
     "soul-funk",
@@ -3966,7 +4822,21 @@
    ],
    "raisons": {
     "etats-unis": "La house naît à Chicago et la techno à Detroit, dans les années 1980."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « House music »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/house_music/58867"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Techno »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/techno/96160"
+    },
+    {
+     "texte": "« Disco Demolition Night », Wikipedia (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Disco_Demolition_Night"
+    }
+   ]
   },
   {
    "id": "hip-hop",
@@ -4010,6 +4880,7 @@
     "Le récit de la ville, de la pauvreté et du racisme",
     "Une culture devenue mondiale et dominante"
    ],
+   "debat": "Né un soir précis ? Le 11 août 1973 est devenu une date officielle, mais le journaliste Jeff Chang y voit un « mythe de création » : d'autres fêtes faisaient de même. On débat aussi de la violence et du sexisme de certains textes : reflet du ghetto, ou caricature qui se vend ?",
    "influences": [
     "soul-funk",
     "reggae",
@@ -4019,6 +4890,16 @@
    "wiki": "Hip-hop",
    "berceaux": [
     "etats-unis"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Rap »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/rap/85678"
+    },
+    {
+     "texte": "« Kool Herc and the History (and Mystery) of Hip-Hop's First Day », Rolling Stone, 2023 (en anglais)",
+     "url": "https://www.rollingstone.com/music/music-features/kool-herc-hip-hop-50-august-11-1973-1234802035/"
+    }
    ]
   },
   {
@@ -4064,13 +4945,14 @@
      "lon": 32.639
     }
    ],
-   "resume": "Avec l'écriture cunéiforme naissent, à Sumer puis à Babylone, les premières œuvres littéraires : hymnes, lamentations, sagesses, mythes et épopées. La prêtresse Enheduanna, fille du roi Sargon d'Akkad, est le premier auteur dont on connaisse le nom ; l'Épopée de Gilgamesh médite sur la mort et l'amitié. En Égypte, textes funéraires, contes et poèmes d'amour forment une autre grande littérature.",
+   "resume": "Avec l'écriture cunéiforme naissent, à Sumer puis à Babylone, les premières œuvres littéraires : hymnes, lamentations, sagesses, mythes et épopées. La prêtresse Enheduanna, fille du roi Sargon d'Akkad, est souvent présentée comme le premier auteur connu par son nom ; l'Épopée de Gilgamesh médite sur la mort et l'amitié. En Égypte, textes funéraires, contes et poèmes d'amour forment une autre grande littérature.",
    "idees": [
     "L'écriture, d'abord comptable, devient littéraire vers 2600 av. J.-C.",
     "Hymnes aux dieux, lamentations sur les villes détruites, sagesses",
     "Gilgamesh : la quête d'immortalité et le récit du Déluge",
     "La bibliothèque d'Assurbanipal à Ninive (VIIᵉ siècle av. J.-C.) a conservé ces textes"
    ],
+   "debat": "Enheduanna est-elle le premier auteur connu ? Cette fille de Sargon se nomme dans plusieurs hymnes, mais les tablettes qui les portent ont été copiées environ six cents ans après elle, dans une langue parfois plus récente. Certains y voient sa voix, d'autres un hommage qu'on lui a prêté.",
    "influences": [],
    "oppositions": [],
    "wiki": "Littérature mésopotamienne",
@@ -4087,7 +4969,17 @@
    "raisons": {
     "assyrie": "La bibliothèque du roi Assurbanipal, à Ninive, a conservé l'Épopée de Gilgamesh.",
     "egypte-moyen-empire": "Le Conte de Sinouhé date du début du IIᵉ millénaire av. J.-C."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Littérature assyro-babylonienne », par René Labat",
+     "url": "https://www.universalis.fr/encyclopedie/litterature-assyro-babylonienne/"
+    },
+    {
+     "texte": "« Was Enheduanna the World's First Author? », AramcoWorld, 2022 (en anglais)",
+     "url": "https://www.aramcoworld.com/articles/2022/was-enheduanna-the-worlds-first-author"
+    }
+   ]
   },
   {
    "id": "epopee-grecque",
@@ -4127,6 +5019,7 @@
     "La poésie lyrique : le « je » du poète, l'amour, la fête",
     "Homère, éducateur de la Grèce"
    ],
+   "debat": "Homère a-t-il existé ? C'est la « question homérique ». Dans les années 1930, Milman Parry montre que ces vers sont faits de formules, comme ceux des bardes qu'il enregistrait en Yougoslavie. Un seul poète ou plusieurs, une œuvre dictée ou écrite : on en débat toujours.",
    "influences": [
     "litterature-proche-orient",
     "myceniens",
@@ -4142,7 +5035,17 @@
     "myceniens": "Dans l'Iliade, Agamemnon, roi de Mycènes, commande les Grecs : un souvenir déformé du monde mycénien.",
     "pheniciens": "L'alphabet repris aux Phéniciens permet de noter les poèmes.",
     "hittites": "Le mythe hourrite de Kumarbi, connu par des tablettes hittites, ressemble de près à la succession des dieux d'Hésiode."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Homère », par Pierre Carlier, Gabriel Germain, Michel Woronoff",
+     "url": "https://www.universalis.fr/encyclopedie/homere/"
+    },
+    {
+     "texte": "Gregory Nagy, « Homer and Questions of Oral Poetry », Center for Hellenic Studies (en anglais)",
+     "url": "https://chs.harvard.edu/chapter/1-homer-and-questions-of-oral-poetry/"
+    }
+   ]
   },
   {
    "id": "theatre-grec",
@@ -4176,13 +5079,14 @@
     "Catharsis : purger les passions par la terreur et la pitié (Aristote)",
     "La comédie, satire politique et sociale"
    ],
+   "debat": "D'où vient la tragédie ? On « se perd en conjectures » : son nom, « chant du bouc », évoque le culte de Dionysos, sans rien prouver. Autre énigme, la catharsis d'Aristote : la pièce doit-elle purger le spectateur de ses passions, ou les purifier ? Le mot grec dit les deux.",
    "influences": [
     "epopee-grecque",
     "perse-achemenide",
     "sophistique"
    ],
    "oppositions": [],
-   "wiki": "Théâtre de la Grèce antique",
+   "wiki": "Théâtre grec antique",
    "berceaux": [
     "grece-classique"
    ],
@@ -4193,7 +5097,17 @@
     "perse-achemenide": "Eschyle met en scène la défaite de Xerxès vue de la cour perse (Les Perses, 472 av. J.-C.).",
     "sophistique": "Les débats d'Euripide doivent à l'art des sophistes ; Aristophane s'en moque dans Les Nuées.",
     "monde-hellenistique": "Ménandre fait jouer ses comédies à Athènes après la mort d'Alexandre."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Tragédie »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/trag%C3%A9die/98141"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Catharsis », par Alain Delaunay",
+     "url": "https://www.universalis.fr/encyclopedie/catharsis/"
+    }
+   ]
   },
   {
    "id": "litterature-latine",
@@ -4221,6 +5135,7 @@
     "Carpe diem : la sagesse épicurienne d'Horace",
     "Le latin, langue de culture de l'Europe jusqu'à l'époque moderne"
    ],
+   "debat": "Simple imitation des Grecs ? Pierre Grimal y voyait des « créations originales ». Et l'Énéide, est-ce de la propagande pour Auguste ? Depuis Adam Parry, en 1963, beaucoup y entendent deux voix : l'une célèbre l'empire, l'autre pleure ce qu'il a coûté.",
    "influences": [
     "epopee-grecque",
     "theatre-grec",
@@ -4240,7 +5155,21 @@
     "carthage": "L'amour de Didon, reine de Carthage, occupe le début de l'Énéide ; Térence est né dans cette ville.",
     "stoicisme": "Sénèque met la morale stoïcienne dans ses lettres et ses tragédies.",
     "epicurisme": "Lucrèce met Épicure en vers ; Horace en tire son « cueille le jour »."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Latines (langue et littérature) - La littérature », par Pierre Grimal",
+     "url": "https://www.universalis.fr/encyclopedie/latines-langue-et-litterature-la-litterature/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Énéide (fiche de lecture) », par Marie-Gabrielle Slama",
+     "url": "https://www.universalis.fr/encyclopedie/eneide/"
+    },
+    {
+     "texte": "Adam Parry, « The Two Voices of Virgil's Aeneid », Arion, 1963 (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Adam_Parry"
+    }
+   ]
   },
   {
    "id": "poesie-tang",
@@ -4272,12 +5201,13 @@
     "Le poète-lettré, fonctionnaire de l'empire",
     "Poésie, peinture et calligraphie, les « trois perfections »"
    ],
+   "debat": "Li Bai et Du Fu ont-ils toujours été les plus grands ? Leur gloire fut lente : parmi les recueils des Tang et des Cinq Dynasties qui nous restent, trois seulement citent Li Bai, et un seul Du Fu. Les lettrés des Song, puis les éditeurs des Ming, en ont fait des classiques.",
    "influences": [
     "taoisme",
     "chan-zen"
    ],
    "oppositions": [],
-   "wiki": "Poésie Tang",
+   "wiki": "Poésie chinoise",
    "berceaux": [
     "tang"
    ],
@@ -4287,7 +5217,17 @@
    "raisons": {
     "taoisme": "Li Bai, proche des maîtres taoïstes, chante la montagne, l'ivresse et les immortels.",
     "chan-zen": "Wang Wei, bouddhiste chan, peint en vers la solitude et le silence."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire mondial des littératures, « Du Fu »",
+     "url": "https://www.larousse.fr/encyclopedie/litterature/Du_Fu/173013"
+    },
+    {
+     "texte": "Fang Ding, « The Making of Classics: Li Bai and Du Fu's Poems in Anthologies of Tang Poetry between the Tang and the Ming Dynasties », Journal of Chinese Humanities, 2022 (en anglais)",
+     "url": "https://doaj.org/article/fccabf87b1a94d60bf0b9ff00af3d420"
+    }
+   ]
   },
   {
    "id": "litterature-heian",
@@ -4313,6 +5253,7 @@
     "Le monogatari (récit) et le nikki (journal)",
     "Mono no aware : l'émotion devant l'éphémère"
    ],
+   "debat": "Murasaki Shikibu a-t-elle écrit tout le Dit du Genji ? Une vieille rumeur en donne les dix derniers livres à sa fille. Les études statistiques y trouvent parfois un autre style, mais aucune ne prouve une autre main : l'autrice a pu changer avec le temps.",
    "influences": [
     "bouddhisme-chinois"
    ],
@@ -4323,7 +5264,17 @@
    ],
    "raisons": {
     "bouddhisme-chinois": "Le Dit du Genji est pénétré de l'impermanence des choses, idée bouddhique."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Genji monogatari »",
+     "url": "https://www.larousse.fr/encyclopedie/oeuvre/Genji_monogatari/121106"
+    },
+    {
+     "texte": "Royall Tyler, A Reading of The Tale of Genji, ANU Press, 2016 (en anglais)",
+     "url": "https://press-files.anu.edu.au/downloads/press/p109191/mobile/ar01s05.html"
+    }
+   ]
   },
   {
    "id": "lettres-arabo-persanes",
@@ -4369,6 +5320,7 @@
     "Le ghazal : poème d'amour, profane et mystique à la fois",
     "Le soufisme : l'ivresse et l'amour comme chemins vers Dieu"
    ],
+   "debat": "Aladin et Ali Baba sont-ils des contes arabes ? On n'en connaît aucun texte arabe antérieur à la version française d'Antoine Galland, qui les tenait d'un conteur d'Alep, Hanna Dyâb. Autre énigme : des quatrains prêtés à Omar Khayyam, combien sont de lui ? Les savants en retiennent de 14 à 178.",
    "influences": [
     "sassanides",
     "kalam"
@@ -4387,7 +5339,25 @@
     "kalam": "Al-Jahiz, maître de la prose arabe, est un théologien mutazilite.",
     "seldjoukides": "Omar Khayyam réforme le calendrier pour le sultan Malik Shah.",
     "sultanat-delhi": "Amir Khusrau écrit en persan à Delhi, vers 1300."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Les Mille et Une Nuits », par Jamel Eddine Bencheikh",
+     "url": "https://www.universalis.fr/encyclopedie/les-mille-et-une-nuits/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Umar Khayyam », par Seyed N. Mousavian, Suzanne Sumner et al. (en anglais)",
+     "url": "https://plato.stanford.edu/entries/umar-khayyam/"
+    },
+    {
+     "texte": "« The 1001 Tales of Hanna Diyab », AramcoWorld, 2021 (en anglais)",
+     "url": "https://www.aramcoworld.com/articles/2021/the-1001-tales-of-hanna-diyab"
+    },
+    {
+     "texte": "« Rubaiyat of Omar Khayyam », Wikipedia (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Rubaiyat_of_Omar_Khayyam"
+    }
+   ]
   },
   {
    "id": "litterature-medievale",
@@ -4433,6 +5403,7 @@
     "L'amour courtois, hérité des troubadours",
     "Le passage du latin aux langues vulgaires"
    ],
+   "debat": "Voix du peuple ou œuvre d'un poète ? Au XIXᵉ siècle, on faisait naître les chansons de geste de chants anciens, presque anonymes. Joseph Bédier répond, de 1908 à 1914, que des poètes les ont créées tard, sur les routes de pèlerinage. Universalis juge que ce débat « continue à tourner en rond ».",
    "influences": [
     "litterature-latine",
     "troubadours",
@@ -4448,7 +5419,17 @@
    ],
    "raisons": {
     "empire-carolingien": "La Chanson de Roland transforme en épopée l'embuscade de Roncevaux (778)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Chanson de geste », par Italo Siciliano",
+     "url": "https://www.universalis.fr/encyclopedie/chanson-de-geste/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Chanson de geste »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/chanson_de_geste/55295"
+    }
+   ]
   },
   {
    "id": "trecento",
@@ -4482,6 +5463,7 @@
     "Le sonnet pétrarquiste, modèle de la poésie amoureuse européenne",
     "La nouvelle : les cent récits du Décaméron"
    ],
+   "debat": "Dante doit-il quelque chose à l'islam ? En 1919, Miguel Asín Palacios rapproche La Divine Comédie du voyage céleste de Mahomet ; bien des spécialistes italiens s'indignent, et le débat dure encore. On se demande aussi ce que Béatrice est vraiment : une femme aimée, une allégorie, ou les deux.",
    "influences": [
     "litterature-medievale",
     "litterature-latine",
@@ -4491,7 +5473,17 @@
    "wiki": "Trecento",
    "raisons": {
     "thomisme": "Dante place Thomas d'Aquin au Paradis et suit en partie sa vision du monde."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Dante Alighieri », par Jason Aleksander, Winthrop Wetherbee (en anglais)",
+     "url": "https://plato.stanford.edu/entries/dante/"
+    },
+    {
+     "texte": "Miguel Asín Palacios, Islam and the Divine Comedy, 1926, traduction anglaise abrégée",
+     "url": "https://www.gutenberg.org/ebooks/77789"
+    }
+   ]
   },
   {
    "id": "humanisme-renaissance",
@@ -4543,6 +5535,7 @@
     "Défendre et illustrer les langues nationales",
     "L'essai : se prendre soi-même pour sujet (Montaigne)"
    ],
+   "debat": "Rupture ou continuité ? Le mot « humanisme » date du XIXᵉ siècle. Hans Baron faisait naître à Florence, vers 1400, un humanisme « civique » et républicain ; Paul Oskar Kristeller voyait plutôt dans les humanistes des maîtres de rhétorique, héritiers des écoles du Moyen Âge.",
    "influences": [
     "trecento",
     "litterature-latine",
@@ -4562,7 +5555,17 @@
     "empire-byzantin": "Le Byzantin Chrysoloras enseigne le grec à Florence dès 1397 ; Bessarion lègue 746 manuscrits à Venise en 1468.",
     "saint-empire": "Gutenberg imprime sa Bible à Mayence vers 1455 ; Érasme vient des Pays-Bas bourguignons, terre d'Empire.",
     "republique-venise": "Alde Manuce imprime à Venise les classiques grecs à partir de 1495."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Humanisme », par André Godin, Jean-Claude Margolin",
+     "url": "https://www.universalis.fr/encyclopedie/humanisme/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Civic Humanism », par Cary Nederman (en anglais)",
+     "url": "https://plato.stanford.edu/entries/humanism-civic/"
+    }
+   ]
   },
   {
    "id": "siecle-or-espagnol",
@@ -4601,6 +5604,7 @@
     "La comedia nueva : un théâtre populaire en trois actes",
     "Honneur, foi et désillusion (desengaño)"
    ],
+   "debat": "Qui a écrit Lazarillo de Tormes, paru sans nom d'auteur ? On a proposé Diego Hurtado de Mendoza, puis Alfonso de Valdés ; rien n'est prouvé. Et Don Quichotte ? Les premiers lecteurs en riaient ; les romantiques en ont fait un héros tragique, lecture qu'Anthony Close a critiquée.",
    "influences": [
     "humanisme-renaissance",
     "empire-ottoman"
@@ -4612,7 +5616,21 @@
    ],
    "raisons": {
     "empire-ottoman": "Cervantès est blessé à Lépante (1571), puis captif à Alger pendant cinq ans."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Picaresque »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/picaresque/79622"
+    },
+    {
+     "texte": "Javier de la Rosa et Juan Luis Suárez, « The Life of Lazarillo de Tormes and of His Machine Learning Adversities », Lemir, 2016 (en anglais)",
+     "url": "https://arxiv.org/abs/1611.05360"
+    },
+    {
+     "texte": "Anthony Close, The Romantic Approach to 'Don Quixote', Cambridge University Press, 1978 (en anglais)",
+     "url": "https://ci.nii.ac.jp/ncid/BA18555326"
+    }
+   ]
   },
   {
    "id": "theatre-elisabethain",
@@ -4644,6 +5662,7 @@
     "Le vers blanc, souple et puissant",
     "Des rôles féminins joués par de jeunes garçons"
    ],
+   "debat": "Shakespeare a-t-il tout écrit seul ? Que l'homme de Stratford soit bien l'auteur, presque aucun spécialiste n'en doute. Mais on écrivait souvent à plusieurs : en 2016, une édition d'Oxford a donné Marlowe pour coauteur des trois Henri VI, ce que d'autres contestent.",
    "influences": [
     "humanisme-renaissance",
     "litterature-latine",
@@ -4656,7 +5675,17 @@
    ],
    "raisons": {
     "timourides": "Marlowe fait de Tamerlan le héros de la pièce qui lance la tragédie élisabéthaine (1587)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Théâtre élisabéthain », par Henri Fluchère",
+     "url": "https://www.universalis.fr/encyclopedie/theatre-elisabethain/"
+    },
+    {
+     "texte": "« Christopher Marlowe Officially Credited As Co-Author Of 3 Shakespeare Plays », NPR, 2016 (en anglais)",
+     "url": "https://www.npr.org/sections/thetwo-way/2016/10/24/499144368/christopher-marlowe-officially-credited-as-co-author-of-3-shakespeare-plays"
+    }
+   ]
   },
   {
    "id": "poesie-baroque",
@@ -4702,6 +5731,7 @@
     "La mort et la vanité des choses",
     "Épopées religieuses en temps de guerres de Religion"
    ],
+   "debat": "Y a-t-il une littérature baroque ? Personne, au XVIIᵉ siècle, ne se disait tel. Jean Rousset a pris le mot aux historiens de l'art, en 1953, pour relire des poètes oubliés. L'idée a eu un grand succès, mais on se demande si elle ne range pas ensemble des œuvres trop différentes.",
    "influences": [
     "humanisme-renaissance"
    ],
@@ -4711,6 +5741,16 @@
     "royaume-angleterre",
     "empire-espagnol",
     "royaume-france"
+   ],
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Jean Rousset (1910-2002) », par Guy Belzane",
+     "url": "https://www.universalis.fr/encyclopedie/jean-rousset/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « La littérature baroque »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/la_litt%C3%A9rature_baroque/187099"
+    }
    ]
   },
   {
@@ -4745,6 +5785,7 @@
     "La bienséance et la vraisemblance",
     "L'« honnête homme » : mesure et politesse"
    ],
+   "debat": "Corneille a-t-il écrit les pièces de Molière ? L'idée, lancée par Pierre Louÿs en 1919, a été reprise par des calculs sur le vocabulaire ; une étude plus large, en 2019, conclut que non. Quant au mot « classicisme », il « défie toute précision », écrit Henri Peyre.",
    "influences": [
     "litterature-latine",
     "theatre-grec",
@@ -4764,7 +5805,17 @@
     "empire-ottoman": "La visite d'un envoyé du sultan, en 1669, inspire Le Bourgeois gentilhomme ; Racine situe Bajazet à Constantinople (1672).",
     "empire-romain": "Corneille et Racine prennent leurs héros à Rome : Cinna, Britannicus, Bérénice.",
     "port-royal": "Racine est élevé par les maîtres de Port-Royal."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Classicisme », par Pierre du Colombier, Henri Peyre",
+     "url": "https://www.universalis.fr/encyclopedie/classicisme/"
+    },
+    {
+     "texte": "Florian Cafiero et Jean-Baptiste Camps, « Why Molière most likely did write his plays », Science Advances, 2019 (en anglais)",
+     "url": "https://doi.org/10.1126/sciadv.aax5489"
+    }
+   ]
   },
   {
    "id": "lumieres-litteraires",
@@ -4803,6 +5854,7 @@
     "L'Encyclopédie (1751-1772) : rassembler tous les savoirs",
     "L'essor du roman et du public lecteur"
    ],
+   "debat": "« Les livres font-ils les révolutions ? », demandait Roger Chartier en 1990. Daniel Mornet et d'autres faisaient sortir 1789 des idées des philosophes ; Chartier renverse la question : c'est peut-être la Révolution qui, en se cherchant des pères, a inventé les Lumières.",
    "influences": [
     "classicisme-litteraire",
     "liberalisme-classique",
@@ -4823,7 +5875,17 @@
     "safavides": "Les Persans de Montesquieu viennent d'Ispahan ; l'auteur a lu les voyageurs Chardin et Tavernier (Lettres persanes, 1721).",
     "incas": "Françoise de Graffigny fait juger la France par une jeune Inca (Lettres d'une Péruvienne, 1747).",
     "philosophie-des-lumieres": "Voltaire, Diderot et Rousseau mettent leurs idées en contes, en romans et en théâtre."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Enlightenment », par William Bristow (en anglais)",
+     "url": "https://plato.stanford.edu/entries/enlightenment/"
+    },
+    {
+     "texte": "Roger Chartier, Les Origines culturelles de la Révolution française, Seuil, 1990",
+     "url": "https://cambridge.org/core/journals/annales-histoire-sciences-sociales/article/abs/roger-chartier-les-origines-culturelles-de-la-revolution-francaise-paris-le-seuil-1990-lunivers-historique-245-p/E928EC1E0B43E74C50BA565EC457F8D2"
+    }
+   ]
   },
   {
    "id": "sturm-und-drang",
@@ -4869,6 +5931,7 @@
     "Shakespeare et la poésie populaire contre le goût français",
     "Le peuple et sa langue comme sources de la poésie (Herder)"
    ],
+   "debat": "Révolte contre les Lumières, ou leur enfant terrible ? On y a longtemps vu l'irrationnel allemand contre la raison française, lecture chère aux nationalistes. Les chercheurs insistent plutôt aujourd'hui sur la diversité du mouvement et sur ses liens avec les Lumières.",
    "influences": [
     "lumieres-litteraires",
     "theatre-elisabethain"
@@ -4885,7 +5948,17 @@
    ],
    "raisons": {
     "royaume-france": "Goethe et Herder se rencontrent en 1770 à Strasbourg, alors ville française."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Sturm und Drang », par Pierre Grappin",
+     "url": "https://www.universalis.fr/encyclopedie/sturm-und-drang/"
+    },
+    {
+     "texte": "The Literature of the Sturm und Drang, dirigé par David Hill, Camden House, 2003 (en anglais)",
+     "url": "https://www.cambridge.org/core/books/literature-of-the-sturm-und-drang/6ACF4DF324AA91EFCF28E2E3EE10AAE0"
+    }
+   ]
   },
   {
    "id": "classicisme-weimar",
@@ -4917,6 +5990,7 @@
     "Le Bildungsroman : roman de formation",
     "Weimar, petite cour devenue capitale des lettres"
    ],
+   "debat": "Sommet ou légende ? C'est l'Allemagne du XIXᵉ siècle, en quête d'unité, qui a élevé Goethe et Schiller au rang de « classiques ». Hors d'Allemagne, on range plutôt Goethe parmi les romantiques, et des spécialistes doutent que ces années forment une époque à part.",
    "influences": [
     "sturm-und-drang",
     "theatre-grec",
@@ -4931,7 +6005,17 @@
    "raisons": {
     "grece-classique": "Goethe et Schiller prennent la Grèce pour idéal, après Winckelmann (Iphigénie en Tauride).",
     "criticisme": "Schiller répond à Kant dans ses Lettres sur l'éducation esthétique de l'homme (1795)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "The Literature of Weimar Classicism, dirigé par Simon Richter, Camden House, 2005 (en anglais)",
+     "url": "https://www.cambridge.org/core/books/literature-of-weimar-classicism/2F65D76E52C7F36C03D6DFC5D84EF80A"
+    },
+    {
+     "texte": "« Classicisme de Weimar », Wikipédia",
+     "url": "https://fr.wikipedia.org/wiki/Classicisme_de_Weimar"
+    }
+   ]
   },
   {
    "id": "romantisme-litteraire",
@@ -4983,6 +6067,7 @@
     "Liberté dans l'art : le drame contre la tragédie classique",
     "Le peuple, l'histoire nationale, le Moyen Âge et le fantastique"
    ],
+   "debat": "Un romantisme ou des romantismes ? Pour Arthur Lovejoy, en 1924, le mot veut dire tant de choses qu'il ne veut plus rien dire. René Wellek lui répond en 1949 qu'une même idée de la nature, de l'imagination et du symbole relie bien les écrivains d'Europe.",
    "influences": [
     "sturm-und-drang",
     "theatre-elisabethain",
@@ -5009,7 +6094,24 @@
     "idealisme-allemand": "Novalis et Friedrich Schlegel suivent Fichte à Iéna.",
     "saint-empire": "Les frères Schlegel lancent la revue Athenaeum en 1798, autour du cercle d'Iéna.",
     "empire-britannique": "Wordsworth et Coleridge publient les Ballades lyriques en 1798."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Le romantisme en littérature »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/le_romantisme_en_litt%C3%A9rature/185879"
+    },
+    {
+     "texte": "Arthur O. Lovejoy, « On the Discrimination of Romanticisms », PMLA, 1924 (en anglais)",
+     "url": "https://www.cambridge.org/core/journals/pmla/article/abs/xi-on-the-discrimination-of-romanticisms/878744553FB7FE9AB62C1EE104C28A4A"
+    },
+    {
+     "texte": "René Wellek, « The Concept of 'Romanticism' in Literary History », Comparative Literature, 1949 (en anglais)"
+    },
+    {
+     "texte": "Morse Peckham, « Toward a Theory of Romanticism », PMLA, 1951 (en anglais)",
+     "url": "https://www.cambridge.org/core/journals/pmla/article/toward-a-theory-of-romanticism/041744DECD70620913E595FE88C6C17E"
+    }
+   ]
   },
   {
    "id": "realisme-litteraire",
@@ -5061,6 +6163,7 @@
     "Le détail vrai, le type social, la documentation",
     "Le grand roman russe : questions morales et spirituelles"
    ],
+   "debat": "Un roman peut-il copier le réel ? Pour Roland Barthes, en 1968, ses détails inutiles, comme le baromètre d'Un cœur simple chez Flaubert, ne montrent pas le monde : ils produisent un « effet de réel ». Jacques Rancière y voit plutôt une égalité nouvelle entre toutes les choses.",
    "influences": [
     "romantisme-litteraire",
     "premiers-socialismes"
@@ -5073,7 +6176,21 @@
    ],
    "raisons": {
     "premiers-socialismes": "Dostoïevski est arrêté en 1849 avec un cercle qui lisait Fourier."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire mondial des littératures, « Réalisme »",
+     "url": "https://www.larousse.fr/encyclopedie/litterature/r%C3%A9alisme/176382"
+    },
+    {
+     "texte": "Roland Barthes, « L'effet de réel », Communications, 1968",
+     "url": "https://en.wikipedia.org/wiki/Effect_of_reality"
+    },
+    {
+     "texte": "Mendel Péladeau-Houle, « Barthes poststructuraliste : une utopie de l'insignifiance », Fabula-LhT, n° 24, 2020",
+     "url": "https://www.fabula.org/lht/24/peladeauhoule.html"
+    }
+   ]
   },
   {
    "id": "naturalisme",
@@ -5107,6 +6224,7 @@
     "Le monde ouvrier, la misère, l'alcool, la prostitution",
     "Une documentation minutieuse sur le terrain"
    ],
+   "debat": "Un roman peut-il être une expérience, comme en laboratoire ? Zola l'affirme en 1880, d'après le médecin Claude Bernard. Son ami Henry Céard y voyait déjà un sophisme : dans un livre, c'est l'auteur qui décide du résultat. On rappelle aussi que le naturalisme ne se réduit pas à Zola.",
    "influences": [
     "realisme-litteraire",
     "peinture-realiste",
@@ -5116,7 +6234,21 @@
    "wiki": "Naturalisme (littérature)",
    "raisons": {
     "positivisme": "Zola lit Taine et Claude Bernard, et veut un roman expérimental."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Le Roman expérimental (fiche de lecture) », par Guy Belzane",
+     "url": "https://www.universalis.fr/encyclopedie/le-roman-experimental/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Naturalisme », par Yves Chevrel",
+     "url": "https://www.universalis.fr/encyclopedie/naturalisme/"
+    },
+    {
+     "texte": "« La littérature contre le document : le cas des romanciers de la Revue des Deux Mondes », Fabula, Colloques en ligne",
+     "url": "https://www.fabula.org/colloques/document1756.php"
+    }
+   ]
   },
   {
    "id": "symbolisme-litteraire",
@@ -5149,11 +6281,26 @@
     "Le vers libre et le poème en prose",
     "Le culte de l'art, de l'artifice et du rêve"
    ],
+   "debat": "Qui est symboliste ? Moréas lance le mot en 1886, mais Verlaine s'en moque : « Ça doit être un mot allemand. » Baudelaire ne l'est devenu qu'après sa mort. Et l'on hésite : est-ce un groupe français bien daté, ou un projet partagé par des écrivains de toute l'Europe ?",
    "influences": [
     "romantisme-litteraire"
    ],
    "oppositions": [],
-   "wiki": "Symbolisme (littérature)"
+   "wiki": "Symbolisme (art)",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Symbolisme - Littérature », par Pierre Citti",
+     "url": "https://www.universalis.fr/encyclopedie/symbolisme-litterature/"
+    },
+    {
+     "texte": "Jules Huret, Enquête sur l'évolution littéraire, Charpentier, 1891",
+     "url": "https://fr.wikisource.org/wiki/Auteur:Jules_Huret"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Symbolisme »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/symbolisme/95238"
+    }
+   ]
   },
   {
    "id": "modernisme-litteraire",
@@ -5205,6 +6352,7 @@
     "Fragmentation, collage, pluralité des voix",
     "L'individu face à la grande ville, à la guerre et à l'absurde"
    ],
+   "debat": "Un art fait pour exclure ? John Carey, en 1992, accuse les modernistes anglais d'avoir écrit difficile pour tenir à distance le nouveau public instruit ; beaucoup jugent la thèse injuste. Le mot trompe aussi : en espagnol, « modernismo » désigne la poésie de Rubén Darío, bien antérieure.",
    "influences": [
     "symbolisme-litteraire",
     "realisme-litteraire",
@@ -5214,7 +6362,7 @@
     "feminisme-droits"
    ],
    "oppositions": [],
-   "wiki": "Modernisme (littérature)",
+   "wiki": "Littérature moderniste",
    "foyers": [
     "empire-britannique",
     "etats-unis"
@@ -5224,7 +6372,17 @@
     "spiritualisme-francais": "Bergson pense une durée vécue, différente du temps des horloges ; son influence sur Proust est discutée.",
     "pragmatisme": "L'expression « courant de conscience » vient du philosophe William James (1890).",
     "feminisme-droits": "Virginia Woolf demande pour les écrivaines de l'argent et Une chambre à soi (1929)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire mondial des littératures, « Modernisme »",
+     "url": "https://www.larousse.fr/encyclopedie/litterature/modernisme/175390"
+    },
+    {
+     "texte": "John Carey, The Intellectuals and the Masses, Faber and Faber, 1992 (en anglais)",
+     "url": "https://firstthings.com/the-intellectuals-and-the-masses/"
+    }
+   ]
   },
   {
    "id": "futurisme-litteraire",
@@ -5263,6 +6421,7 @@
     "Mépris du passé, des musées et des bibliothèques",
     "Futurisme russe : une poésie pour la révolution"
    ],
+   "debat": "Servir le pouvoir ou rester rebelle ? Marinetti a suivi Mussolini jusqu'à la fin : par conviction ou par calcul, les historiens en discutent. En Russie, Maïakovski a mis les mêmes audaces au service de la révolution. Le futurisme n'avait donc pas une seule politique.",
    "influences": [
     "symbolisme-litteraire"
    ],
@@ -5273,7 +6432,17 @@
    ],
    "raisons": {
     "russie-tsars": "Maïakovski signe avec ses amis Une gifle au goût du public, en 1912."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Futurisme », par Jean-Louis Comolli, Claude Frontisi, Claude Kastler",
+     "url": "https://www.universalis.fr/encyclopedie/futurisme/"
+    },
+    {
+     "texte": "Emilio Gentile, La Nostra Sfida alle Stelle : futuristi in politica, Laterza, 2009 (en italien)",
+     "url": "https://catalog-legacy.osaarchivum.org/catalog/jYxn0Noq/librarian_view"
+    }
+   ]
   },
   {
    "id": "surrealisme-litteraire",
@@ -5299,6 +6468,7 @@
     "Révolte contre la logique, la morale et la société bourgeoise",
     "Un engagement révolutionnaire, entre communisme et ruptures"
    ],
+   "debat": "L'écriture automatique l'est-elle vraiment ? Breton promettait une dictée de la pensée, sans contrôle ni retouche. Or le manuscrit des Champs magnétiques porte des ratures et des ajouts, surtout de sa main. Lui-même parlera en 1933 d'une « infortune continue ».",
    "influences": [
     "dada",
     "symbolisme-litteraire",
@@ -5310,7 +6480,17 @@
    "raisons": {
     "marxisme": "Breton, Aragon et Éluard adhèrent au Parti communiste en 1927.",
     "trotskisme": "Breton rencontre Trotski au Mexique en 1938 et signe avec Rivera un manifeste pour un art libre."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopédie Larousse, « Écriture automatique »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/%C3%A9criture_automatique/24382"
+    },
+    {
+     "texte": "Stéphanie Parent, « Le manuscrit des Champs magnétiques », Figura, UQAM",
+     "url": "https://archive.nt2.uqam.ca/oic-2/sites/oic.uqam.ca/files/documents/cf4-12-parent-le_manuscrit_des_champs_magnetiques.pdf"
+    }
+   ]
   },
   {
    "id": "harlem-renaissance",
@@ -5338,6 +6518,7 @@
     "Revues militantes, comme The Crisis de Du Bois",
     "Une influence directe sur la négritude à Paris"
    ],
+   "debat": "Réussite ou échec ? Pour Nathan Huggins, en 1971, le mouvement dépendait trop des mécènes et des éditeurs blancs. Houston Baker répond en 1987 que ce jugement mesure ces artistes à une aune qui n'est pas la leur : ils ont inventé une voix moderne bien à eux.",
    "influences": [
     "blues",
     "jazz",
@@ -5350,7 +6531,21 @@
    ],
    "raisons": {
     "pensee-africaine-americaine": "Le philosophe Alain Locke lance The New Negro (1925) ; Du Bois publie les jeunes auteurs dans The Crisis."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Renaissance de Harlem », par George Hutchinson",
+     "url": "https://www.universalis.fr/encyclopedie/renaissance-de-harlem/"
+    },
+    {
+     "texte": "Nathan Irvin Huggins, Harlem Renaissance, Oxford University Press, 1971 (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/Nathan_Irvin_Huggins"
+    },
+    {
+     "texte": "Houston A. Baker Jr., Modernism and the Harlem Renaissance, University of Chicago Press, 1987 (en anglais)",
+     "url": "https://press.uchicago.edu/ucp/books/book/chicago/M/bo5953995.html"
+    }
+   ]
   },
   {
    "id": "negritude",
@@ -5389,6 +6584,7 @@
     "Une poésie de révolte nourrie du surréalisme",
     "Débat : essentialisme ou humanisme universel ?"
    ],
+   "debat": "Fierté nécessaire ou piège ? Sartre y voyait en 1948 un « racisme antiraciste », étape appelée à disparaître ; Senghor et Césaire ont refusé cette lecture. On lui a reproché d'enfermer les Noirs dans une essence. Wole Soyinka ironisait : un tigre ne proclame pas sa « tigritude ».",
    "influences": [
     "harlem-renaissance",
     "surrealisme-litteraire",
@@ -5402,7 +6598,17 @@
     "anticolonialisme": "Césaire et Senghor répondent au mépris colonial par la fierté des cultures noires.",
     "royaume-zoulou": "Senghor consacre un poème dramatique au roi zoulou Chaka (Éthiopiques, 1956).",
     "spiritualisme-francais": "Senghor lit chez Bergson une intuition aussi digne que la raison."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Négritude », par Souleymane Bachir Diagne (en anglais)",
+     "url": "https://plato.stanford.edu/entries/negritude/"
+    },
+    {
+     "texte": "Larousse, Dictionnaire mondial des littératures, « Négritude »",
+     "url": "https://www.larousse.fr/encyclopedie/litterature/n%C3%A9gritude/175565"
+    }
+   ]
   },
   {
    "id": "realisme-socialiste",
@@ -5429,6 +6635,7 @@
     "Lisible par tous, optimiste, au service du Parti",
     "Censure et condamnation du « formalisme »"
    ],
+   "debat": "Mort de l'avant-garde, ou son héritier ? On oppose d'ordinaire cet art officiel aux avant-gardes russes qu'il a étouffées. Boris Groys soutient l'inverse en 1988 : Staline aurait repris leur rêve de refaire toute la vie comme une œuvre d'art. La thèse reste très discutée.",
    "influences": [
     "realisme-litteraire",
     "marxisme-leninisme"
@@ -5440,7 +6647,17 @@
    "wiki": "Réalisme socialiste",
    "raisons": {
     "marxisme-leninisme": "Le Congrès des écrivains soviétiques fait du réalisme socialiste la doctrine officielle en 1934."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Réalisme socialiste », par John Berger, Howard Daniel, Antoine Garrigues",
+     "url": "https://www.universalis.fr/encyclopedie/realisme-socialiste/"
+    },
+    {
+     "texte": "Boris Groys, Staline, œuvre d'art totale, Jacqueline Chambon, 1990",
+     "url": "https://en.wikipedia.org/wiki/Boris_Groys"
+    }
+   ]
   },
   {
    "id": "litterature-engagee",
@@ -5474,6 +6691,7 @@
     "L'absurde et la révolte (Camus)",
     "Face au fascisme, au stalinisme et au colonialisme"
    ],
+   "debat": "L'écrivain doit-il prendre parti ? Sartre l'affirme en 1948, tout en dispensant la poésie de cette tâche. Adorno lui répond en 1962 qu'une œuvre résiste mieux au monde par sa forme que par ses messages. Le débat oppose encore ceux qui veulent un art utile et ceux qui le veulent libre.",
    "influences": [
     "marxisme-occidental",
     "existentialisme"
@@ -5487,7 +6705,17 @@
     "marxisme-occidental": "Sartre dialogue avec le marxisme, jusqu'à la Critique de la raison dialectique (1960).",
     "existentialisme": "Sartre et Camus sont à la fois romanciers et philosophes.",
     "empire-britannique": "Orwell a servi dans la police coloniale en Birmanie : il en tire Une histoire birmane (1934)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Littérature engagée », par Olivier Neveux",
+     "url": "https://www.universalis.fr/encyclopedie/litterature-engagee/"
+    },
+    {
+     "texte": "Theodor W. Adorno, « Engagement », dans Notes sur la littérature, Flammarion, 1984",
+     "url": "https://nantilus.univ-nantes.fr/vufind/Record/PPN000827258/Description?lng=en"
+    }
+   ]
   },
   {
    "id": "theatre-absurde",
@@ -5520,6 +6748,7 @@
     "L'attente, l'enfermement, la condition humaine sans Dieu",
     "Le comique au service de l'angoisse"
    ],
+   "debat": "Ces auteurs ont-ils formé un mouvement ? Le nom vient du critique Martin Esslin, au début des années 1960 ; Ionesco lui a dit qu'il se trompait. Universalis juge ces écritures « en fin de compte fort distinctes ». Geneviève Serreau préférait parler d'un « nouveau théâtre ».",
    "influences": [
     "litterature-engagee",
     "surrealisme-litteraire",
@@ -5530,7 +6759,17 @@
    "wiki": "Théâtre de l'absurde",
    "raisons": {
     "existentialisme": "Martin Esslin lit le théâtre de l'absurde à travers Camus et Le Mythe de Sisyphe (1961) ; Ionesco refuse la filiation."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Théâtre de l'absurde », par Christophe Triau",
+     "url": "https://www.universalis.fr/encyclopedie/theatre-de-l-absurde/"
+    },
+    {
+     "texte": "Geneviève Serreau, Histoire du « nouveau théâtre », Gallimard, 1966",
+     "url": "https://ci.nii.ac.jp/ncid/BA13547794?l=en"
+    }
+   ]
   },
   {
    "id": "nouveau-roman",
@@ -5557,6 +6796,7 @@
     "Le roman comme recherche sur l'écriture elle-même",
     "L'« ère du soupçon » (Sarraute, 1956)"
    ],
+   "debat": "École ou marque d'éditeur ? Le nom vient d'un critique hostile, Émile Henriot, en 1957 ; Alain Robbe-Grillet et l'éditeur Jérôme Lindon l'ont repris à leur compte. Jean Ricardou préférait parler d'une « collection d'écrivains », très différents les uns des autres.",
    "influences": [
     "modernisme-litteraire",
     "structuralisme"
@@ -5568,7 +6808,17 @@
    "wiki": "Nouveau roman",
    "raisons": {
     "structuralisme": "Roland Barthes défend Robbe-Grillet dès 1954."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Roman - Le nouveau roman », par Pierre-Louis Rey",
+     "url": "https://www.universalis.fr/encyclopedie/roman-le-nouveau-roman/"
+    },
+    {
+     "texte": "Encyclopédie Larousse, « Nouveau roman »",
+     "url": "https://www.larousse.fr/encyclopedie/divers/nouveau_roman/73943"
+    }
+   ]
   },
   {
    "id": "beat-generation",
@@ -5602,6 +6852,7 @@
     "Contre le conformisme de l'Amérique d'après-guerre",
     "Bouddhisme, drogues et libération sexuelle"
    ],
+   "debat": "Génie ou bavardage ? Truman Capote raillait Kerouac : ce n'est pas écrire, c'est « taper à la machine ». On interroge surtout aujourd'hui la place des femmes : Joyce Johnson a raconté en 1983 comment le groupe les tenait pour des « personnages secondaires ».",
    "influences": [
     "jazz-moderne",
     "surrealisme-litteraire",
@@ -5615,7 +6866,21 @@
    ],
    "raisons": {
     "chan-zen": "Kerouac découvre le zen avec Gary Snyder et le raconte dans Les Clochards célestes (1958)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Beat generation », par Pierre-Yves Pétillon",
+     "url": "https://www.universalis.fr/encyclopedie/beat-generation/"
+    },
+    {
+     "texte": "Joyce Johnson, Minor Characters, Houghton Mifflin, 1983 (en anglais)",
+     "url": "https://www.penguinrandomhouse.com/books/303004/minor-characters-by-joyce-johnson/9780140283570/"
+    },
+    {
+     "texte": "« That's Not Writing; That's Just Typing », Quote Investigator, 2015 (en anglais)",
+     "url": "https://quoteinvestigator.com/2015/09/18/typing/"
+    }
+   ]
   },
   {
    "id": "realisme-magique",
@@ -5661,12 +6926,23 @@
     "Le « boom » des années 1960 : une littérature mondiale",
     "Le labyrinthe et le jeu des fictions (Borges, Cortázar)"
    ],
+   "debat": "Vérité d'un continent ou cliché pour lecteurs étrangers ? Alejo Carpentier voyait dans le « réel merveilleux » le propre de l'Amérique latine. En 1996, l'anthologie McOndo, d'Alberto Fuguet et Sergio Gómez, répond que leur monde est fait de villes et d'écrans, pas de prodiges.",
    "influences": [
     "surrealisme-litteraire",
     "modernisme-litteraire"
    ],
    "oppositions": [],
-   "wiki": "Réalisme magique"
+   "wiki": "Réalisme magique",
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire mondial des littératures, « Réalisme magique »",
+     "url": "https://www.larousse.fr/encyclopedie/litterature/r%C3%A9alisme_magique/176383"
+    },
+    {
+     "texte": "« McOndo », Wikipedia (en anglais)",
+     "url": "https://en.wikipedia.org/wiki/McOndo"
+    }
+   ]
   },
   {
    "id": "oulipo",
@@ -5692,11 +6968,22 @@
     "Lipogrammes, palindromes, combinatoire",
     "Un groupe qui se réunit encore chaque mois"
    ],
+   "debat": "Jeu de l'esprit ou littérature ? Le groupe cherche moins des œuvres que des contraintes pour en écrire, et on l'a dit futile. La Disparition de Perec, roman sans la lettre « e », suggère l'inverse : on y lit l'absence de ses parents, son père tué en 1940, sa mère morte en déportation.",
    "influences": [],
    "oppositions": [
     "surrealisme-litteraire"
    ],
-   "wiki": "Oulipo"
+   "wiki": "Oulipo",
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Oulipo (Ouvroir de littérature potentielle) », par Jacques Jouet",
+     "url": "https://www.universalis.fr/encyclopedie/oulipo/"
+    },
+    {
+     "texte": "Larousse, Dictionnaire mondial des littératures, « Georges Perec »",
+     "url": "https://www.larousse.fr/encyclopedie/litterature/Georges_Perec/175975"
+    }
+   ]
   },
   {
    "id": "litteratures-postcoloniales",
@@ -5741,6 +7028,7 @@
     "Créolisation et identité-relation (Glissant)",
     "Mémoire, exil et identités multiples"
    ],
+   "debat": "Écrire dans la langue du colonisateur ? Chinua Achebe l'accepte et veut plier l'anglais à l'Afrique ; Ngũgĩ wa Thiong'o y renonce et écrit en kikuyu. En français, le manifeste « Pour une littérature-monde », en 2007, a voulu en finir avec le mot « francophonie », non sans critiques.",
    "influences": [
     "negritude",
     "anticolonialisme",
@@ -5750,13 +7038,27 @@
     "inde-britannique"
    ],
    "oppositions": [],
-   "wiki": "Littérature postcoloniale",
+   "wiki": "Études postcoloniales",
    "raisons": {
     "anticolonialisme": "Les romans racontent la fin des empires et ses lendemains.",
     "empire-mali": "D'après les griots, Djibril Tamsir Niane raconte la vie du fondateur du Mali (Soundjata, 1960).",
     "ife-benin": "Wole Soyinka puise dans les dieux yorubas, dont Ife est la ville sainte.",
     "inde-britannique": "Rushdie fait naître son héros à l'heure même de l'indépendance de l'Inde (Les Enfants de minuit, 1981)."
-   }
+   },
+   "sources": [
+    {
+     "texte": "Larousse, Dictionnaire mondial des littératures, « Wa Thiong'o, dit James Ngugi »",
+     "url": "https://www.larousse.fr/encyclopedie/litterature/Wa_Thiongo_dit_James_Ngugi/175605"
+    },
+    {
+     "texte": "« Things Fall Apart: Chinua Achebe and the languages of African literature », The Conversation, 2018 (en anglais)",
+     "url": "https://theconversation.com/things-fall-apart-chinua-achebe-and-the-languages-of-african-literature-106006"
+    },
+    {
+     "texte": "Blaise Wilfert-Portal, « La littérature française dans la mondialisation », La Vie des idées, 2008",
+     "url": "https://laviedesidees.fr/La-litterature-francaise-dans-la.html"
+    }
+   ]
   }
  ],
  "personnes": [
@@ -8852,7 +10154,7 @@
    "courants": [
     "litterature-proche-orient"
    ],
-   "resume": "Grande prêtresse du dieu-lune à Ur, fille de Sargon d'Akkad : le plus ancien auteur connu par son nom."
+   "resume": "Grande prêtresse du dieu-lune à Ur, fille de Sargon d'Akkad : souvent présentée comme le plus ancien auteur connu par son nom."
   },
   {
    "id": "sappho",
