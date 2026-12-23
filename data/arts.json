@@ -41,11 +41,17 @@
    "domaines": [
     "arts"
    ],
-   "debut": -49000,
+   "debut": -65800,
    "debutApprox": true,
    "fin": -10000,
    "finApprox": true,
    "lieux": [
+    {
+     "ville": "Muna",
+     "pays": "Indonésie",
+     "lat": -4.84,
+     "lon": 122.65
+    },
     {
      "ville": "Maros",
      "pays": "Indonésie",
@@ -71,7 +77,7 @@
      "lon": -4.107
     }
    ],
-   "resume": "Les premières images connues sont peintes ou gravées sur les parois des grottes : chevaux, bisons, aurochs, lions, mains en négatif et signes. Ocre et charbon de bois sont appliqués au doigt, au tampon ou soufflés, en jouant avec le relief de la roche. Une scène peinte à Sulawesi, en Indonésie, a au moins 51 000 ans ; Chauvet, Lascaux et Altamira sont les grottes les plus célèbres d'Europe.",
+   "resume": "Les premières images connues sont peintes ou gravées sur les parois des grottes : chevaux, bisons, aurochs, lions, mains en négatif et signes. Ocre et charbon de bois sont appliqués au doigt, au tampon ou soufflés, en jouant avec le relief de la roche. La plus ancienne peinture rupestre datée à ce jour (2026), une main en négatif sur l'île de Muna, en Indonésie, a au moins 67 800 ans ; une scène peinte de l'île voisine de Sulawesi en a au moins 51 000. Chauvet, Lascaux et Altamira sont les grottes les plus célèbres d'Europe.",
    "idees": [
     "L'animal domine ; l'être humain est rare et souvent schématique",
     "Le relief de la paroi donne du volume aux corps",
@@ -1552,10 +1558,16 @@
    "domaines": [
     "arts"
    ],
-   "debut": 1970,
+   "debut": 1967,
    "debutApprox": true,
    "fin": null,
    "lieux": [
+    {
+     "ville": "Philadelphie",
+     "pays": "États-Unis",
+     "lat": 39.953,
+     "lon": -75.164
+    },
     {
      "ville": "New York",
      "pays": "États-Unis",
@@ -1575,7 +1587,7 @@
      "lon": -2.588
     }
    ],
-   "resume": "Né dans le métro et les rues de New York au début des années 1970, le graffiti fait de la ville un support d'expression. Basquiat et Haring passent de la rue aux galeries dans les années 1980 ; pochoirs, collages et fresques gagnent les villes du monde entier, de Blek le Rat à Banksy, entre vandalisme et art reconnu.",
+   "resume": "Né à la fin des années 1960 dans les rues de Philadelphie et de New York, le graffiti couvre le métro new-yorkais dans les années 1970 et fait de la ville un support d'expression. Basquiat et Haring passent de la rue aux galeries dans les années 1980 ; pochoirs, collages et fresques gagnent les villes du monde entier, de Blek le Rat à Banksy, entre vandalisme et art reconnu.",
    "idees": [
     "La rue comme atelier et comme galerie",
     "Signatures (tags), lettrages, pochoirs, collages",

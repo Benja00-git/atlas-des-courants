@@ -294,6 +294,7 @@ function savePrefs() { clearTimeout(prefT); prefT = setTimeout(() => { try { loc
 
 /* ================= Index dérivés ================= */
 function derive() {
+  sidx = null;
   const push = (m, k, v) => { const a = m.get(k); if (a) a.push(v); else m.set(k, [v]); };
   const famAll = [...data.familles.values()].sort((a, b) => domRank(famDom(a)) - domRank(famDom(b)) || num(a.ordre, 99) - num(b.ordre, 99) || cmpFr(nameOf(a), nameOf(b)));
   const slotOf = new Map(famAll.map((f) => [f.id, Number.isInteger(f.slot) && f.slot >= 0 && f.slot <= 10 ? f.slot : 0]));
@@ -582,6 +583,16 @@ function presetRange(k) {
   return p ? [p[2] ?? Math.min(D.dataMin, (p[3] ?? NOW) - 10), p[3] ?? NOW] : null;
 }
 function syncPreset() { if (ui.preset !== 'custom') { const r = presetRange(ui.preset); if (r) { ui.from = r[0]; ui.to = r[1]; } } }
+// La coupe reste dans la période affichée. Quand son année en sort (autre période, autre domaine), elle va au repère le
+// plus proche dans la période, un moment qui a du contenu ; sans repère, à la borne la plus proche.
+function syncYear() {
+  if (!fresh.familles || !fresh.courants || !D.cour.length || (ui.year >= ui.from && ui.year <= ui.to)) return false;
+  const y = ui.year;
+  const marks = (REPERES[ui.domain] || []).map((r) => r[0]).filter((r) => r >= ui.from && r <= ui.to);
+  ui.year = marks.length ? marks.reduce((a, b) => (Math.abs(b - y) < Math.abs(a - y) ? b : a)) : clamp(y, ui.from, ui.to);
+  savePrefs();
+  return true;
+}
 function flush() {
   cancelAnimationFrame(rq);
   clearTimeout(rt);
@@ -593,6 +604,7 @@ function flush() {
   const n = new Set(need);
   need.clear();
   syncPreset();
+  if (syncYear()) { n.add('cursor'); n.add('coupe'); }
   pScope = personScope();
   updateState();
   if (n.has('filters')) renderFilters();
@@ -3100,34 +3112,168 @@ async function runImport(btn) {
 }
 
 /* ================= Recherche ================= */
-function search(q) {
-  const n = norm(q);
-  if (n.length < 2) return [];
-  const out = [];
-  const rank = { courants: 0, personnes: 1, oeuvres: 2, evenements: 3, familles: 4 };
-  // « by » : l'auteur d'une œuvre. Ses œuvres passent avant les fiches qui ne font que le citer.
-  const add = (coll, r, name, extra, sub, by) => {
-    const nn = norm(name);
-    const s = nn.startsWith(n) ? 0 : nn.includes(` ${n}`) ? 1 : nn.includes(n) || (by && norm(by).includes(n)) ? 2 : extra && norm(extra).includes(n) ? 3 : -1;
-    if (s >= 0) out.push({ coll, r, name, sub, s });
-  };
-  const many = manyDoms();
-  for (const c of data.courants.values()) add('courants', c, nameOf(c), `${arr(c.idees).join(' ')} ${c.resume || ''}`, `Courant · ${many ? `${domsOf(c).map(domLabel).join(', ')} · ` : ''}${period(c.debut, c.debutApprox, c.fin, c.finApprox)}`);
-  for (const p of data.personnes.values()) add('personnes', p, nameOf(p), p.resume, `Personne · ${life(p)}`);
-  for (const w of data.oeuvres.values()) {
-    const by = byline(w);
-    add('oeuvres', w, nameOf(w), [w.titreOriginal, w.conservation, w.ville].filter(Boolean).join(' '), `Œuvre · ${fya(w.annee, w.anneeApprox)}${by ? ` · ${by}` : ''}${whereOf(w) ? ` · ${whereOf(w)}` : ''}`, by);
-  }
-  for (const e of data.evenements.values()) add('evenements', e, nameOf(e), e.description, `Événement · ${evPeriod(e)}`);
-  for (const f of data.familles.values()) add('familles', f, nameOf(f), f.description, many ? `Famille de courants · ${domLabel(famDom(f))}` : 'Famille de courants');
-  return out.sort((a, b) => a.s - b.s || rank[a.coll] - rank[b.coll] || cmpFr(a.name, b.name)).slice(0, 14);
+// Chaque mot tapé doit se trouver dans la fiche : son nom d'abord, puis son auteur, son titre original, ses dates ou un
+// autre nom (noms.json), enfin son texte. « Marx capital » trouve ainsi Le Capital. Sans réponse, une faute de frappe par
+// mot est admise (deux dans un mot de huit lettres ou plus) ; à défaut, on montre les fiches qui ont le plus de mots.
+const SKIP = new Set(['le', 'la', 'les', 'l', 'un', 'une', 'des', 'du', 'de', 'd', 'et', 'en', 'au', 'aux', 'a', 'the', 'of', 'and']);
+const LETTERS = { ø: 'o', ł: 'l', đ: 'd', ð: 'd', þ: 'th', ı: 'i', ß: 'ss' };
+const SRANK = { courants: 0, personnes: 1, oeuvres: 2, evenements: 3, familles: 4 };
+const byName = new Intl.Collator('fr', { sensitivity: 'base', numeric: true }).compare;
+// Forme comparée : minuscules sans accents ni signes, mots séparés par une espace (« al-Maʾmūn » → « al mamun »).
+const skey = (s) => norm(String(s ?? '').normalize('NFKC').toLowerCase().replace(/[‘ʿʾʻʼʽ`´]/g, '').replace(/[øłđðþıß]/g, (c) => LETTERS[c])).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+// Autres noms et orthographes (« Lao Tseu », « Genghis Khan », « Poquelin »), lus au premier usage ; sans eux, la recherche marche aussi.
+let NAMES = {};
+let namesP = null;
+const namesOf = (coll, id) => arr(NAMES[coll] && NAMES[coll][id]).filter((x) => typeof x === 'string');
+function loadNames() {
+  if (!namesP) namesP = fetch('noms.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && typeof j === 'object') { NAMES = j; sidx = null; if (!el.results.hidden) renderResults(); } }).catch(() => { namesP = null; });
 }
+// Index : le nom (nu : sans article) ; l'auteur, les dates et les autres noms (by, et ex pour ces noms entiers) ; le texte.
+// Chaque champ est tenu entre deux espaces. Refait quand les fiches changent.
+let sidx = null;
+function searchIndex() {
+  if (sidx) return sidx;
+  const list = [];
+  const box = (a) => ` ${skey(a.join(' '))} `;
+  const years = (...a) => a.filter(Number.isFinite).map((y) => (y < 0 ? `${-y} av J C` : y));
+  const add = (coll, r, names, by, txt) => { const nom = box([nameOf(r)]); list.push({ coll, r, nom, nu: nom.replace(/^ (?:l|le|la|les|un|une|des|the) /, ' '), ex: names.map(skey), by: box([...names, ...by]), txt: box(txt) }); };
+  for (const c of data.courants.values()) add('courants', c, namesOf('courants', c.id), years(c.debut, c.fin), [...arr(c.idees), c.resume, ...arr(c.lieux).flatMap((l) => (l ? [l.ville, l.pays] : []))]);
+  for (const p of data.personnes.values()) add('personnes', p, namesOf('personnes', p.id), years(p.naissance, p.mort), [p.resume, p.pays]);
+  for (const w of data.oeuvres.values()) add('oeuvres', w, [w.titreOriginal, ...namesOf('oeuvres', w.id)].filter(Boolean), [byline(w), ...years(w.annee), ...arr(w.auteurs).flatMap((x) => namesOf('personnes', x))], [w.note, w.conservation, w.ville]);
+  for (const e of data.evenements.values()) add('evenements', e, [], years(e.debut, e.fin), [e.description, e.lieu]);
+  for (const f of data.familles.values()) add('familles', f, [], [], [f.description]);
+  sidx = { list, words: null };
+  return sidx;
+}
+// Fautes entre un mot tapé et le début d'un mot de l'atlas : lettre en trop, oubliée, changée ou inversée avec sa voisine.
+function typos(a, b, max) {
+  const n = a.length;
+  const m = b.length;
+  if (m < n - max) return max + 1;
+  let pp = null;
+  let p = Array.from({ length: m + 1 }, (_, j) => j);
+  for (let i = 1; i <= n; i++) {
+    const c = [i];
+    for (let j = 1; j <= m; j++) {
+      c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], pp[j - 2] + 1);
+    }
+    if (Math.min(...c) > max) return max + 1;
+    pp = p;
+    p = c;
+  }
+  return Math.min(...p.slice(Math.max(0, n - max)));
+}
+// Mots de l'atlas proches d'un mot tapé, avec leur nombre de fautes. Une lettre déplacée (« Ghandi ») ne compte qu'une fois.
+function nearWords(t) {
+  const out = new Map();
+  if (t.length < 4 || /\d/.test(t)) return out;
+  if (!sidx.words) { sidx.words = new Set(); for (const e of sidx.list) for (const w of `${e.nom}${e.by}`.split(' ')) if (w.length > 3) sidx.words.add(w); }
+  const max = t.length > 7 ? 2 : 1;
+  const sorted = [...t].sort().join('');
+  for (const w of sidx.words) {
+    if (w[0] !== t[0]) continue;
+    const f = w.length === t.length && [...w].sort().join('') === sorted ? 1 : typos(t, w, max);
+    if (f <= max) out.set(w, f);
+  }
+  return out;
+}
+// Rend { res, mode } : « exact », « proche » (fautes de frappe), « partiel » (une partie des mots) ou « rien ».
+function search(q) {
+  const n = skey(q);
+  if (n.length < 2) return { res: [], mode: 'rien' };
+  const all = n.split(' ');
+  const kept = all.filter((t) => !SKIP.has(t));
+  const terms = (kept.length ? kept : all).map((t, i, a) => ({
+    t,
+    // Un mot d'une ou deux lettres doit être entier, sauf le dernier, qu'on est peut-être en train de taper.
+    s: ` ${t}${t.length < 3 && i < a.length - 1 ? ' ' : ''}`,
+    // Pluriel ou terminaison étrangère : « Machiavelli » trouve Machiavel.
+    cut: [t.slice(0, -1), t.slice(0, -2)].filter((x) => x.length > 4).map((x) => ` ${x} `),
+  }));
+  const has = (txt, x) => txt.includes(x.s) || x.cut.some((k) => txt.includes(k));
+  // Place d'un mot : 0 dans le nom, 1 à l'intérieur d'un mot du nom, 2 chez l'auteur, dans les dates ou un autre nom, 3 dans le texte.
+  // Une initiale vaut un prénom (« J. S. Mill », ou « Ernst Schumacher » pour E. F. Schumacher) si le nom de famille y est.
+  const place = (e, x) => {
+    if (has(e.nom, x)) return 0;
+    if (e.coll === 'personnes' && (e.nom.includes(` ${x.t[0]} `) || (x.t.length === 1 && e.nom.includes(` ${x.t}`))) && terms.some((y) => y !== x && y.t.length > 2 && e.nom.includes(y.s))) return 0;
+    if (x.t.length > 2 && e.nom.includes(x.t)) return 1;
+    return has(e.by, x) ? 2 : (x.t.length > 1 || x === terms[terms.length - 1]) && has(e.txt, x) ? 3 : -1;
+  };
+  // Rang d'une réponse, de la meilleure à la moins bonne. Une personne se cherche par son nom de famille, le dernier mot.
+  const rank = (e, l) => {
+    const f = e.coll === 'familles' ? 3 : 0;
+    if (e.nom === ` ${n} ` || e.nu === ` ${n} `) return f;
+    if (e.ex.includes(n) || (e.coll === 'personnes' && e.nom.endsWith(` ${n} `))) return 0.5;
+    if (e.nu.startsWith(` ${n} `) || e.nom.startsWith(` ${n} `) || (e.coll === 'personnes' && e.nom.includes(` ${n} `))) return 1 + f;
+    if (e.nom.includes(` ${n} `)) return 2 + f;
+    if (e.nu.startsWith(` ${n}`) || e.nom.startsWith(` ${n}`)) return 3 + f;
+    if (e.nom.includes(` ${n}`)) return 4 + f;
+    if (l.every((x) => x < 2)) return 5 + f;
+    if (l.every((x) => x < 3)) return e.coll === 'evenements' || l.some((x) => x < 2) ? 6 : 7; // une année montre d'abord ses événements
+    return (l.some((x) => x < 3) ? 8 : 9) + f;
+  };
+  const { list } = searchIndex();
+  let out = [];
+  for (const e of list) {
+    const l = terms.map((x) => place(e, x));
+    if (!l.includes(-1)) out.push({ e, l, s: rank(e, l), w: 0 });
+  }
+  let mode = 'exact';
+  let near = null;
+  if (!out.length) {
+    near = terms.map((x) => nearWords(x.t));
+    // D'abord tous les mots, chacun avec ses fautes ; sinon (part) une partie des mots, et alors une faute n'est supposée
+    // que dans un mot que l'atlas ne connaît pas.
+    const known = terms.map((x) => list.some((e) => { const k = place(e, x); return k >= 0 && k < 3; }));
+    const close = (part) => {
+      let r = [];
+      for (const e of list) {
+        const l = [];
+        let f = 0; // fautes
+        let w = 0; // lettres tapées qui se trouvent dans le nom ou chez l'auteur
+        terms.forEach((x, i) => {
+          let k = place(e, x);
+          if (k < 0 && near[i].size && !(part && known[i])) {
+            let best = 9;
+            for (const [txt, at] of [[e.nom, 0], [e.by, 2]]) for (const v of txt.split(' ')) if (near[i].has(v) && near[i].get(v) < best) { best = near[i].get(v); k = at; }
+            if (best < 9) f += best;
+          }
+          if (k < 0) return;
+          l.push(k);
+          if (k < 3) w += x.t.length;
+        });
+        if (w > 2 && (part ? l.length * 2 >= terms.length : l.length === terms.length)) r.push({ e, l, s: rank(e, l), w, f, k: l.length });
+      }
+      const k = Math.max(0, ...r.map((x) => x.k));
+      r = r.filter((x) => x.k === k);
+      const f = Math.min(...r.map((x) => x.f));
+      return r.filter((x) => x.f === f);
+    };
+    out = close(false);
+    mode = 'proche';
+    if (!out.length) { out = close(true); mode = out.length ? 'partiel' : 'rien'; }
+  }
+  out.sort((a, b) => a.s - b.s || b.w - a.w || SRANK[a.e.coll] - SRANK[b.e.coll] || byName(nameOf(a.e.r), nameOf(b.e.r)));
+  // L'autre nom qui a répondu : « Poquelin » montre pourquoi Molière apparaît.
+  const alias = ({ e, l }) => (e.coll === 'personnes' && l.includes(2) ? namesOf('personnes', e.r.id).find((a) => { const t = ` ${skey(a)} `; return terms.some((x, i) => !has(e.nom, x) && (has(t, x) || (near && t.split(' ').some((v) => near[i].has(v))))); }) || '' : '');
+  return { res: out.slice(0, 14).map((x) => ({ coll: x.e.coll, r: x.e.r, name: nameOf(x.e.r), sub: resultSub(x.e.coll, x.e.r, alias(x)) })), mode };
+}
+function resultSub(coll, r, alias) {
+  const many = manyDoms();
+  if (coll === 'courants') return `Courant · ${many ? `${domsOf(r).map(domLabel).join(', ')} · ` : ''}${period(r.debut, r.debutApprox, r.fin, r.finApprox)}`;
+  if (coll === 'personnes') return `Personne · ${life(r)}${alias ? ` · autre nom : ${alias}` : ''}`;
+  if (coll === 'oeuvres') return ['Œuvre', fya(r.annee, r.anneeApprox), byline(r), whereOf(r)].filter(Boolean).join(' · ');
+  if (coll === 'evenements') return `Événement · ${evPeriod(r)}`;
+  return many ? `Famille de courants · ${domLabel(famDom(r))}` : 'Famille de courants';
+}
+const SHEAD = { proche: 'Rien d’exact. Orthographe proche :', partiel: 'Aucune fiche ne contient tous ces mots. Au plus près :' };
 function renderResults() {
   const q = el.q.value.trim();
-  if (q.length < 2) { hideResults(); return; }
-  const res = search(q);
+  if (skey(q).length < 2) { hideResults(); return; }
+  const { res, mode } = search(q);
   el.results.innerHTML = res.length
-    ? res.map((r) => `<li><button type="button" data-open="${r.coll}:${esc(r.r.id)}"><b>${esc(r.name)}${r.coll === 'familles' ? '' : rdI(r.coll, r.r.id)}</b><small>${esc(r.sub)}${r.coll === 'familles' ? '' : esc(rdVh(r.coll, r.r.id))}</small></button></li>`).join('')
+    ? (SHEAD[mode] ? `<li class="none">${SHEAD[mode]}</li>` : '') + res.map((r) => `<li><button type="button" data-open="${r.coll}:${esc(r.r.id)}"><b>${esc(r.name)}${r.coll === 'familles' ? '' : rdI(r.coll, r.r.id)}</b><small>${esc(r.sub)}${r.coll === 'familles' ? '' : esc(rdVh(r.coll, r.r.id))}</small></button></li>`).join('')
     : `<li class="none">Aucun résultat pour « ${esc(q)} ».</li>`;
   el.results.hidden = false;
 }
@@ -3146,13 +3292,11 @@ function setDomain(d, o = {}) {
   mv.fitted = false;
   derive();
   validateUi();
-  // Une période choisie à la main est recadrée sur les dates du nouveau domaine ; la coupe aussi, si elle
-  // tombe avant son premier courant (en quittant la préhistoire des arts, par exemple).
+  // Une période choisie à la main est recadrée sur les dates du nouveau domaine ; la coupe suit (syncYear).
   if (ui.preset === 'custom') {
     const from = Math.max(ui.from, D.dataMin);
     if (ui.to - from < 10) ui.preset = 'all'; else ui.from = from;
   }
-  if (D.cour.length && ui.year < D.dataMin) ui.year = Math.min(NOW, D.cour[0].debut);
   req('data', 'cursor');
   savePrefs();
   if (o.announce) toast(`Domaine affiché : ${domLabel(d)}.`);
@@ -3363,8 +3507,8 @@ function bind() {
     }
   });
 
-  el.q.addEventListener('input', renderResults);
-  el.q.addEventListener('focus', () => { if (el.q.value.trim().length >= 2) renderResults(); });
+  el.q.addEventListener('input', () => { loadNames(); renderResults(); });
+  el.q.addEventListener('focus', () => { loadNames(); if (el.q.value.trim().length >= 2) renderResults(); });
   el.q.addEventListener('keydown', (e) => {
     const first = el.results.querySelector('button');
     if (e.key === 'ArrowDown' && first) { e.preventDefault(); first.focus(); }

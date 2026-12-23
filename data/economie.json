@@ -78,7 +78,7 @@
    "ordre": 9,
    "slot": 10,
    "domaine": "economie",
-   "description": "Après 1945, comment sortir de la pauvreté les pays d'Asie, d'Afrique et d'Amérique latine : industrialisation, rôle de l'État, villages, capabilités, microcrédit."
+   "description": "Comment sortir de la pauvreté les pays d'Asie, d'Afrique et d'Amérique latine, surtout depuis 1945 : industrialisation, rôle de l'État, villages, capabilités, microcrédit."
   }
  ],
  "courants": [
@@ -3559,7 +3559,7 @@
     "economie-gandhienne",
     "economie-ecologique"
    ],
-   "resume": "Économiste allemand établi en Angleterre, conseiller du Charbonnage britannique ; son « économie bouddhiste » et Small is beautiful défendent des techniques à taille humaine.",
+   "resume": "Économiste allemand établi en Angleterre, conseiller économique en chef des charbonnages britanniques (1950-1970) ; son « économie bouddhiste » et Small is beautiful défendent des techniques à taille humaine.",
    "influences": [
     "jc-kumarappa",
     "gandhi",
@@ -3782,8 +3782,10 @@
     "adam-smith"
    ],
    "courants": [
-    "ecole-classique"
-   ]
+    "ecole-classique",
+    "lumieres-ecossaises"
+   ],
+   "note": "La sympathie et le spectateur impartial."
   },
   {
    "id": "mirabeau-philosophie-rurale",
@@ -5220,8 +5222,7 @@
   },
   {
    "id": "chang-echelle",
-   "titre": "Du protectionnisme au libre-échangisme, une conversion opportuniste",
-   "titreOriginal": "Kicking Away the Ladder",
+   "titre": "Kicking Away the Ladder",
    "annee": 2002,
    "auteurs": [
     "ha-joon-chang"
@@ -5229,7 +5230,7 @@
    "courants": [
     "etat-developpeur"
    ],
-   "note": "Les pays riches se sont développés en protégeant leurs industries, puis ont « retiré l'échelle »."
+   "note": "« Retirer l'échelle » : les pays riches se sont développés en protégeant leurs industries, puis demandent aux autres d'y renoncer."
   },
   {
    "id": "nyerere-ujamaa",

@@ -1006,7 +1006,7 @@
      "lon": 4.04
     }
    ],
-   "resume": "Des peuples de langue celtique occupent une grande partie de l’Europe, de l’Irlande au Danube. Leurs cultures de Hallstatt puis de La Tène maîtrisent le fer ; ils fondent des places fortes (oppida), pillent Rome en 390 av. J.-C. et sont soumis par César en Gaule.",
+   "resume": "Des peuples de langue celtique occupent une grande partie de l’Europe, de l’Irlande au Danube. Leurs cultures de Hallstatt puis de La Tène maîtrisent le fer ; ils fondent des places fortes (oppida), pillent Rome en 390 av. J.-C. et sont soumis par César en Gaule, puis par l’Empire romain dans l’île de Bretagne, à partir de 43.",
    "idees": [
     "Le travail du fer et un art décoratif aux courbes et aux spirales",
     "Les oppida, places fortes et marchés",
@@ -1623,7 +1623,7 @@
    ],
    "oppositions": [
     "empire-byzantin",
-    "empire-carolingien"
+    "francs-merovingiens"
    ],
    "wiki": "Omeyyades"
   },
@@ -1985,7 +1985,7 @@
    ],
    "resume": "Une principauté turque d’Anatolie devient un empire à cheval sur trois continents. Les Ottomans prennent Constantinople en 1453, l’Égypte en 1517 et assiègent Vienne en 1529 ; leur empire, déclinant au XIXe siècle, disparaît après la Première Guerre mondiale.",
    "idees": [
-    "Le sultan, calife à partir de 1517",
+    "Le sultan, gardien de La Mecque et de Médine dès 1517, puis calife (le récit d’un califat transmis en 1517 ne date que du XVIIIe siècle)",
     "Les janissaires et le devchirmé",
     "Un empire de peuples et de religions organisés en communautés (millets)"
    ],
@@ -2627,7 +2627,7 @@
      "lon": 108.71
     }
    ],
-   "resume": "Le roi de Qin conquiert les six autres royaumes et se proclame Premier Empereur en 221 av. J.-C. En quinze ans, il unifie l’écriture, les poids et mesures, la monnaie et les lois, relie les murailles du Nord et brûle les livres ; son empire s’effondre peu après sa mort.",
+   "resume": "Le royaume de Qin met fin aux Zhou en 256 av. J.-C., puis conquiert les six autres royaumes ; son roi se proclame Premier Empereur en 221. En quinze ans, il unifie l’écriture, les poids et mesures, la monnaie et les lois, relie les murailles du Nord et brûle les livres ; son empire s’effondre peu après sa mort.",
    "idees": [
     "L’unification de la Chine en un empire centralisé",
     "Une écriture, des mesures et des lois uniques",
@@ -4828,7 +4828,7 @@
     "francs-merovingiens",
     "empire-carolingien"
    ],
-   "resume": "Maire du palais qui gouverne le royaume franc ; il arrête une armée arabe près de Poitiers en 732.",
+   "resume": "Maire du palais qui gouverne le royaume franc ; il arrête une armée arabe près de Poitiers en 732. Père de Pépin le Bref, il donne son nom à la dynastie carolingienne.",
    "naissanceApprox": true
   },
   {

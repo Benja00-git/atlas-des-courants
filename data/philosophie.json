@@ -1423,7 +1423,7 @@
      "lon": -4.78
     }
    ],
-   "resume": "À Bagdad, la Maison de la sagesse fait traduire Aristote et les néoplatoniciens. Al-Kindī, al-Fārābī, Avicenne puis Averroès en font une philosophie de langue arabe qui accorde raison et révélation, distingue l’essence et l’existence et pense l’intellect ; ils transmettent Aristote à l’Europe latine.",
+   "resume": "À Bagdad, sous les Abbassides, un vaste mouvement de traduction fait passer en arabe Aristote et les néoplatoniciens. Al-Kindī, al-Fārābī, Avicenne puis Averroès en font une philosophie de langue arabe qui accorde raison et révélation, distingue l’essence et l’existence et pense l’intellect ; ils transmettent Aristote à l’Europe latine.",
    "idees": [
     "Accorder la philosophie grecque et la révélation",
     "La distinction de l’essence et de l’existence (Avicenne)",
@@ -6690,7 +6690,7 @@
    "id": "valentin-mudimbe",
    "nom": "Valentin-Yves Mudimbe",
    "naissance": 1941,
-   "mort": null,
+   "mort": 2025,
    "pays": "République démocratique du Congo",
    "courants": [
     "philosophie-africaine",
@@ -8257,19 +8257,6 @@
    "note": "Le sens moral et le sens de la beauté."
   },
   {
-   "id": "smith-sentiments-moraux",
-   "titre": "Théorie des sentiments moraux",
-   "annee": 1759,
-   "auteurs": [
-    "adam-smith"
-   ],
-   "courants": [
-    "lumieres-ecossaises"
-   ],
-   "note": "La sympathie et le spectateur impartial.",
-   "titreOriginal": "The Theory of Moral Sentiments"
-  },
-  {
    "id": "reid-sens-commun",
    "titre": "Recherches sur l’entendement humain d’après les principes du sens commun",
    "annee": 1764,
@@ -9098,20 +9085,6 @@
    "note": "La femme dans l’histoire de la philosophie, de Platon à Freud."
   },
   {
-   "id": "adorno-horkheimer-dialectique-raison",
-   "titre": "La Dialectique de la raison",
-   "annee": 1947,
-   "auteurs": [
-    "theodor-adorno",
-    "max-horkheimer"
-   ],
-   "courants": [
-    "marxisme-occidental"
-   ],
-   "note": "Comment les Lumières se retournent en domination et en barbarie.",
-   "titreOriginal": "Dialektik der Aufklärung"
-  },
-  {
    "id": "habermas-agir-communicationnel",
    "titre": "Théorie de l’agir communicationnel",
    "annee": 1981,
@@ -9716,19 +9689,6 @@
    "titreOriginal": "Walden; or, Life in the Woods"
   },
   {
-   "id": "du-bois-ames-peuple-noir",
-   "titre": "Les Âmes du peuple noir",
-   "annee": 1903,
-   "auteurs": [
-    "web-du-bois"
-   ],
-   "courants": [
-    "pensee-africaine-americaine"
-   ],
-   "note": "La double conscience et la ligne de couleur.",
-   "titreOriginal": "The Souls of Black Folk"
-  },
-  {
    "id": "locke-new-negro",
    "titre": "The New Negro",
    "annee": 1925,
@@ -10036,7 +9996,7 @@
    "fin": null,
    "domaine": "philosophie",
    "lieu": "Bagdad (Irak)",
-   "description": "Sous le calife al-Maʾmūn, cette bibliothèque et ce centre de traduction font passer en arabe Aristote, Platon, Galien et Euclide.",
+   "description": "Cette bibliothèque des califes brille sous al-Maʾmūn. La tradition y place la traduction en arabe d’Aristote, de Platon, de Galien et d’Euclide ; des historiens, dont Dimitri Gutas, pensent que ces traductions se firent surtout hors de ses murs.",
    "debutApprox": true
   },
   {

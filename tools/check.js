@@ -1,6 +1,8 @@
 // Vérifie le corpus réuni (tous les fichiers de data/, ou un seul fichier donné en argument) :
-// identifiants uniques et valides, références existantes, dates cohérentes, couleurs par domaine.
+// identifiants uniques et valides, références existantes, dates cohérentes, couleurs par domaine, œuvres en double,
+// et les autres noms de la recherche (noms.json).
 const fs = require('fs');
+const path = require('path');
 const { loadCorpus } = require('./corpus');
 const file = process.argv[2];
 const d = file ? JSON.parse(fs.readFileSync(file, 'utf8')) : loadCorpus().corpus;
@@ -81,11 +83,48 @@ for (const r of d.oeuvres) {
   }
 }
 for (const r of d.evenements) if (r.fin != null && r.fin < r.debut) err(`événement ${r.id}: dates`);
+// La même œuvre entrée deux fois : même titre et un auteur en commun.
+{
+  const mots = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const vues = new Map();
+  const dites = new Set();
+  for (const r of d.oeuvres) for (const a of r.auteurs || []) for (const t of new Set([mots(r.titre), mots(r.titreOriginal)])) {
+    if (!t) continue;
+    const autre = vues.get(`${a}|${t}`);
+    if (autre && autre !== r.id && !dites.has(`${autre}|${r.id}`)) { dites.add(`${autre}|${r.id}`); err(`œuvres ${autre} et ${r.id} : même titre et même auteur`); }
+    vues.set(`${a}|${t}`, r.id);
+  }
+}
+// Deux civilisations qui s'affrontent ont existé en même temps ; sinon, la fiche doit dire pourquoi. (Un courant d'idées
+// peut, lui, s'opposer à un courant éteint.)
+{
+  const byId = new Map(d.courants.map((c) => [c.id, c]));
+  const civ = (c) => (c.domaines || []).includes('civilisations');
+  for (const c of d.courants) for (const x of c.oppositions || []) {
+    const o = byId.get(x);
+    if (o && civ(c) && civ(o) && (c.debut > (o.fin ?? Infinity) || o.debut > (c.fin ?? Infinity))) console.log('NOTE', c.id, 'affronte', x, ': les dates des deux fiches ne se croisent pas');
+  }
+}
 // Courants sans figure ni œuvre
 for (const r of d.courants) {
   const f = d.personnes.filter((p) => (p.courants || []).includes(r.id)).length;
   const o = d.oeuvres.filter((w) => (w.courants || []).includes(r.id)).length;
   if (!f || !o) console.log('NOTE', r.id, 'figures', f, 'oeuvres', o);
+}
+// Autres noms de la recherche : chaque identifiant existe, et chaque nom ajoute quelque chose à celui de la fiche.
+const noms = path.join(__dirname, '..', 'noms.json');
+if (!file && fs.existsSync(noms)) {
+  const N = JSON.parse(fs.readFileSync(noms, 'utf8'));
+  for (const c of Object.keys(N)) {
+    if (!ids[c]) { err(`noms.json : ${c} inconnu`); continue; }
+    const byId = new Map(d[c].map((r) => [r.id, r]));
+    for (const [id, l] of Object.entries(N[c])) {
+      const r = byId.get(id);
+      if (!r) { err(`noms.json : ${c}/${id} introuvable`); continue; }
+      if (!Array.isArray(l) || !l.length || l.some((x) => typeof x !== 'string' || !x.trim())) err(`noms.json : ${c}/${id} doit être une liste de noms`);
+      else for (const x of l) if (x === (r.nom || r.titre) || l.indexOf(x) !== l.lastIndexOf(x)) err(`noms.json : ${c}/${id} : « ${x} » est en double`);
+    }
+  }
 }
 console.log(cols.map((c) => `${c}: ${d[c].length}`).join(' · '));
 if (file) console.log('Taille JSON :', Math.round(fs.statSync(file).size / 1024), 'Ko');

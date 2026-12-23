@@ -4,7 +4,7 @@ Un atlas interactif pour apprendre l'histoire par ses courants : écoles de pens
 
 **[Ouvrir l'atlas](https://benja00-git.github.io/atlas-des-courants/)**
 
-L'atlas contient aujourd'hui 393 courants, 1 106 personnes, 1 193 œuvres et 221 événements.
+L'atlas contient aujourd'hui 393 courants, 1 106 personnes, 1 190 œuvres et 221 événements.
 
 ## Ce qu'on peut y faire
 
@@ -12,6 +12,7 @@ L'atlas contient aujourd'hui 393 courants, 1 106 personnes, 1 193 œuvres et 221
 - **Graphe** : voir qui a influencé qui, entre courants ou entre personnes.
 - **Carte** : retrouver les courants à leur lieu de naissance, avec les frontières de l'époque, de 10 000 av. J.-C. à aujourd'hui.
 - **Fiches** : lire l'essentiel sur un courant, une personne, une œuvre ou un événement, et savoir où voir les œuvres d'art.
+- **Recherche** : trouver une fiche par son nom, un autre de ses noms (« Poquelin »), son auteur, une date ou un mot de son texte, même avec une faute de frappe.
 - **Parcours** : cocher ce qu'on a lu, vu ou écouté, garder ses notes et sa liste « À approfondir ».
 
 Le suivi de lecture est gardé dans le navigateur de chaque visiteur. Pour le retrouver sur tous ses appareils, on peut se connecter avec son compte GitHub (bouton « Se connecter ») : il est alors rangé dans un Gist secret de son propre compte, avec un jeton qui n'ouvre que les Gists. Un Gist secret n'est pas listé, mais toute personne qui en a l'adresse peut le lire. Sans connexion, rien n'est envoyé ; le bouton « Données » permet aussi d'en garder une copie.
@@ -37,11 +38,14 @@ La page s'ouvre alors à l'adresse http://localhost:5178. Ouvrir `index.html` d'
 | `index.html`, `app.js` | la page |
 | `web.js` | charge les fiches et garde le suivi de lecture dans le navigateur |
 | `data/` | les fiches, un fichier par domaine |
+| `noms.json` | les autres noms et orthographes, pour la recherche |
 | `cartes/` | les fonds de carte, de 10 000 av. J.-C. à 2012 |
 | `tools/` | vérification des fiches (`check.js`), fabrication des cartes (`cartes.js`) et petit serveur local (`serve.js`) |
 
 ## Crédits et licences
 
 Les frontières de `cartes/` viennent de [historical-basemaps](https://github.com/aourednik/historical-basemaps), d'André Ourednik. Elles ont été simplifiées et traduites pour l'atlas, et restent sous licence GPL-3.0 comme l'original : voir [cartes/README.md](cartes/README.md).
+
+Une partie des autres noms de `noms.json` vient de [Wikidata](https://www.wikidata.org/), sous licence CC0.
 
 Le reste du projet, code et fiches, n'a pas encore de licence : demandez avant de le réutiliser.
