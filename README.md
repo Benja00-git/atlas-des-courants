@@ -8,10 +8,11 @@ L'atlas contient aujourd'hui 393 courants, 1 106 personnes, 1 190 œuvres et 221
 
 ## Ce qu'on peut y faire
 
-- **Frise** : suivre les courants famille par famille, et poser le curseur sur une année pour voir tout ce qui se passait alors.
+- **Frise** : suivre les courants famille par famille.
+- **Coupe** : choisir une année et voir ce qui se passait alors dans tous les domaines à la fois. En 1258, quand les Mongols prennent Bagdad, Rûmî écrit et Thomas d'Aquin enseigne.
 - **Graphe** : voir qui a influencé qui, entre courants ou entre personnes.
 - **Carte** : retrouver les courants à leur lieu de naissance, avec les frontières de l'époque, de 10 000 av. J.-C. à aujourd'hui.
-- **Fiches** : lire l'essentiel sur un courant, une personne, une œuvre ou un événement, et savoir où voir les œuvres d'art.
+- **Fiches** : lire l'essentiel sur un courant, une personne, une œuvre ou un événement ; savoir dans quelle civilisation un courant est né, pourquoi deux courants sont liés, et où voir les œuvres d'art.
 - **Recherche** : trouver une fiche par son nom, un autre de ses noms (« Poquelin »), son auteur, une date ou un mot de son texte, même avec une faute de frappe.
 - **Parcours** : cocher ce qu'on a lu, vu ou écouté, garder ses notes et sa liste « À approfondir ».
 

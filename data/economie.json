@@ -109,10 +109,18 @@
     "Altérer la monnaie est un impôt déguisé (Mariana, 1609)"
    ],
    "influences": [
-    "scolastique-economique"
+    "scolastique-economique",
+    "thomisme"
    ],
    "oppositions": [],
-   "wiki": "École de Salamanque"
+   "wiki": "École de Salamanque",
+   "berceaux": [
+    "empire-espagnol"
+   ],
+   "raisons": {
+    "thomisme": "Vitoria commente la Somme de Thomas d'Aquin et la donne à étudier.",
+    "empire-espagnol": "L'or et l'argent d'Amérique font monter les prix en Espagne : l'école y voit l'effet de l'abondance de monnaie."
+   }
   },
   {
    "id": "mercantilisme",
@@ -152,9 +160,19 @@
     "Protéger et subventionner les manufactures nationales (colbertisme)",
     "Le commerce est un jeu à somme nulle entre nations rivales"
    ],
-   "influences": [],
+   "influences": [
+    "absolutisme"
+   ],
    "oppositions": [],
-   "wiki": "Mercantilisme"
+   "wiki": "Mercantilisme",
+   "berceaux": [
+    "royaume-angleterre",
+    "royaume-france",
+    "empire-espagnol"
+   ],
+   "raisons": {
+    "absolutisme": "Colbert met les manufactures et le commerce au service de Louis XIV."
+   }
   },
   {
    "id": "cameralisme",
@@ -188,10 +206,17 @@
     "Former les fonctionnaires dans des chaires universitaires dédiées"
    ],
    "influences": [
-    "mercantilisme"
+    "mercantilisme",
+    "absolutisme"
    ],
    "oppositions": [],
-   "wiki": "Caméralisme"
+   "wiki": "Caméralisme",
+   "berceaux": [
+    "saint-empire"
+   ],
+   "raisons": {
+    "absolutisme": "Le caméralisme forme les fonctionnaires des princes absolus d'Allemagne."
+   }
   },
   {
    "id": "physiocratie",
@@ -225,11 +250,21 @@
     "Un ordre naturel que le pouvoir doit respecter : « laissez faire, laissez passer »",
     "Un impôt unique sur le revenu de la terre"
    ],
-   "influences": [],
+   "influences": [
+    "qing",
+    "philosophie-des-lumieres"
+   ],
    "oppositions": [
     "mercantilisme"
    ],
-   "wiki": "Physiocratie"
+   "wiki": "Physiocratie",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "qing": "Quesnay donne en modèle le gouvernement et l'agriculture de la Chine (Despotisme de la Chine, 1767).",
+    "philosophie-des-lumieres": "Quesnay publie ses premiers textes d'économie dans l'Encyclopédie : « Fermiers » (1756) et « Grains » (1757)."
+   }
   },
   {
    "id": "ecole-classique",
@@ -271,12 +306,21 @@
     "La population tend à croître plus vite que les subsistances (Malthus, 1798)"
    ],
    "influences": [
-    "physiocratie"
+    "physiocratie",
+    "lumieres-ecossaises",
+    "utilitarisme"
    ],
    "oppositions": [
     "mercantilisme"
    ],
-   "wiki": "Économie classique"
+   "wiki": "Économie classique",
+   "berceaux": [
+    "empire-britannique"
+   ],
+   "raisons": {
+    "lumieres-ecossaises": "Adam Smith, élève de Hutcheson, enseigne la philosophie morale à Glasgow.",
+    "utilitarisme": "John Stuart Mill appartient aux deux écoles (Principes d'économie politique, 1848)."
+   }
   },
   {
    "id": "liberalisme-francais",
@@ -350,11 +394,20 @@
     "Raisonner « à la marge » : le choix porte sur la dernière unité",
     "Les mathématiques deviennent l'outil de l'économiste (Jevons, Walras)"
    ],
-   "influences": [],
+   "influences": [
+    "utilitarisme"
+   ],
    "oppositions": [
     "ecole-classique"
    ],
-   "wiki": "Révolution marginaliste"
+   "wiki": "Révolution marginaliste",
+   "berceaux": [
+    "empire-britannique"
+   ],
+   "raisons": {
+    "utilitarisme": "Jevons se place dans la lignée de Bentham : la valeur vient du plaisir et de la peine.",
+    "empire-britannique": "Jevons publie à Londres en 1871, la même année que Menger à Vienne ; Walras suit à Lausanne en 1874."
+   }
   },
   {
    "id": "ecole-lausanne",
@@ -419,7 +472,10 @@
     "ecole-classique"
    ],
    "oppositions": [],
-   "wiki": "Économie néoclassique"
+   "wiki": "Économie néoclassique",
+   "berceaux": [
+    "empire-britannique"
+   ]
   },
   {
    "id": "nouvelle-economie-classique",
@@ -460,7 +516,10 @@
    "oppositions": [
     "synthese-neoclassique"
    ],
-   "wiki": "Nouvelle économie classique"
+   "wiki": "Nouvelle économie classique",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "economie-comportementale",
@@ -498,7 +557,10 @@
    "oppositions": [
     "nouvelle-economie-classique"
    ],
-   "wiki": "Économie comportementale"
+   "wiki": "Économie comportementale",
+   "foyers": [
+    "etats-unis"
+   ]
   },
   {
    "id": "ecole-autrichienne",
@@ -548,7 +610,13 @@
     "marxisme",
     "keynesianisme"
    ],
-   "wiki": "École autrichienne d'économie"
+   "wiki": "École autrichienne d'économie",
+   "foyers": [
+    "empire-britannique"
+   ],
+   "raisons": {
+    "empire-britannique": "Hayek enseigne à la London School of Economics à partir de 1931."
+   }
   },
   {
    "id": "neo-autrichiens",
@@ -589,7 +657,13 @@
    "oppositions": [
     "keynesianisme"
    ],
-   "wiki": "École autrichienne d'économie"
+   "wiki": "École autrichienne d'économie",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "etats-unis": "Mises, réfugié à New York, publie L'Action humaine en 1949."
+   }
   },
   {
    "id": "keynesianisme",
@@ -625,12 +699,22 @@
     "Une politique budgétaire active pour stabiliser l'économie"
    ],
    "influences": [
-    "economie-neoclassique"
+    "economie-neoclassique",
+    "analytique-fondateurs"
    ],
    "oppositions": [
     "ecole-autrichienne"
    ],
-   "wiki": "Keynésianisme"
+   "wiki": "Keynésianisme",
+   "berceaux": [
+    "empire-britannique"
+   ],
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "analytique-fondateurs": "Keynes, étudiant à Cambridge, est marqué pour longtemps par les Principia Ethica de G. E. Moore."
+   }
   },
   {
    "id": "synthese-neoclassique",
@@ -670,7 +754,13 @@
     "ecole-lausanne"
    ],
    "oppositions": [],
-   "wiki": "Synthèse néoclassique"
+   "wiki": "Synthèse néoclassique",
+   "berceaux": [
+    "empire-britannique"
+   ],
+   "foyers": [
+    "etats-unis"
+   ]
   },
   {
    "id": "post-keynesiens",
@@ -741,7 +831,10 @@
    "oppositions": [
     "nouvelle-economie-classique"
    ],
-   "wiki": "Nouvelle économie keynésienne"
+   "wiki": "Nouvelle économie keynésienne",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "ordoliberalisme",
@@ -770,13 +863,17 @@
     "Économie sociale de marché (Müller-Armack, 1947)"
    ],
    "influences": [
-    "ecole-classique"
+    "ecole-classique",
+    "phenomenologie"
    ],
    "oppositions": [
     "ecole-historique-allemande",
     "keynesianisme"
    ],
-   "wiki": "Ordolibéralisme"
+   "wiki": "Ordolibéralisme",
+   "raisons": {
+    "phenomenologie": "Eucken emprunte à Husserl la recherche des formes pures, cette fois celles de l'économie."
+   }
   },
   {
    "id": "ecole-de-chicago",
@@ -810,7 +907,10 @@
    "oppositions": [
     "keynesianisme"
    ],
-   "wiki": "École de Chicago (économie)"
+   "wiki": "École de Chicago (économie)",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "monetarisme",
@@ -846,7 +946,10 @@
     "keynesianisme",
     "synthese-neoclassique"
    ],
-   "wiki": "Monétarisme"
+   "wiki": "Monétarisme",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "choix-public",
@@ -875,12 +978,19 @@
     "Encadrer la politique par des règles constitutionnelles"
    ],
    "influences": [
-    "ecole-de-chicago"
+    "ecole-de-chicago",
+    "contractualisme"
    ],
    "oppositions": [
     "keynesianisme"
    ],
-   "wiki": "Théorie des choix publics"
+   "wiki": "Théorie des choix publics",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "contractualisme": "Buchanan cherche les règles que des citoyens libres accepteraient à l'unanimité."
+   }
   },
   {
    "id": "ecole-historique-allemande",
@@ -915,13 +1025,17 @@
     "Un rôle actif de l'État dans la réforme sociale"
    ],
    "influences": [
-    "cameralisme"
+    "cameralisme",
+    "principe-des-nationalites"
    ],
    "oppositions": [
     "ecole-classique",
     "ecole-autrichienne"
    ],
-   "wiki": "École historique allemande"
+   "wiki": "École historique allemande",
+   "raisons": {
+    "principe-des-nationalites": "Friedrich List veut protéger l'industrie naissante pour faire de l'Allemagne une nation (1841)."
+   }
   },
   {
    "id": "institutionnalisme",
@@ -956,12 +1070,19 @@
     "Mesurer avant de théoriser : l'étude statistique des cycles (Mitchell)"
    ],
    "influences": [
-    "ecole-historique-allemande"
+    "ecole-historique-allemande",
+    "pragmatisme"
    ],
    "oppositions": [
     "economie-neoclassique"
    ],
-   "wiki": "Institutionnalisme"
+   "wiki": "Institutionnalisme",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "pragmatisme": "Veblen, lecteur de Peirce et de James, étudie l'économie comme un ensemble d'habitudes de pensée."
+   }
   },
   {
    "id": "nouvelle-economie-institutionnelle",
@@ -1006,7 +1127,10 @@
     "ecole-de-chicago"
    ],
    "oppositions": [],
-   "wiki": "Nouvelle économie institutionnelle"
+   "wiki": "Nouvelle économie institutionnelle",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "ecole-regulation",
@@ -1043,10 +1167,14 @@
    "influences": [
     "marxisme",
     "keynesianisme",
-    "institutionnalisme"
+    "institutionnalisme",
+    "structuralisme"
    ],
    "oppositions": [],
-   "wiki": "École de la régulation"
+   "wiki": "École de la régulation",
+   "raisons": {
+    "structuralisme": "Alain Lipietz a raconté comment l'école de la régulation est partie d'Althusser, pour s'en écarter."
+   }
   },
   {
    "id": "structuralisme-cepal",
@@ -1115,12 +1243,19 @@
     "Soutenabilité forte : le capital naturel n'est pas substituable"
    ],
    "influences": [
-    "ecole-classique"
+    "ecole-classique",
+    "bouddhisme-ancien"
    ],
    "oppositions": [
     "synthese-neoclassique"
    ],
-   "wiki": "Économie écologique"
+   "wiki": "Économie écologique",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "bouddhisme-ancien": "Schumacher tire d'un séjour en Birmanie (1955) l'idée d'une « économie bouddhiste », sobre et locale."
+   }
   },
   {
    "id": "premiers-socialismes",
@@ -1165,7 +1300,15 @@
     "ecole-classique",
     "liberalisme-francais"
    ],
-   "wiki": "Socialisme utopique"
+   "wiki": "Socialisme utopique",
+   "foyers": [
+    "empire-britannique",
+    "etats-unis"
+   ],
+   "raisons": {
+    "empire-britannique": "Robert Owen fait de sa filature de New Lanark, en Écosse, un village modèle.",
+    "etats-unis": "Robert Owen fonde en 1825 la communauté de New Harmony, dans l'Indiana."
+   }
   },
   {
    "id": "marxisme",
@@ -1202,10 +1345,24 @@
    ],
    "influences": [
     "ecole-classique",
-    "premiers-socialismes"
+    "premiers-socialismes",
+    "iroquois",
+    "jeunes-hegeliens"
    ],
    "oppositions": [],
-   "wiki": "Marxisme"
+   "wiki": "Marxisme",
+   "berceaux": [
+    "empire-britannique"
+   ],
+   "foyers": [
+    "russie-tsars"
+   ],
+   "raisons": {
+    "iroquois": "Engels décrit la société iroquoise d'après l'anthropologue Lewis Henry Morgan (L'Origine de la famille, 1884).",
+    "jeunes-hegeliens": "Marx et Engels sortent des Jeunes hégéliens, avec lesquels ils rompent en 1845-1846.",
+    "empire-britannique": "Le Manifeste est imprimé à Londres en février 1848 ; Marx, exilé dans cette ville, y écrit Le Capital.",
+    "russie-tsars": "Le Capital est traduit en russe avant toute autre langue, à Saint-Pétersbourg, en 1872."
+   }
   },
   {
    "id": "socialisme-de-marche",
@@ -1246,7 +1403,13 @@
    "oppositions": [
     "ecole-autrichienne"
    ],
-   "wiki": "Socialisme de marché"
+   "wiki": "Socialisme de marché",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "etats-unis": "Oskar Lange défend le socialisme de marché aux États-Unis, où il enseigne à Chicago jusqu'en 1945."
+   }
   },
   {
    "id": "theorie-dependance",
@@ -1314,9 +1477,17 @@
     "Valeur d'usage et valeur d'échange (Aristote)",
     "La condamnation de la chrématistique et de l'intérêt, « argent né de l'argent »"
    ],
-   "influences": [],
+   "influences": [
+    "socratisme"
+   ],
    "oppositions": [],
-   "wiki": "Chrématistique"
+   "wiki": "Chrématistique",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "raisons": {
+    "socratisme": "Xénophon, disciple de Socrate, fait dialoguer son maître sur la conduite d'un domaine (L'Économique)."
+   }
   },
   {
    "id": "arthashastra",
@@ -1346,7 +1517,13 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Arthashastra"
+   "wiki": "Arthashastra",
+   "berceaux": [
+    "empire-maurya"
+   ],
+   "raisons": {
+    "empire-maurya": "La tradition attribue le traité à Kautilya, ministre de Chandragupta ; le texte est remanié jusqu'aux premiers siècles de notre ère."
+   }
   },
   {
    "id": "pensee-economique-chinoise",
@@ -1387,10 +1564,23 @@
     "Le débat entre l'État marchand des légistes et la vertu frugale des confucéens"
    ],
    "influences": [
-    "legisme"
+    "legisme",
+    "confucianisme"
    ],
    "oppositions": [],
-   "wiki": "Guanzi"
+   "wiki": "Guanzi",
+   "berceaux": [
+    "zhou"
+   ],
+   "foyers": [
+    "han",
+    "song"
+   ],
+   "raisons": {
+    "legisme": "Pour Shang Yang, l'économie sert la puissance : une agriculture prospère, une armée forte.",
+    "confucianisme": "En 81 av. J.-C., des lettrés confucéens réclament à la cour des Han la fin des monopoles du sel et du fer.",
+    "song": "À partir de 1069, le ministre Wang Anshi crée des prêts d'État aux paysans et réforme l'impôt."
+   }
   },
   {
    "id": "pensee-economique-islamique",
@@ -1433,7 +1623,16 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Ibn Khaldoun"
+   "wiki": "Ibn Khaldoun",
+   "berceaux": [
+    "abbassides"
+   ],
+   "foyers": [
+    "mamelouks"
+   ],
+   "raisons": {
+    "mamelouks": "Au Caire, Ibn Khaldoun finit sa vie comme juge et al-Maqrizi étudie l'inflation."
+   }
   },
   {
    "id": "scolastique-economique",
@@ -1479,7 +1678,15 @@
     "scolastique"
    ],
    "oppositions": [],
-   "wiki": "Juste prix"
+   "wiki": "Juste prix",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "aristotelisme": "Thomas d'Aquin reprend à Aristote la justice dans les échanges et la condamnation de l'usure.",
+    "scolastique": "Le juste prix et l'usure sont des questions de théologiens.",
+    "royaume-france": "Thomas d'Aquin enseigne à Paris quand il traite du juste prix et de l'usure."
+   }
   },
   {
    "id": "pionniers-developpement",
@@ -1517,7 +1724,10 @@
     "keynesianisme"
    ],
    "oppositions": [],
-   "wiki": "Économie du développement"
+   "wiki": "Économie du développement",
+   "berceaux": [
+    "empire-britannique"
+   ]
   },
   {
    "id": "economie-gandhienne",
@@ -1550,7 +1760,14 @@
     "anticolonialisme"
    ],
    "oppositions": [],
-   "wiki": "Swadeshi"
+   "wiki": "Swadeshi",
+   "berceaux": [
+    "inde-britannique"
+   ],
+   "raisons": {
+    "anticolonialisme": "Le rouet et le village sont les armes économiques de la lutte pour l'indépendance.",
+    "inde-britannique": "Gandhi oppose le rouet et le tissu fait au village aux cotonnades venues d'Angleterre."
+   }
   },
   {
    "id": "etat-developpeur",
@@ -1585,12 +1802,17 @@
     "« Retirer l'échelle » : les pays riches refusent aux pauvres les politiques qui les ont enrichis (Chang)"
    ],
    "influences": [
-    "ecole-historique-allemande"
+    "ecole-historique-allemande",
+    "japon-imperial"
    ],
    "oppositions": [
     "neoliberalisme"
    ],
-   "wiki": "Miracle économique japonais"
+   "wiki": "Miracle économique japonais",
+   "raisons": {
+    "japon-imperial": "Le politologue Chalmers Johnson fait remonter la politique industrielle japonaise aux années 1920 et à la guerre.",
+    "neoliberalisme": "L'État développeur guide l'industrie, quand le néolibéralisme laisse faire le marché."
+   }
   },
   {
    "id": "ujamaa",
@@ -1632,10 +1854,15 @@
    ],
    "influences": [
     "anticolonialisme",
-    "marxisme"
+    "marxisme",
+    "cites-swahilies"
    ],
    "oppositions": [],
-   "wiki": "Ujamaa"
+   "wiki": "Ujamaa",
+   "raisons": {
+    "anticolonialisme": "Après l'indépendance, la Tanzanie de Nyerere cherche une voie qui ne soit ni coloniale, ni soviétique.",
+    "cites-swahilies": "Le mot ujamaa, qui dit la famille élargie, vient du swahili, dont Nyerere fait une langue officielle."
+   }
   },
   {
    "id": "developpement-humain",
@@ -1671,10 +1898,18 @@
    ],
    "influences": [
     "liberalisme-egalitaire",
-    "pionniers-developpement"
+    "pionniers-developpement",
+    "aristotelisme"
    ],
    "oppositions": [],
-   "wiki": "Approche par les capabilités"
+   "wiki": "Approche par les capabilités",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "liberalisme-egalitaire": "Amartya Sen discute Rawls : l'égalité porte sur ce que chacun peut réellement faire.",
+    "aristotelisme": "Martha Nussbaum part d'Aristote : que faut-il à une vie pleinement humaine ?"
+   }
   },
   {
    "id": "microcredit",

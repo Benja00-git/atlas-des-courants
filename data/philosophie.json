@@ -106,7 +106,16 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Présocratiques"
+   "wiki": "Présocratiques",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "foyers": [
+    "perse-achemenide"
+   ],
+   "raisons": {
+    "perse-achemenide": "Milet et Éphèse, villes de Thalès et d’Héraclite, passent sous domination perse vers 546 av. J.-C."
+   }
   },
   {
    "id": "pythagorisme",
@@ -138,7 +147,13 @@
     "presocratiques"
    ],
    "oppositions": [],
-   "wiki": "Pythagorisme"
+   "wiki": "Pythagorisme",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "raisons": {
+    "grece-classique": "Pythagore fonde sa communauté à Crotone, cité grecque d’Italie du Sud."
+   }
   },
   {
    "id": "atomisme",
@@ -169,7 +184,10 @@
     "presocratiques"
    ],
    "oppositions": [],
-   "wiki": "Atomisme"
+   "wiki": "Atomisme",
+   "berceaux": [
+    "grece-classique"
+   ]
   },
   {
    "id": "sophistique",
@@ -201,7 +219,10 @@
     "presocratiques"
    ],
    "oppositions": [],
-   "wiki": "Sophiste"
+   "wiki": "Sophiste",
+   "berceaux": [
+    "grece-classique"
+   ]
   },
   {
    "id": "socratisme",
@@ -235,7 +256,13 @@
    "oppositions": [
     "sophistique"
    ],
-   "wiki": "Socrate"
+   "wiki": "Socrate",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "raisons": {
+    "grece-classique": "Athènes condamne Socrate à mort en 399 av. J.-C."
+   }
   },
   {
    "id": "platonisme",
@@ -269,7 +296,13 @@
     "presocratiques"
    ],
    "oppositions": [],
-   "wiki": "Platonisme"
+   "wiki": "Platonisme",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "foyers": [
+    "monde-hellenistique"
+   ]
   },
   {
    "id": "aristotelisme",
@@ -304,7 +337,16 @@
    "oppositions": [
     "platonisme"
    ],
-   "wiki": "Aristotélisme"
+   "wiki": "Aristotélisme",
+   "berceaux": [
+    "monde-hellenistique"
+   ],
+   "foyers": [
+    "empire-romain"
+   ],
+   "raisons": {
+    "monde-hellenistique": "Ancien précepteur d’Alexandre, Aristote fonde le Lycée à Athènes en 335 av. J.-C."
+   }
   },
   {
    "id": "cynisme",
@@ -336,7 +378,17 @@
     "socratisme"
    ],
    "oppositions": [],
-   "wiki": "Cynisme"
+   "wiki": "Cynisme",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "foyers": [
+    "monde-hellenistique",
+    "empire-romain"
+   ],
+   "raisons": {
+    "monde-hellenistique": "Selon la légende, Diogène demande à Alexandre de s’ôter de son soleil."
+   }
   },
   {
    "id": "epicurisme",
@@ -377,7 +429,14 @@
    "oppositions": [
     "platonisme"
    ],
-   "wiki": "Épicurisme"
+   "wiki": "Épicurisme",
+   "berceaux": [
+    "monde-hellenistique"
+   ],
+   "foyers": [
+    "rome-republique",
+    "empire-romain"
+   ]
   },
   {
    "id": "stoicisme",
@@ -417,7 +476,14 @@
     "presocratiques"
    ],
    "oppositions": [],
-   "wiki": "Stoïcisme"
+   "wiki": "Stoïcisme",
+   "berceaux": [
+    "monde-hellenistique"
+   ],
+   "foyers": [
+    "rome-republique",
+    "empire-romain"
+   ]
   },
   {
    "id": "scepticisme-antique",
@@ -463,7 +529,14 @@
    "oppositions": [
     "stoicisme"
    ],
-   "wiki": "Scepticisme (philosophie)"
+   "wiki": "Scepticisme (philosophie)",
+   "berceaux": [
+    "monde-hellenistique"
+   ],
+   "foyers": [
+    "rome-republique",
+    "empire-romain"
+   ]
   },
   {
    "id": "neoplatonisme",
@@ -508,7 +581,18 @@
     "pythagorisme"
    ],
    "oppositions": [],
-   "wiki": "Néoplatonisme"
+   "wiki": "Néoplatonisme",
+   "berceaux": [
+    "empire-romain"
+   ],
+   "foyers": [
+    "empire-byzantin",
+    "sassanides"
+   ],
+   "raisons": {
+    "empire-byzantin": "Proclus enseigne à Athènes sous les empereurs d’Orient, mais Justinien fait cesser l’école en 529.",
+    "sassanides": "Damascios et ses compagnons trouvent refuge un temps à la cour de Khosro Ier, vers 531."
+   }
   },
   {
    "id": "upanishads",
@@ -543,7 +627,13 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Upanishad"
+   "wiki": "Upanishad",
+   "berceaux": [
+    "inde-vedique"
+   ],
+   "foyers": [
+    "magadha"
+   ]
   },
   {
    "id": "bouddhisme-ancien",
@@ -584,7 +674,16 @@
    "oppositions": [
     "upanishads"
    ],
-   "wiki": "Bouddhisme"
+   "wiki": "Bouddhisme",
+   "berceaux": [
+    "magadha"
+   ],
+   "foyers": [
+    "empire-kouchan"
+   ],
+   "raisons": {
+    "empire-kouchan": "Le roi Kanishka protège les moines et, selon la tradition, réunit un concile."
+   }
   },
   {
    "id": "jainisme",
@@ -615,7 +714,10 @@
     "upanishads"
    ],
    "oppositions": [],
-   "wiki": "Jaïnisme"
+   "wiki": "Jaïnisme",
+   "berceaux": [
+    "magadha"
+   ]
   },
   {
    "id": "charvaka",
@@ -647,7 +749,10 @@
     "upanishads",
     "bouddhisme-ancien"
    ],
-   "wiki": "Charvaka"
+   "wiki": "Charvaka",
+   "berceaux": [
+    "magadha"
+   ]
   },
   {
    "id": "samkhya-yoga",
@@ -678,7 +783,13 @@
     "upanishads"
    ],
    "oppositions": [],
-   "wiki": "Samkhya"
+   "wiki": "Samkhya",
+   "foyers": [
+    "empire-gupta"
+   ],
+   "raisons": {
+    "empire-gupta": "Le traité classique du Sāṃkhya, les strophes d’Īśvarakṛṣṇa, date du IVe ou du Ve siècle."
+   }
   },
   {
    "id": "nyaya-vaisheshika",
@@ -711,7 +822,10 @@
    "oppositions": [
     "bouddhisme-ancien"
    ],
-   "wiki": "Nyāya"
+   "wiki": "Nyāya",
+   "foyers": [
+    "empire-gupta"
+   ]
   },
   {
    "id": "madhyamaka",
@@ -748,7 +862,13 @@
     "bouddhisme-ancien"
    ],
    "oppositions": [],
-   "wiki": "Madhyamaka"
+   "wiki": "Madhyamaka",
+   "foyers": [
+    "empire-gupta"
+   ],
+   "raisons": {
+    "empire-gupta": "Le grand monastère de Nalanda est fondé sous Kumaragupta Ier, au Ve siècle."
+   }
   },
   {
    "id": "yogacara",
@@ -786,7 +906,14 @@
     "madhyamaka"
    ],
    "oppositions": [],
-   "wiki": "Yogācāra"
+   "wiki": "Yogācāra",
+   "foyers": [
+    "empire-gupta",
+    "tang"
+   ],
+   "raisons": {
+    "tang": "Xuanzang rapporte d’Inde en 645 les textes du Yogācāra et les traduit à Chang’an."
+   }
   },
   {
    "id": "advaita-vedanta",
@@ -826,7 +953,13 @@
    "oppositions": [
     "bouddhisme-ancien"
    ],
-   "wiki": "Advaita Vedanta"
+   "wiki": "Advaita Vedanta",
+   "foyers": [
+    "vijayanagara"
+   ],
+   "raisons": {
+    "vijayanagara": "Vidyaranya, abbé de Sringeri, est proche des premiers rois ; la tradition en fait l’inspirateur des fondateurs."
+   }
   },
   {
    "id": "vedanta-theiste",
@@ -859,7 +992,17 @@
    "oppositions": [
     "advaita-vedanta"
    ],
-   "wiki": "Vishishtadvaita"
+   "wiki": "Vishishtadvaita",
+   "berceaux": [
+    "empire-chola"
+   ],
+   "foyers": [
+    "vijayanagara"
+   ],
+   "raisons": {
+    "empire-chola": "Ramanuja enseigne au temple de Srirangam, en pays chola.",
+    "vijayanagara": "Vyasatirtha, maître de l’école de Madhva, est le guide spirituel du roi Krishnadevaraya."
+   }
   },
   {
    "id": "renaissance-indienne",
@@ -891,7 +1034,10 @@
     "upanishads"
    ],
    "oppositions": [],
-   "wiki": "Néo-Vedanta"
+   "wiki": "Néo-Vedanta",
+   "berceaux": [
+    "inde-britannique"
+   ]
   },
   {
    "id": "confucianisme",
@@ -921,7 +1067,13 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Confucianisme"
+   "wiki": "Confucianisme",
+   "berceaux": [
+    "zhou"
+   ],
+   "raisons": {
+    "zhou": "Confucius veut retrouver l’ordre des premiers rois Zhou."
+   }
   },
   {
    "id": "taoisme",
@@ -953,7 +1105,13 @@
    "oppositions": [
     "confucianisme"
    ],
-   "wiki": "Taoïsme"
+   "wiki": "Taoïsme",
+   "berceaux": [
+    "zhou"
+   ],
+   "foyers": [
+    "han"
+   ]
   },
   {
    "id": "mohisme",
@@ -984,7 +1142,10 @@
    "oppositions": [
     "confucianisme"
    ],
-   "wiki": "Moïsme"
+   "wiki": "Moïsme",
+   "berceaux": [
+    "zhou"
+   ]
   },
   {
    "id": "legisme",
@@ -1019,7 +1180,10 @@
    "oppositions": [
     "confucianisme"
    ],
-   "wiki": "Légisme"
+   "wiki": "Légisme",
+   "berceaux": [
+    "zhou"
+   ]
   },
   {
    "id": "xuanxue",
@@ -1087,10 +1251,18 @@
    "influences": [
     "madhyamaka",
     "yogacara",
-    "xuanxue"
+    "xuanxue",
+    "empire-kouchan"
    ],
    "oppositions": [],
-   "wiki": "Bouddhisme chinois"
+   "wiki": "Bouddhisme chinois",
+   "foyers": [
+    "tang"
+   ],
+   "raisons": {
+    "empire-kouchan": "Lokakshema, moine venu du pays kouchan, traduit en chinois au IIe siècle les premiers textes du Grand Véhicule.",
+    "tang": "L’âge d’or des écoles chinoises s’arrête en 845, quand l’empereur Wuzong fait fermer les monastères."
+   }
   },
   {
    "id": "chan-zen",
@@ -1130,7 +1302,15 @@
     "madhyamaka"
    ],
    "oppositions": [],
-   "wiki": "Zen"
+   "wiki": "Zen",
+   "berceaux": [
+    "tang"
+   ],
+   "foyers": [
+    "song",
+    "silla",
+    "dai-viet"
+   ]
   },
   {
    "id": "neo-confucianisme",
@@ -1177,7 +1357,16 @@
    "oppositions": [
     "bouddhisme-chinois"
    ],
-   "wiki": "Néoconfucianisme"
+   "wiki": "Néoconfucianisme",
+   "berceaux": [
+    "song"
+   ],
+   "foyers": [
+    "japon-shoguns"
+   ],
+   "raisons": {
+    "japon-shoguns": "Hayashi Razan conseille les premiers shoguns Tokugawa."
+   }
   },
   {
    "id": "ecole-wang-yangming",
@@ -1211,7 +1400,13 @@
    "oppositions": [
     "neo-confucianisme"
    ],
-   "wiki": "Wang Yangming"
+   "wiki": "Wang Yangming",
+   "berceaux": [
+    "ming"
+   ],
+   "foyers": [
+    "japon-shoguns"
+   ]
   },
   {
    "id": "kokugaku",
@@ -1238,11 +1433,19 @@
     "Le mono no aware, émotion devant les choses",
     "Les anciens textes shintō comme source"
    ],
-   "influences": [],
+   "influences": [
+    "litterature-heian"
+   ],
    "oppositions": [
     "neo-confucianisme"
    ],
-   "wiki": "Kokugaku"
+   "wiki": "Kokugaku",
+   "berceaux": [
+    "japon-shoguns"
+   ],
+   "raisons": {
+    "litterature-heian": "Motoori Norinaga cherche l’âme japonaise dans Le Dit du Genji."
+   }
   },
   {
    "id": "ecole-de-kyoto",
@@ -1276,7 +1479,10 @@
     "phenomenologie"
    ],
    "oppositions": [],
-   "wiki": "École de Kyoto"
+   "wiki": "École de Kyoto",
+   "berceaux": [
+    "japon-imperial"
+   ]
   },
   {
    "id": "nouveau-confucianisme",
@@ -1355,7 +1561,18 @@
     "platonisme"
    ],
    "oppositions": [],
-   "wiki": "Patristique"
+   "wiki": "Patristique",
+   "berceaux": [
+    "empire-romain"
+   ],
+   "foyers": [
+    "empire-byzantin",
+    "omeyyades"
+   ],
+   "raisons": {
+    "empire-romain": "Justin meurt martyr à Rome vers 165 ; la liberté de culte ne vient qu’en 313.",
+    "omeyyades": "Jean Damascène, issu d’une famille de hauts fonctionnaires du calife à Damas, écrit sous les Omeyyades."
+   }
   },
   {
    "id": "kalam",
@@ -1388,9 +1605,23 @@
     "Libre arbitre ou prédestination",
     "Un atomisme occasionnaliste : Dieu crée le monde à chaque instant"
    ],
-   "influences": [],
+   "influences": [
+    "premiers-califes"
+   ],
    "oppositions": [],
-   "wiki": "Kalam"
+   "wiki": "Kalam",
+   "berceaux": [
+    "omeyyades"
+   ],
+   "foyers": [
+    "abbassides",
+    "seldjoukides"
+   ],
+   "raisons": {
+    "premiers-califes": "La guerre entre musulmans de 656-661 pose la question : un croyant coupable d’une faute grave reste-t-il musulman ?",
+    "omeyyades": "Les premiers débats du kalām prennent forme à Bassora, à la fin de l’époque omeyyade.",
+    "seldjoukides": "Le vizir Nizam al-Mulk fonde des madrasas ; al-Ghazali enseigne dans celle de Bagdad."
+   }
   },
   {
    "id": "falsafa",
@@ -1438,7 +1669,16 @@
    "oppositions": [
     "kalam"
    ],
-   "wiki": "Falsafa"
+   "wiki": "Falsafa",
+   "berceaux": [
+    "abbassides"
+   ],
+   "foyers": [
+    "almoravides-almohades"
+   ],
+   "raisons": {
+    "almoravides-almohades": "Averroès est juge et médecin des Almohades, avant d’être exilé en 1195."
+   }
   },
   {
    "id": "philosophie-juive-medievale",
@@ -1480,10 +1720,24 @@
    "influences": [
     "falsafa",
     "kalam",
-    "aristotelisme"
+    "aristotelisme",
+    "israel-juda"
    ],
    "oppositions": [],
-   "wiki": "Philosophie juive"
+   "wiki": "Philosophie juive",
+   "berceaux": [
+    "abbassides"
+   ],
+   "foyers": [
+    "omeyyades-cordoue",
+    "ayyoubides"
+   ],
+   "raisons": {
+    "israel-juda": "Les philosophes juifs cherchent l’accord entre la raison et la Bible hébraïque, dont une partie remonte aux royaumes d’Israël et de Juda.",
+    "abbassides": "Saadia Gaon dirige l’académie de Soura, en Irak, à partir de 928.",
+    "omeyyades-cordoue": "Hasdaï ibn Shaprut, médecin du calife, protège les lettrés juifs de Cordoue.",
+    "ayyoubides": "Maïmonide est médecin à la cour de Saladin, au Caire."
+   }
   },
   {
    "id": "scolastique",
@@ -1524,7 +1778,14 @@
     "philosophie-juive-medievale"
    ],
    "oppositions": [],
-   "wiki": "Scolastique"
+   "wiki": "Scolastique",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "royaume-angleterre",
+    "saint-empire"
+   ]
   },
   {
    "id": "thomisme",
@@ -1565,7 +1826,16 @@
     "patristique"
    ],
    "oppositions": [],
-   "wiki": "Thomisme"
+   "wiki": "Thomisme",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "empire-espagnol"
+   ],
+   "raisons": {
+    "empire-espagnol": "Vitoria fait de la Somme de Thomas d’Aquin le livre de cours de Salamanque."
+   }
   },
   {
    "id": "averroisme-latin",
@@ -1605,7 +1875,16 @@
    "oppositions": [
     "thomisme"
    ],
-   "wiki": "Averroïsme"
+   "wiki": "Averroïsme",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "republique-venise"
+   ],
+   "raisons": {
+    "republique-venise": "Padoue, où l’on commente Averroès jusqu’au XVIe siècle, appartient à Venise à partir de 1405."
+   }
   },
   {
    "id": "nominalisme",
@@ -1645,7 +1924,17 @@
    "oppositions": [
     "thomisme"
    ],
-   "wiki": "Nominalisme"
+   "wiki": "Nominalisme",
+   "berceaux": [
+    "royaume-angleterre"
+   ],
+   "foyers": [
+    "royaume-france",
+    "saint-empire"
+   ],
+   "raisons": {
+    "saint-empire": "Ockham, excommunié, trouve refuge à Munich auprès de l’empereur Louis de Bavière."
+   }
   },
   {
    "id": "mystique-rhenane",
@@ -1677,7 +1966,10 @@
     "scolastique"
    ],
    "oppositions": [],
-   "wiki": "Mystique rhénane"
+   "wiki": "Mystique rhénane",
+   "berceaux": [
+    "saint-empire"
+   ]
   },
   {
    "id": "ishraq",
@@ -1716,7 +2008,17 @@
     "neoplatonisme"
    ],
    "oppositions": [],
-   "wiki": "Ishraq"
+   "wiki": "Ishraq",
+   "berceaux": [
+    "ayyoubides"
+   ],
+   "foyers": [
+    "safavides"
+   ],
+   "raisons": {
+    "ayyoubides": "Sohrawardi est exécuté à Alep en 1191, sur ordre de Saladin.",
+    "safavides": "Molla Sadra et l’école d’Ispahan renouvellent la pensée de Sohrawardi au XVIIe siècle."
+   }
   },
   {
    "id": "port-royal",
@@ -1757,7 +2059,13 @@
    "oppositions": [
     "rationalisme"
    ],
-   "wiki": "Jansénisme"
+   "wiki": "Jansénisme",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "royaume-france": "Louis XIV fait disperser les religieuses de Port-Royal en 1709, puis raser l’abbaye."
+   }
   },
   {
    "id": "reformisme-musulman",
@@ -1786,10 +2094,25 @@
    ],
    "influences": [
     "falsafa",
-    "kalam"
+    "kalam",
+    "premiers-califes"
    ],
-   "oppositions": [],
-   "wiki": "Réformisme musulman"
+   "oppositions": [
+    "empire-britannique"
+   ],
+   "wiki": "Réformisme musulman",
+   "berceaux": [
+    "empire-ottoman"
+   ],
+   "foyers": [
+    "inde-britannique"
+   ],
+   "raisons": {
+    "premiers-califes": "Les réformateurs veulent revenir à l’islam des premières générations, les « pieux ancêtres » (salaf).",
+    "empire-britannique": "Al-Afghani et Abduh publient à Paris, en 1884, un journal que les Britanniques interdisent en Égypte et en Inde.",
+    "empire-ottoman": "L’Égypte de Mohamed Abduh dépend encore, en droit, du sultan ottoman.",
+    "inde-britannique": "Mohamed Iqbal repense la tradition musulmane à Lahore."
+   }
   },
   {
    "id": "personnalisme",
@@ -1856,12 +2179,20 @@
    ],
    "influences": [
     "neoplatonisme",
-    "platonisme"
+    "platonisme",
+    "empire-byzantin"
    ],
    "oppositions": [
     "scolastique"
    ],
-   "wiki": "Néoplatonisme de la Renaissance"
+   "wiki": "Néoplatonisme de la Renaissance",
+   "foyers": [
+    "empire-espagnol"
+   ],
+   "raisons": {
+    "empire-byzantin": "Venu au concile de Florence en 1439, Gémiste Pléthon y fait redécouvrir Platon.",
+    "empire-espagnol": "Telesio, Bruno et Campanella viennent du royaume de Naples, alors espagnol."
+   }
   },
   {
    "id": "rationalisme",
@@ -1903,13 +2234,25 @@
    ],
    "influences": [
     "scolastique",
-    "platonisme"
+    "platonisme",
+    "qing"
    ],
    "oppositions": [
     "scolastique",
     "empirisme"
    ],
-   "wiki": "Rationalisme"
+   "wiki": "Rationalisme",
+   "berceaux": [
+    "provinces-unies"
+   ],
+   "foyers": [
+    "royaume-france",
+    "saint-empire"
+   ],
+   "raisons": {
+    "qing": "Leibniz correspond avec les jésuites de Pékin et publie Novissima Sinica (1697).",
+    "provinces-unies": "Descartes vit vingt ans en Hollande et fait imprimer à Leyde le Discours de la méthode (1637)."
+   }
   },
   {
    "id": "empirisme",
@@ -1950,7 +2293,13 @@
    "oppositions": [
     "rationalisme"
    ],
-   "wiki": "Empirisme"
+   "wiki": "Empirisme",
+   "berceaux": [
+    "royaume-angleterre"
+   ],
+   "foyers": [
+    "empire-britannique"
+   ]
   },
   {
    "id": "philosophie-des-lumieres",
@@ -1992,7 +2341,10 @@
    "oppositions": [
     "scolastique"
    ],
-   "wiki": "Lumières (philosophie)"
+   "wiki": "Lumières (philosophie)",
+   "berceaux": [
+    "royaume-france"
+   ]
   },
   {
    "id": "lumieres-ecossaises",
@@ -2030,7 +2382,10 @@
     "empirisme"
    ],
    "oppositions": [],
-   "wiki": "Lumières écossaises"
+   "wiki": "Lumières écossaises",
+   "berceaux": [
+    "empire-britannique"
+   ]
   },
   {
    "id": "criticisme",
@@ -2115,7 +2470,10 @@
    "oppositions": [
     "criticisme"
    ],
-   "wiki": "Idéalisme allemand"
+   "wiki": "Idéalisme allemand",
+   "berceaux": [
+    "saint-empire"
+   ]
   },
   {
    "id": "jeunes-hegeliens",
@@ -2234,12 +2592,20 @@
    ],
    "influences": [
     "philosophie-des-lumieres",
-    "empirisme"
+    "empirisme",
+    "premiers-socialismes"
    ],
    "oppositions": [
     "idealisme-allemand"
    ],
-   "wiki": "Positivisme"
+   "wiki": "Positivisme",
+   "foyers": [
+    "empire-britannique"
+   ],
+   "raisons": {
+    "premiers-socialismes": "Auguste Comte est le secrétaire de Saint-Simon de 1817 à 1824.",
+    "empire-britannique": "John Stuart Mill fait connaître Auguste Comte en Angleterre."
+   }
   },
   {
    "id": "spiritualisme-francais",
@@ -2581,7 +2947,13 @@
    "oppositions": [
     "structuralisme"
    ],
-   "wiki": "Post-structuralisme"
+   "wiki": "Post-structuralisme",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "etats-unis": "En 1966, un colloque de l’université Johns-Hopkins, à Baltimore, fait connaître Derrida en Amérique."
+   }
   },
   {
    "id": "utilitarisme",
@@ -2617,7 +2989,10 @@
    "oppositions": [
     "criticisme"
    ],
-   "wiki": "Utilitarisme"
+   "wiki": "Utilitarisme",
+   "berceaux": [
+    "empire-britannique"
+   ]
   },
   {
    "id": "pragmatisme",
@@ -2659,7 +3034,10 @@
    "oppositions": [
     "idealisme-allemand"
    ],
-   "wiki": "Pragmatisme"
+   "wiki": "Pragmatisme",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "analytique-fondateurs",
@@ -2702,7 +3080,10 @@
    "oppositions": [
     "idealisme-allemand"
    ],
-   "wiki": "Philosophie analytique"
+   "wiki": "Philosophie analytique",
+   "foyers": [
+    "empire-britannique"
+   ]
   },
   {
    "id": "cercle-de-vienne",
@@ -2745,7 +3126,15 @@
     "phenomenologie",
     "idealisme-allemand"
    ],
-   "wiki": "Cercle de Vienne"
+   "wiki": "Cercle de Vienne",
+   "foyers": [
+    "empire-britannique",
+    "etats-unis"
+   ],
+   "raisons": {
+    "empire-britannique": "Ayer présente en anglais les idées du Cercle de Vienne (Langage, vérité et logique, 1936).",
+    "etats-unis": "Carnap émigre aux États-Unis en 1935, fuyant la montée du nazisme."
+   }
   },
   {
    "id": "langage-ordinaire",
@@ -2785,7 +3174,10 @@
    "oppositions": [
     "cercle-de-vienne"
    ],
-   "wiki": "Philosophie du langage ordinaire"
+   "wiki": "Philosophie du langage ordinaire",
+   "berceaux": [
+    "empire-britannique"
+   ]
   },
   {
    "id": "rationalisme-critique",
@@ -2827,7 +3219,14 @@
     "cercle-de-vienne",
     "marxisme"
    ],
-   "wiki": "Rationalisme critique"
+   "wiki": "Rationalisme critique",
+   "foyers": [
+    "empire-britannique"
+   ],
+   "raisons": {
+    "marxisme": "Popper reproche au marxisme de ne pas pouvoir être réfuté et de croire à des lois de l’histoire.",
+    "empire-britannique": "Popper enseigne à la London School of Economics à partir de 1946."
+   }
   },
   {
    "id": "philosophie-esprit-langage",
@@ -2867,7 +3266,10 @@
     "pragmatisme"
    ],
    "oppositions": [],
-   "wiki": "Philosophie de l'esprit"
+   "wiki": "Philosophie de l'esprit",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "ethique-contemporaine",
@@ -2907,7 +3309,10 @@
     "langage-ordinaire"
    ],
    "oppositions": [],
-   "wiki": "Éthique"
+   "wiki": "Éthique",
+   "foyers": [
+    "etats-unis"
+   ]
   },
   {
    "id": "pensee-nahua",
@@ -2942,7 +3347,16 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Philosophie aztèque"
+   "wiki": "Philosophie aztèque",
+   "berceaux": [
+    "azteques"
+   ],
+   "foyers": [
+    "empire-espagnol"
+   ],
+   "raisons": {
+    "empire-espagnol": "Après la conquête, le franciscain Sahagún recueille la parole des anciens du Mexique."
+   }
   },
   {
    "id": "philosophie-ethiopienne",
@@ -2979,7 +3393,10 @@
     "patristique"
    ],
    "oppositions": [],
-   "wiki": "Zera Yacob"
+   "wiki": "Zera Yacob",
+   "berceaux": [
+    "ethiopie-salomonide"
+   ]
   },
   {
    "id": "transcendantalisme",
@@ -3016,10 +3433,17 @@
    "influences": [
     "idealisme-allemand",
     "platonisme",
-    "upanishads"
+    "upanishads",
+    "romantisme-litteraire"
    ],
    "oppositions": [],
-   "wiki": "Transcendantalisme"
+   "wiki": "Transcendantalisme",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "romantisme-litteraire": "Emerson rend visite à Coleridge, à Wordsworth et à Carlyle en 1833."
+   }
   },
   {
    "id": "pensee-africaine-americaine",
@@ -3056,10 +3480,18 @@
    "influences": [
     "pragmatisme",
     "idealisme-allemand",
-    "marxisme"
+    "marxisme",
+    "abolitionnisme"
    ],
    "oppositions": [],
-   "wiki": "Philosophie africaine-américaine"
+   "wiki": "Philosophie africaine-américaine",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "marxisme": "Du Bois relit l’après-guerre de Sécession en termes de classes (Black Reconstruction, 1935).",
+    "abolitionnisme": "Du Bois prolonge Frederick Douglass, contre les concessions de Booker T. Washington (1903)."
+   }
   },
   {
    "id": "philosophie-africaine",
@@ -3109,10 +3541,16 @@
    "influences": [
     "negritude",
     "phenomenologie",
-    "marxisme"
+    "marxisme",
+    "anticolonialisme"
    ],
    "oppositions": [],
-   "wiki": "Philosophie africaine"
+   "wiki": "Philosophie africaine",
+   "raisons": {
+    "negritude": "Senghor fait de la négritude une pensée ; Paulin Hountondji la critique.",
+    "marxisme": "Nkrumah veut unir le matérialisme et les valeurs africaines (Le Consciencisme, 1964).",
+    "anticolonialisme": "Nkrumah, philosophe de formation, est aussi le premier président du Ghana."
+   }
   },
   {
    "id": "philosophie-liberation",
@@ -3156,10 +3594,15 @@
     "marxisme",
     "phenomenologie",
     "thomisme",
-    "personnalisme"
+    "personnalisme",
+    "theorie-dependance"
    ],
    "oppositions": [],
-   "wiki": "Philosophie de la libération"
+   "wiki": "Philosophie de la libération",
+   "raisons": {
+    "marxisme": "La théologie de la libération emprunte à Marx l’analyse de la domination, non l’athéisme.",
+    "theorie-dependance": "Gutiérrez reprend l’idée que la pauvreté du Sud vient de sa dépendance (Théologie de la libération, 1971)."
+   }
   },
   {
    "id": "postcolonialisme",
@@ -3196,10 +3639,19 @@
    "influences": [
     "post-structuralisme",
     "marxisme-occidental",
-    "philosophie-liberation"
+    "philosophie-liberation",
+    "anticolonialisme"
    ],
    "oppositions": [],
-   "wiki": "Études postcoloniales"
+   "wiki": "Études postcoloniales",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "marxisme-occidental": "Edward Said reprend à Gramsci l’idée d’hégémonie culturelle (L’Orientalisme, 1978).",
+    "anticolonialisme": "Fanon et Césaire, acteurs des luttes, sont les premières références de la pensée postcoloniale.",
+    "etats-unis": "Edward Said enseigne à l’université Columbia, à New York."
+   }
   },
   {
    "id": "humanisme-renaissance",

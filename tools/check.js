@@ -105,6 +105,40 @@ for (const r of d.evenements) if (r.fin != null && r.fin < r.debut) err(`événe
     if (o && civ(c) && civ(o) && (c.debut > (o.fin ?? Infinity) || o.debut > (c.fin ?? Infinity))) console.log('NOTE', c.id, 'affronte', x, ': les dates des deux fiches ne se croisent pas');
   }
 }
+// Liens entre les domaines : berceaux et foyers (des civilisations), et la raison d'un lien.
+{
+  const byId = new Map(d.courants.map((c) => [c.id, c]));
+  const dom = (c) => famById.get(c.famille)?.domaine;
+  const civ = (c) => dom(c) === 'civilisations';
+  const dates = (c) => `${c.debut}..${c.fin ?? ''}`;
+  const inTime = (c, y, t = 0) => y >= c.debut - t && y <= (c.fin ?? Infinity) + t;
+  for (const c of d.courants) {
+    const [b, f] = ['berceaux', 'foyers'].map((k) => c[k] || []);
+    const [inf, opp] = ['influences', 'oppositions'].map((k) => c[k] || []);
+    for (const [k, l] of Object.entries({ berceaux: b, foyers: f, influences: inf, oppositions: opp })) {
+      if (!Array.isArray(l) || new Set(l).size !== l.length) err(`courant ${c.id}: ${k} en double`);
+      if (l.includes(c.id)) err(`courant ${c.id}: ${k} vers lui-même`);
+    }
+    for (const x of [...b, ...f]) {
+      const o = byId.get(x);
+      if (!o || !civ(o)) err(`courant ${c.id}: ${x} n'est pas une civilisation (berceaux, foyers)`);
+      else if (o.debut > (c.fin ?? Infinity) || c.debut > (o.fin ?? Infinity)) { if (!c.raisons?.[x]) err(`courant ${c.id} (${dates(c)}) et ${x} (${dates(o)}) ne se croisent pas`); }
+      if (inf.includes(x)) err(`courant ${c.id}: ${x} est à la fois une influence et un berceau ou un foyer`);
+    }
+    if (civ(c) && (b.length || f.length)) err(`civilisation ${c.id}: berceaux et foyers sont réservés aux autres domaines`);
+    for (const x of b) if (f.includes(x)) err(`courant ${c.id}: ${x} est à la fois berceau et foyer`);
+    if (b.length && !b.some((x) => byId.has(x) && inTime(byId.get(x), c.debut)) && !b.some((x) => c.raisons?.[x])) err(`courant ${c.id}: né en ${c.debut}, hors des dates de ses berceaux`);
+    if (c.raisons != null) {
+      if (typeof c.raisons !== 'object' || Array.isArray(c.raisons)) err(`courant ${c.id}: raisons doit être un objet { identifiant: phrase }`);
+      else for (const [x, t] of Object.entries(c.raisons)) {
+        if (![b, f, inf, opp].some((l) => l.includes(x))) err(`courant ${c.id}: raison donnée pour ${x}, qui n'est pas lié`);
+        if (typeof t !== 'string' || !t.trim()) err(`courant ${c.id}: raison vide pour ${x}`);
+      }
+    }
+    for (const x of inf) { const o = byId.get(x); if (o && o.debut > (c.fin ?? Infinity)) err(`courant ${c.id} (${dates(c)}) influencé par ${x} (${dates(o)}), qui n'existe pas encore`); }
+    for (const x of [...inf, ...opp]) { const o = byId.get(x); if (o && dom(o) !== dom(c) && !c.raisons?.[x]) console.log('NOTE', c.id, '/', x, ': lien entre deux domaines sans raison'); }
+  }
+}
 // Courants sans figure ni œuvre
 for (const r of d.courants) {
   const f = d.personnes.filter((p) => (p.courants || []).includes(r.id)).length;

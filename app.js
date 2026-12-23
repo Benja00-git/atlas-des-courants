@@ -95,6 +95,28 @@ const REPERES = {
     [1868, 'Restauration de Meiji'],
   ],
 };
+// Repères de la coupe quand elle montre tous les domaines : des années où plusieurs d'entre eux ont du contenu.
+const REPERES_TOUS = [
+  [-399, 'Procès et mort de Socrate'],
+  [-221, 'Unification de la Chine par Qin'],
+  [529, 'Justinien ferme les écoles d’Athènes'],
+  [830, 'La Maison de la sagesse de Bagdad'],
+  [1010, 'Ferdowsi achève Le Livre des rois'],
+  [1258, 'Prise de Bagdad par les Mongols'],
+  [1321, 'Mort de Dante'],
+  [1453, 'Prise de Constantinople'],
+  [1513, 'Machiavel écrit Le Prince'],
+  [1600, 'Giordano Bruno brûlé à Rome'],
+  [1776, 'Indépendance américaine, La Richesse des nations'],
+  [1789, 'Révolution française'],
+  [1848, 'Printemps des peuples'],
+  [1871, 'Commune de Paris, Empire allemand'],
+  [1914, 'Première Guerre mondiale'],
+  [1929, 'Krach de Wall Street'],
+  [1945, 'Fin de la Seconde Guerre mondiale'],
+  [1968, 'Mai 68'],
+  [1989, 'Chute du mur de Berlin'],
+];
 // Périodes proposées : chaque domaine peut avoir les siennes ; « Tout » va du premier courant du domaine à aujourd'hui.
 const PRESETS = {
   _: [['all', 'Tout', null, null], ['p1', '1500–1800', 1500, 1800], ['p2', '1750–1914', 1750, 1914], ['p3', '1870–1945', 1870, 1945], ['p4', 'Depuis 1930', 1930, null]],
@@ -108,15 +130,18 @@ const PRESET_KEYS = new Set(Object.values(PRESETS).flat().map((x) => x[0]));
 // Échelle du temps de la frise. Après 1400, une année vaut une unité ; avant, chaque ère est resserrée (k unités
 // par an). Les origines des arts tiennent ainsi dans une partie de la frise, séparée du reste ; les autres
 // domaines, qui commencent plus tard, gardent une échelle simple. « pas » : le déplacement du clavier et des
-// boutons de la coupe ; « tol » : l'écart admis autour de l'année de la coupe pour les œuvres et les événements.
+// boutons de la coupe ; « tol » : l'écart admis autour de l'année de la coupe pour les œuvres et les événements ;
+// « neuf » : l'âge jusqu'auquel un courant compte comme récent dans la coupe de tous les domaines.
 const T0 = 1400;
 const ERAS = [
-  { nom: 'Préhistoire', a: -Infinity, b: -3000, k: 0.003, pas: 500, snap: 100, tol: 1000 },
-  { nom: 'Antiquité', a: -3000, b: 476, k: 0.04, pas: 25, snap: 5, tol: 30 },
-  { nom: 'Moyen Âge', a: 476, b: T0, k: 0.18, pas: 5, snap: 1, tol: 10 },
+  { nom: 'Préhistoire', a: -Infinity, b: -3000, k: 0.003, pas: 500, snap: 100, tol: 1000, neuf: 3000 },
+  { nom: 'Antiquité', a: -3000, b: 476, k: 0.04, pas: 25, snap: 5, tol: 30, neuf: 100 },
+  { nom: 'Moyen Âge', a: 476, b: T0, k: 0.18, pas: 5, snap: 1, tol: 10, neuf: 50 },
 ];
 const eraOf = (y) => ERAS.find((e) => y >= e.a && y < e.b) || null;
 const tolAt = (y) => (eraOf(y) || { tol: 3 }).tol;
+const tolTxt = (y) => (tolAt(y) === 3 ? 'trois ans' : `${fyn(tolAt(y))} ans`);
+const neufAt = (y) => (eraOf(y) || { neuf: 20 }).neuf;
 const snapYear = (y) => { const g = (eraOf(y) || { snap: 1 }).snap; return Math.round(y / g) * g; };
 // Temps de la frise (unités) depuis une année, et l'inverse.
 function vt(y) {
@@ -176,8 +201,10 @@ const slugify = (s) => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const cmpFr = (a, b) => String(a).localeCompare(String(b), 'fr', { sensitivity: 'base' });
 // Années : « 36 000 av. J.-C. » (espace fine au-delà de 9 999), « 1871 ». fyt : forme courte des graduations.
+// « av. J.-C. » ne se coupe pas en fin de ligne : espace insécable, puis gluon après le trait d'union.
+const AVJC = ' av.\u00a0J.-\u2060C.';
 const fyn = (n) => (n >= 10000 ? String(n).replace(/\B(?=(\d{3})+$)/g, '\u202f') : String(n));
-const fy = (y) => (!Number.isFinite(y) ? '?' : y < 0 ? `${fyn(-y)} av. J.-C.` : fyn(y));
+const fy = (y) => (!Number.isFinite(y) ? '?' : y < 0 ? fyn(-y) + AVJC : fyn(y));
 const fyt = (y) => (y < 0 ? `−${fyn(-y)}` : fyn(y));
 const fya = (y, approx) => (approx ? 'vers ' : '') + fy(y);
 const plural = (n, one, many) => `${n} ${n > 1 ? many : one}`;
@@ -255,26 +282,28 @@ let readOnly = false;
 let loadTimer = 0;
 let D = null;
 let pScope = null;
-const ui = { domain: 'economie', view: 'frise', gkind: 'courants', hidden: new Set(), from: 1490, to: NOW, preset: 'all', region: '', links: 'sel', ctx: true, rdf: 'all', person: null, year: 1871, sel: null, psel: null, lineage: false, open: null };
+const ui = { domain: 'economie', view: 'frise', gkind: 'courants', hidden: new Set(), from: 1490, to: NOW, preset: 'all', region: '', links: 'sel', ctx: true, rdf: 'all', person: null, year: 1871, cut: 'tous', ponts: true, sel: null, psel: null, lineage: false, open: null };
 const VIEW_NAMES = ['frise', 'graphe', 'carte', 'parcours'];
 const GKINDS = ['courants', 'personnes'];
 const isGraph = () => ui.view === 'graphe';
 // Le graphe relie des courants, ou des personnes ; chacun garde sa sélection (sel, psel).
 const isPGraph = () => isGraph() && ui.gkind === 'personnes';
 const gsel = () => (isPGraph() ? ui.psel : ui.sel);
+// La coupe montre tous les domaines côte à côte (« tous »), ou seulement celui de la frise (« dom »).
+const isTous = () => ui.cut === 'tous' && !!D && D.domains.length > 1;
 let hist = [];
 let fs = null;
 let returnFocus = null;
 
 const el = {};
-for (const id of ['sub', 'q', 'results', 'addBtn', 'addMenu', 'dataBtn', 'doms', 'views', 'gbar', 'fams', 'presets', 'moreSum', 'from', 'to', 'region', 'links', 'ctx', 'pchip', 'frise', 'axis', 'ticks', 'handle', 'hy', 'state', 'lanes', 'over', 'grid', 'svg', 'curwrap', 'cur', 'coupe', 'coupeT', 'cy', 'csum', 'year', 'ypre', 'cC', 'cW', 'cWt', 'cE', 'cP', 'cPt', 'lst', 'lcount', 'tbody', 'panel', 'tip', 'toast', 'dlg',
+for (const id of ['sub', 'q', 'results', 'addBtn', 'addMenu', 'dataBtn', 'doms', 'views', 'gbar', 'fams', 'presets', 'moreSum', 'from', 'to', 'region', 'links', 'ctx', 'pchip', 'frise', 'axis', 'ticks', 'handle', 'hy', 'state', 'lanes', 'over', 'grid', 'svg', 'curwrap', 'cur', 'coupe', 'coupeT', 'cy', 'csum', 'year', 'cut', 'ypre', 'cdom', 'ctous', 'cnote', 'cC', 'cW', 'cWt', 'cE', 'cP', 'cPt', 'lst', 'lcount', 'tbody', 'panel', 'tip', 'toast', 'dlg',
   'carte', 'mplay', 'mpi', 'mpl', 'myr', 'mfr', 'mbox', 'mg', 'mland', 'mhov', 'mov', 'myl', 'mly', 'mnote', 'mzin', 'mzout', 'mmsg', 'mhint', 'mnone',
   'rdf', 'rdfw', 'parcours', 'prT', 'prSum', 'prBody']) el[id] = document.getElementById(id);
 
 /* ================= Préférences locales ================= */
 const PREF = 'atlas-courants:prefs';
 function loadPrefs() { try { return JSON.parse(localStorage.getItem(PREF) || '{}') || {}; } catch { return {}; } }
-function prefsObj() { return { domain: ui.domain, view: ui.view, gkind: ui.gkind, hidden: [...ui.hidden], from: ui.from, to: ui.to, preset: ui.preset, region: ui.region, links: ui.links, ctx: ui.ctx, rdf: ui.rdf, year: ui.year }; }
+function prefsObj() { return { domain: ui.domain, view: ui.view, gkind: ui.gkind, hidden: [...ui.hidden], from: ui.from, to: ui.to, preset: ui.preset, region: ui.region, links: ui.links, ctx: ui.ctx, rdf: ui.rdf, year: ui.year, cut: ui.cut, ponts: ui.ponts }; }
 function applyPrefs(p) {
   if (!p || typeof p !== 'object') return;
   if (typeof p.domain === 'string' && p.domain.trim()) ui.domain = p.domain.trim();
@@ -288,6 +317,8 @@ function applyPrefs(p) {
   if (typeof p.ctx === 'boolean') ui.ctx = p.ctx;
   if (RDF.some((x) => x[0] === p.rdf)) ui.rdf = p.rdf;
   if (Number.isFinite(p.year)) ui.year = clamp(Math.round(p.year), YMIN, NOW);
+  if (p.cut === 'tous' || p.cut === 'dom') ui.cut = p.cut;
+  if (typeof p.ponts === 'boolean') ui.ponts = p.ponts;
 }
 let prefT = 0;
 function savePrefs() { clearTimeout(prefT); prefT = setTimeout(() => { try { localStorage.setItem(PREF, JSON.stringify(prefsObj())); } catch { /* stockage indisponible */ } }, 400); }
@@ -313,7 +344,7 @@ function derive() {
     const f = fs.find((x) => famDom(data.familles.get(x)) === dom);
     if (f) { famIn.set(c.id, f); cour.push(c); } else if (!fs.length && orphanDoms(c).includes(dom)) { famIn.set(c.id, ''); cour.push(c); }
   }
-  const figures = new Map(), works = new Map(), worksBy = new Map(), children = new Map(), opposed = new Map(), regionsOf = new Map(), evRegions = new Map(), pkids = new Map();
+  const figures = new Map(), works = new Map(), worksBy = new Map(), children = new Map(), opposed = new Map(), regionsOf = new Map(), evRegions = new Map(), pkids = new Map(), born = new Map(), grown = new Map();
   for (const p of data.personnes.values()) {
     for (const c of arr(p.courants)) push(figures, c, p);
     // pkids : personne -> celles qu'elle a influencées.
@@ -325,6 +356,8 @@ function derive() {
   for (const c of courAll) {
     for (const s of arr(c.influences)) if (s !== c.id) push(children, s, c);
     for (const o of arr(c.oppositions)) if (o !== c.id) push(opposed, o, c);
+    for (const b of arr(c.berceaux)) push(born, b, c);
+    for (const f of arr(c.foyers)) push(grown, f, c);
     const rs = new Set();
     for (const l of arr(c.lieux)) {
       if (!l) continue;
@@ -354,7 +387,7 @@ function derive() {
   const minY = cour.length ? cour[0].debut : 1500;
   const pad = Math.max(10, (eraOf(minY) || { pas: 10 }).pas); // marge ronde, à l'échelle de l'ère
   D = {
-    famAll, fam, slotOf, domains, courAll, cour, famIn, figures, works, worksBy, children, opposed, regionsOf, evRegions, pkids, pAll, gaz,
+    famAll, fam, slotOf, domains, courAll, cour, famIn, figures, works, worksBy, children, opposed, regionsOf, evRegions, pkids, born, grown, pAll, gaz,
     regionList: [...REGIONS, OTHER_REGION].filter((r) => regionSet.has(r)),
     dataMin: Math.floor(minY / pad) * pad - pad,
     hasOrphans: cour.some((c) => !famIn.get(c.id)),
@@ -375,7 +408,7 @@ const byline = (w) => authorsOf(w) || (typeof w.attribution === 'string' ? w.att
 // Où voir une œuvre : lieu de conservation et ville.
 const whereOf = (w) => [w.conservation, w.ville].filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim()).join(', ');
 // Intervalle d'années : « 1868–1874 », « 37 000–35 000 av. J.-C. ».
-const spanTxt = (a, b) => (a < 0 && b < 0 ? `${fyn(-a)}–${fyn(-b)} av. J.-C.` : `${fy(a)}–${fy(b)}`);
+const spanTxt = (a, b) => (a < 0 && b < 0 ? `${fyn(-a)}–${fyn(-b)}${AVJC}` : `${fy(a)}–${fy(b)}`);
 // Courants d'une personne ; le premier du domaine affiché la colore et la range.
 const coursOfP = (p) => arr(p.courants).map((x) => data.courants.get(x)).filter(Boolean);
 const courOfP = (p) => { const cs = coursOfP(p); return cs.find(inDom) || cs[0] || null; };
@@ -396,11 +429,13 @@ function courantVisible(c, ignorePerson, ignoreRead) {
   if (!ignoreRead && !rdOk('courants', c.id)) return false;
   return true;
 }
+const personInRegion = (p) => !ui.region || (regionOf(p.pays) || (p.pays ? OTHER_REGION : '')) === ui.region;
+function eventInRegion(e) {
+  const rs = D.evRegions.get(e.id);
+  return !ui.region || !rs || !rs.size || rs.has(ui.region);
+}
 function personVisible(p) {
-  if (ui.region) {
-    const r = regionOf(p.pays) || (p.pays ? OTHER_REGION : '');
-    if (r !== ui.region) return false;
-  }
+  if (!personInRegion(p)) return false;
   if (!rdOk('personnes', p.id)) return false;
   const cs = arr(p.courants).map((x) => data.courants.get(x)).filter(Boolean);
   return !cs.length || cs.some((c) => inDom(c) && !ui.hidden.has(famKey(c)));
@@ -418,9 +453,7 @@ const evInDom = (e) => evShared(e, new Set([ui.domain]));
 function eventVisible(e) {
   if (!evInDom(e)) return false;
   if (!rdOk('evenements', e.id)) return false;
-  if (!ui.region) return true;
-  const rs = D.evRegions.get(e.id);
-  return !rs || !rs.size || rs.has(ui.region);
+  return eventInRegion(e);
 }
 function personScope(id = ui.person) {
   const p = id && data.personnes.get(id);
@@ -430,13 +463,33 @@ function personScope(id = ui.person) {
   return s;
 }
 const countVisible = () => D.cour.reduce((n, c) => n + (courantVisible(c) && c.debut <= ui.to && endC(c) >= ui.from ? 1 : 0), 0);
+// Lignée d'un courant : ses ancêtres et ses héritiers, de proche en proche. Elle ne se prolonge que par les courants qui
+// partagent un domaine avec lui : ceux d'un autre domaine y figurent, sans amener à leur tour toute leur lignée.
 function lineageOf(id) {
+  const c0 = data.courants.get(id);
+  const doms = new Set(c0 ? domsOf(c0) : []);
+  const near = (c) => domsOf(c).some((d) => doms.has(d));
   const set = new Set([id]);
   const up = [id];
-  while (up.length) { const c = data.courants.get(up.pop()); for (const s of arr(c && c.influences)) if (!set.has(s) && data.courants.has(s)) { set.add(s); up.push(s); } }
+  while (up.length) {
+    const c = data.courants.get(up.pop());
+    for (const x of arr(c && c.influences)) {
+      const s = data.courants.get(x);
+      if (!s || set.has(x)) continue;
+      set.add(x);
+      if (near(s)) up.push(x);
+    }
+  }
   const down = [id];
   const seen = new Set([id]);
-  while (down.length) { const x = down.pop(); for (const ch of D.children.get(x) || []) if (!seen.has(ch.id)) { seen.add(ch.id); set.add(ch.id); down.push(ch.id); } }
+  while (down.length) {
+    for (const ch of D.children.get(down.pop()) || []) {
+      if (seen.has(ch.id)) continue;
+      seen.add(ch.id);
+      set.add(ch.id);
+      if (near(ch)) down.push(ch.id);
+    }
+  }
   return set;
 }
 // Lignée d'une personne : celles qui l'ont influencée, de proche en proche, et celles qu'elle a influencées.
@@ -585,13 +638,25 @@ function presetRange(k) {
 function syncPreset() { if (ui.preset !== 'custom') { const r = presetRange(ui.preset); if (r) { ui.from = r[0]; ui.to = r[1]; } } }
 // La coupe reste dans la période affichée. Quand son année en sort (autre période, autre domaine), elle va au repère le
 // plus proche dans la période, un moment qui a du contenu ; sans repère, à la borne la plus proche.
+// La coupe de tous les domaines, elle, garde son année : elle ne dépend pas de la période d'une seule frise.
 function syncYear() {
-  if (!fresh.familles || !fresh.courants || !D.cour.length || (ui.year >= ui.from && ui.year <= ui.to)) return false;
+  if (isTous() || !fresh.familles || !fresh.courants || !D.cour.length || (ui.year >= ui.from && ui.year <= ui.to)) return false;
   const y = ui.year;
   const marks = (REPERES[ui.domain] || []).map((r) => r[0]).filter((r) => r >= ui.from && r <= ui.to);
   ui.year = marks.length ? marks.reduce((a, b) => (Math.abs(b - y) < Math.abs(a - y) ? b : a)) : clamp(y, ui.from, ui.to);
   savePrefs();
   return true;
+}
+// Un geste fait dans la coupe peut changer ses colonnes, ou la hauteur de la frise au-dessus : pendant un court moment,
+// chaque rendu fait défiler la page d'autant, et l'élément touché reste en place sous le pointeur.
+let hold = null;
+function holdCut(n) { hold = { k: `#coupe ${focusKey(n)}`, y: n.getBoundingClientRect().top, t: performance.now() + 500 }; }
+function keepCut() {
+  if (!hold) return;
+  const n = performance.now() < hold.t && document.querySelector(hold.k);
+  if (!n) { hold = null; return; }
+  const dy = n.getBoundingClientRect().top - hold.y;
+  if (Math.abs(dy) >= 1) scrollBy({ top: dy, behavior: 'instant' });
 }
 function flush() {
   cancelAnimationFrame(rq);
@@ -617,6 +682,7 @@ function flush() {
   if (n.has('panel')) renderPanel(false);
   if (n.has('sub')) renderSub();
   if (n.has('parcours')) renderParcours();
+  keepCut();
 }
 function validateUi() {
   // Domaine retenu introuvable (supprimé, ou préférence d'un autre appareil) : on prend le premier, une fois les familles lues.
@@ -629,7 +695,7 @@ function validateUi() {
 }
 function focusKey(a) {
   if (!a || a === document.body || !a.dataset) return null;
-  for (const k of ['open', 'act', 'dom', 'fam', 'p', 'y', 'unref', 'gk']) if (a.dataset[k] != null) return `[data-${k}="${CSS.escape(a.dataset[k])}"]`;
+  for (const k of ['open', 'act', 'dom', 'fam', 'p', 'y', 'unref', 'gk', 'cut', 'more']) if (a.dataset[k] != null) return `[data-${k}="${CSS.escape(a.dataset[k])}"]`;
   return a.id ? `#${CSS.escape(a.id)}` : null;
 }
 function keepFocus(box, fn) {
@@ -685,11 +751,19 @@ function updateState() {
   el.lst.parentElement.hidden = !total;
 }
 
+// Sur téléphone, un sélecteur défile en largeur : le bouton enfoncé doit rester en vue.
+function showOn(seg) {
+  const on = seg.querySelector('[aria-pressed=true]');
+  if (!on) return;
+  const a = on.getBoundingClientRect();
+  const c = seg.getBoundingClientRect();
+  if (a.left < c.left || a.right > c.right) seg.scrollLeft += a.left - c.left - (c.width - a.width) / 2;
+}
 function renderFilters() {
   el.doms.hidden = !manyDoms();
   keepFocus(el.doms, () => {
     const h = manyDoms() ? D.domains.map((d) => `<button type="button" data-dom="${esc(d)}" aria-pressed="${d === ui.domain}">${esc(domLabel(d))}</button>`).join('') : '';
-    if (el.doms.dataset.h !== h) { el.doms.innerHTML = h; el.doms.dataset.h = h; }
+    if (el.doms.dataset.h !== h) { el.doms.innerHTML = h; el.doms.dataset.h = h; showOn(el.doms); }
   });
   keepFocus(el.fams, () => {
     let h = `<button type="button" class="chip" data-fam="__all" aria-pressed="${domKeys().every((k) => !ui.hidden.has(k))}">Toutes</button>`;
@@ -1067,7 +1141,8 @@ function graphKind() {
   };
 }
 
-// Montrés : les éléments du domaine affiché, puis les « ponts », éléments d'autres domaines qui leur sont reliés.
+// Montrés : les éléments du domaine affiché, puis les « ponts », éléments d'autres domaines qui leur sont reliés, sauf si
+// le bouton « Autres domaines » les masque (ui.ponts).
 // Lignée isolée : ancêtres et héritiers de l'élément choisi, tous domaines confondus.
 function graphSet(G) {
   const { from, to } = ui;
@@ -1075,19 +1150,19 @@ function graphSet(G) {
   let mainOk;
   let extOk;
   if (G.coll === 'personnes') {
-    const regOk = (p) => !ui.region || (regionOf(p.pays) || (p.pays ? OTHER_REGION : '')) === ui.region;
     mainOk = (p) => personVisible(p) && (!pScope || arr(p.courants).some((x) => pScope.has(x))) && inWin(p);
-    extOk = (p) => inWin(p) && regOk(p) && rdOk('personnes', p.id);
+    extOk = (p) => inWin(p) && personInRegion(p) && rdOk('personnes', p.id);
   } else {
     mainOk = (c) => courantVisible(c) && inWin(c);
     extOk = (c) => inWin(c) && (!ui.region || (D.regionsOf.get(c.id) || new Set()).has(ui.region)) && (!pScope || pScope.has(c.id)) && rdOk('courants', c.id);
   }
-  const ok = (x) => (G.main(x) ? mainOk(x) : extOk(x));
+  const ok = (x) => (G.main(x) ? mainOk(x) : ui.ponts && extOk(x));
   if (G.sel && ui.lineage) {
     const lin = G.lineage(G.sel);
     return G.all().filter((x) => lin.has(x.id) && ok(x));
   }
   const main = G.all().filter((x) => G.main(x) && mainOk(x));
+  if (!ui.ponts) return main;
   const ids = new Set(main.map((x) => x.id));
   const near = new Set();
   for (const x of main) {
@@ -1111,9 +1186,11 @@ function graphLayout(W, px) {
   const P = new Map(set.map((c) => [c.id, []]));
   const K = new Map(set.map((c) => [c.id, []]));
   const pairs = [];
+  // Deux ponts reliés entre eux ne disent rien du domaine affiché : leur lien n'est tracé que dans une lignée isolée.
+  const every = !!(G.sel && ui.lineage);
   for (const c of set) {
     for (const s of new Set(G.srcs(c))) {
-      if (s === c.id || !S.has(s)) continue;
+      if (s === c.id || !S.has(s) || (!every && !G.main(c) && !G.main(S.get(s)))) continue;
       P.get(c.id).push(s);
       K.get(s).push(c.id);
       pairs.push([s, c.id]);
@@ -1251,6 +1328,7 @@ function renderGraphBar(lay) {
     const G = lay ? lay.G : graphKind();
     const pers = G.coll === 'personnes';
     h = `<div class="seg gk" role="group" aria-label="Le graphe relie"><button type="button" data-gk="courants" aria-pressed="${!pers}">Courants</button><button type="button" data-gk="personnes" aria-pressed="${pers}">Personnes</button></div>`;
+    if (manyDoms()) h += `<button type="button" class="chip gp" data-act="ponts" aria-pressed="${ui.ponts}" title="${ui.ponts ? 'Masquer' : 'Montrer'} ${pers ? 'les personnes' : 'les courants'} des autres domaines"><i></i>Autres domaines</button>`;
     const c = lay && G.sel && G.get(G.sel);
     if (!lay) {
       h += `<span>${pers ? 'Aucune personne ne correspond à ces filtres sur cette période.' : 'Aucun courant ne correspond à ces filtres sur cette période.'}</span>`;
@@ -1353,14 +1431,20 @@ function renderCursor() {
 }
 
 /* ---------- Coupe dans le temps ---------- */
+// L'en-tête (année, pas, repères) est commun ; dessous, le domaine de la frise ou tous les domaines.
 function renderCoupe() {
   const Y = ui.year;
+  const all = isTous();
   el.cy.textContent = fy(Y);
   if (document.activeElement !== el.year) el.year.value = Y;
-  if (el.ypre.dataset.d !== ui.domain) {
-    const rep = REPERES[ui.domain] || REPERES.politique;
+  const h = manyDoms() ? [['tous', 'Tous les domaines'], ...D.domains.map((d) => [d, domLabel(d)])].map(([k, t]) => `<button type="button" data-cut="${esc(k)}" aria-pressed="${all ? k === 'tous' : k === ui.domain}">${esc(t)}</button>`).join('') : '';
+  el.cut.hidden = !h;
+  if (el.cut.dataset.h !== h) keepFocus(el.cut, () => { el.cut.innerHTML = h; el.cut.dataset.h = h; showOn(el.cut); });
+  const rk = all ? 'tous' : ui.domain;
+  if (el.ypre.dataset.d !== rk) {
+    const rep = all ? REPERES_TOUS : REPERES[ui.domain] || REPERES.politique;
     el.ypre.innerHTML = `<span>Repères :</span>${rep.map(([y, t]) => `<button type="button" data-y="${y}" aria-pressed="false" title="${esc(fy(y))} : ${esc(t)}" aria-label="${esc(fy(y))}, ${esc(t)}">${esc(fyt(y))}</button>`).join('')}`;
-    el.ypre.dataset.d = ui.domain;
+    el.ypre.dataset.d = rk;
   }
   // Les boutons de la coupe avancent d'une année, ou du pas de l'ère resserrée où elle se trouve.
   const gb = (eraOf(Y - 1) || { pas: 1 }).pas;
@@ -1370,38 +1454,160 @@ function renderCoupe() {
     const t = `${s}${fyn(g)}`;
     if (b.textContent !== t) { b.textContent = t; b.setAttribute('aria-label', `${s === '−' ? 'Reculer' : 'Avancer'} ${g === 1 ? 'd’un an' : `de ${fyn(g)} ans`}`); }
   }
-  const tol = tolAt(Y);
   for (const b of el.ypre.querySelectorAll('[data-y]')) b.setAttribute('aria-pressed', String(Number(b.dataset.y) === Y));
+  // La vue cachée se vide : un même élément n'est jamais deux fois dans la page.
+  el.cdom.hidden = all;
+  el.ctous.hidden = !all;
+  if (all) { for (const x of [el.cC, el.cW, el.cE, el.cP]) x.textContent = ''; coupeTous(Y); } else { el.ctous.textContent = ''; el.cnote.hidden = true; coupeDom(Y); }
+}
+// « apparaît en 1256 » ou « depuis environ 830 », puis « s'achève cette année » : dit en gras à moins de t années.
+function sinceTxt(c, Y, t) {
+  const age = Y - c.debut;
+  const since = age <= t ? `<b class="new">${age ? `apparaît ${c.debutApprox ? 'vers' : 'en'} ${esc(fy(c.debut))}` : c.debutApprox ? 'apparaît vers cette date' : 'apparaît cette année'}</b>` : `depuis ${c.debutApprox ? 'environ ' : ''}${esc(fy(c.debut))}`;
+  if (!Number.isFinite(c.fin) || c.fin - Y > t) return since;
+  return `${since} · <b class="new">${c.fin !== Y ? `s’achève ${c.finApprox ? 'vers' : 'en'} ${esc(fy(c.fin))}` : c.finApprox ? 's’achève vers cette date' : 's’achève cette année'}</b>`;
+}
+const cutC = (c, col, sub, note) => `<li><button type="button" data-open="courants:${esc(c.id)}" style="--c:${col}"><i></i><span>${esc(nameOf(c))}${rdI('courants', c.id)}</span><small>${sub ? `${esc(sub)} · ` : ''}${note}${esc(rdVh('courants', c.id))}</small></button></li>`;
+const cutW = (w, Y) => `<li><button type="button" data-open="oeuvres:${esc(w.id)}"${w.annee === Y ? ' class="ex"' : ''}><span class="y">${esc(fyt(w.annee))}</span><span>${esc(nameOf(w))}${rdI('oeuvres', w.id)}</span><small>${esc(byline(w) || 'Auteur non renseigné')}${esc(rdVh('oeuvres', w.id))}</small></button></li>`;
+const cutE = (e, d) => `<li><button type="button" data-open="evenements:${esc(e.id)}"${d ? '' : ' class="ex"'}><span class="y">${esc(fyt(e.debut))}</span><span>${esc(nameOf(e))}${rdI('evenements', e.id)}</span><small>${esc([Number.isFinite(e.fin) && e.fin > e.debut ? evPeriod(e) : '', e.lieu].filter(Boolean).join(' · '))}${esc(rdVh('evenements', e.id))}</small></button></li>`;
+function cutP(p, Y, col) {
+  const a = Y - p.naissance;
+  return `<button type="button" data-open="personnes:${esc(p.id)}" style="--c:${col}"><i></i><span>${esc(nameOf(p))}${rdI('personnes', p.id)} <small>${a ? plural(a, 'an', 'ans') : 'naissance'}${esc(rdVh('personnes', p.id))}</small></span></button>`;
+}
+// Écart entre une année et un événement : zéro pendant qu'il a lieu.
+const evGap = (e, Y) => { const f = num(e.fin, e.debut); return Y < e.debut ? e.debut - Y : Y > f ? Y - f : 0; };
+// Le plus proche d'abord ; parmi ceux qui ont lieu cette année-là, celui qui commence passe devant ceux qui durent.
+const evOrder = (a, b, Y) => evGap(a, Y) - evGap(b, Y) || Math.abs(a.debut - Y) - Math.abs(b.debut - Y) || a.debut - b.debut;
+const alive = (p, Y) => Number.isFinite(p.naissance) && p.naissance <= Y && num(p.mort, NOW) >= Y;
+
+function coupeDom(Y) {
+  const tol = tolAt(Y);
   const act = D.cour.filter((c) => courantVisible(c, true) && c.debut <= Y && endC(c) >= Y);
   const ws = [...data.oeuvres.values()].filter((w) => Number.isFinite(w.annee) && Math.abs(w.annee - Y) <= tol && workVisible(w))
     .sort((a, b) => Math.abs(a.annee - Y) - Math.abs(b.annee - Y) || a.annee - b.annee || cmpFr(nameOf(a), nameOf(b)));
-  const evs = [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && eventVisible(e))
-    .map((e) => { const f = num(e.fin, e.debut); return { e, d: Y < e.debut ? e.debut - Y : Y > f ? Y - f : 0 }; })
-    .filter((x) => x.d <= tol).sort((a, b) => a.d - b.d || a.e.debut - b.e.debut);
-  const ppl = [...data.personnes.values()].filter((p) => Number.isFinite(p.naissance) && p.naissance <= Y && num(p.mort, NOW) >= Y && personVisible(p))
+  const evs = [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && eventVisible(e)).map((e) => ({ e, d: evGap(e, Y) }))
+    .filter((x) => x.d <= tol).sort((a, b) => evOrder(a.e, b.e, Y));
+  const ppl = [...data.personnes.values()].filter((p) => alive(p, Y) && personVisible(p))
     .sort((a, b) => a.naissance - b.naissance || cmpFr(nameOf(a), nameOf(b)));
-  keepFocus(el.coupe, () => {
-    el.cC.innerHTML = act.length ? act.map((c) => {
-      const age = Y - c.debut;
-      const note = age <= 2 ? `<b class="new">${age ? `apparaît en ${esc(fy(c.debut))}` : 'apparaît cette année'}</b>` : `depuis ${c.debutApprox ? 'environ ' : ''}${esc(fy(c.debut))}`;
-      const fin = Number.isFinite(c.fin) && c.fin - Y <= 2 ? ` · <b class="new">${c.fin === Y ? 's’achève cette année' : `s’achève en ${esc(fy(c.fin))}`}</b>` : '';
-      return `<li><button type="button" data-open="courants:${esc(c.id)}" style="--c:${colC(c)}"><i></i><span>${esc(nameOf(c))}${rdI('courants', c.id)}</span><small>${esc(famName(c))} · ${note}${fin}${esc(rdVh('courants', c.id))}</small></button></li>`;
-    }).join('') : '<li class="empty">Aucun courant actif cette année-là avec les filtres actuels.</li>';
+  keepFocus(el.cdom, () => {
+    el.cC.innerHTML = act.map((c) => cutC(c, colC(c), famName(c), sinceTxt(c, Y, 2))).join('') || '<li class="empty">Aucun courant actif cette année-là avec les filtres actuels.</li>';
     el.cWt.textContent = `Œuvres, ${spanTxt(Y - tol, Y + tol)}`;
     el.cW.innerHTML = ws.length
-      ? ws.slice(0, 14).map((w) => `<li><button type="button" data-open="oeuvres:${esc(w.id)}"${w.annee === Y ? ' class="ex"' : ''}><span class="y">${esc(fyt(w.annee))}</span><span>${esc(nameOf(w))}${rdI('oeuvres', w.id)}</span><small>${esc(byline(w) || 'Auteur non renseigné')}${esc(rdVh('oeuvres', w.id))}</small></button></li>`).join('') + (ws.length > 14 ? `<li class="empty">et ${ws.length - 14} autres</li>` : '')
+      ? ws.slice(0, 14).map((w) => cutW(w, Y)).join('') + (ws.length > 14 ? `<li class="empty">et ${ws.length - 14} autres</li>` : '')
       : '<li class="empty">Aucune œuvre du corpus à ces dates.</li>';
-    el.cE.innerHTML = evs.length
-      ? evs.map(({ e, d }) => `<li><button type="button" data-open="evenements:${esc(e.id)}"${d ? '' : ' class="ex"'}><span class="y">${esc(fyt(e.debut))}</span><span>${esc(nameOf(e))}${rdI('evenements', e.id)}</span><small>${esc([Number.isFinite(e.fin) && e.fin > e.debut ? evPeriod(e) : '', e.lieu].filter(Boolean).join(' · '))}${esc(rdVh('evenements', e.id))}</small></button></li>`).join('')
-      : '<li class="empty">Aucun événement du corpus à ces dates.</li>';
+    el.cE.innerHTML = evs.map(({ e, d }) => cutE(e, d)).join('') || '<li class="empty">Aucun événement du corpus à ces dates.</li>';
     el.cPt.textContent = `Ils vivaient alors (${ppl.length})`;
-    el.cP.innerHTML = ppl.length
-      ? ppl.map((p) => { const a = Y - p.naissance; return `<button type="button" data-open="personnes:${esc(p.id)}" style="--c:${colP(p)}"><i></i>${esc(nameOf(p))}${rdI('personnes', p.id)} <small>${a ? plural(a, 'an', 'ans') : 'naissance'}${esc(rdVh('personnes', p.id))}</small></button>`; }).join('')
-      : '<p class="empty">Personne du corpus n’est en vie cette année-là.</p>';
+    el.cP.innerHTML = ppl.map((p) => cutP(p, Y, colP(p))).join('') || '<p class="empty">Personne du corpus n’est en vie cette année-là.</p>';
   });
   const nW = ws.filter((w) => w.annee === Y).length;
   const nE = evs.filter((x) => !x.d).length;
   el.csum.textContent = `${plural(act.length, 'courant actif', 'courants actifs')}, ${plural(ppl.length, 'personne en vie', 'personnes en vie')}, ${plural(nW, 'œuvre', 'œuvres')} et ${plural(nE, 'événement', 'événements')} cette année-là.`;
+}
+
+// Tous les domaines : une colonne chacun. Un élément n'y paraît qu'une fois, sous sa première famille non masquée ;
+// région et filtre de lecture s'appliquent comme dans la coupe d'un seul domaine.
+function cutColumns(Y) {
+  const tol = tolAt(Y);
+  const cols = new Map(D.domains.map((d) => [d, { c: [], w: [], e: [], p: [] }]));
+  const homes = new Map();
+  const home = (c) => {
+    if (!homes.has(c.id)) {
+      const known = famsOf(c).filter((x) => D.slotOf.has(x));
+      const f = known.find((x) => !ui.hidden.has(x));
+      homes.set(c.id, f ? { d: famDom(data.familles.get(f)), col: `var(--s${D.slotOf.get(f)})` } : known.length || ui.hidden.has('__autres') ? null : { d: orphanDoms(c)[0], col: 'var(--s0)' });
+    }
+    return homes.get(c.id);
+  };
+  const inReg = (c) => !ui.region || (D.regionsOf.get(c.id) || new Set()).has(ui.region);
+  // Une œuvre ou une personne sans courant se range dans le domaine de la frise.
+  const lost = { d: ui.domain, col: 'var(--s0)' };
+  const add = (k, h, v) => { if (h && cols.has(h.d)) cols.get(h.d)[k].push({ ...v, col: h.col }); };
+  for (const c of D.courAll) if (c.debut <= Y && endC(c) >= Y && inReg(c) && rdOk('courants', c.id)) add('c', home(c), { r: c });
+  for (const w of data.oeuvres.values()) {
+    if (!Number.isFinite(w.annee) || Math.abs(w.annee - Y) > tol || !rdOk('oeuvres', w.id)) continue;
+    const cs = coursOfP(w);
+    add('w', cs.length ? cs.map((c) => (inReg(c) ? home(c) : null)).find(Boolean) : lost, { r: w, k: Math.abs(w.annee - Y) });
+  }
+  for (const e of data.evenements.values()) {
+    if (!Number.isFinite(e.debut) || !rdOk('evenements', e.id) || !eventInRegion(e)) continue;
+    const k = evGap(e, Y);
+    if (k <= tol) add('e', { d: cols.has(e.domaine) ? e.domaine : D.domains[0] }, { r: e, k });
+  }
+  // Les personnes dont une œuvre est la plus proche de l'année passent devant.
+  for (const p of data.personnes.values()) {
+    if (!alive(p, Y) || !personInRegion(p) || !rdOk('personnes', p.id)) continue;
+    const cs = coursOfP(p);
+    const k = (D.worksBy.get(p.id) || []).reduce((m, w) => (Number.isFinite(w.annee) ? Math.min(m, Math.abs(w.annee - Y)) : m), Infinity);
+    add('p', cs.length ? cs.map(home).find(Boolean) : lost, { r: p, k });
+  }
+  const t = cutEdge(Y);
+  for (const x of cols.values()) {
+    // Un courant qui apparaît ou s'achève au plus près de l'année passe devant, puis du plus récent au plus ancien.
+    for (const v of x.c) v.k = Math.min(Y - v.r.debut, Number.isFinite(v.r.fin) && v.r.fin - Y <= t ? v.r.fin - Y : Infinity);
+    x.c.sort((a, b) => a.k - b.k || cmpFr(nameOf(a.r), nameOf(b.r)));
+    x.w.sort((a, b) => a.k - b.k || a.r.annee - b.r.annee || cmpFr(nameOf(a.r), nameOf(b.r)));
+    x.e.sort((a, b) => evOrder(a.r, b.r, Y));
+    x.p.sort((a, b) => a.k - b.k || a.r.naissance - b.r.naissance || cmpFr(nameOf(a.r), nameOf(b.r)));
+  }
+  return cols;
+}
+// Écart en dessous duquel un courant « apparaît » ou « s'achève », dans la coupe de tous les domaines.
+const cutEdge = (Y) => Math.max(2, tolAt(Y) / 2);
+// Où se tient un courant cette année-là : la civilisation où il est né, ou l'un de ses autres foyers si elle a disparu ;
+// sans berceau connu, son premier lieu.
+function placeAt(c, Y) {
+  for (const x of arr(c.berceaux).length ? [...c.berceaux, ...arr(c.foyers)] : []) {
+    const k = data.courants.get(x);
+    if (k && k.debut <= Y && endC(k) >= Y) return nameOf(k);
+  }
+  const l = arr(c.lieux).find((x) => x && (x.ville || x.pays));
+  return l ? l.ville || l.pays : '';
+}
+// Listes de la coupe : ce qu'elles montrent d'abord ; « et N autres » déplie la suite, le temps de la visite.
+const CUT_MAX = { c: 5, m: 6, w: 4, e: 4, p: 6 };
+const cutMore = new Set();
+function coupeTous(Y) {
+  const t = cutEdge(Y);
+  const cols = [...cutColumns(Y)];
+  const shown = cols.filter(([, x]) => x.c.length || x.w.length || x.e.length || x.p.length);
+  const none = cols.filter((x) => !shown.includes(x)).map(([d]) => domLabel(d));
+  const part = (key, l, max, one) => {
+    const open = cutMore.has(key);
+    const over = l.length > max + 1;
+    const n = l.length - max;
+    return [l.slice(0, open || !over ? l.length : max).map(one).join(''), over ? `<button type="button" class="add" data-more="${esc(key)}" aria-expanded="${open}">${open ? 'Réduire' : `et ${n} autres`}</button>` : ''];
+  };
+  const html = shown.map(([d, x]) => {
+    const civ = d === 'civilisations';
+    let h = `<section aria-label="${esc(domLabel(d))}"><h3>${esc(domLabel(d))}</h3>`;
+    if (x.c.length) {
+      // En lignes, ce qui est récent ; le reste, plus ancien, en liste serrée.
+      const recent = x.c.filter((v) => v.k <= neufAt(Y)).length;
+      const n = x.c.length <= CUT_MAX.c + 1 ? x.c.length : clamp(recent, 3, CUT_MAX.c);
+      const [m, b] = part(`${d}:c`, x.c.slice(n), CUT_MAX.m, ({ r, col }) => `<button type="button" data-open="courants:${esc(r.id)}" style="--c:${col}"><i></i><span>${esc(nameOf(r))}${rdI('courants', r.id)}<span class="vh">${esc(`, ${period(r.debut, r.debutApprox, r.fin, r.finApprox)}${rdVh('courants', r.id)}`)}</span></span></button>`);
+      h += `<h4>${civ ? plural(x.c.length, 'civilisation', 'civilisations') : plural(x.c.length, 'courant actif', 'courants actifs')}</h4><ul class="items">${x.c.slice(0, n).map(({ r, col }) => cutC(r, col, placeAt(r, Y), sinceTxt(r, Y, t))).join('')}</ul>${m ? `<div class="mini" role="group" aria-label="Plus anciens, encore actifs">${m}</div>${b}` : ''}`;
+    }
+    if (x.w.length) { const [m, b] = part(`${d}:w`, x.w, CUT_MAX.w, (v) => cutW(v.r, Y)); h += `<h4>${plural(x.w.length, 'œuvre', 'œuvres')}</h4><ul class="items">${m}</ul>${b}`; }
+    if (x.e.length) { const [m, b] = part(`${d}:e`, x.e, CUT_MAX.e, (v) => cutE(v.r, v.k)); h += `<h4>${plural(x.e.length, 'événement', 'événements')}</h4><ul class="items">${m}</ul>${b}`; }
+    if (x.p.length) { const [m, b] = part(`${d}:p`, x.p, CUT_MAX.p, (v) => cutP(v.r, Y, v.col)); h += `<h4>${plural(x.p.length, 'personne en vie', 'personnes en vie')}</h4><div class="mini">${m}</div>${b}`; }
+    return `${h}</section>`;
+  }).join('');
+  const n = shown.length;
+  el.ctous.style.setProperty('--n', n || 1);
+  el.ctous.style.setProperty('--m', n === 4 ? 2 : clamp(n, 1, 3));
+  el.ctous.style.setProperty('--k', clamp(n, 1, 2));
+  if (el.ctous.dataset.h !== html || !el.ctous.firstChild) keepFocus(el.ctous, () => { el.ctous.innerHTML = html; el.ctous.dataset.h = html; });
+  // Ce que la coupe laisse de côté : les domaines sans rien à cette date, et les filtres, dont les boutons sont ailleurs.
+  const hid = D.famAll.filter((f) => ui.hidden.has(f.id)).length;
+  const filt = [ui.region, ui.rdf !== 'all' && lectOn() ? RDF.find((x) => x[0] === ui.rdf)[1].toLowerCase() : '', hid ? plural(hid, 'famille masquée', 'familles masquées') : ''].filter(Boolean);
+  const note = [
+    none.length ? `${n ? `Rien à cette date${filt.length ? ' avec ces filtres' : ' dans l’atlas'} pour : ${esc(none.join(', '))}.` : `Rien dans l’atlas à cette date${filt.length ? ' avec ces filtres' : ''}.`}` : '',
+    filt.length ? `Filtres appliqués : ${esc(filt.join(', '))}. <button type="button" class="lnk" data-act="reset">Réinitialiser les filtres</button>` : '',
+  ].filter(Boolean).join(' ');
+  if (el.cnote.dataset.h !== note) keepFocus(el.cnote, () => { el.cnote.innerHTML = note; el.cnote.dataset.h = note; });
+  el.cnote.hidden = !note;
+  const sum = (k) => shown.reduce((m, [, x]) => m + x[k].length, 0);
+  el.csum.textContent = `Tous domaines confondus : ${plural(sum('c'), 'courant actif', 'courants actifs')} et ${plural(sum('p'), 'personne en vie', 'personnes en vie')} cette année-là, ${plural(sum('w'), 'œuvre', 'œuvres')} et ${plural(sum('e'), 'événement', 'événements')} à ${tolTxt(Y)} près.`;
 }
 
 /* ---------- Tableau ---------- */
@@ -1769,8 +1975,7 @@ function mapModel() {
   if (ui.ctx) {
     for (const e of data.evenements.values()) {
       if (!Number.isFinite(e.debut) || !eventVisible(e)) continue;
-      const f = num(e.fin, e.debut);
-      if ((Y < e.debut ? e.debut - Y : Y > f ? Y - f : 0) > tolAt(Y)) continue;
+      if (evGap(e, Y) > tolAt(Y)) continue;
       ne++;
       const gs = evPlaces(e);
       if (gs.length) for (const g of gs) add('evenements', e, g, false); else none.push(['evenements', e]);
@@ -2072,8 +2277,7 @@ function renderMap() {
   const m = mv.model;
   const nC = m.nc ? plural(m.nc, 'courant actif', 'courants actifs') : 'aucun courant actif';
   const nE = m.ne ? plural(m.ne, 'événement', 'événements') : 'aucun événement';
-  const tl = tolAt(Y) === 3 ? 'trois ans' : `${fyn(tolAt(Y))} ans`;
-  const sum = !ui.ctx ? nC : m.nc || m.ne ? `${nC} et ${nE} à ${tl} près` : `aucun courant actif ni événement à ${tl} près`;
+  const sum = !ui.ctx ? nC : m.nc || m.ne ? `${nC} et ${nE} à ${tolTxt(Y)} près` : `aucun courant actif ni événement à ${tolTxt(Y)} près`;
   el.mbox.setAttribute('aria-label', `Carte en ${fy(Y)} : ${old ? 'terres seules, sans frontières' : `frontières de ${fy(shown)}`}, ${nC}`);
   let h = `${esc(sum[0].toUpperCase() + sum.slice(1))} en ${esc(fy(Y))}.`;
   if (m.none.length) h += ` Sans lieu précis sur la carte : ${m.none.map(([coll, r]) => `<button type="button" data-open="${coll}:${esc(r.id)}">${esc(nameOf(r))}</button>${coll === 'evenements' && r.lieu ? ` (${esc(r.lieu)})` : ''}`).join(', ')}.`;
@@ -2148,7 +2352,10 @@ function showOnMap(coll, id) {
   if (!r) return;
   const a = r.debut;
   const b = coll === 'courants' ? endC(r) : num(r.fin, r.debut);
-  if (Number.isFinite(a) && (ui.year < a || ui.year > b)) setYear(a, { show: true });
+  if (Number.isFinite(a)) {
+    const y = ui.year < a || ui.year > b ? a : ui.year;
+    if (y !== ui.year || y < ui.from || y > ui.to) setYear(y, { show: true, wide: true });
+  }
   if (coll === 'evenements' && !ui.ctx) { ui.ctx = true; req('filters'); savePrefs(); }
   mv.mark = coll === 'evenements' ? id : null;
   const pts = (coll === 'courants' ? arr(r.lieux).map(geoOf) : evPlaces(r)).filter(Boolean);
@@ -2162,7 +2369,8 @@ function showOnMap(coll, id) {
 /* ================= Fiches ================= */
 // Un élément d'un autre domaine porte le nom de ce domaine.
 const domNote = (d) => `<small>${esc(domLabel(d))}</small>`;
-const tagC = (c) => `<button type="button" class="tag" data-open="courants:${esc(c.id)}" style="--c:${colC(c)}"><i></i>${esc(nameOf(c))}${manyDoms() && !inDom(c) ? domNote(domsOf(c)[0]) : ''}</button>`;
+const tagD = (c, note = '') => `<button type="button" class="tag" data-open="courants:${esc(c.id)}" style="--c:${colC(c)}"><i></i>${esc(nameOf(c))}${note}</button>`;
+const tagC = (c) => tagD(c, manyDoms() && !inDom(c) ? domNote(domsOf(c)[0]) : '');
 const tagP = (p) => `<button type="button" class="tag" data-open="personnes:${esc(p.id)}" style="--c:${colP(p)}"><i></i>${esc(nameOf(p))}${manyDoms() && !personInDom(p) ? domNote(personDoms(p)[0]) : ''}</button>`;
 const tagF = (f) => `<button type="button" class="tag" data-open="familles:${esc(f.id)}" style="--c:var(--s${D.slotOf.get(f.id) ?? 0})"><i></i>${esc(nameOf(f))}${manyDoms() && famDom(f) !== ui.domain ? domNote(famDom(f)) : ''}</button>`;
 const wikiLink = (t) => `<p><a class="wiki" href="${esc(wikiUrl(t))}">Lire l’article Wikipédia</a></p>`;
@@ -2178,8 +2386,33 @@ function placesText(lieux) {
   }
   return [...groups].map(([pays, villes]) => (villes.length ? `${villes.join(', ')}${pays ? ` (${pays})` : ''}` : pays)).filter(Boolean).join(' · ');
 }
-function filRow(label, list, tag = tagC, none = 'aucun renseigné') {
-  return `<dt>${esc(label)}</dt><dd><div class="tags">${list.length ? list.map(tag).join('') : `<span class="hint">${esc(none)}</span>`}</div></dd>`;
+// Une ligne de liens. Quand la raison d'un lien est écrite (why), il prend sa propre ligne, après les autres.
+function filRow(label, list, tag = tagC, none = 'aucun renseigné', why = null) {
+  const bare = [];
+  const told = [];
+  for (const x of list) { const t = why && why(x); if (t) told.push(`<div class="why">${tag(x)}<p>${esc(t)}</p></div>`); else bare.push(tag(x)); }
+  return `<dt>${esc(label)}</dt><dd><div class="tags">${list.length ? bare.join('') + told.join('') : `<span class="hint">${esc(none)}</span>`}</div></dd>`;
+}
+// Raison d'un lien, écrite dans la fiche qui porte ce lien (« raisons » : identifiant → phrase).
+const whyIn = (r, id) => (r.raisons && typeof r.raisons[id] === 'string' ? r.raisons[id].trim() : '');
+// Berceau ou foyer : une raison qui explique aussi une influence ou une opposition se lit dans la filiation.
+const whyHome = (r, id) => ([...arr(r.influences), ...arr(r.oppositions)].includes(id) ? '' : whyIn(r, id));
+// Pour un courant : les civilisations où il est né, puis les autres où il s'est développé.
+function homesBlock(c) {
+  const get = (k) => arr(c[k]).map((x) => data.courants.get(x)).filter(Boolean);
+  const b = get('berceaux');
+  const f = get('foyers');
+  const row = (label, l) => (l.length ? filRow(label, l, tagC, '', (x) => whyHome(c, x.id)) : '');
+  return b.length || f.length ? `<dl class="fil homes">${row(b.length > 1 ? 'Berceaux' : 'Berceau', b)}${row(b.length ? (f.length > 1 ? 'Autres foyers' : 'Autre foyer') : f.length > 1 ? 'Foyers' : 'Foyer', f)}</dl>` : '';
+}
+// Pour une civilisation : ce qui y est né, puis ce qui s'y est développé, domaine par domaine.
+function bornBlock(c) {
+  const part = (title, l) => {
+    if (!l || !l.length) return '';
+    const rows = D.domains.map((d) => [d, l.filter((x) => domsOf(x)[0] === d)]).filter(([, x]) => x.length);
+    return `<h3>${esc(title)} (${l.length})</h3><dl class="fil">${rows.map(([d, x]) => filRow(domLabel(d), x, (k) => tagD(k), '', (k) => whyHome(k, c.id))).join('')}</dl>`;
+  };
+  return part('Ce qui y est né', D.born.get(c.id)) + part('Ce qui s’y est développé', D.grown.get(c.id));
 }
 // Bouton de la lignée, dans une fiche ouverte pendant que le graphe montre ce genre d'élément.
 function lineageBtn() {
@@ -2276,7 +2509,11 @@ function ficheCourant(c) {
   // Une civilisation n'a pas d'« idées » ni d'adversaires d'école : ses rubriques changent de nom.
   const civ = cDoms.size === 1 && cDoms.has('civilisations');
   const tNear = Math.max(10, tolAt(c.debut));
-  const near = Number.isFinite(c.debut) ? [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && evShared(e, cDoms) && e.debut >= c.debut - tNear && e.debut <= c.debut + tNear / 2).sort((a, b) => a.debut - b.debut) : [];
+  // Les événements des civilisations y figurent aussi quand ils ont eu lieu dans la même région.
+  const cReg = D.regionsOf.get(c.id) || new Set();
+  const here = (e) => evShared(e, cDoms) || (e.domaine === 'civilisations' && [...(D.evRegions.get(e.id) || [])].some((x) => cReg.has(x)));
+  const near = Number.isFinite(c.debut) ? [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && here(e) && e.debut >= c.debut - tNear && e.debut <= c.debut + tNear / 2).sort((a, b) => a.debut - b.debut) : [];
+  const whyOpp = (x) => (arr(c.oppositions).includes(x.id) && whyIn(c, x.id)) || (arr(x.oppositions).includes(c.id) ? whyIn(x, c.id) : '');
   const fams = famsOf(c).map((x) => data.familles.get(x)).filter(Boolean).sort((a, b) => (famDom(b) === ui.domain) - (famDom(a) === ui.domain));
   // Le graphe des personnes garde sa propre lignée : la fiche d'un courant y propose le graphe des courants.
   const pg = isPGraph();
@@ -2286,12 +2523,14 @@ function ficheCourant(c) {
 <p class="meta">${esc(period(c.debut, c.debutApprox, c.fin, c.finApprox))}${lieux ? ` · ${esc(lieux)}` : ''}</p>
 ${c.resume ? `<p class="lead">${esc(c.resume)}</p>` : ''}
 ${actions(c.debut, (pg || ui.view === 'carte' || ui.view === 'parcours' ? '' : lineageBtn()) + (arr(c.lieux).some(geoOf) ? MAP_BTN : ''))}
+${homesBlock(c)}
 ${arr(c.idees).length ? `<h3>${civ ? 'Traits marquants' : 'Idées clés'}</h3><ul class="ideas">${arr(c.idees).map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : ''}
 <h3>Figures (${figs.length})</h3>${lifeList(figs, num(c.debut, NOW), endC(c), colC(c))}
 <button type="button" class="add" data-act="new" data-coll="personnes" data-edit>+ Ajouter une figure</button>
 <h3>Œuvres (${wks.length})</h3>${worksList(wks)}
 <button type="button" class="add" data-act="new" data-coll="oeuvres" data-edit>+ Ajouter une œuvre</button>
-<h3>Filiation</h3><dl class="fil">${filRow('Hérite de', inh)}${filRow('A influencé', kids)}${filRow(civ ? 'Affronte' : 'S’oppose à', opp)}</dl>
+${bornBlock(c)}
+<h3>Filiation</h3><dl class="fil">${filRow('Hérite de', inh, tagC, 'aucun renseigné', (x) => whyIn(c, x.id))}${filRow('A influencé', kids, tagC, 'aucun renseigné', (x) => whyIn(x, c.id))}${filRow(civ ? 'Affronte' : 'S’oppose à', opp, tagC, 'aucun renseigné', whyOpp)}</dl>
 ${gbtn}
 ${near.length ? `<h3>Contexte à son apparition</h3><ul class="items">${near.map(evItem).join('')}</ul>` : ''}
 ${ficheEnd('courants', c, c.wiki || nameOf(c))}`;
@@ -2343,14 +2582,16 @@ ${ficheEnd('oeuvres', w, w.titreOriginal || nameOf(w))}`;
 
 function ficheEvenement(e) {
   const Y = e.debut;
-  const act = Number.isFinite(Y) ? D.cour.filter((c) => c.debut <= Y && endC(c) >= Y) : [];
+  // Ouvert depuis la coupe de tous les domaines, il garde les courants de son propre domaine.
+  const d = !evInDom(e) && D.domains.includes(e.domaine) ? e.domaine : ui.domain;
+  const act = Number.isFinite(Y) ? D.courAll.filter((c) => domsOf(c).includes(d) && c.debut <= Y && endC(c) >= Y) : [];
   const ws = Number.isFinite(Y) ? [...data.oeuvres.values()].filter((w) => Number.isFinite(w.annee) && Math.abs(w.annee - Y) <= tolAt(Y)).sort((a, b) => a.annee - b.annee) : [];
   return `<div class="tags"><span class="tag">${esc(e.domaine ? domLabel(e.domaine) : 'Événement')}</span></div>
 <h2 id="ph2" tabindex="-1">${esc(nameOf(e))}</h2>
 <p class="meta">${esc(evPeriod(e))}${e.lieu ? ` · ${esc(e.lieu)}` : ''}</p>
 ${e.description ? `<p class="lead">${esc(e.description)}</p>` : ''}
 ${actions(Y, evPlaces(e).length ? MAP_BTN : '')}
-<h3>Courants actifs en ${esc(fy(Y))} (${act.length})</h3><div class="tags">${act.map(tagC).join('') || '<span class="hint">aucun</span>'}</div>
+<h3>${d === 'civilisations' ? 'Civilisations' : 'Courants actifs'} en ${esc(fy(Y))} (${act.length})</h3><div class="tags">${act.map((c) => (d === ui.domain ? tagC(c) : tagD(c))).join('') || '<span class="hint">aucun</span>'}</div>
 <h3>Œuvres autour de ${esc(fy(Y))}</h3>${worksList(ws)}
 ${ficheEnd('evenements', e, nameOf(e))}`;
 }
@@ -2410,7 +2651,13 @@ async function openFiche(coll, id, from) {
   if (ui.open && !ui.open.form) {
     if (ui.open.coll === coll && ui.open.id === id) { showPanel(); renderPanel(true); return; }
     hist.push(ui.open);
-  } else if (!ui.open) { hist = []; returnFocus = from ? focusKey(from) : null; }
+  } else if (!ui.open) {
+    hist = [];
+    const k = from ? focusKey(from) : null;
+    // Un même élément peut être dans la frise et dans la coupe : le focus reviendra là où il a été ouvert.
+    returnFocus = k && from.closest('#coupe') ? `#coupe ${k}` : k;
+  }
+  if (from && el.coupe.contains(from)) holdCut(from);
   // Dans le graphe, une lignée isolée suit l'élément choisi, même d'un domaine à l'autre.
   const keepLin = isGraph() && ui.lineage;
   // Un courant ou une famille d'un autre domaine (une personne, dans son graphe) : la frise passe dans ce domaine.
@@ -2436,6 +2683,9 @@ function selectFor(coll, id, keepLin) {
 async function closePanel(restore = true) {
   if (!(await leaveForm())) return;
   noteFlush();
+  // Fiche ouverte depuis la coupe : les colonnes s'élargissent à nouveau, l'élément ne doit pas quitter l'écran.
+  const back = restore && returnFocus && returnFocus.startsWith('#coupe ') ? document.querySelector(returnFocus) : null;
+  if (back) { const b = back.getBoundingClientRect(); if (b.bottom > 0 && b.top < innerHeight) holdCut(back); }
   el.panel.hidden = true;
   el.panel.innerHTML = '';
   panelH = '';
@@ -2478,6 +2728,9 @@ const SCHEMA = {
     { k: 'idees', t: 'lines', l: 'Idées clés', hint: 'Une idée par ligne.' },
     { k: 'influences', t: 'refs', l: 'Hérite de', coll: 'courants' },
     { k: 'oppositions', t: 'refs', l: 'S’oppose à', coll: 'courants' },
+    { k: 'berceaux', t: 'refs', l: 'Berceaux', coll: 'courants', civ: 1, hint: 'Pour un courant de pensée ou d’art : les civilisations ou les États où il est né.' },
+    { k: 'foyers', t: 'refs', l: 'Autres foyers', coll: 'courants', civ: 1, hint: 'Les autres civilisations ou États où il s’est développé.' },
+    { k: 'raisons', t: 'raisons', l: 'Raisons des liens', hint: 'Facultatif. Une par ligne, sous la forme « Nom du courant lié : raison ».' },
     { k: 'wiki', t: 'text', l: 'Article Wikipédia', hint: WIKI_HINT },
   ],
   personnes: [
@@ -2519,6 +2772,11 @@ const SCHEMA = {
   ],
 };
 const flat = (coll) => SCHEMA[coll].flatMap((f) => f.row || [f]);
+// Berceaux et foyers se choisissent parmi les courants du domaine Civilisations.
+const isCiv = (c) => domsOf(c).includes('civilisations');
+const refPool = (coll, civ) => { const l = [...data[coll].values()]; return civ ? l.filter(isCiv) : l; };
+const LINKS = ['influences', 'oppositions', 'berceaux', 'foyers'];
+const linkIds = (r) => [...new Set(LINKS.flatMap((k) => arr(r[k])))];
 const DEFAULTS = {
   courants: () => ({ nom: '', famille: ((D.fam.find((f) => !ui.hidden.has(f.id)) || D.fam[0]) || {}).id || '', debut: ui.year, fin: null, debutApprox: false, finApprox: false, lieux: [], resume: '', idees: [], influences: [], oppositions: [], domaines: [ui.domain] }),
   personnes: () => ({ nom: '', naissance: Math.min(NOW, ui.year - 30), mort: null, pays: '', courants: [], resume: '' }),
@@ -2554,7 +2812,8 @@ function fieldHtml(f, v) {
     case 'area': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="4"${ad}>${esc(v ?? '')}</textarea>${hint}</div>`;
     case 'lines': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="4"${ad}>${esc(arr(v).join('\n'))}</textarea>${hint}</div>`;
     case 'lieux': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="3"${ad}>${esc(arr(v).map((l) => l && [l.ville, l.pays].filter(Boolean).join(', ')).filter(Boolean).join('\n'))}</textarea>${hint}</div>`;
-    case 'refs': return `<div class="f">${lab}<div class="refs"><span class="rc">${refChips(f.k, f.coll)}</span><input type="text" id="${id}" list="dl-${f.coll}" data-ref="${f.k}" data-coll="${f.coll}" placeholder="Taper un nom…" autocomplete="off"${ad}></div>${hint}<span class="hint" data-msg aria-live="polite"></span></div>`;
+    case 'raisons': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="5"${ad}>${esc(Object.entries(v && typeof v === 'object' ? v : {}).map(([x, t]) => `${nameOf(data.courants.get(x)) || x} : ${t}`).join('\n'))}</textarea>${hint}</div>`;
+    case 'refs': return `<div class="f">${lab}<div class="refs"><span class="rc">${refChips(f.k, f.coll)}</span><input type="text" id="${id}" list="dl-${f.coll}${f.civ ? '-civ' : ''}" data-ref="${f.k}" data-coll="${f.coll}"${f.civ ? ' data-civ' : ''} placeholder="Taper un nom…" autocomplete="off"${ad}></div>${hint}<span class="hint" data-msg aria-live="polite"></span></div>`;
     case 'slot': return `<fieldset class="f"><legend>${esc(f.l)}</legend><div class="slots">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 0].map((s) => `<label class="sw" style="--c:var(--s${s})"><input type="radio" name="slot" value="${s}"${s === v ? ' checked' : ''} aria-label="${SLOTS[s]}"><i></i></label>`).join('')}</div>${hint}</fieldset>`;
     default: return '';
   }
@@ -2571,13 +2830,13 @@ async function openForm(coll, id, pre) {
   ui.open = { form: true, coll, id: id || null };
   fs = { coll, id: id || null, base, refs: {}, dirty: false, saving: false };
   for (const f of flat(coll)) if (f.t === 'refs') fs.refs[f.k] = arr(base[f.k]).filter((x) => typeof x === 'string');
-  const lists = [...new Set(flat(coll).filter((f) => f.t === 'refs').map((f) => f.coll))];
+  const lists = new Map(flat(coll).filter((f) => f.t === 'refs').map((f) => [`${f.coll}${f.civ ? '-civ' : ''}`, refPool(f.coll, f.civ)]));
   el.panel.innerHTML = head(id ? `Modifier · ${KIND[coll]}` : KIND[coll], false)
     + `<h2 id="ph2" tabindex="-1">${esc(id ? nameOf(rec) : NEWLBL[coll])}</h2>`
     + `<form id="frm" novalidate>${SCHEMA[coll].map((f) => (f.row ? `<div class="two">${f.row.map((g) => fieldHtml(g, base[g.k])).join('')}</div>` : fieldHtml(f, base[f.k]))).join('')}`
     + '<p class="ferr" id="ferr" role="alert"></p>'
     + `<div class="fact"><button type="submit" class="btn">Enregistrer</button><button type="button" class="btn ghost" data-act="cancel">Annuler</button>${id ? '<button type="button" class="btn ghost" data-act="delete">Supprimer</button>' : ''}</div></form>`
-    + lists.map((c) => `<datalist id="dl-${c}">${[...data[c].values()].sort((a, b) => cmpFr(nameOf(a), nameOf(b))).map((r) => `<option value="${esc(nameOf(r))}"></option>`).join('')}</datalist>`).join('');
+    + [...lists].map(([k, l]) => `<datalist id="dl-${k}">${l.sort((a, b) => cmpFr(nameOf(a), nameOf(b))).map((r) => `<option value="${esc(nameOf(r))}"></option>`).join('')}</datalist>`).join('');
   panelH = '';
   showPanel();
   el.panel.scrollTop = 0;
@@ -2589,10 +2848,11 @@ function addRef(input) {
   const coll = input.dataset.coll;
   const v = norm(input.value);
   if (!v || !fs) return !v;
-  const all = [...data[coll].values()];
+  const civ = input.dataset.civ != null;
+  const all = refPool(coll, civ);
   let hit = all.find((r) => norm(nameOf(r)) === v);
   if (!hit) { const c = all.filter((r) => norm(nameOf(r)).includes(v)); if (c.length === 1) hit = c[0]; }
-  if (!hit) { setFieldMsg(input, `Aucun élément ne s’appelle « ${input.value.trim()} ». Créez-le d’abord, puis revenez ici.`); return false; }
+  if (!hit) { setFieldMsg(input, `${civ ? 'Aucune civilisation' : 'Aucun élément'} ne s’appelle « ${input.value.trim()} ». Créez-${civ ? 'la' : 'le'} d’abord, puis revenez ici.`); return false; }
   if (fs.coll === coll && hit.id === fs.id) { setFieldMsg(input, 'Un élément ne peut pas se citer lui-même.'); return false; }
   if (!fs.refs[k].includes(hit.id)) fs.refs[k].push(hit.id);
   input.value = '';
@@ -2613,6 +2873,23 @@ function parseLieux(text, old) {
     if (o && Number.isFinite(o.lat) && Number.isFinite(o.lon)) { r.lat = o.lat; r.lon = o.lon; }
     return r;
   });
+}
+// « Nom : raison », une par ligne ; un nom peut lui-même contenir deux-points. La raison d'un lien qui vient d'être retiré
+// disparaît avec lui ; un nom qui n'est pas lié est signalé (bad).
+function parseReasons(text, rec, base) {
+  const now = new Set(linkIds(rec));
+  const byName = new Map([...linkIds(base), ...now].map((x) => [norm(nameOf(data.courants.get(x)) || x), x]));
+  const map = {};
+  let bad = '';
+  for (const line of text.split('\n').map((s) => s.trim()).filter(Boolean)) {
+    let i = line.indexOf(':');
+    while (i > 0 && !byName.has(norm(line.slice(0, i)))) i = line.indexOf(':', i + 1);
+    if (i <= 0) { bad = bad || line; continue; }
+    const x = byName.get(norm(line.slice(0, i)));
+    const t = line.slice(i + 1).trim();
+    if (t && now.has(x)) map[x] = t;
+  }
+  return { map, bad };
 }
 function uniqueId(coll, base) { let id = base; let i = 2; while (data[coll].has(id)) id = `${base}-${i++}`; return id; }
 
@@ -2649,6 +2926,12 @@ async function submitForm(form) {
       case 'lines': rec[f.k] = inp.value.split('\n').map((s) => s.trim()).filter(Boolean); break;
       case 'lieux': rec[f.k] = parseLieux(inp.value, base.lieux); break;
       case 'refs': rec[f.k] = [...fs.refs[f.k]]; break;
+      case 'raisons': {
+        const { map, bad } = parseReasons(inp.value, rec, base);
+        if (bad) errs.push([f.k, `${f.l} : « ${bad.length > 60 ? `${bad.slice(0, 60)}…` : bad} » ne commence pas par le nom d’un courant lié, suivi de deux-points.`]);
+        rec[f.k] = map;
+        break;
+      }
       case 'slot': { const c = form.querySelector('input[name="slot"]:checked'); rec[f.k] = c ? Number(c.value) : 0; break; }
       default: break;
     }
@@ -2657,9 +2940,10 @@ async function submitForm(form) {
   const s1 = coll === 'personnes' ? 'mort' : 'fin';
   if (coll !== 'oeuvres' && coll !== 'familles' && Number.isFinite(rec[s1]) && Number.isFinite(rec[s0]) && rec[s1] < rec[s0]) errs.push([s1, coll === 'personnes' ? 'La mort précède la naissance.' : 'La fin précède le début.']);
   if (coll === 'courants' && !rec.famille) errs.push(['famille', 'Choisissez une famille (créez-en une d’abord si besoin).']);
+  if (coll === 'courants' && isCiv(rec) && [...arr(rec.berceaux), ...arr(rec.foyers)].length) errs.push([arr(rec.berceaux).length ? 'berceaux' : 'foyers', 'Une civilisation n’a ni berceau ni foyer : retirez-les, ou choisissez une famille d’un autre domaine.']);
   if (errs.length) {
     errEl.textContent = errs.map((x) => x[1]).join(' ');
-    const first = form.elements[errs[0][0]];
+    const first = form.elements[errs[0][0]] || $(`#f-${errs[0][0]}`, form);
     if (first && first.focus) first.focus();
     return;
   }
@@ -2671,6 +2955,12 @@ async function submitForm(form) {
     rec.oppositions = rec.oppositions.filter((x) => x !== newId);
     rec.autresFamilles = arr(rec.autresFamilles).filter((x) => x !== rec.famille);
     if (!rec.autresFamilles.length) delete rec.autresFamilles;
+    // Une même civilisation n'est pas à la fois berceau et autre foyer ; une raison ne reste que si son lien existe.
+    // Une liste vide n'est pas écrite : la fiche reste comparable à celle d'avant.
+    rec.foyers = rec.foyers.filter((x) => !rec.berceaux.includes(x));
+    const linked = new Set(linkIds(rec));
+    rec.raisons = Object.fromEntries(Object.entries(rec.raisons).filter(([x]) => linked.has(x)));
+    for (const k of ['berceaux', 'foyers', 'raisons']) if (!Object.keys(rec[k]).length) delete rec[k];
     // « domaines » suit les familles, pour qu'un courant privé de famille garde son domaine.
     const ds = [...new Set(famsOf(rec).map((x) => data.familles.get(x)).filter(Boolean).map(famDom))];
     if (ds.length) rec.domaines = ds;
@@ -3363,11 +3653,13 @@ function setWindow(from, to, preset) {
   req(...VIEWS, 'cursor');
   savePrefs();
 }
+// « show » élargit la période pour y faire entrer l'année. La coupe de tous les domaines ne touche pas à la frise,
+// sauf depuis « Voir sur la carte » (« wide »), dont la glissière suit la période.
 function setYear(y, o = {}) {
   if (!Number.isFinite(y)) return;
   y = clamp(Math.round(y), YMIN, NOW);
   ui.year = y;
-  if (o.show && (y < ui.from || y > ui.to)) {
+  if (o.show && (o.wide || !isTous()) && (y < ui.from || y > ui.to)) {
     const from = y < ui.from ? Math.floor((y - 20) / 10) * 10 : ui.from;
     const to = y > ui.to ? Math.min(NOW, Math.ceil((y + 20) / 10) * 10) : ui.to;
     setWindow(from, to, 'custom');
@@ -3435,6 +3727,7 @@ function act(name, a) {
     case 'goto': leaveParcours(); goYear(Number(a.dataset.y)); break;
     case 'lineage': ui.lineage = !ui.lineage; req('frise', 'panel'); break;
     case 'unsel': clearSel(); break;
+    case 'ponts': ui.ponts = !ui.ponts; req('frise'); savePrefs(); break;
     case 'graph': showGraph(a.dataset.kind); break;
     case 'map': if (cur) showOnMap(cur.coll, cur.id); break;
     case 'person': leaveParcours(); setPerson(cur && cur.coll === 'personnes' && ui.person !== cur.id ? cur.id : null); break;
@@ -3580,6 +3873,27 @@ function bind() {
   };
   el.year.addEventListener('change', applyYear);
   el.year.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); applyYear(); } });
+  // La coupe : tous les domaines, ou un seul ; la frise passe alors dans ce domaine.
+  el.cut.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-cut]');
+    if (!b) return;
+    const k = b.dataset.cut;
+    holdCut(b);
+    ui.cut = k === 'tous' ? 'tous' : 'dom';
+    if (k !== 'tous') setDomain(k);
+    req('cursor', 'coupe');
+    savePrefs();
+  });
+  el.ctous.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-more]');
+    if (!b) return;
+    const k = b.dataset.more;
+    const open = cutMore.has(k);
+    if (open) cutMore.delete(k); else cutMore.add(k);
+    req('coupe');
+    // Une longue liste repliée peut laisser le bouton au-dessus de l'écran.
+    if (open) requestAnimationFrame(() => requestAnimationFrame(() => { const n = el.ctous.querySelector(focusKey(b)); if (n && n.getBoundingClientRect().top < 0) n.scrollIntoView({ block: 'center' }); }));
+  });
   el.ypre.addEventListener('click', (e) => { const b = e.target.closest('[data-y]'); if (b) setYear(Number(b.dataset.y), { show: true }); });
 
   // Curseur de la coupe : glisser sur l'axe, ou clavier sur la poignée.

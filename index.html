@@ -76,7 +76,7 @@ a{color:inherit}
 .chip{flex:none;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border:1px solid var(--line);border-radius:20px;background:var(--bg);font-size:14px;white-space:nowrap}
 .chip i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--c,var(--ink))}
 .chip[aria-pressed=false]{color:var(--mute);border-style:dashed}
-.chip[aria-pressed=false] i{background:transparent;box-shadow:inset 0 0 0 2px var(--c)}
+.chip[aria-pressed=false] i{background:transparent;box-shadow:inset 0 0 0 2px var(--c,currentColor)}
 .frow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
 .more>summary{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;font-size:14px;cursor:pointer;list-style:none}
 .more>summary::-webkit-details-marker{display:none}
@@ -248,7 +248,7 @@ body.vm .legend>span:not(.lm){display:none}
 body.vm .legend>.lm{display:inline-flex}
 
 /* Coupe dans le temps */
-.coupe{padding:30px var(--side) 40px;background:var(--soft);border-bottom:1px solid var(--line)}
+.coupe{padding:30px var(--side) 40px;background:var(--soft);border-bottom:1px solid var(--line);container-type:inline-size}
 .ch{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 28px}
 .ch h2{margin:0;font:400 clamp(40px,5.5vw,64px)/1 var(--serif)}
 .ch h2:focus{outline:0}
@@ -275,9 +275,24 @@ body.vm .legend>.lm{display:inline-flex}
 .new{font-weight:700;color:var(--ink)}
 .people{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .people button{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:4px 12px 4px 10px;border:1px solid var(--line);border-radius:18px;background:var(--bg);font-size:14px}
-.people i{width:9px;height:9px;border-radius:50%;background:var(--c)}
-.people small{color:var(--mute);font-size:13px}
+.people i:not(.rd){flex:none;width:9px;height:9px;border-radius:50%;background:var(--c)}
+.people small,.mini small{margin-left:3px;color:var(--mute);font-size:13px;white-space:nowrap}
 .empty{margin:8px 0;color:var(--mute);font-size:14px}
+.cut{margin-top:20px;background:var(--bg)}
+/* Tous les domaines : une colonne chacun ; leur nombre dépend de l'année (--n), puis de la place (--m, --k) */
+.tgrid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:36px 28px;margin-top:28px}
+@container(max-width:1040px){.tgrid{grid-template-columns:repeat(var(--m),minmax(0,1fr))}}
+@container(max-width:760px){.tgrid{grid-template-columns:repeat(var(--k),minmax(0,1fr))}}
+@container(max-width:520px){.tgrid{grid-template-columns:minmax(0,1fr)}}
+.tgrid h3{margin:0;font:400 28px/1.1 var(--serif)}
+.tgrid h4{margin:16px 0 0;padding-bottom:5px;border-bottom:1px solid var(--line);color:var(--mute);font-size:13px;font-weight:600}
+.tgrid .add{margin:0;min-height:36px;padding:6px 0}
+.mini{display:flex;flex-wrap:wrap;gap:0 16px;padding-top:4px}
+.mini button{display:inline-flex;align-items:baseline;gap:8px;min-height:30px;padding:4px 0;border:0;background:none;font-size:14px;line-height:1.4;text-align:left}
+.mini button:hover{text-decoration:underline}
+.mini i:not(.rd){flex:none;width:9px;height:9px;border-radius:50%;background:var(--c)}
+@media(pointer:coarse){.mini button{min-height:38px;padding:8px 0}.tgrid .add{min-height:44px}}
+.tnote{margin:26px 0 0;color:var(--mute);font-size:14px}
 
 /* Liste */
 .liste{padding:18px var(--side) 26px}
@@ -320,6 +335,9 @@ button.tag:hover{border-color:var(--ink)}
 .fil{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 14px;margin:0}
 .fil dt{padding-top:7px;color:var(--mute);font-size:14px}
 .fil dd{margin:0}
+.why{flex:1 1 100%;margin:2px 0 6px}
+.why p{margin:5px 0 0;color:var(--mute);font-size:14px;line-height:1.45}
+.homes{margin:18px 0 4px}
 .hint{color:var(--mute);font-size:13px}
 .lifeax{display:flex;justify-content:space-between;margin-left:calc(9.5em + 12px);color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
 .life{margin:0;padding:0;list-style:none}
@@ -583,7 +601,7 @@ dialog input[type=file]{max-width:100%;margin:6px 0;font-size:15px}
     <div class="ch">
       <div>
         <h2 id="coupeT" tabindex="-1">En <span id="cy">1871</span></h2>
-        <p class="sum" id="csum">Tout ce qui se passe cette année-là, tous courants confondus.</p>
+        <p class="sum" id="csum">Tout ce qui se passe cette année-là, tous domaines confondus.</p>
       </div>
       <div class="yc" role="group" aria-label="Choisir l’année">
         <button id="ym10" type="button" aria-label="Reculer de 10 ans">−10</button>
@@ -593,18 +611,21 @@ dialog input[type=file]{max-width:100%;margin:6px 0;font-size:15px}
         <button id="yp10" type="button" aria-label="Avancer de 10 ans">+10</button>
       </div>
     </div>
+    <div id="cut" class="seg cut" role="group" aria-label="Domaines montrés dans la coupe" hidden></div>
     <div id="ypre" class="ypre"></div>
-    <div class="cgrid">
+    <div id="cdom" class="cgrid">
       <div><h3>Courants actifs</h3><ul id="cC" class="items"></ul></div>
       <div><h3 id="cWt">Parutions</h3><ul id="cW" class="items"></ul></div>
       <div><h3>Événements</h3><ul id="cE" class="items"></ul></div>
       <div><h3 id="cPt">Ils vivaient alors</h3><div id="cP" class="people"></div></div>
     </div>
+    <div id="ctous" class="tgrid" hidden></div>
+    <p id="cnote" class="tnote" hidden></p>
   </section>
 
   <section class="liste">
     <details id="lst">
-      <summary>Tous les courants affichés, sous forme de tableau (<span id="lcount">0</span>)</summary>
+      <summary><span>Tous les courants affichés, sous forme de tableau (<span id="lcount">0</span>)</span></summary>
       <div class="scroll">
         <table id="table" class="stack">
           <thead><tr><th>Courant</th><th>Famille</th><th>Période</th><th>Lieux</th><th>Figures</th></tr></thead>

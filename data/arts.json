@@ -127,7 +127,15 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Peinture de l'Égypte antique"
+   "wiki": "Peinture de l'Égypte antique",
+   "berceaux": [
+    "egypte-ancien-empire"
+   ],
+   "foyers": [
+    "egypte-moyen-empire",
+    "egypte-nouvel-empire",
+    "egypte-ptolemaique"
+   ]
   },
   {
    "id": "peinture-antique",
@@ -189,7 +197,18 @@
     "peinture-egyptienne"
    ],
    "oppositions": [],
-   "wiki": "Peinture de la Grèce antique"
+   "wiki": "Peinture de la Grèce antique",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "foyers": [
+    "etrusques",
+    "rome-republique",
+    "empire-romain"
+   ],
+   "raisons": {
+    "etrusques": "Les tombes peintes de Tarquinia comptent parmi les rares ensembles conservés d'avant l'époque romaine."
+   }
   },
   {
    "id": "art-byzantin",
@@ -234,10 +253,28 @@
     "Transmission à l'art russe : Théophane le Grec, Roublev"
    ],
    "influences": [
-    "peinture-antique"
+    "peinture-antique",
+    "patristique"
    ],
    "oppositions": [],
-   "wiki": "Art byzantin"
+   "wiki": "Art byzantin",
+   "berceaux": [
+    "empire-byzantin"
+   ],
+   "foyers": [
+    "omeyyades",
+    "omeyyades-cordoue",
+    "rus-de-kiev",
+    "republique-venise"
+   ],
+   "raisons": {
+    "patristique": "Jean Damascène défend les icônes pendant la querelle des images.",
+    "empire-byzantin": "Constantinople est fondée en 330 ; l'Empire d'Orient se sépare de celui d'Occident en 395.",
+    "omeyyades": "Les mosaïques à fond d'or de la grande mosquée de Damas (vers 715) sont de style byzantin.",
+    "omeyyades-cordoue": "L'empereur Nicéphore II envoie des mosaïstes décorer le mihrab de Cordoue, vers 965.",
+    "rus-de-kiev": "La cathédrale Sainte-Sophie de Kiev se couvre de mosaïques et de fresques au XIᵉ siècle.",
+    "republique-venise": "La basilique Saint-Marc suit le modèle des églises de Constantinople."
+   }
   },
   {
    "id": "peinture-gothique",
@@ -299,7 +336,13 @@
     "art-byzantin"
    ],
    "oppositions": [],
-   "wiki": "Peinture gothique"
+   "wiki": "Peinture gothique",
+   "foyers": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "royaume-france": "Les frères de Limbourg peignent les Très Riches Heures pour le duc de Berry, vers 1411-1416."
+   }
   },
   {
    "id": "primitifs-flamands",
@@ -355,7 +398,15 @@
     "peinture-gothique"
    ],
    "oppositions": [],
-   "wiki": "Primitifs flamands"
+   "wiki": "Primitifs flamands",
+   "berceaux": [
+    "royaume-france",
+    "saint-empire"
+   ],
+   "raisons": {
+    "royaume-france": "Bruges et Gand sont en Flandre, que le duc de Bourgogne tient du roi de France.",
+    "saint-empire": "Bruxelles et Bois-le-Duc sont en Brabant, terre d'Empire."
+   }
   },
   {
    "id": "premiere-renaissance",
@@ -396,10 +447,14 @@
     "Le mécénat des Médicis et des cours princières"
    ],
    "influences": [
-    "peinture-gothique"
+    "peinture-gothique",
+    "platonisme-renaissance"
    ],
    "oppositions": [],
-   "wiki": "Quattrocento"
+   "wiki": "Quattrocento",
+   "raisons": {
+    "platonisme-renaissance": "Botticelli fréquente les Médicis et le cercle de Marsile Ficin ; on lit souvent Le Printemps à cette lumière."
+   }
   },
   {
    "id": "haute-renaissance",
@@ -448,7 +503,14 @@
     "primitifs-flamands"
    ],
    "oppositions": [],
-   "wiki": "Haute Renaissance"
+   "wiki": "Haute Renaissance",
+   "foyers": [
+    "republique-venise",
+    "royaume-france"
+   ],
+   "raisons": {
+    "royaume-france": "Invité par François Iᵉʳ, Léonard de Vinci passe ses dernières années à Amboise (1516-1519)."
+   }
   },
   {
    "id": "renaissance-nordique",
@@ -499,7 +561,16 @@
     "haute-renaissance"
    ],
    "oppositions": [],
-   "wiki": "Renaissance nordique"
+   "wiki": "Renaissance nordique",
+   "berceaux": [
+    "saint-empire"
+   ],
+   "foyers": [
+    "royaume-angleterre"
+   ],
+   "raisons": {
+    "royaume-angleterre": "Holbein devient le peintre du roi Henri VIII."
+   }
   },
   {
    "id": "manierisme",
@@ -555,7 +626,15 @@
     "haute-renaissance"
    ],
    "oppositions": [],
-   "wiki": "Maniérisme"
+   "wiki": "Maniérisme",
+   "foyers": [
+    "royaume-france",
+    "empire-espagnol"
+   ],
+   "raisons": {
+    "royaume-france": "Rosso et Primatice décorent le château de Fontainebleau pour François Iᵉʳ.",
+    "empire-espagnol": "Le Greco s'installe à Tolède en 1577."
+   }
   },
   {
    "id": "peinture-baroque",
@@ -605,7 +684,13 @@
     "haute-renaissance"
    ],
    "oppositions": [],
-   "wiki": "Peinture baroque"
+   "wiki": "Peinture baroque",
+   "foyers": [
+    "empire-espagnol"
+   ],
+   "raisons": {
+    "empire-espagnol": "Vélasquez est peintre du roi à Madrid ; Rubens travaille à Anvers, alors sous domination espagnole."
+   }
   },
   {
    "id": "siecle-or-neerlandais",
@@ -653,10 +738,17 @@
    ],
    "influences": [
     "peinture-baroque",
-    "renaissance-nordique"
+    "renaissance-nordique",
+    "moghols"
    ],
    "oppositions": [],
-   "wiki": "Peinture néerlandaise du siècle d'or"
+   "wiki": "Peinture néerlandaise du siècle d'or",
+   "berceaux": [
+    "provinces-unies"
+   ],
+   "raisons": {
+    "moghols": "Rembrandt copie une vingtaine de miniatures mogholes, vers 1650."
+   }
   },
   {
    "id": "peinture-classique",
@@ -698,10 +790,17 @@
    ],
    "influences": [
     "haute-renaissance",
-    "peinture-baroque"
+    "peinture-baroque",
+    "absolutisme"
    ],
    "oppositions": [],
-   "wiki": "Classicisme"
+   "wiki": "Classicisme",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "absolutisme": "Charles Le Brun, premier peintre de Louis XIV, dirige le décor de Versailles."
+   }
   },
   {
    "id": "ukiyo-e",
@@ -737,7 +836,13 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Ukiyo-e"
+   "wiki": "Ukiyo-e",
+   "berceaux": [
+    "japon-shoguns"
+   ],
+   "foyers": [
+    "japon-imperial"
+   ]
   },
   {
    "id": "rococo",
@@ -778,10 +883,25 @@
     "Critiqué par les Lumières pour sa frivolité"
    ],
    "influences": [
-    "peinture-baroque"
+    "peinture-baroque",
+    "qing"
    ],
-   "oppositions": [],
-   "wiki": "Rococo"
+   "oppositions": [
+    "philosophie-des-lumieres"
+   ],
+   "wiki": "Rococo",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "republique-venise",
+    "saint-empire"
+   ],
+   "raisons": {
+    "qing": "Boucher et les décorateurs mettent à la mode les chinoiseries.",
+    "philosophie-des-lumieres": "Diderot reproche à Boucher de tout avoir, « excepté la vérité » (Salon de 1761).",
+    "saint-empire": "Tiepolo couvre de fresques la résidence de Wurtzbourg (1750-1753)."
+   }
   },
   {
    "id": "peinture-neoclassique",
@@ -817,12 +937,23 @@
    ],
    "influences": [
     "peinture-classique",
-    "peinture-antique"
+    "peinture-antique",
+    "rome-republique",
+    "empire-romain",
+    "jacobinisme"
    ],
    "oppositions": [
     "rococo"
    ],
-   "wiki": "Néo-classicisme"
+   "wiki": "Néo-classicisme",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "rome-republique": "David peint Le Serment des Horaces, tiré des légendes de Rome (1784).",
+    "empire-romain": "On fouille Herculanum à partir de 1738 et Pompéi à partir de 1748.",
+    "jacobinisme": "David, député jacobin, peint Marat assassiné en 1793."
+   }
   },
   {
    "id": "peinture-romantique",
@@ -870,12 +1001,21 @@
    ],
    "influences": [
     "peinture-baroque",
-    "romantisme-litteraire"
+    "romantisme-litteraire",
+    "empire-ottoman"
    ],
    "oppositions": [
     "peinture-neoclassique"
    ],
-   "wiki": "Peinture romantique"
+   "wiki": "Peinture romantique",
+   "foyers": [
+    "empire-britannique",
+    "empire-espagnol"
+   ],
+   "raisons": {
+    "empire-ottoman": "Delacroix peint la guerre d'indépendance des Grecs (Scènes des massacres de Scio, 1824).",
+    "empire-espagnol": "Goya peint à Madrid la guerre contre les troupes de Napoléon."
+   }
   },
   {
    "id": "academisme",
@@ -954,12 +1094,16 @@
    ],
    "influences": [
     "peinture-romantique",
-    "siecle-or-neerlandais"
+    "siecle-or-neerlandais",
+    "anarchisme"
    ],
    "oppositions": [
     "academisme"
    ],
-   "wiki": "Réalisme (peinture)"
+   "wiki": "Réalisme (peinture)",
+   "raisons": {
+    "anarchisme": "Courbet est l'ami de Proudhon, dont il peint le portrait en 1865."
+   }
   },
   {
    "id": "impressionnisme",
@@ -1203,10 +1347,14 @@
    "influences": [
     "postimpressionnisme",
     "peinture-symboliste",
-    "fauvisme"
+    "fauvisme",
+    "philosophies-vie"
    ],
    "oppositions": [],
-   "wiki": "Expressionnisme"
+   "wiki": "Expressionnisme",
+   "raisons": {
+    "philosophies-vie": "Le groupe Die Brücke (« Le Pont ») tire son nom d'une phrase du Zarathoustra de Nietzsche."
+   }
   },
   {
    "id": "cubisme",
@@ -1338,7 +1486,13 @@
     "peinture-symboliste"
    ],
    "oppositions": [],
-   "wiki": "Art abstrait"
+   "wiki": "Art abstrait",
+   "foyers": [
+    "russie-tsars"
+   ],
+   "raisons": {
+    "russie-tsars": "Malevitch expose son Carré noir à Petrograd en décembre 1915."
+   }
   },
   {
    "id": "dada",
@@ -1388,7 +1542,13 @@
     "futurisme"
    ],
    "oppositions": [],
-   "wiki": "Dada"
+   "wiki": "Dada",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "etats-unis": "Duchamp propose son urinoir, Fontaine, à une exposition de New York en 1917."
+   }
   },
   {
    "id": "peinture-surrealiste",
@@ -1433,7 +1593,13 @@
     "surrealisme-litteraire"
    ],
    "oppositions": [],
-   "wiki": "Surréalisme"
+   "wiki": "Surréalisme",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "etats-unis": "Breton, Ernst et Masson s'exilent à New York en 1941."
+   }
   },
   {
    "id": "muralisme",
@@ -1474,10 +1640,19 @@
    ],
    "influences": [
     "haute-renaissance",
-    "marxisme"
+    "marxisme",
+    "azteques"
    ],
    "oppositions": [],
-   "wiki": "Muralisme mexicain"
+   "wiki": "Muralisme mexicain",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "marxisme": "Rivera et Siqueiros, membres du Parti communiste, peignent la lutte des classes.",
+    "azteques": "Rivera peint la capitale aztèque et son marché au Palais national de Mexico (1945).",
+    "etats-unis": "Rivera peint les usines automobiles sur les murs du musée de Detroit (1932-1933)."
+   }
   },
   {
    "id": "expressionnisme-abstrait",
@@ -1510,7 +1685,10 @@
     "abstraction"
    ],
    "oppositions": [],
-   "wiki": "Expressionnisme abstrait"
+   "wiki": "Expressionnisme abstrait",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "pop-art",
@@ -1549,7 +1727,10 @@
    "oppositions": [
     "expressionnisme-abstrait"
    ],
-   "wiki": "Pop art"
+   "wiki": "Pop art",
+   "foyers": [
+    "etats-unis"
+   ]
   },
   {
    "id": "street-art",
@@ -1599,7 +1780,10 @@
     "expressionnisme-abstrait"
    ],
    "oppositions": [],
-   "wiki": "Art urbain"
+   "wiki": "Art urbain",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "sculpture-paleolithique",
@@ -1734,7 +1918,16 @@
     "sculpture-neolithique"
    ],
    "oppositions": [],
-   "wiki": "Art de la Mésopotamie antique"
+   "wiki": "Art de la Mésopotamie antique",
+   "berceaux": [
+    "sumer"
+   ],
+   "foyers": [
+    "akkad",
+    "babylone-ancienne",
+    "assyrie",
+    "neo-babylonien"
+   ]
   },
   {
    "id": "sculpture-egyptienne",
@@ -1781,7 +1974,13 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Art de l'Égypte antique"
+   "wiki": "Art de l'Égypte antique",
+   "foyers": [
+    "egypte-ancien-empire",
+    "egypte-moyen-empire",
+    "egypte-nouvel-empire",
+    "egypte-ptolemaique"
+   ]
   },
   {
    "id": "sculpture-chinoise",
@@ -1822,7 +2021,15 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Art chinois"
+   "wiki": "Art chinois",
+   "berceaux": [
+    "shang"
+   ],
+   "foyers": [
+    "zhou",
+    "qin",
+    "han"
+   ]
   },
   {
    "id": "sculpture-grecque",
@@ -1865,7 +2072,10 @@
     "sculpture-egyptienne"
    ],
    "oppositions": [],
-   "wiki": "Sculpture grecque antique"
+   "wiki": "Sculpture grecque antique",
+   "berceaux": [
+    "grece-classique"
+   ]
   },
   {
    "id": "sculpture-hellenistique",
@@ -1907,7 +2117,13 @@
     "sculpture-grecque"
    ],
    "oppositions": [],
-   "wiki": "Art hellénistique"
+   "wiki": "Art hellénistique",
+   "berceaux": [
+    "monde-hellenistique"
+   ],
+   "foyers": [
+    "egypte-ptolemaique"
+   ]
   },
   {
    "id": "sculpture-romaine",
@@ -1939,7 +2155,13 @@
     "sculpture-hellenistique"
    ],
    "oppositions": [],
-   "wiki": "Sculpture romaine"
+   "wiki": "Sculpture romaine",
+   "berceaux": [
+    "rome-republique"
+   ],
+   "foyers": [
+    "empire-romain"
+   ]
   },
   {
    "id": "sculpture-bouddhique",
@@ -1992,10 +2214,26 @@
     "Les colosses de Bâmiyân, détruits par les talibans en 2001"
    ],
    "influences": [
-    "sculpture-hellenistique"
+    "sculpture-hellenistique",
+    "bouddhisme-ancien"
    ],
    "oppositions": [],
-   "wiki": "Art bouddhique"
+   "wiki": "Art bouddhique",
+   "berceaux": [
+    "empire-kouchan"
+   ],
+   "foyers": [
+    "empire-gupta",
+    "anuradhapura",
+    "tang",
+    "silla",
+    "japon-ancien",
+    "khmers"
+   ],
+   "raisons": {
+    "bouddhisme-ancien": "Les statues et les reliefs racontent la vie du Bouddha.",
+    "empire-kouchan": "C'est sous les Kouchans, au Gandhara et à Mathura, que se multiplient les premières images du Bouddha."
+   }
   },
   {
    "id": "sculpture-romane",
@@ -2051,7 +2289,10 @@
     "sculpture-romaine"
    ],
    "oppositions": [],
-   "wiki": "Sculpture romane"
+   "wiki": "Sculpture romane",
+   "berceaux": [
+    "royaume-france"
+   ]
   },
   {
    "id": "sculpture-gothique",
@@ -2107,7 +2348,13 @@
     "sculpture-romane"
    ],
    "oppositions": [],
-   "wiki": "Sculpture gothique"
+   "wiki": "Sculpture gothique",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "saint-empire"
+   ]
   },
   {
    "id": "sculpture-renaissance",
@@ -2151,7 +2398,10 @@
     "sculpture-gothique"
    ],
    "oppositions": [],
-   "wiki": "Renaissance italienne"
+   "wiki": "Renaissance italienne",
+   "foyers": [
+    "royaume-france"
+   ]
   },
   {
    "id": "sculpture-baroque",
@@ -2196,7 +2446,10 @@
     "sculpture-hellenistique"
    ],
    "oppositions": [],
-   "wiki": "Sculpture baroque"
+   "wiki": "Sculpture baroque",
+   "foyers": [
+    "royaume-france"
+   ]
   },
   {
    "id": "sculpture-neoclassique",
@@ -2243,7 +2496,10 @@
    "oppositions": [
     "sculpture-baroque"
    ],
-   "wiki": "Néo-classicisme"
+   "wiki": "Néo-classicisme",
+   "foyers": [
+    "royaume-france"
+   ]
   },
   {
    "id": "sculpture-romantique",
@@ -2361,10 +2617,18 @@
    "influences": [
     "cubisme",
     "futurisme",
-    "sculpture-moderne-naissante"
+    "sculpture-moderne-naissante",
+    "marxisme-leninisme"
    ],
    "oppositions": [],
-   "wiki": "Art moderne"
+   "wiki": "Art moderne",
+   "foyers": [
+    "russie-tsars"
+   ],
+   "raisons": {
+    "marxisme-leninisme": "Tatline dessine en 1919-1920 une tour géante pour la Troisième Internationale, jamais construite.",
+    "russie-tsars": "Tatline montre à Moscou, en 1914, ses premiers reliefs abstraits."
+   }
   },
   {
    "id": "sculpture-moderne",
@@ -2406,10 +2670,18 @@
    ],
    "influences": [
     "sculpture-avant-garde",
-    "peinture-surrealiste"
+    "peinture-surrealiste",
+    "mayas"
    ],
    "oppositions": [],
-   "wiki": "Art moderne"
+   "wiki": "Art moderne",
+   "foyers": [
+    "empire-britannique",
+    "etats-unis"
+   ],
+   "raisons": {
+    "mayas": "Henry Moore part du Chac Mool de Chichén Itzá, vu en moulage à Paris, pour ses figures couchées."
+   }
   },
   {
    "id": "art-minimal",
@@ -2454,7 +2726,10 @@
     "dada"
    ],
    "oppositions": [],
-   "wiki": "Art minimal"
+   "wiki": "Art minimal",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "sculpture-contemporaine",
@@ -2498,7 +2773,10 @@
     "pop-art"
    ],
    "oppositions": [],
-   "wiki": "Art contemporain"
+   "wiki": "Art contemporain",
+   "foyers": [
+    "etats-unis"
+   ]
   },
   {
    "id": "sculpture-ife-benin",
@@ -2533,7 +2811,10 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Bronzes du Bénin"
+   "wiki": "Bronzes du Bénin",
+   "berceaux": [
+    "ife-benin"
+   ]
   },
   {
    "id": "musique-prehistorique",
@@ -2628,10 +2909,24 @@
     "Pythagore : consonances et rapports numériques simples"
    ],
    "influences": [
-    "musique-prehistorique"
+    "musique-prehistorique",
+    "pythagorisme"
    ],
    "oppositions": [],
-   "wiki": "Musique de la Grèce antique"
+   "wiki": "Musique de la Grèce antique",
+   "berceaux": [
+    "sumer"
+   ],
+   "foyers": [
+    "grece-classique",
+    "egypte-ptolemaique",
+    "empire-romain"
+   ],
+   "raisons": {
+    "pythagorisme": "Les pythagoriciens expliquent les intervalles par des rapports de nombres simples.",
+    "sumer": "Des lyres vieilles de 4 500 ans ont été trouvées dans les tombes royales d'Ur.",
+    "egypte-ptolemaique": "Ctésibios invente l'orgue hydraulique à Alexandrie, au IIIᵉ siècle av. J.-C."
+   }
   },
   {
    "id": "chant-gregorien",
@@ -2681,7 +2976,17 @@
     "musique-antique"
    ],
    "oppositions": [],
-   "wiki": "Chant grégorien"
+   "wiki": "Chant grégorien",
+   "berceaux": [
+    "empire-carolingien"
+   ],
+   "foyers": [
+    "saint-empire"
+   ],
+   "raisons": {
+    "empire-carolingien": "Pépin le Bref puis Charlemagne imposent le chant de Rome dans leurs églises.",
+    "saint-empire": "Hildegarde de Bingen compose au bord du Rhin, au XIIᵉ siècle."
+   }
   },
   {
    "id": "troubadours",
@@ -2723,7 +3028,16 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Troubadour"
+   "wiki": "Troubadour",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "saint-empire"
+   ],
+   "raisons": {
+    "saint-empire": "Les Minnesänger, comme Walther von der Vogelweide, chantent l'amour courtois en allemand."
+   }
   },
   {
    "id": "polyphonie-medievale",
@@ -2767,7 +3081,10 @@
     "chant-gregorien"
    ],
    "oppositions": [],
-   "wiki": "Ars nova"
+   "wiki": "Ars nova",
+   "berceaux": [
+    "royaume-france"
+   ]
   },
   {
    "id": "musique-renaissance",
@@ -2824,7 +3141,18 @@
     "humanisme-renaissance"
    ],
    "oppositions": [],
-   "wiki": "Musique de la Renaissance"
+   "wiki": "Musique de la Renaissance",
+   "berceaux": [
+    "saint-empire"
+   ],
+   "foyers": [
+    "republique-venise",
+    "royaume-france"
+   ],
+   "raisons": {
+    "saint-empire": "Dufay est chanoine de Cambrai, alors ville d'Empire ; Lassus sert le duc de Bavière à Munich.",
+    "republique-venise": "Willaert dirige la musique de Saint-Marc à partir de 1527."
+   }
   },
   {
    "id": "musique-baroque",
@@ -2878,7 +3206,17 @@
     "musique-renaissance"
    ],
    "oppositions": [],
-   "wiki": "Musique baroque"
+   "wiki": "Musique baroque",
+   "foyers": [
+    "republique-venise",
+    "royaume-france",
+    "saint-empire",
+    "royaume-angleterre",
+    "empire-britannique"
+   ],
+   "raisons": {
+    "empire-britannique": "Haendel s'installe à Londres en 1712."
+   }
   },
   {
    "id": "classicisme-viennois",
@@ -2919,10 +3257,19 @@
    ],
    "influences": [
     "musique-baroque",
-    "lumieres-litteraires"
+    "lumieres-litteraires",
+    "empire-ottoman",
+    "philosophie-des-lumieres"
    ],
    "oppositions": [],
-   "wiki": "Musique de la période classique"
+   "wiki": "Musique de la période classique",
+   "berceaux": [
+    "saint-empire"
+   ],
+   "raisons": {
+    "empire-ottoman": "Mozart imite la musique des janissaires dans L'Enlèvement au sérail (1782).",
+    "philosophie-des-lumieres": "Mozart, franc-maçon, chante dans La Flûte enchantée (1791) la victoire de la sagesse sur l'obscurité."
+   }
   },
   {
    "id": "musique-romantique",
@@ -2976,10 +3323,18 @@
    ],
    "influences": [
     "classicisme-viennois",
-    "romantisme-litteraire"
+    "romantisme-litteraire",
+    "vikings",
+    "egypte-nouvel-empire",
+    "philosophies-vie"
    ],
    "oppositions": [],
-   "wiki": "Musique romantique"
+   "wiki": "Musique romantique",
+   "raisons": {
+    "vikings": "Wagner tire des Eddas et des sagas une partie de L'Anneau du Nibelung.",
+    "egypte-nouvel-empire": "Verdi compose Aïda (Le Caire, 1871) sur une intrigue de l'égyptologue Mariette, au temps des pharaons.",
+    "philosophies-vie": "Wagner lit Schopenhauer en 1854 ; Tristan et Isolde en porte la marque."
+   }
   },
   {
    "id": "ecoles-nationales",
@@ -3027,10 +3382,19 @@
    ],
    "influences": [
     "musique-romantique",
-    "principe-des-nationalites"
+    "principe-des-nationalites",
+    "rus-de-kiev"
    ],
    "oppositions": [],
-   "wiki": "Musique nationaliste"
+   "wiki": "Musique nationaliste",
+   "berceaux": [
+    "russie-tsars"
+   ],
+   "raisons": {
+    "principe-des-nationalites": "Chaque peuple veut sa musique, tirée de ses chants et de ses légendes.",
+    "rus-de-kiev": "Borodine tire Le Prince Igor de l'épopée d'un prince russe du XIIᵉ siècle (créé en 1890).",
+    "russie-tsars": "Glinka ouvre la voie avec l'opéra Une vie pour le tsar (1836)."
+   }
   },
   {
    "id": "impressionnisme-musical",
@@ -3164,10 +3528,17 @@
    ],
    "influences": [
     "modernisme-musical",
-    "dada"
+    "dada",
+    "chan-zen"
    ],
    "oppositions": [],
-   "wiki": "Musique contemporaine"
+   "wiki": "Musique contemporaine",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "chan-zen": "John Cage suit à New York les cours de D. T. Suzuki sur le zen et compose en 1952 la pièce silencieuse 4′33″."
+   }
   },
   {
    "id": "minimalisme-musical",
@@ -3210,7 +3581,10 @@
     "jazz-moderne"
    ],
    "oppositions": [],
-   "wiki": "Musique minimaliste"
+   "wiki": "Musique minimaliste",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "blues",
@@ -3251,7 +3625,10 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Blues"
+   "wiki": "Blues",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "jazz",
@@ -3306,7 +3683,10 @@
     "blues"
    ],
    "oppositions": [],
-   "wiki": "Jazz"
+   "wiki": "Jazz",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "jazz-moderne",
@@ -3340,10 +3720,17 @@
    ],
    "influences": [
     "jazz",
-    "blues"
+    "blues",
+    "droits-civiques"
    ],
    "oppositions": [],
-   "wiki": "Bebop"
+   "wiki": "Bebop",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "droits-civiques": "Coltrane enregistre Alabama en 1963, après l'attentat qui tue quatre fillettes à Birmingham."
+   }
   },
   {
    "id": "rock",
@@ -3388,10 +3775,17 @@
     "Du rock'n'roll au punk, au métal et au rock alternatif"
    ],
    "influences": [
-    "blues"
+    "blues",
+    "droits-civiques"
    ],
    "oppositions": [],
-   "wiki": "Rock"
+   "wiki": "Rock",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "droits-civiques": "Bob Dylan chante à la Marche sur Washington, en 1963."
+   }
   },
   {
    "id": "soul-funk",
@@ -3436,7 +3830,13 @@
     "droits-civiques"
    ],
    "oppositions": [],
-   "wiki": "Soul (musique)"
+   "wiki": "Soul (musique)",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "droits-civiques": "Sam Cooke (A Change Is Gonna Come, 1964) et James Brown (Say It Loud, 1968) accompagnent le mouvement des droits civiques."
+   }
   },
   {
    "id": "reggae",
@@ -3463,10 +3863,16 @@
     "Une influence directe sur la naissance du hip-hop"
    ],
    "influences": [
-    "soul-funk"
+    "soul-funk",
+    "ethiopie-salomonide",
+    "neo-babylonien"
    ],
    "oppositions": [],
-   "wiki": "Reggae"
+   "wiki": "Reggae",
+   "raisons": {
+    "ethiopie-salomonide": "Les rastas voient le Messie dans Haïlé Sélassié, couronné en 1930.",
+    "neo-babylonien": "« Babylone », la ville où les Juifs furent exilés, désigne dans les chansons l'ordre qui opprime."
+   }
   },
   {
    "id": "chanson-francaise",
@@ -3554,7 +3960,13 @@
     "minimalisme-musical"
    ],
    "oppositions": [],
-   "wiki": "Musique électronique"
+   "wiki": "Musique électronique",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "etats-unis": "La house naît à Chicago et la techno à Detroit, dans les années 1980."
+   }
   },
   {
    "id": "hip-hop",
@@ -3604,7 +4016,10 @@
     "street-art"
    ],
    "oppositions": [],
-   "wiki": "Hip-hop"
+   "wiki": "Hip-hop",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "litterature-proche-orient",
@@ -3658,7 +4073,21 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Littérature mésopotamienne"
+   "wiki": "Littérature mésopotamienne",
+   "berceaux": [
+    "sumer"
+   ],
+   "foyers": [
+    "akkad",
+    "babylone-ancienne",
+    "assyrie",
+    "egypte-moyen-empire",
+    "egypte-nouvel-empire"
+   ],
+   "raisons": {
+    "assyrie": "La bibliothèque du roi Assurbanipal, à Ninive, a conservé l'Épopée de Gilgamesh.",
+    "egypte-moyen-empire": "Le Conte de Sinouhé date du début du IIᵉ millénaire av. J.-C."
+   }
   },
   {
    "id": "epopee-grecque",
@@ -3699,10 +4128,21 @@
     "Homère, éducateur de la Grèce"
    ],
    "influences": [
-    "litterature-proche-orient"
+    "litterature-proche-orient",
+    "myceniens",
+    "pheniciens",
+    "hittites"
    ],
    "oppositions": [],
-   "wiki": "Littérature grecque antique"
+   "wiki": "Littérature grecque antique",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "raisons": {
+    "myceniens": "Dans l'Iliade, Agamemnon, roi de Mycènes, commande les Grecs : un souvenir déformé du monde mycénien.",
+    "pheniciens": "L'alphabet repris aux Phéniciens permet de noter les poèmes.",
+    "hittites": "Le mythe hourrite de Kumarbi, connu par des tablettes hittites, ressemble de près à la succession des dieux d'Hésiode."
+   }
   },
   {
    "id": "theatre-grec",
@@ -3737,10 +4177,23 @@
     "La comédie, satire politique et sociale"
    ],
    "influences": [
-    "epopee-grecque"
+    "epopee-grecque",
+    "perse-achemenide",
+    "sophistique"
    ],
    "oppositions": [],
-   "wiki": "Théâtre de la Grèce antique"
+   "wiki": "Théâtre de la Grèce antique",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "foyers": [
+    "monde-hellenistique"
+   ],
+   "raisons": {
+    "perse-achemenide": "Eschyle met en scène la défaite de Xerxès vue de la cour perse (Les Perses, 472 av. J.-C.).",
+    "sophistique": "Les débats d'Euripide doivent à l'art des sophistes ; Aristophane s'en moque dans Les Nuées.",
+    "monde-hellenistique": "Ménandre fait jouer ses comédies à Athènes après la mort d'Alexandre."
+   }
   },
   {
    "id": "litterature-latine",
@@ -3770,10 +4223,24 @@
    ],
    "influences": [
     "epopee-grecque",
-    "theatre-grec"
+    "theatre-grec",
+    "carthage",
+    "stoicisme",
+    "epicurisme"
    ],
    "oppositions": [],
-   "wiki": "Littérature latine"
+   "wiki": "Littérature latine",
+   "berceaux": [
+    "rome-republique"
+   ],
+   "foyers": [
+    "empire-romain"
+   ],
+   "raisons": {
+    "carthage": "L'amour de Didon, reine de Carthage, occupe le début de l'Énéide ; Térence est né dans cette ville.",
+    "stoicisme": "Sénèque met la morale stoïcienne dans ses lettres et ses tragédies.",
+    "epicurisme": "Lucrèce met Épicure en vers ; Horace en tire son « cueille le jour »."
+   }
   },
   {
    "id": "poesie-tang",
@@ -3805,9 +4272,22 @@
     "Le poète-lettré, fonctionnaire de l'empire",
     "Poésie, peinture et calligraphie, les « trois perfections »"
    ],
-   "influences": [],
+   "influences": [
+    "taoisme",
+    "chan-zen"
+   ],
    "oppositions": [],
-   "wiki": "Poésie Tang"
+   "wiki": "Poésie Tang",
+   "berceaux": [
+    "tang"
+   ],
+   "foyers": [
+    "song"
+   ],
+   "raisons": {
+    "taoisme": "Li Bai, proche des maîtres taoïstes, chante la montagne, l'ivresse et les immortels.",
+    "chan-zen": "Wang Wei, bouddhiste chan, peint en vers la solitude et le silence."
+   }
   },
   {
    "id": "litterature-heian",
@@ -3833,9 +4313,17 @@
     "Le monogatari (récit) et le nikki (journal)",
     "Mono no aware : l'émotion devant l'éphémère"
    ],
-   "influences": [],
+   "influences": [
+    "bouddhisme-chinois"
+   ],
    "oppositions": [],
-   "wiki": "Époque de Heian"
+   "wiki": "Époque de Heian",
+   "berceaux": [
+    "japon-ancien"
+   ],
+   "raisons": {
+    "bouddhisme-chinois": "Le Dit du Genji est pénétré de l'impermanence des choses, idée bouddhique."
+   }
   },
   {
    "id": "lettres-arabo-persanes",
@@ -3881,9 +4369,25 @@
     "Le ghazal : poème d'amour, profane et mystique à la fois",
     "Le soufisme : l'ivresse et l'amour comme chemins vers Dieu"
    ],
-   "influences": [],
+   "influences": [
+    "sassanides",
+    "kalam"
+   ],
    "oppositions": [],
-   "wiki": "Littérature persane"
+   "wiki": "Littérature persane",
+   "berceaux": [
+    "abbassides"
+   ],
+   "foyers": [
+    "seldjoukides",
+    "sultanat-delhi"
+   ],
+   "raisons": {
+    "sassanides": "Ferdowsi met en vers les rois de Perse, jusqu'à la chute des Sassanides (Le Livre des rois, vers 1010).",
+    "kalam": "Al-Jahiz, maître de la prose arabe, est un théologien mutazilite.",
+    "seldjoukides": "Omar Khayyam réforme le calendrier pour le sultan Malik Shah.",
+    "sultanat-delhi": "Amir Khusrau écrit en persan à Delhi, vers 1300."
+   }
   },
   {
    "id": "litterature-medievale",
@@ -3931,10 +4435,20 @@
    ],
    "influences": [
     "litterature-latine",
-    "troubadours"
+    "troubadours",
+    "empire-carolingien"
    ],
    "oppositions": [],
-   "wiki": "Littérature médiévale"
+   "wiki": "Littérature médiévale",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "royaume-angleterre"
+   ],
+   "raisons": {
+    "empire-carolingien": "La Chanson de Roland transforme en épopée l'embuscade de Roncevaux (778)."
+   }
   },
   {
    "id": "trecento",
@@ -3970,10 +4484,14 @@
    ],
    "influences": [
     "litterature-medievale",
-    "litterature-latine"
+    "litterature-latine",
+    "thomisme"
    ],
    "oppositions": [],
-   "wiki": "Trecento"
+   "wiki": "Trecento",
+   "raisons": {
+    "thomisme": "Dante place Thomas d'Aquin au Paradis et suit en partie sa vision du monde."
+   }
   },
   {
    "id": "humanisme-renaissance",
@@ -4027,10 +4545,24 @@
    ],
    "influences": [
     "trecento",
-    "litterature-latine"
+    "litterature-latine",
+    "scepticisme-antique",
+    "empire-byzantin"
    ],
    "oppositions": [],
-   "wiki": "Humanisme"
+   "wiki": "Humanisme",
+   "foyers": [
+    "saint-empire",
+    "republique-venise",
+    "royaume-france",
+    "royaume-angleterre"
+   ],
+   "raisons": {
+    "scepticisme-antique": "Montaigne lit Sextus Empiricus vers 1576 et fait peindre des sentences sceptiques sur les poutres de sa bibliothèque.",
+    "empire-byzantin": "Le Byzantin Chrysoloras enseigne le grec à Florence dès 1397 ; Bessarion lègue 746 manuscrits à Venise en 1468.",
+    "saint-empire": "Gutenberg imprime sa Bible à Mayence vers 1455 ; Érasme vient des Pays-Bas bourguignons, terre d'Empire.",
+    "republique-venise": "Alde Manuce imprime à Venise les classiques grecs à partir de 1495."
+   }
   },
   {
    "id": "siecle-or-espagnol",
@@ -4070,10 +4602,17 @@
     "Honneur, foi et désillusion (desengaño)"
    ],
    "influences": [
-    "humanisme-renaissance"
+    "humanisme-renaissance",
+    "empire-ottoman"
    ],
    "oppositions": [],
-   "wiki": "Siècle d'or espagnol"
+   "wiki": "Siècle d'or espagnol",
+   "berceaux": [
+    "empire-espagnol"
+   ],
+   "raisons": {
+    "empire-ottoman": "Cervantès est blessé à Lépante (1571), puis captif à Alger pendant cinq ans."
+   }
   },
   {
    "id": "theatre-elisabethain",
@@ -4107,10 +4646,17 @@
    ],
    "influences": [
     "humanisme-renaissance",
-    "litterature-latine"
+    "litterature-latine",
+    "timourides"
    ],
    "oppositions": [],
-   "wiki": "Théâtre élisabéthain"
+   "wiki": "Théâtre élisabéthain",
+   "berceaux": [
+    "royaume-angleterre"
+   ],
+   "raisons": {
+    "timourides": "Marlowe fait de Tamerlan le héros de la pièce qui lance la tragédie élisabéthaine (1587)."
+   }
   },
   {
    "id": "poesie-baroque",
@@ -4160,7 +4706,12 @@
     "humanisme-renaissance"
    ],
    "oppositions": [],
-   "wiki": "Littérature baroque"
+   "wiki": "Littérature baroque",
+   "foyers": [
+    "royaume-angleterre",
+    "empire-espagnol",
+    "royaume-france"
+   ]
   },
   {
    "id": "classicisme-litteraire",
@@ -4197,12 +4748,23 @@
    "influences": [
     "litterature-latine",
     "theatre-grec",
-    "humanisme-renaissance"
+    "humanisme-renaissance",
+    "empire-ottoman",
+    "empire-romain",
+    "port-royal"
    ],
    "oppositions": [
     "poesie-baroque"
    ],
-   "wiki": "Classicisme"
+   "wiki": "Classicisme",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "empire-ottoman": "La visite d'un envoyé du sultan, en 1669, inspire Le Bourgeois gentilhomme ; Racine situe Bajazet à Constantinople (1672).",
+    "empire-romain": "Corneille et Racine prennent leurs héros à Rome : Cinna, Britannicus, Bérénice.",
+    "port-royal": "Racine est élevé par les maîtres de Port-Royal."
+   }
   },
   {
    "id": "lumieres-litteraires",
@@ -4243,10 +4805,25 @@
    ],
    "influences": [
     "classicisme-litteraire",
-    "liberalisme-classique"
+    "liberalisme-classique",
+    "safavides",
+    "incas",
+    "philosophie-des-lumieres"
    ],
    "oppositions": [],
-   "wiki": "Siècle des Lumières"
+   "wiki": "Siècle des Lumières",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "empire-britannique"
+   ],
+   "raisons": {
+    "liberalisme-classique": "Voltaire fait connaître Locke et la tolérance anglaise dans ses Lettres philosophiques (1734).",
+    "safavides": "Les Persans de Montesquieu viennent d'Ispahan ; l'auteur a lu les voyageurs Chardin et Tavernier (Lettres persanes, 1721).",
+    "incas": "Françoise de Graffigny fait juger la France par une jeune Inca (Lettres d'une Péruvienne, 1747).",
+    "philosophie-des-lumieres": "Voltaire, Diderot et Rousseau mettent leurs idées en contes, en romans et en théâtre."
+   }
   },
   {
    "id": "sturm-und-drang",
@@ -4299,7 +4876,16 @@
    "oppositions": [
     "classicisme-litteraire"
    ],
-   "wiki": "Sturm und Drang"
+   "wiki": "Sturm und Drang",
+   "berceaux": [
+    "saint-empire"
+   ],
+   "foyers": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "royaume-france": "Goethe et Herder se rencontrent en 1770 à Strasbourg, alors ville française."
+   }
   },
   {
    "id": "classicisme-weimar",
@@ -4333,10 +4919,19 @@
    ],
    "influences": [
     "sturm-und-drang",
-    "theatre-grec"
+    "theatre-grec",
+    "grece-classique",
+    "criticisme"
    ],
    "oppositions": [],
-   "wiki": "Classicisme de Weimar"
+   "wiki": "Classicisme de Weimar",
+   "berceaux": [
+    "saint-empire"
+   ],
+   "raisons": {
+    "grece-classique": "Goethe et Schiller prennent la Grèce pour idéal, après Winckelmann (Iphigénie en Tauride).",
+    "criticisme": "Schiller répond à Kant dans ses Lettres sur l'éducation esthétique de l'homme (1795)."
+   }
   },
   {
    "id": "romantisme-litteraire",
@@ -4391,12 +4986,30 @@
    "influences": [
     "sturm-und-drang",
     "theatre-elisabethain",
-    "lumieres-litteraires"
+    "lumieres-litteraires",
+    "nasrides",
+    "empire-mongol",
+    "idealisme-allemand"
    ],
    "oppositions": [
     "classicisme-litteraire"
    ],
-   "wiki": "Romantisme"
+   "wiki": "Romantisme",
+   "berceaux": [
+    "saint-empire",
+    "empire-britannique"
+   ],
+   "foyers": [
+    "russie-tsars",
+    "etats-unis"
+   ],
+   "raisons": {
+    "nasrides": "Chateaubriand et Irving rêvent sur l'Alhambra (Les Aventures du dernier Abencerage, 1826 ; Contes de l'Alhambra, 1832).",
+    "empire-mongol": "Coleridge imagine le palais de Kubilaï à Xanadu (Kubla Khan, 1816).",
+    "idealisme-allemand": "Novalis et Friedrich Schlegel suivent Fichte à Iéna.",
+    "saint-empire": "Les frères Schlegel lancent la revue Athenaeum en 1798, autour du cercle d'Iéna.",
+    "empire-britannique": "Wordsworth et Coleridge publient les Ballades lyriques en 1798."
+   }
   },
   {
    "id": "realisme-litteraire",
@@ -4449,10 +5062,18 @@
     "Le grand roman russe : questions morales et spirituelles"
    ],
    "influences": [
-    "romantisme-litteraire"
+    "romantisme-litteraire",
+    "premiers-socialismes"
    ],
    "oppositions": [],
-   "wiki": "Réalisme (littérature)"
+   "wiki": "Réalisme (littérature)",
+   "foyers": [
+    "empire-britannique",
+    "russie-tsars"
+   ],
+   "raisons": {
+    "premiers-socialismes": "Dostoïevski est arrêté en 1849 avec un cercle qui lisait Fourier."
+   }
   },
   {
    "id": "naturalisme",
@@ -4488,10 +5109,14 @@
    ],
    "influences": [
     "realisme-litteraire",
-    "peinture-realiste"
+    "peinture-realiste",
+    "positivisme"
    ],
    "oppositions": [],
-   "wiki": "Naturalisme (littérature)"
+   "wiki": "Naturalisme (littérature)",
+   "raisons": {
+    "positivisme": "Zola lit Taine et Claude Bernard, et veut un roman expérimental."
+   }
   },
   {
    "id": "symbolisme-litteraire",
@@ -4582,10 +5207,24 @@
    ],
    "influences": [
     "symbolisme-litteraire",
-    "realisme-litteraire"
+    "realisme-litteraire",
+    "empire-portugais",
+    "spiritualisme-francais",
+    "pragmatisme",
+    "feminisme-droits"
    ],
    "oppositions": [],
-   "wiki": "Modernisme (littérature)"
+   "wiki": "Modernisme (littérature)",
+   "foyers": [
+    "empire-britannique",
+    "etats-unis"
+   ],
+   "raisons": {
+    "empire-portugais": "Pessoa célèbre les navigateurs portugais dans Message (1934).",
+    "spiritualisme-francais": "Bergson pense une durée vécue, différente du temps des horloges ; son influence sur Proust est discutée.",
+    "pragmatisme": "L'expression « courant de conscience » vient du philosophe William James (1890).",
+    "feminisme-droits": "Virginia Woolf demande pour les écrivaines de l'argent et Une chambre à soi (1929)."
+   }
   },
   {
    "id": "futurisme-litteraire",
@@ -4628,7 +5267,13 @@
     "symbolisme-litteraire"
    ],
    "oppositions": [],
-   "wiki": "Futurisme"
+   "wiki": "Futurisme",
+   "foyers": [
+    "russie-tsars"
+   ],
+   "raisons": {
+    "russie-tsars": "Maïakovski signe avec ses amis Une gifle au goût du public, en 1912."
+   }
   },
   {
    "id": "surrealisme-litteraire",
@@ -4657,10 +5302,15 @@
    "influences": [
     "dada",
     "symbolisme-litteraire",
-    "marxisme"
+    "marxisme",
+    "trotskisme"
    ],
    "oppositions": [],
-   "wiki": "Surréalisme"
+   "wiki": "Surréalisme",
+   "raisons": {
+    "marxisme": "Breton, Aragon et Éluard adhèrent au Parti communiste en 1927.",
+    "trotskisme": "Breton rencontre Trotski au Mexique en 1938 et signe avec Rivera un manifeste pour un art libre."
+   }
   },
   {
    "id": "harlem-renaissance",
@@ -4690,10 +5340,17 @@
    ],
    "influences": [
     "blues",
-    "jazz"
+    "jazz",
+    "pensee-africaine-americaine"
    ],
    "oppositions": [],
-   "wiki": "Renaissance de Harlem"
+   "wiki": "Renaissance de Harlem",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "pensee-africaine-americaine": "Le philosophe Alain Locke lance The New Negro (1925) ; Du Bois publie les jeunes auteurs dans The Crisis."
+   }
   },
   {
    "id": "negritude",
@@ -4735,10 +5392,17 @@
    "influences": [
     "harlem-renaissance",
     "surrealisme-litteraire",
-    "anticolonialisme"
+    "anticolonialisme",
+    "royaume-zoulou",
+    "spiritualisme-francais"
    ],
    "oppositions": [],
-   "wiki": "Négritude"
+   "wiki": "Négritude",
+   "raisons": {
+    "anticolonialisme": "Césaire et Senghor répondent au mépris colonial par la fierté des cultures noires.",
+    "royaume-zoulou": "Senghor consacre un poème dramatique au roi zoulou Chaka (Éthiopiques, 1956).",
+    "spiritualisme-francais": "Senghor lit chez Bergson une intuition aussi digne que la raison."
+   }
   },
   {
    "id": "realisme-socialiste",
@@ -4773,7 +5437,10 @@
     "modernisme-litteraire",
     "futurisme-litteraire"
    ],
-   "wiki": "Réalisme socialiste"
+   "wiki": "Réalisme socialiste",
+   "raisons": {
+    "marxisme-leninisme": "Le Congrès des écrivains soviétiques fait du réalisme socialiste la doctrine officielle en 1934."
+   }
   },
   {
    "id": "litterature-engagee",
@@ -4808,10 +5475,19 @@
     "Face au fascisme, au stalinisme et au colonialisme"
    ],
    "influences": [
-    "marxisme-occidental"
+    "marxisme-occidental",
+    "existentialisme"
    ],
    "oppositions": [],
-   "wiki": "Littérature engagée"
+   "wiki": "Littérature engagée",
+   "foyers": [
+    "empire-britannique"
+   ],
+   "raisons": {
+    "marxisme-occidental": "Sartre dialogue avec le marxisme, jusqu'à la Critique de la raison dialectique (1960).",
+    "existentialisme": "Sartre et Camus sont à la fois romanciers et philosophes.",
+    "empire-britannique": "Orwell a servi dans la police coloniale en Birmanie : il en tire Une histoire birmane (1934)."
+   }
   },
   {
    "id": "theatre-absurde",
@@ -4847,10 +5523,14 @@
    "influences": [
     "litterature-engagee",
     "surrealisme-litteraire",
-    "dada"
+    "dada",
+    "existentialisme"
    ],
    "oppositions": [],
-   "wiki": "Théâtre de l'absurde"
+   "wiki": "Théâtre de l'absurde",
+   "raisons": {
+    "existentialisme": "Martin Esslin lit le théâtre de l'absurde à travers Camus et Le Mythe de Sisyphe (1961) ; Ionesco refuse la filiation."
+   }
   },
   {
    "id": "nouveau-roman",
@@ -4878,13 +5558,17 @@
     "L'« ère du soupçon » (Sarraute, 1956)"
    ],
    "influences": [
-    "modernisme-litteraire"
+    "modernisme-litteraire",
+    "structuralisme"
    ],
    "oppositions": [
     "realisme-litteraire",
     "litterature-engagee"
    ],
-   "wiki": "Nouveau roman"
+   "wiki": "Nouveau roman",
+   "raisons": {
+    "structuralisme": "Roland Barthes défend Robbe-Grillet dès 1954."
+   }
   },
   {
    "id": "beat-generation",
@@ -4921,10 +5605,17 @@
    "influences": [
     "jazz-moderne",
     "surrealisme-litteraire",
-    "romantisme-litteraire"
+    "romantisme-litteraire",
+    "chan-zen"
    ],
    "oppositions": [],
-   "wiki": "Beat Generation"
+   "wiki": "Beat Generation",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "chan-zen": "Kerouac découvre le zen avec Gary Snyder et le raconte dans Les Clochards célestes (1958)."
+   }
   },
   {
    "id": "realisme-magique",
@@ -5053,10 +5744,19 @@
    "influences": [
     "negritude",
     "anticolonialisme",
-    "realisme-magique"
+    "realisme-magique",
+    "empire-mali",
+    "ife-benin",
+    "inde-britannique"
    ],
    "oppositions": [],
-   "wiki": "Littérature postcoloniale"
+   "wiki": "Littérature postcoloniale",
+   "raisons": {
+    "anticolonialisme": "Les romans racontent la fin des empires et ses lendemains.",
+    "empire-mali": "D'après les griots, Djibril Tamsir Niane raconte la vie du fondateur du Mali (Soundjata, 1960).",
+    "ife-benin": "Wole Soyinka puise dans les dieux yorubas, dont Ife est la ville sainte.",
+    "inde-britannique": "Rushdie fait naître son héros à l'heure même de l'indépendance de l'Inde (Les Enfants de minuit, 1981)."
+   }
   }
  ],
  "personnes": [

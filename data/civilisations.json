@@ -642,12 +642,16 @@
    ],
    "influences": [
     "monde-hellenistique",
-    "egypte-nouvel-empire"
+    "egypte-nouvel-empire",
+    "aristotelisme"
    ],
    "oppositions": [
     "rome-republique"
    ],
-   "wiki": "Royaume lagide"
+   "wiki": "Royaume lagide",
+   "raisons": {
+    "aristotelisme": "Démétrios de Phalère, formé au Lycée, conseille Ptolémée Ier ; la tradition le lie à la bibliothèque d’Alexandrie."
+   }
   },
   {
    "id": "minoens",
@@ -936,14 +940,18 @@
    ],
    "influences": [
     "rome-republique",
-    "monde-hellenistique"
+    "monde-hellenistique",
+    "stoicisme"
    ],
    "oppositions": [
     "parthes",
     "sassanides",
     "monde-celtique"
    ],
-   "wiki": "Empire romain"
+   "wiki": "Empire romain",
+   "raisons": {
+    "stoicisme": "L’empereur Marc Aurèle écrit ses Pensées en stoïcien."
+   }
   },
   {
    "id": "empire-byzantin",
@@ -971,7 +979,8 @@
     "Constantinople, plus grande ville de la chrétienté"
    ],
    "influences": [
-    "empire-romain"
+    "empire-romain",
+    "patristique"
    ],
    "oppositions": [
     "sassanides",
@@ -979,7 +988,10 @@
     "seldjoukides",
     "empire-ottoman"
    ],
-   "wiki": "Empire byzantin"
+   "wiki": "Empire byzantin",
+   "raisons": {
+    "patristique": "Les liturgies attribuées à Basile de Césarée et à Jean Chrysostome, archevêque de Constantinople, sont celles de l’Église byzantine."
+   }
   },
   {
    "id": "monde-celtique",
@@ -1166,13 +1178,17 @@
     "La querelle des Investitures avec la papauté"
    ],
    "influences": [
-    "empire-carolingien"
+    "empire-carolingien",
+    "philosophie-des-lumieres"
    ],
    "oppositions": [
     "royaume-france",
     "empire-ottoman"
    ],
-   "wiki": "Saint-Empire romain germanique"
+   "wiki": "Saint-Empire romain germanique",
+   "raisons": {
+    "philosophie-des-lumieres": "En 1781, Joseph II accorde la tolérance religieuse et supprime le servage personnel en Bohême."
+   }
   },
   {
    "id": "royaume-france",
@@ -1281,13 +1297,21 @@
     "Le Commonwealth, qui lui succède"
    ],
    "influences": [
-    "royaume-angleterre"
+    "royaume-angleterre",
+    "ecole-classique",
+    "mercantilisme",
+    "abolitionnisme"
    ],
    "oppositions": [
     "royaume-france",
     "empire-espagnol"
    ],
-   "wiki": "Empire britannique"
+   "wiki": "Empire britannique",
+   "raisons": {
+    "ecole-classique": "En 1846, le Parlement abolit les lois sur les blés, que Ricardo avait combattues.",
+    "mercantilisme": "À partir de 1651, les Actes de navigation réservent le commerce des colonies aux navires anglais.",
+    "abolitionnisme": "La campagne des abolitionnistes obtient la fin de la traite (1807), puis celle de l’esclavage (1833)."
+   }
   },
   {
    "id": "rus-de-kiev",
@@ -1363,13 +1387,17 @@
    ],
    "influences": [
     "rus-de-kiev",
-    "empire-byzantin"
+    "empire-byzantin",
+    "philosophie-des-lumieres"
    ],
    "oppositions": [
     "empire-ottoman",
     "pologne-lituanie"
    ],
-   "wiki": "Tsarat de Russie"
+   "wiki": "Tsarat de Russie",
+   "raisons": {
+    "philosophie-des-lumieres": "Catherine II écrit à Voltaire et reprend Montesquieu dans son Instruction de 1767, sans toucher au servage."
+   }
   },
   {
    "id": "republique-venise",
@@ -1547,12 +1575,17 @@
     "La tolérance religieuse de la confédération de Varsovie (1573)",
     "La Constitution du 3 mai 1791, l’une des premières d’Europe"
    ],
-   "influences": [],
+   "influences": [
+    "philosophie-des-lumieres"
+   ],
    "oppositions": [
     "russie-tsars",
     "empire-ottoman"
    ],
-   "wiki": "République des Deux Nations"
+   "wiki": "République des Deux Nations",
+   "raisons": {
+    "philosophie-des-lumieres": "La Constitution du 3 mai 1791 sépare les pouvoirs ; Rousseau avait écrit pour les Polonais ses Considérations (1771-1772)."
+   }
   },
   {
    "id": "premiers-califes",
@@ -1654,13 +1687,17 @@
    ],
    "influences": [
     "omeyyades",
-    "sassanides"
+    "sassanides",
+    "kalam"
    ],
    "oppositions": [
     "empire-byzantin",
     "empire-mongol"
    ],
-   "wiki": "Abbassides"
+   "wiki": "Abbassides",
+   "raisons": {
+    "kalam": "Le calife al-Maʾmūn adopte en 827 la thèse du Coran créé, puis l’impose en 833 par une enquête auprès des savants."
+   }
   },
   {
    "id": "omeyyades-cordoue",
@@ -1728,14 +1765,18 @@
     "Le commerce de la mer Rouge et de l’océan Indien"
    ],
    "influences": [
-    "abbassides"
+    "abbassides",
+    "neoplatonisme"
    ],
    "oppositions": [
     "abbassides",
     "omeyyades-cordoue",
     "seldjoukides"
    ],
-   "wiki": "Fatimides"
+   "wiki": "Fatimides",
+   "raisons": {
+    "neoplatonisme": "La théologie ismaélienne des Fatimides reprend aux néoplatoniciens l’Intellect et l’Âme du monde."
+   }
   },
   {
    "id": "seldjoukides",
@@ -1991,7 +2032,8 @@
    ],
    "influences": [
     "seldjoukides",
-    "empire-byzantin"
+    "empire-byzantin",
+    "positivisme"
    ],
    "oppositions": [
     "empire-byzantin",
@@ -2000,7 +2042,10 @@
     "republique-venise",
     "russie-tsars"
    ],
-   "wiki": "Empire ottoman"
+   "wiki": "Empire ottoman",
+   "raisons": {
+    "positivisme": "Ahmed Rıza, chef de file des Jeunes-Turcs exilés à Paris, est un disciple d’Auguste Comte."
+   }
   },
   {
    "id": "safavides",
@@ -2075,14 +2120,18 @@
    ],
    "influences": [
     "timourides",
-    "sultanat-delhi"
+    "sultanat-delhi",
+    "upanishads"
    ],
    "oppositions": [
     "empire-maratha",
     "safavides",
     "inde-britannique"
    ],
-   "wiki": "Empire moghol"
+   "wiki": "Empire moghol",
+   "raisons": {
+    "upanishads": "Le prince Dara Shikoh fait traduire en persan cinquante Upanishads (1657) ; Schopenhauer les lira dans la version latine tirée de ce texte."
+   }
   },
   {
    "id": "civilisation-indus",
@@ -2214,12 +2263,16 @@
    ],
    "influences": [
     "magadha",
-    "monde-hellenistique"
+    "monde-hellenistique",
+    "bouddhisme-ancien"
    ],
    "oppositions": [
     "monde-hellenistique"
    ],
-   "wiki": "Empire maurya"
+   "wiki": "Empire maurya",
+   "raisons": {
+    "bouddhisme-ancien": "Après la conquête sanglante du Kalinga, Ashoka se tourne vers le bouddhisme et fait graver ses édits sur le dharma."
+   }
   },
   {
    "id": "empire-kouchan",
@@ -2317,12 +2370,16 @@
     "Les chroniques du Mahavamsa"
    ],
    "influences": [
-    "empire-maurya"
+    "empire-maurya",
+    "bouddhisme-ancien"
    ],
    "oppositions": [
     "empire-chola"
    ],
-   "wiki": "Royaume d'Anurâdhapura"
+   "wiki": "Royaume d'Anurâdhapura",
+   "raisons": {
+    "bouddhisme-ancien": "Selon la tradition, le moine Mahinda, fils d’Ashoka, convertit le roi Devanampiya Tissa vers 250 av. J.-C."
+   }
   },
   {
    "id": "empire-chola",
@@ -2531,14 +2588,18 @@
     "Le chemin de fer, l’anglais et une économie tournée vers la métropole"
    ],
    "influences": [
-    "moghols"
+    "moghols",
+    "utilitarisme"
    ],
    "oppositions": [
     "empire-maratha",
     "empire-sikh",
     "moghols"
    ],
-   "wiki": "Raj britannique"
+   "wiki": "Raj britannique",
+   "raisons": {
+    "utilitarisme": "James Mill, puis son fils John Stuart, travaillent à Londres pour la Compagnie des Indes, qui gouverne l’Inde jusqu’en 1858."
+   }
   },
   {
    "id": "shang",
@@ -2634,12 +2695,18 @@
     "Le légisme, doctrine du pouvoir par la loi et la peine"
    ],
    "influences": [
-    "zhou"
+    "zhou",
+    "legisme"
    ],
    "oppositions": [
-    "zhou"
+    "zhou",
+    "confucianisme"
    ],
-   "wiki": "Dynastie Qin"
+   "wiki": "Dynastie Qin",
+   "raisons": {
+    "legisme": "Les réformes de Shang Yang, à partir de 359 av. J.-C., font du Qin l’État le plus discipliné et préparent l’unification de la Chine.",
+    "confucianisme": "Selon les Mémoires historiques, le Premier Empereur fait brûler en 213 av. J.-C. les livres des lettrés, sauf les ouvrages techniques."
+   }
   },
   {
    "id": "han",
@@ -2673,10 +2740,14 @@
     "Le papier et les Mémoires historiques de Sima Qian"
    ],
    "influences": [
-    "qin"
+    "qin",
+    "confucianisme"
    ],
    "oppositions": [],
-   "wiki": "Dynastie Han"
+   "wiki": "Dynastie Han",
+   "raisons": {
+    "confucianisme": "En 136 av. J.-C., l’empereur Wu réserve les chaires officielles aux Cinq Classiques : le confucianisme devient la doctrine de l’État."
+   }
   },
   {
    "id": "empire-tibetain",
@@ -2704,12 +2775,16 @@
     "L’arrivée du bouddhisme au Tibet"
    ],
    "influences": [
-    "empire-gupta"
+    "empire-gupta",
+    "madhyamaka"
    ],
    "oppositions": [
     "tang"
    ],
-   "wiki": "Empire du Tibet"
+   "wiki": "Empire du Tibet",
+   "raisons": {
+    "madhyamaka": "Vers 779, le roi Trisong Detsen fait fonder le monastère de Samye avec Shantarakshita, qui unit Madhyamaka et Yogācāra."
+   }
   },
   {
    "id": "tang",
@@ -2737,13 +2812,17 @@
     "L’âge d’or de la poésie et l’imprimerie xylographique"
    ],
    "influences": [
-    "han"
+    "han",
+    "taoisme"
    ],
    "oppositions": [
     "empire-tibetain",
     "abbassides"
    ],
-   "wiki": "Dynastie Tang"
+   "wiki": "Dynastie Tang",
+   "raisons": {
+    "taoisme": "La famille impériale Li dit descendre de Laozi et protège les temples taoïstes."
+   }
   },
   {
    "id": "song",
@@ -2816,7 +2895,8 @@
     "La dynastie Yuan en Chine"
    ],
    "influences": [
-    "song"
+    "song",
+    "neo-confucianisme"
    ],
    "oppositions": [
     "song",
@@ -2824,7 +2904,10 @@
     "rus-de-kiev",
     "mamelouks"
    ],
-   "wiki": "Empire mongol"
+   "wiki": "Empire mongol",
+   "raisons": {
+    "neo-confucianisme": "En 1313, un décret met les commentaires de Zhu Xi au programme des concours de la dynastie Yuan."
+   }
   },
   {
    "id": "ming",
@@ -2859,13 +2942,17 @@
    ],
    "influences": [
     "song",
-    "empire-mongol"
+    "empire-mongol",
+    "neo-confucianisme"
    ],
    "oppositions": [
     "empire-mongol",
     "qing"
    ],
-   "wiki": "Dynastie Ming"
+   "wiki": "Dynastie Ming",
+   "raisons": {
+    "neo-confucianisme": "Les concours de recrutement suivent les commentaires de Zhu Xi sur les Classiques."
+   }
   },
   {
    "id": "qing",
@@ -2934,10 +3021,14 @@
     "Les kana, écritures propres au japonais"
    ],
    "influences": [
-    "tang"
+    "tang",
+    "bouddhisme-chinois"
    ],
    "oppositions": [],
-   "wiki": "Époque de Heian"
+   "wiki": "Époque de Heian",
+   "raisons": {
+    "bouddhisme-chinois": "Saichō rapporte de Chine en 805 l’école Tiantai, qui devient au Japon le Tendai."
+   }
   },
   {
    "id": "japon-shoguns",
@@ -2977,13 +3068,17 @@
     "La fermeture du pays (sakoku) sous les Tokugawa"
    ],
    "influences": [
-    "japon-ancien"
+    "japon-ancien",
+    "chan-zen"
    ],
    "oppositions": [
     "empire-mongol",
     "joseon"
    ],
-   "wiki": "Shogunat"
+   "wiki": "Shogunat",
+   "raisons": {
+    "chan-zen": "Les shoguns protègent les grands monastères zen, organisés en « Cinq Montagnes »."
+   }
   },
   {
    "id": "japon-imperial",
@@ -3011,13 +3106,17 @@
     "Un empire colonial en Asie"
    ],
    "influences": [
-    "japon-shoguns"
+    "japon-shoguns",
+    "kokugaku"
    ],
    "oppositions": [
     "qing",
     "russie-tsars"
    ],
-   "wiki": "Empire du Japon"
+   "wiki": "Empire du Japon",
+   "raisons": {
+    "kokugaku": "L’idée d’un retour à l’empereur et aux dieux anciens nourrit la restauration de Meiji (1868)."
+   }
   },
   {
    "id": "silla",
@@ -3045,10 +3144,14 @@
     "Le bouddhisme coréen, de Bulguksa à Seokguram"
    ],
    "influences": [
-    "han"
+    "han",
+    "bouddhisme-chinois"
    ],
    "oppositions": [],
-   "wiki": "Silla"
+   "wiki": "Silla",
+   "raisons": {
+    "bouddhisme-chinois": "Le moine Uisang étudie l’école Huayan en Chine et fonde le temple de Buseoksa en 676."
+   }
   },
   {
    "id": "joseon",
@@ -3077,12 +3180,16 @@
    ],
    "influences": [
     "silla",
-    "ming"
+    "ming",
+    "neo-confucianisme"
    ],
    "oppositions": [
     "japon-shoguns"
    ],
-   "wiki": "Joseon"
+   "wiki": "Joseon",
+   "raisons": {
+    "neo-confucianisme": "La nouvelle dynastie fait du néo-confucianisme la doctrine de l’État, contre le bouddhisme que soutenait la précédente."
+   }
   },
   {
    "id": "khmers",
@@ -3177,14 +3284,18 @@
     "La « marche vers le sud »"
    ],
    "influences": [
-    "tang"
+    "tang",
+    "confucianisme"
    ],
    "oppositions": [
     "empire-mongol",
     "ming",
     "khmers"
    ],
-   "wiki": "Đại Việt"
+   "wiki": "Đại Việt",
+   "raisons": {
+    "confucianisme": "Le Temple de la Littérature, dédié à Confucius, est fondé à Hanoï en 1070 ; on y forme les mandarins dès 1076."
+   }
   },
   {
    "id": "ayutthaya",
@@ -3212,12 +3323,16 @@
     "La rivalité avec la Birmanie"
    ],
    "influences": [
-    "khmers"
+    "khmers",
+    "bouddhisme-ancien"
    ],
    "oppositions": [
     "khmers"
    ],
-   "wiki": "Royaume d'Ayutthaya"
+   "wiki": "Royaume d'Ayutthaya",
+   "raisons": {
+    "bouddhisme-ancien": "Le bouddhisme theravāda, héritier du bouddhisme des origines, devient la religion officielle en 1360."
+   }
   },
   {
    "id": "kerma",
@@ -3347,12 +3462,16 @@
     "L’un des premiers États chrétiens"
    ],
    "influences": [
-    "koush"
+    "koush",
+    "patristique"
    ],
    "oppositions": [
     "koush"
    ],
-   "wiki": "Royaume d'Aksoum"
+   "wiki": "Royaume d'Aksoum",
+   "raisons": {
+    "patristique": "Au IVe siècle, Athanase d’Alexandrie consacre Frumence premier évêque d’Aksoum."
+   }
   },
   {
    "id": "zagoue",
@@ -4252,12 +4371,22 @@
     "La guerre de Sécession et l’abolition de l’esclavage"
    ],
    "influences": [
-    "royaume-angleterre"
+    "royaume-angleterre",
+    "liberalisme-classique",
+    "philosophie-des-lumieres",
+    "abolitionnisme",
+    "droits-civiques"
    ],
    "oppositions": [
     "empire-britannique"
    ],
-   "wiki": "États-Unis"
+   "wiki": "États-Unis",
+   "raisons": {
+    "liberalisme-classique": "Jefferson s’appuie sur Locke pour écrire la Déclaration d’indépendance (1776).",
+    "philosophie-des-lumieres": "La Constitution de 1787 sépare les pouvoirs, comme le voulait Montesquieu.",
+    "abolitionnisme": "Le treizième amendement abolit l’esclavage en 1865, à la fin de la guerre de Sécession.",
+    "droits-civiques": "Les lois de 1964 et de 1965 interdisent la ségrégation et protègent le droit de vote."
+   }
   }
  ],
  "personnes": [

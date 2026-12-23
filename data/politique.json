@@ -98,7 +98,13 @@
    ],
    "influences": [],
    "oppositions": [],
-   "wiki": "Machiavélisme"
+   "wiki": "Machiavélisme",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "etats-unis": "Morgenthau, réfugié d'Allemagne, fait du réalisme une théorie des relations internationales, à Chicago (1948)."
+   }
   },
   {
    "id": "monarchomaques",
@@ -137,11 +143,24 @@
     "Une ancienne constitution limite la monarchie (Hotman, Francogallia, 1573)",
     "Le tyrannicide peut être légitime (Mariana, De rege, 1599)"
    ],
-   "influences": [],
+   "influences": [
+    "francs-merovingiens"
+   ],
    "oppositions": [
     "absolutisme"
    ],
-   "wiki": "Monarchomaques"
+   "wiki": "Monarchomaques",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "empire-espagnol"
+   ],
+   "raisons": {
+    "francs-merovingiens": "François Hotman soutient en 1573 que les Francs élisaient leurs rois (Franco-Gallia).",
+    "royaume-france": "Après les massacres de 1572, des protestants français, souvent réfugiés à Genève, justifient la résistance au roi.",
+    "empire-espagnol": "Le jésuite Mariana admet en 1599 que l'on puisse tuer un tyran."
+   }
   },
   {
    "id": "absolutisme",
@@ -179,9 +198,22 @@
     "Le roi tient son pouvoir de Dieu seul et n'en répond qu'à lui (droit divin)",
     "Le monarque reste soumis aux lois de Dieu, de la nature et aux lois fondamentales du royaume"
    ],
-   "influences": [],
+   "influences": [
+    "empire-romain"
+   ],
    "oppositions": [],
-   "wiki": "Absolutisme"
+   "wiki": "Absolutisme",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "royaume-angleterre"
+   ],
+   "raisons": {
+    "empire-romain": "Les juristes reprennent les formules d'Ulpien : « ce qui plaît au prince a force de loi ».",
+    "royaume-france": "Bodin écrit en pleine guerre de Religion : seule une autorité souveraine peut, selon lui, rétablir la paix (1576).",
+    "royaume-angleterre": "Jacques Iᵉʳ et Filmer défendent en Angleterre le droit divin des rois."
+   }
   },
   {
    "id": "droit-naturel-moderne",
@@ -221,10 +253,25 @@
     "Nul ne peut s'approprier l'océan : liberté des mers (Grotius, 1609)"
    ],
    "influences": [
-    "scolastique-salamanque"
+    "scolastique-salamanque",
+    "stoicisme"
    ],
    "oppositions": [],
-   "wiki": "Jusnaturalisme"
+   "wiki": "Jusnaturalisme",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "provinces-unies",
+    "saint-empire"
+   ],
+   "raisons": {
+    "scolastique-salamanque": "Grotius cite Vitoria sur le droit des peuples et la guerre juste.",
+    "stoicisme": "Grotius reprend aux stoïciens, à travers Cicéron, une loi de la raison commune à tous les hommes.",
+    "royaume-france": "Grotius, évadé de sa prison des Provinces-Unies, publie à Paris Le Droit de la guerre et de la paix (1625).",
+    "provinces-unies": "En 1609, Grotius défend la liberté des mers au profit des navires hollandais.",
+    "saint-empire": "Pufendorf enseigne le droit de la nature et des gens à Heidelberg."
+   }
   },
   {
    "id": "contractualisme",
@@ -271,7 +318,16 @@
    "wiki": "Contrat social",
    "autresFamilles": [
     "ph-moderne"
-   ]
+   ],
+   "berceaux": [
+    "royaume-angleterre"
+   ],
+   "foyers": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "royaume-france": "Rousseau achève Du contrat social à Montmorency, près de Paris (1762)."
+   }
   },
   {
    "id": "liberalisme-classique",
@@ -312,12 +368,25 @@
    ],
    "influences": [
     "contractualisme",
-    "droit-naturel-moderne"
+    "droit-naturel-moderne",
+    "utilitarisme"
    ],
    "oppositions": [
     "absolutisme"
    ],
-   "wiki": "Libéralisme"
+   "wiki": "Libéralisme",
+   "berceaux": [
+    "royaume-angleterre"
+   ],
+   "foyers": [
+    "provinces-unies",
+    "royaume-france",
+    "empire-britannique"
+   ],
+   "raisons": {
+    "utilitarisme": "John Stuart Mill fonde la liberté sur son utilité, non sur un droit naturel (De la liberté, 1859).",
+    "provinces-unies": "Locke vit en exil en Hollande de 1683 à 1689 et y écrit la Lettre sur la tolérance."
+   }
   },
   {
    "id": "liberalisme-social",
@@ -351,10 +420,17 @@
     "Vaincre les « cinq géants » : besoin, maladie, ignorance, taudis, oisiveté (Beveridge, 1942)"
    ],
    "influences": [
-    "liberalisme-classique"
+    "liberalisme-classique",
+    "idealisme-allemand"
    ],
    "oppositions": [],
-   "wiki": "Libéralisme social"
+   "wiki": "Libéralisme social",
+   "berceaux": [
+    "empire-britannique"
+   ],
+   "raisons": {
+    "idealisme-allemand": "Thomas Hill Green, lecteur de Kant et de Hegel, définit la liberté comme un pouvoir d'agir que l'État peut aider."
+   }
   },
   {
    "id": "neoliberalisme",
@@ -395,13 +471,25 @@
    "influences": [
     "liberalisme-classique",
     "ecole-autrichienne",
-    "ordoliberalisme"
+    "ordoliberalisme",
+    "rationalisme-critique",
+    "ecole-de-chicago"
    ],
    "oppositions": [
     "social-democratie",
     "keynesianisme"
    ],
-   "wiki": "Néolibéralisme"
+   "wiki": "Néolibéralisme",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "ecole-autrichienne": "Hayek, formé à l'école autrichienne, publie La Route de la servitude (1944) et réunit la Société du Mont-Pèlerin (1947).",
+    "ordoliberalisme": "Röpke et Rüstow participent dès 1938 au colloque Lippmann, à Paris.",
+    "rationalisme-critique": "Popper participe avec Hayek à la fondation de la Société du Mont-Pèlerin (1947).",
+    "ecole-de-chicago": "Milton Friedman porte le néolibéralisme devant le grand public (Capitalisme et liberté, 1962).",
+    "keynesianisme": "Au plein-emploi par la dépense publique, les néolibéraux préfèrent une monnaie stable et des règles."
+   }
   },
   {
    "id": "liberalisme-egalitaire",
@@ -436,15 +524,24 @@
    ],
    "influences": [
     "contractualisme",
-    "liberalisme-social"
+    "liberalisme-social",
+    "criticisme"
    ],
    "oppositions": [
-    "libertarianisme"
+    "libertarianisme",
+    "utilitarisme"
    ],
    "wiki": "Libéralisme égalitaire",
    "autresFamilles": [
     "ph-analytique"
-   ]
+   ],
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "criticisme": "Rawls reprend à Kant l'idée que chaque personne est une fin, jamais un simple moyen.",
+    "utilitarisme": "Rawls refuse que l'on sacrifie quelques-uns au bonheur du plus grand nombre."
+   }
   },
   {
    "id": "libertarianisme",
@@ -484,7 +581,13 @@
    "oppositions": [
     "liberalisme-egalitaire"
    ],
-   "wiki": "Libertarianisme"
+   "wiki": "Libertarianisme",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "neo-autrichiens": "Rothbard, élève de Mises, pousse l'école autrichienne jusqu'à un marché sans État."
+   }
   },
   {
    "id": "republicanisme-classique",
@@ -524,11 +627,24 @@
     "Les conflits entre le peuple et les grands peuvent fortifier la république (Machiavel)",
     "La stabilité d'une république dépend d'une répartition équilibrée de la propriété (Harrington, 1656)"
    ],
-   "influences": [],
+   "influences": [
+    "rome-republique",
+    "republique-venise",
+    "humanisme-renaissance"
+   ],
    "oppositions": [
     "absolutisme"
    ],
-   "wiki": "Républicanisme"
+   "wiki": "Républicanisme",
+   "foyers": [
+    "royaume-angleterre",
+    "etats-unis"
+   ],
+   "raisons": {
+    "rome-republique": "Machiavel commente l'histoire de Rome par Tite-Live pour penser la république.",
+    "republique-venise": "Harrington tient Venise, son Sénat et ses scrutins secrets, pour un modèle de république durable (Oceana, 1656).",
+    "humanisme-renaissance": "La lecture des Anciens rend aux Florentins le goût de la vie civique."
+   }
   },
   {
    "id": "niveleurs",
@@ -566,7 +682,10 @@
    "oppositions": [
     "absolutisme"
    ],
-   "wiki": "Niveleurs"
+   "wiki": "Niveleurs",
+   "berceaux": [
+    "royaume-angleterre"
+   ]
   },
   {
    "id": "federalistes",
@@ -601,10 +720,22 @@
    ],
    "influences": [
     "republicanisme-classique",
-    "liberalisme-classique"
+    "liberalisme-classique",
+    "rome-republique",
+    "philosophie-des-lumieres",
+    "lumieres-ecossaises"
    ],
    "oppositions": [],
-   "wiki": "Le Fédéraliste"
+   "wiki": "Le Fédéraliste",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "rome-republique": "Les auteurs du Fédéraliste signent tous « Publius », du nom d'un des fondateurs de la République romaine.",
+    "philosophie-des-lumieres": "Madison cite Montesquieu comme l'autorité sur la séparation des pouvoirs.",
+    "lumieres-ecossaises": "Pour l'historien Douglass Adair, Madison doit à Hume l'idée qu'une grande république résiste mieux aux factions ; d'autres en doutent.",
+    "etats-unis": "Les quatre-vingt-cinq articles du Fédéraliste défendent la Constitution de 1787 devant les électeurs de New York."
+   }
   },
   {
    "id": "jacobinisme",
@@ -635,9 +766,16 @@
     "republicanisme-classique"
    ],
    "oppositions": [
-    "contre-revolution"
+    "contre-revolution",
+    "royaume-france"
    ],
-   "wiki": "Jacobinisme"
+   "wiki": "Jacobinisme",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "royaume-france": "Les Jacobins naissent en 1789 sous la monarchie ; la royauté est abolie le 21 septembre 1792."
+   }
   },
   {
    "id": "radicalisme-republicain",
@@ -665,14 +803,18 @@
    ],
    "influences": [
     "jacobinisme",
-    "liberalisme-classique"
+    "liberalisme-classique",
+    "positivisme"
    ],
    "oppositions": [
     "contre-revolution",
     "nationalisme-integral",
     "bonapartisme"
    ],
-   "wiki": "Radicalisme"
+   "wiki": "Radicalisme",
+   "raisons": {
+    "positivisme": "Jules Ferry, marqué par Auguste Comte, attend de l'école laïque le progrès par la science."
+   }
   },
   {
    "id": "neo-republicanisme",
@@ -708,7 +850,13 @@
     "republicanisme-classique"
    ],
    "oppositions": [],
-   "wiki": "Néo-républicanisme"
+   "wiki": "Néo-républicanisme",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "etats-unis": "Pocock publie Le Moment machiavélien à Princeton en 1975."
+   }
   },
   {
    "id": "principe-des-nationalites",
@@ -747,10 +895,25 @@
     "Nation, république et fraternité des peuples vont ensemble (Mazzini, Jeune Italie, 1831)"
    ],
    "influences": [
-    "jacobinisme"
+    "jacobinisme",
+    "idealisme-allemand",
+    "sturm-und-drang",
+    "romantisme-litteraire"
    ],
-   "oppositions": [],
-   "wiki": "Principe des nationalités"
+   "oppositions": [
+    "empire-ottoman"
+   ],
+   "wiki": "Principe des nationalités",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "idealisme-allemand": "Fichte prononce à Berlin, alors occupé par les Français, ses Discours à la nation allemande (1807-1808).",
+    "sturm-und-drang": "Herder voit dans la langue et les chants l'âme de chaque peuple.",
+    "romantisme-litteraire": "Byron meurt à Missolonghi en 1824, venu aider les Grecs révoltés.",
+    "empire-ottoman": "La Grèce obtient son indépendance en 1830 ; d'autres peuples des Balkans suivent.",
+    "etats-unis": "Les Quatorze Points du président Wilson (janvier 1918) promettent l'autonomie aux peuples d'Autriche-Hongrie et de l'Empire ottoman."
+   }
   },
   {
    "id": "nationalisme-integral",
@@ -777,12 +940,18 @@
     "Xénophobie et antisémitisme érigés en doctrine"
    ],
    "influences": [
-    "contre-revolution"
+    "contre-revolution",
+    "royaume-france",
+    "positivisme"
    ],
    "oppositions": [
     "radicalisme-republicain"
    ],
-   "wiki": "Nationalisme intégral"
+   "wiki": "Nationalisme intégral",
+   "raisons": {
+    "royaume-france": "Maurras et l'Action française veulent rétablir le roi.",
+    "positivisme": "Maurras admire Auguste Comte et prétend fonder la monarchie sur l'observation des faits."
+   }
   },
   {
    "id": "revolution-conservatrice",
@@ -815,13 +984,20 @@
     "Rejet de Weimar, du libéralisme et de la démocratie parlementaire"
    ],
    "influences": [
-    "contre-revolution"
+    "contre-revolution",
+    "saint-empire",
+    "philosophies-vie"
    ],
    "oppositions": [
     "liberalisme-classique",
     "marxisme"
    ],
-   "wiki": "Révolution conservatrice (Allemagne)"
+   "wiki": "Révolution conservatrice (Allemagne)",
+   "raisons": {
+    "saint-empire": "Moeller van den Bruck appelle Troisième Reich (1923) l'héritier du Saint-Empire et de l'Empire de Bismarck.",
+    "philosophies-vie": "Spengler et Jünger lisent Nietzsche : la vie et la volonté plutôt que la raison.",
+    "marxisme": "Spengler et les siens opposent la nation à la lutte des classes."
+   }
   },
   {
    "id": "fascisme",
@@ -861,7 +1037,11 @@
     "liberalisme-classique",
     "marxisme"
    ],
-   "wiki": "Fascisme"
+   "wiki": "Fascisme",
+   "raisons": {
+    "futurisme-litteraire": "Marinetti fonde un parti futuriste en 1918 et rejoint Mussolini en 1919.",
+    "marxisme": "Les escouades fascistes s'en prennent d'abord aux syndicats et aux socialistes."
+   }
   },
   {
    "id": "nazisme",
@@ -901,7 +1081,10 @@
     "marxisme",
     "social-democratie"
    ],
-   "wiki": "Nazisme"
+   "wiki": "Nazisme",
+   "raisons": {
+    "marxisme": "Les communistes et les socialistes sont parmi les premiers internés dans les camps, en 1933."
+   }
   },
   {
    "id": "national-populisme",
@@ -968,7 +1151,10 @@
    "oppositions": [
     "jacobinisme"
    ],
-   "wiki": "Conservatisme"
+   "wiki": "Conservatisme",
+   "berceaux": [
+    "empire-britannique"
+   ]
   },
   {
    "id": "contre-revolution",
@@ -1007,12 +1193,25 @@
     "La société précède l'individu ; la famille et la religion la fondent (Bonald)",
     "Restaurer la monarchie légitime et l'alliance du trône et de l'autel"
    ],
-   "influences": [],
+   "influences": [
+    "royaume-france"
+   ],
    "oppositions": [
     "jacobinisme",
-    "liberalisme-classique"
+    "liberalisme-classique",
+    "philosophie-des-lumieres"
    ],
-   "wiki": "Contre-révolution"
+   "wiki": "Contre-révolution",
+   "foyers": [
+    "empire-espagnol",
+    "russie-tsars"
+   ],
+   "raisons": {
+    "royaume-france": "Maistre et Bonald défendent l'alliance du trône et de l'autel, celle de l'ancienne France.",
+    "philosophie-des-lumieres": "Maistre accuse les philosophes du XVIIIᵉ siècle d'avoir préparé la Révolution.",
+    "empire-espagnol": "Donoso Cortés, député à Madrid, réclame en 1849 une dictature contre la révolution.",
+    "russie-tsars": "Joseph de Maistre représente le roi de Sardaigne à Saint-Pétersbourg de 1803 à 1817."
+   }
   },
   {
    "id": "bonapartisme",
@@ -1038,9 +1237,14 @@
     "Gouverner au-dessus des partis et des factions",
     "Moderniser l'économie et combattre la pauvreté (Louis-Napoléon Bonaparte, 1844)"
    ],
-   "influences": [],
+   "influences": [
+    "empire-romain"
+   ],
    "oppositions": [],
-   "wiki": "Bonapartisme"
+   "wiki": "Bonapartisme",
+   "raisons": {
+    "empire-romain": "Napoléon, consul puis empereur, prend pour emblème l'aigle des légions."
+   }
   },
   {
    "id": "democratie-chretienne",
@@ -1078,11 +1282,18 @@
     "La personne passe avant l'État et le marché (personnalisme)",
     "Réconciliation franco-allemande et construction européenne après 1945"
    ],
-   "influences": [],
+   "influences": [
+    "thomisme",
+    "personnalisme"
+   ],
    "oppositions": [
     "marxisme-leninisme"
    ],
-   "wiki": "Démocratie chrétienne"
+   "wiki": "Démocratie chrétienne",
+   "raisons": {
+    "thomisme": "Léon XIII relance l'étude de Thomas d'Aquin (1879), puis traite de la question ouvrière (Rerum novarum, 1891).",
+    "personnalisme": "Mounier et la revue Esprit, fondée en 1932, inspirent une partie des démocrates-chrétiens."
+   }
   },
   {
    "id": "gaullisme",
@@ -1160,7 +1371,10 @@
     "conservatisme"
    ],
    "oppositions": [],
-   "wiki": "Néoconservatisme"
+   "wiki": "Néoconservatisme",
+   "berceaux": [
+    "etats-unis"
+   ]
   },
   {
    "id": "social-democratie",
@@ -1200,12 +1414,24 @@
    ],
    "influences": [
     "marxisme",
-    "premiers-socialismes"
+    "premiers-socialismes",
+    "keynesianisme",
+    "neokantisme"
    ],
    "oppositions": [
     "marxisme-leninisme"
    ],
-   "wiki": "Social-démocratie"
+   "wiki": "Social-démocratie",
+   "foyers": [
+    "empire-britannique"
+   ],
+   "raisons": {
+    "marxisme": "Le parti allemand adopte un programme marxiste à Erfurt en 1891 ; Bernstein propose de le réviser à partir de 1896.",
+    "premiers-socialismes": "La social-démocratie garde de Louis Blanc et de Lassalle l'idée de coopératives aidées par l'État.",
+    "keynesianisme": "Après 1945, les gouvernements sociaux-démocrates adoptent la politique keynésienne de plein-emploi.",
+    "neokantisme": "Bernstein emprunte aux néokantiens un socialisme fondé sur la morale, non sur une loi de l'histoire.",
+    "empire-britannique": "La Société fabienne, fondée à Londres en 1884, prépare la naissance du Parti travailliste."
+   }
   },
   {
    "id": "marxisme-leninisme",
@@ -1241,9 +1467,17 @@
     "marxisme"
    ],
    "oppositions": [
-    "social-democratie"
+    "social-democratie",
+    "russie-tsars"
    ],
-   "wiki": "Marxisme-léninisme"
+   "wiki": "Marxisme-léninisme",
+   "berceaux": [
+    "russie-tsars"
+   ],
+   "raisons": {
+    "marxisme": "Lénine ajoute à Marx un parti de révolutionnaires professionnels (Que faire ?, 1902).",
+    "russie-tsars": "Né dans la clandestinité contre le tsar, le parti de Lénine prend le pouvoir en octobre 1917, huit mois après la chute de Nicolas II."
+   }
   },
   {
    "id": "trotskisme",
@@ -1320,8 +1554,13 @@
    "influences": [
     "marxisme-leninisme"
    ],
-   "oppositions": [],
-   "wiki": "Maoïsme"
+   "oppositions": [
+    "confucianisme"
+   ],
+   "wiki": "Maoïsme",
+   "raisons": {
+    "confucianisme": "La campagne de 1973-1974 critique ensemble Lin Biao et Confucius."
+   }
   },
   {
    "id": "marxisme-occidental",
@@ -1361,13 +1600,22 @@
     "La société de consommation intègre et désamorce la contestation (Marcuse, 1964)"
    ],
    "influences": [
-    "marxisme"
+    "marxisme",
+    "idealisme-allemand"
    ],
    "oppositions": [],
    "wiki": "Marxisme occidental",
    "autresFamilles": [
     "ph-continentale"
-   ]
+   ],
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "marxisme": "Lukács, Korsch et Gramsci relisent Marx après l'échec des révolutions à l'ouest de l'Europe.",
+    "idealisme-allemand": "Lukács ramène Marx à Hegel dans Histoire et conscience de classe (1923).",
+    "etats-unis": "L'Institut de Francfort, fermé par les nazis, s'installe à l'université Columbia de New York."
+   }
   },
   {
    "id": "anarchisme",
@@ -1406,12 +1654,26 @@
     "L'entraide est un facteur d'évolution aussi puissant que la lutte (Kropotkine, 1902)"
    ],
    "influences": [
-    "premiers-socialismes"
+    "premiers-socialismes",
+    "jeunes-hegeliens"
    ],
    "oppositions": [
     "marxisme"
    ],
-   "wiki": "Anarchisme"
+   "wiki": "Anarchisme",
+   "foyers": [
+    "russie-tsars",
+    "empire-britannique",
+    "etats-unis"
+   ],
+   "raisons": {
+    "premiers-socialismes": "Proudhon, l'un des premiers socialistes, est aussi le premier à se dire anarchiste (Qu'est-ce que la propriété ?, 1840).",
+    "jeunes-hegeliens": "Max Stirner appartient aux Jeunes hégéliens ; Bakounine les fréquente à Berlin.",
+    "marxisme": "Marx et Bakounine rompent en 1872, au congrès de La Haye de l'Internationale.",
+    "russie-tsars": "Bakounine et Kropotkine, prisonniers du tsar, s'évadent, l'un en 1861, l'autre en 1876.",
+    "empire-britannique": "Kropotkine s'installe à Londres en 1886 et y participe au journal Freedom.",
+    "etats-unis": "À Chicago, quatre anarchistes sont pendus après l'attentat de Haymarket (1886)."
+   }
   },
   {
    "id": "syndicalisme-revolutionnaire",
@@ -1451,12 +1713,20 @@
     "Gestion directe de la production par les travailleurs (collectivisations espagnoles, 1936)"
    ],
    "influences": [
-    "anarchisme"
+    "anarchisme",
+    "spiritualisme-francais"
    ],
    "oppositions": [
     "social-democratie"
    ],
-   "wiki": "Syndicalisme révolutionnaire"
+   "wiki": "Syndicalisme révolutionnaire",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "spiritualisme-francais": "Georges Sorel, auditeur de Bergson, voit dans la grève générale un mythe qui fait agir.",
+    "etats-unis": "Les Industrial Workers of the World sont fondés à Chicago en 1905."
+   }
   },
   {
    "id": "abolitionnisme",
@@ -1501,10 +1771,22 @@
     "La liberté conquise par la révolte : la révolution haïtienne (1791–1804)"
    ],
    "influences": [
-    "liberalisme-classique"
+    "liberalisme-classique",
+    "philosophie-des-lumieres"
    ],
    "oppositions": [],
-   "wiki": "Abolitionnisme"
+   "wiki": "Abolitionnisme",
+   "berceaux": [
+    "empire-britannique"
+   ],
+   "foyers": [
+    "royaume-france",
+    "etats-unis"
+   ],
+   "raisons": {
+    "philosophie-des-lumieres": "Condorcet dénonce l'esclavage comme un crime (Réflexions sur l'esclavage des nègres, 1781).",
+    "royaume-france": "La Société des amis des Noirs est fondée à Paris en 1788."
+   }
   },
   {
    "id": "feminisme-droits",
@@ -1543,10 +1825,27 @@
     "Conquérir le droit de vote, par la persuasion ou par l'action directe des suffragettes"
    ],
    "influences": [
-    "liberalisme-classique"
+    "liberalisme-classique",
+    "iroquois",
+    "philosophie-des-lumieres",
+    "utilitarisme"
    ],
    "oppositions": [],
-   "wiki": "Histoire du féminisme"
+   "wiki": "Histoire du féminisme",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "empire-britannique",
+    "etats-unis"
+   ],
+   "raisons": {
+    "iroquois": "L'Américaine Matilda Joslyn Gage cite en exemple les Iroquoises, qui choisissent les chefs.",
+    "philosophie-des-lumieres": "Condorcet réclame le droit de cité pour les femmes en 1790.",
+    "utilitarisme": "John Stuart Mill défend l'égalité des sexes au nom de l'utilité commune (De l'assujettissement des femmes, 1869).",
+    "royaume-france": "Olympe de Gouges publie en 1791 sa Déclaration des droits de la femme et de la citoyenne.",
+    "etats-unis": "La convention de Seneca Falls réclame le droit de vote en 1848."
+   }
   },
   {
    "id": "feminismes-contemporains",
@@ -1580,13 +1879,24 @@
     "Intersectionnalité : les dominations de sexe, de race et de classe se combinent (Crenshaw, 1989)"
    ],
    "influences": [
-    "feminisme-droits"
+    "feminisme-droits",
+    "existentialisme",
+    "post-structuralisme",
+    "pensee-africaine-americaine"
    ],
    "oppositions": [],
    "wiki": "Féminisme",
    "autresFamilles": [
     "ph-continentale"
-   ]
+   ],
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "existentialisme": "Simone de Beauvoir applique l'existentialisme à la condition des femmes : « On ne naît pas femme, on le devient » (1949).",
+    "post-structuralisme": "Judith Butler part de Foucault pour penser le genre (Trouble dans le genre, 1990).",
+    "pensee-africaine-americaine": "Angela Davis lie le sexisme, le racisme et les classes sociales (Femmes, race et classe, 1981)."
+   }
   },
   {
    "id": "anticolonialisme",
@@ -1639,10 +1949,40 @@
    ],
    "influences": [
     "marxisme",
-    "principe-des-nationalites"
+    "principe-des-nationalites",
+    "ethiopie-salomonide",
+    "japon-imperial",
+    "empire-ghana",
+    "grand-zimbabwe",
+    "transcendantalisme",
+    "renaissance-indienne",
+    "reformisme-musulman",
+    "pensee-africaine-americaine"
    ],
-   "oppositions": [],
-   "wiki": "Anticolonialisme"
+   "oppositions": [
+    "empire-britannique",
+    "empire-portugais"
+   ],
+   "wiki": "Anticolonialisme",
+   "berceaux": [
+    "empire-britannique"
+   ],
+   "foyers": [
+    "inde-britannique"
+   ],
+   "raisons": {
+    "marxisme": "Hô Chi Minh vient au communisme en lisant Lénine sur les colonies (1920).",
+    "ethiopie-salomonide": "La victoire d'Adoua sur l'Italie, en 1896, devient un symbole pour l'Afrique entière.",
+    "japon-imperial": "En 1905, un pays d'Asie bat la Russie : la nouvelle encourage les colonisés, avant que le Japon ne colonise à son tour.",
+    "empire-ghana": "Nkrumah donne à la Côte-de-l'Or indépendante, en 1957, le nom de l'ancien empire.",
+    "grand-zimbabwe": "La Rhodésie devient en 1980 le Zimbabwe, du nom de la cité médiévale.",
+    "transcendantalisme": "Gandhi lit et résume La Désobéissance civile de Thoreau dans son journal, en 1907.",
+    "renaissance-indienne": "La fierté retrouvée de la pensée indienne, de Vivekananda à Tagore, nourrit le mouvement national.",
+    "reformisme-musulman": "Al-Afghani appelle les musulmans à s'unir contre l'emprise européenne.",
+    "pensee-africaine-americaine": "Du Bois organise en 1919, à Paris, un congrès panafricain.",
+    "empire-britannique": "La première conférence panafricaine se tient à Londres en 1900 ; l'Inde (1947) et le Ghana (1957) deviennent indépendants.",
+    "empire-portugais": "L'Angola, la Guinée-Bissau et le Mozambique arrachent leur indépendance par la guerre (1961-1974)."
+   }
   },
   {
    "id": "droits-civiques",
@@ -1682,10 +2022,19 @@
    ],
    "influences": [
     "anticolonialisme",
-    "abolitionnisme"
+    "abolitionnisme",
+    "transcendantalisme",
+    "pensee-africaine-americaine"
    ],
    "oppositions": [],
-   "wiki": "Mouvement afro-américain des droits civiques"
+   "wiki": "Mouvement afro-américain des droits civiques",
+   "berceaux": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "transcendantalisme": "Martin Luther King s'inspire de La Désobéissance civile de Thoreau.",
+    "pensee-africaine-americaine": "Du Bois participe en 1909 à la fondation de la NAACP, qui obtient en 1954 l'arrêt contre la ségrégation scolaire."
+   }
   },
   {
    "id": "ecologie-politique",
@@ -1729,7 +2078,14 @@
     "anarchisme"
    ],
    "oppositions": [],
-   "wiki": "Écologie politique"
+   "wiki": "Écologie politique",
+   "foyers": [
+    "etats-unis"
+   ],
+   "raisons": {
+    "economie-ecologique": "Le rapport Meadows sur les limites de la croissance (1972) donne à l'écologie politique ses premiers chiffres.",
+    "etats-unis": "Rachel Carson dénonce les pesticides aux États-Unis dès 1962 (Printemps silencieux)."
+   }
   },
   {
    "id": "marxisme",
