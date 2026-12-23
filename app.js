@@ -12,10 +12,12 @@ const KIND = { familles: 'Famille de courants', courants: 'Courant', personnes: 
 const NEWLBL = { familles: 'Nouvelle famille', courants: 'Nouveau courant', personnes: 'Nouvelle personne', oeuvres: 'Nouvelle œuvre', evenements: 'Nouvel événement' };
 const DOMAINES = { economie: 'Économie', politique: 'Politique', arts: 'Arts', philosophie: 'Philosophie', civilisations: 'Civilisations', societe: 'Société', technique: 'Technique' };
 const DOM_ORDER = Object.keys(DOMAINES);
-const SUBS = { economie: 'courants de pensée, de l’école de Salamanque à aujourd’hui', politique: 'idées et régimes, de Machiavel à aujourd’hui', arts: 'peinture, sculpture, musique et littérature, des grottes ornées à aujourd’hui', philosophie: 'traditions de pensée du monde entier, des présocratiques et des Upanishads à aujourd’hui', civilisations: 'États, empires et civilisations du monde entier, de Sumer au XXe siècle' };
-const SLOTS = ['Gris', 'Bleu', 'Orange', 'Turquoise', 'Jaune', 'Rose', 'Vert', 'Violet', 'Rouge'];
+const SUBS = { economie: 'courants de pensée du monde entier, de Xénophon et de l’Arthashastra à aujourd’hui', politique: 'idées et régimes, de Machiavel à aujourd’hui', arts: 'peinture, sculpture, musique et littérature, des grottes ornées à aujourd’hui', philosophie: 'traditions de pensée du monde entier, des présocratiques et des Upanishads à aujourd’hui', civilisations: 'États, empires et civilisations du monde entier, de Sumer au XXe siècle' };
+const SLOTS = ['Gris', 'Bleu', 'Orange', 'Turquoise', 'Jaune', 'Rose', 'Vert', 'Violet', 'Rouge', 'Brun', 'Cyan'];
 const REPERES = {
   economie: [
+    [-81, 'Chine des Han : débat sur le sel et le fer'],
+    [1377, 'Ibn Khaldoun, la Muqaddima'],
     [1776, 'Adam Smith, La Richesse des nations'],
     [1789, 'Révolution française'],
     [1817, 'Ricardo, Des principes de l’économie politique'],
@@ -26,6 +28,7 @@ const REPERES = {
     [1929, 'Krach de Wall Street'],
     [1936, 'Keynes, Théorie générale'],
     [1944, 'Accords de Bretton Woods'],
+    [1964, 'Création de la CNUCED'],
     [1971, 'Fin de la convertibilité du dollar en or'],
     [1979, 'Tournant monétariste'],
     [2008, 'Crise financière mondiale'],
@@ -95,6 +98,7 @@ const REPERES = {
 // Périodes proposées : chaque domaine peut avoir les siennes ; « Tout » va du premier courant du domaine à aujourd'hui.
 const PRESETS = {
   _: [['all', 'Tout', null, null], ['p1', '1500–1800', 1500, 1800], ['p2', '1750–1914', 1750, 1914], ['p3', '1870–1945', 1870, 1945], ['p4', 'Depuis 1930', 1930, null]],
+  economie: [['all', 'Tout', null, null], ['e0', 'Avant 1500', null, 1500], ['p1', '1500–1800', 1500, 1800], ['p2', '1750–1914', 1750, 1914], ['p3', '1870–1945', 1870, 1945], ['p4', 'Depuis 1930', 1930, null]],
   arts: [['all', 'Tout', null, null], ['a0', 'Origines', null, 1400], ['a1', '1400–1800', 1400, 1800], ['a2', '1750–1914', 1750, 1914], ['a3', 'Depuis 1900', 1900, null]],
   philosophie: [['all', 'Tout', null, null], ['h0', 'Antiquité', null, 500], ['h1', '500–1600', 500, 1600], ['h2', '1600–1900', 1600, 1900], ['h3', 'Depuis 1850', 1850, null]],
   civilisations: [['all', 'Tout', null, null], ['c0', 'Antiquité', null, 500], ['c1', '500–1500', 500, 1500], ['c2', '1400–1800', 1400, 1800], ['c3', 'Depuis 1750', 1750, null]],
@@ -218,7 +222,7 @@ const COUNTRY = {};
   'Allemagne,Autriche,Hongrie,Pologne,Tchéquie,République tchèque,Slovaquie,Russie,URSS,Ukraine,Roumanie,Bulgarie,Yougoslavie,Serbie,Croatie,Slovénie,Prusse,Bohême,Autriche-Hongrie,Lituanie,Lettonie,Estonie,Grèce,Chypre,Géorgie,Macédoine du Nord',
   'Suède,Norvège,Danemark,Finlande,Islande',
   'États-Unis,Canada',
-  'Mexique,Chili,Argentine,Brésil,Colombie,Pérou,Venezuela,Uruguay,Cuba,Bolivie,Équateur,Paraguay,Nicaragua,Haïti,Martinique,Guadeloupe,Guyane,Jamaïque,Trinité-et-Tobago,Guatemala,Honduras',
+  'Mexique,Sainte-Lucie,Chili,Argentine,Brésil,Colombie,Pérou,Venezuela,Uruguay,Cuba,Bolivie,Équateur,Paraguay,Nicaragua,Haïti,Martinique,Guadeloupe,Guyane,Jamaïque,Trinité-et-Tobago,Guatemala,Honduras',
   'Égypte,Sénégal,Afrique du Sud,Nigeria,Algérie,Maroc,Tunisie,Ghana,Kenya,Éthiopie,Tanzanie,République démocratique du Congo,Bénin,Cameroun,Mali,Angola,Soudan,Mauritanie,Guinée,Tchad,Zimbabwe',
   'Israël,Iran,Turquie,Liban,Arabie saoudite,Irak,Syrie,Jordanie',
   'Inde,Chine,Japon,Corée,Corée du Sud,Indonésie,Bangladesh,Pakistan,Viêt Nam,Vietnam,Singapour,Afghanistan,Ouzbékistan,Kazakhstan,Mongolie,Cambodge,Thaïlande,Sri Lanka,Kirghizistan,Corée du Nord,Birmanie',
@@ -292,7 +296,7 @@ function savePrefs() { clearTimeout(prefT); prefT = setTimeout(() => { try { loc
 function derive() {
   const push = (m, k, v) => { const a = m.get(k); if (a) a.push(v); else m.set(k, [v]); };
   const famAll = [...data.familles.values()].sort((a, b) => domRank(famDom(a)) - domRank(famDom(b)) || num(a.ordre, 99) - num(b.ordre, 99) || cmpFr(nameOf(a), nameOf(b)));
-  const slotOf = new Map(famAll.map((f) => [f.id, Number.isInteger(f.slot) && f.slot >= 0 && f.slot <= 8 ? f.slot : 0]));
+  const slotOf = new Map(famAll.map((f) => [f.id, Number.isInteger(f.slot) && f.slot >= 0 && f.slot <= 10 ? f.slot : 0]));
   const courAll = [...data.courants.values()].filter((c) => Number.isFinite(c.debut)).sort((a, b) => a.debut - b.debut || cmpFr(nameOf(a), nameOf(b)));
   // Domaines présents : ceux des familles, puis ceux des courants sans famille.
   const domSet = new Set(famAll.map(famDom));
@@ -1642,7 +1646,7 @@ for (const s of ('Paris 48.86 2.35|Versailles 48.80 2.13|Saint-Cloud 48.84 2.22|
   + '|Sydney -33.87 151.21|Melbourne -37.81 144.96|Canberra -35.28 149.13|Wellington -41.29 174.78|Auckland -36.85 174.76|Papeete -17.54 -149.57'
   + '|New York 40.71 -74.01|Boston 42.36 -71.06|Philadelphie 39.95 -75.17|Washington 38.91 -77.04|Chicago 41.88 -87.63|Detroit 42.33 -83.05|Pittsburgh 40.44 -80.00|Atlanta 33.75 -84.39|Montgomery 32.38 -86.30|Seneca Falls 42.91 -76.80|Bretton Woods 44.26 -71.44|Los Angeles 34.05 -118.24|San Francisco 37.77 -122.42|Montréal 45.50 -73.57|Québec 46.81 -71.21|Toronto 43.65 -79.38|Ottawa 45.42 -75.70'
   + '|Mexico 19.43 -99.13|La Havane 23.11 -82.37|Port-au-Prince 18.54 -72.34|Saint-Domingue 19.76 -72.20|Fort-de-France 14.60 -61.07|Basse-Terre 16.00 -61.73|Cayenne 4.92 -52.33|Kingston 17.97 -76.79|Port-d’Espagne 10.65 -61.51|Managua 12.11 -86.24|Bogota 4.71 -74.07|Caracas 10.48 -66.90|Quito -0.18 -78.47|Lima -12.05 -77.04|La Paz -16.50 -68.15|Potosí -19.58 -65.75|Santiago -33.45 -70.67|Buenos Aires -34.60 -58.38|Montevideo -34.90 -56.16|Asuncion -25.26 -57.58|Rio de Janeiro -22.91 -43.17|São Paulo -23.55 -46.63|Medellín 6.24 -75.58|Baltimore 39.29 -76.61|Davos 46.80 9.84|Xi’an 34.34 108.94|Nicosie 35.17 33.36|Kinshasa -4.32 15.31|Porto-Novo 6.50 2.60|Yaoundé 3.87 11.52|Tachkent 41.30 69.24|Astana 51.17 71.45'
-  + '|Qadesh 34.56 36.52|Actium 38.95 20.77|Verdun 49.16 5.38|Lindisfarne 55.68 -1.80|Hastings 50.91 0.49|Palos de la Frontera 37.23 -6.89|Lublin 51.25 22.57|Talas 42.52 72.24|Malazgirt 39.14 42.54|Aïn Djalout 32.55 35.36|Tchaldiran 39.07 44.38|Jhelum 32.94 73.73|Dhauli 20.19 85.84|Panipat 29.39 76.97|Talikota 16.47 76.31|Palashi 23.80 88.25|Meerut 28.98 77.71|Fukuoka 33.59 130.40|Busan 35.18 129.08|Sekigahara 35.36 136.47|Adoua 14.17 38.90|Cajamarca -7.16 -78.51|Bichkek 42.87 74.59|Phnom Penh 11.56 104.92|Bamako 12.64 -8.00|Guatemala 14.63 -90.51|Oulan-Bator 47.92 106.92|Bangkok 13.76 100.50|Luanda -8.84 13.23|Colombo 6.93 79.85|Khartoum 15.50 32.56|Nouakchott 18.08 -15.98|Conakry 9.64 -13.58|N’Djamena 12.13 15.06|Harare -17.83 31.05|Skopje 42.00 21.43|Pyongyang 39.02 125.75|Naypyidaw 19.76 96.08|Tegucigalpa 14.07 -87.19').split('|')) {
+  + '|Qadesh 34.56 36.52|Actium 38.95 20.77|Verdun 49.16 5.38|Lindisfarne 55.68 -1.80|Hastings 50.91 0.49|Palos de la Frontera 37.23 -6.89|Lublin 51.25 22.57|Talas 42.52 72.24|Malazgirt 39.14 42.54|Aïn Djalout 32.55 35.36|Tchaldiran 39.07 44.38|Jhelum 32.94 73.73|Dhauli 20.19 85.84|Panipat 29.39 76.97|Talikota 16.47 76.31|Palashi 23.80 88.25|Meerut 28.98 77.71|Fukuoka 33.59 130.40|Busan 35.18 129.08|Sekigahara 35.36 136.47|Adoua 14.17 38.90|Cajamarca -7.16 -78.51|Bichkek 42.87 74.59|Phnom Penh 11.56 104.92|Bamako 12.64 -8.00|Guatemala 14.63 -90.51|Oulan-Bator 47.92 106.92|Bangkok 13.76 100.50|Luanda -8.84 13.23|Colombo 6.93 79.85|Khartoum 15.50 32.56|Nouakchott 18.08 -15.98|Conakry 9.64 -13.58|N’Djamena 12.13 15.06|Harare -17.83 31.05|Skopje 42.00 21.43|Pyongyang 39.02 125.75|Naypyidaw 19.76 96.08|Tegucigalpa 14.07 -87.19|Castries 14.01 -60.99|Kaifeng 34.80 114.31|Dodoma -6.16 35.75').split('|')) {
   const m = /^(.+) (-?[\d.]+) (-?[\d.]+)$/.exec(s);
   if (m) GEO.set(norm(m[1]), [Number(m[2]), Number(m[3])]);
 }
@@ -1653,7 +1657,7 @@ for (const s of ('France:Paris|Royaume-Uni:Londres|Angleterre:Londres|Écosse:É
   + '|États-Unis:Washington|Canada:Ottawa|Mexique:Mexico|Cuba:La Havane|Haïti:Port-au-Prince|Martinique:Fort-de-France|Guadeloupe:Basse-Terre|Guyane:Cayenne|Jamaïque:Kingston|Trinité-et-Tobago:Port-d’Espagne|Nicaragua:Managua|Colombie:Bogota|Venezuela:Caracas|Équateur:Quito|Pérou:Lima|Bolivie:La Paz|Chili:Santiago|Argentine:Buenos Aires|Uruguay:Montevideo|Paraguay:Asuncion|Brésil:Rio de Janeiro'
   + '|Égypte:Le Caire|Tunisie:Tunis|Algérie:Alger|Maroc:Rabat|Sénégal:Dakar|Nigeria:Lagos|Ghana:Accra|Éthiopie:Addis-Abeba|Kenya:Nairobi|Tanzanie:Dar es Salaam|Afrique du Sud:Pretoria'
   + '|Israël:Jérusalem|Liban:Beyrouth|Syrie:Damas|Irak:Bagdad|Iran:Téhéran|Turquie:Ankara|Empire ottoman:Istanbul|Arabie saoudite:Riyad|Pakistan:Karachi|Inde:New Delhi|Bangladesh:Dacca|Chine:Pékin|Japon:Tokyo|Corée:Séoul|Corée du Sud:Séoul|Viêt Nam:Hanoï|Vietnam:Hanoï|Singapour:Singapour|Indonésie:Jakarta|Philippines:Manille|Australie:Canberra|Nouvelle-Zélande:Wellington|Jordanie:Amman|Afghanistan:Kaboul|Polynésie française:Papeete|Chypre:Nicosie|République démocratique du Congo:Kinshasa|Bénin:Porto-Novo|Cameroun:Yaoundé|Ouzbékistan:Tachkent|Kazakhstan:Astana'
-  + '|Kirghizistan:Bichkek|Cambodge:Phnom Penh|Mali:Bamako|Guatemala:Guatemala|Mongolie:Oulan-Bator|Thaïlande:Bangkok|Angola:Luanda|Sri Lanka:Colombo|Soudan:Khartoum|Mauritanie:Nouakchott|Guinée:Conakry|Tchad:N’Djamena|Zimbabwe:Harare|Macédoine du Nord:Skopje|Corée du Nord:Pyongyang|Birmanie:Naypyidaw|Honduras:Tegucigalpa').split('|')) {
+  + '|Kirghizistan:Bichkek|Cambodge:Phnom Penh|Mali:Bamako|Guatemala:Guatemala|Mongolie:Oulan-Bator|Thaïlande:Bangkok|Angola:Luanda|Sri Lanka:Colombo|Soudan:Khartoum|Mauritanie:Nouakchott|Guinée:Conakry|Tchad:N’Djamena|Zimbabwe:Harare|Macédoine du Nord:Skopje|Corée du Nord:Pyongyang|Birmanie:Naypyidaw|Honduras:Tegucigalpa|Sainte-Lucie:Castries').split('|')) {
   const [p, v] = s.split(':');
   const c = GEO.get(norm(v));
   if (c) CAPS.set(norm(p), c);
@@ -2510,7 +2514,7 @@ const DEFAULTS = {
   evenements: () => ({ titre: '', debut: ui.year, fin: null, debutApprox: false, finApprox: false, domaine: ui.domain, lieu: '', description: '' }),
   familles: () => {
     const used = new Set(D.fam.map((f) => D.slotOf.get(f.id)));
-    return { nom: '', domaine: ui.domain, slot: [1, 2, 3, 4, 5, 6, 7, 8].find((s) => !used.has(s)) ?? 0, ordre: D.fam.reduce((m, f) => Math.max(m, num(f.ordre, 0)), 0) + 1, description: '' };
+    return { nom: '', domaine: ui.domain, slot: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].find((s) => !used.has(s)) ?? 0, ordre: D.fam.reduce((m, f) => Math.max(m, num(f.ordre, 0)), 0) + 1, description: '' };
   },
 };
 
@@ -2539,7 +2543,7 @@ function fieldHtml(f, v) {
     case 'lines': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="4"${ad}>${esc(arr(v).join('\n'))}</textarea>${hint}</div>`;
     case 'lieux': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="3"${ad}>${esc(arr(v).map((l) => l && [l.ville, l.pays].filter(Boolean).join(', ')).filter(Boolean).join('\n'))}</textarea>${hint}</div>`;
     case 'refs': return `<div class="f">${lab}<div class="refs"><span class="rc">${refChips(f.k, f.coll)}</span><input type="text" id="${id}" list="dl-${f.coll}" data-ref="${f.k}" data-coll="${f.coll}" placeholder="Taper un nom…" autocomplete="off"${ad}></div>${hint}<span class="hint" data-msg aria-live="polite"></span></div>`;
-    case 'slot': return `<fieldset class="f"><legend>${esc(f.l)}</legend><div class="slots">${[1, 2, 3, 4, 5, 6, 7, 8, 0].map((s) => `<label class="sw" style="--c:var(--s${s})"><input type="radio" name="slot" value="${s}"${s === v ? ' checked' : ''} aria-label="${SLOTS[s]}"><i></i></label>`).join('')}</div>${hint}</fieldset>`;
+    case 'slot': return `<fieldset class="f"><legend>${esc(f.l)}</legend><div class="slots">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 0].map((s) => `<label class="sw" style="--c:var(--s${s})"><input type="radio" name="slot" value="${s}"${s === v ? ' checked' : ''} aria-label="${SLOTS[s]}"><i></i></label>`).join('')}</div>${hint}</fieldset>`;
     default: return '';
   }
 }

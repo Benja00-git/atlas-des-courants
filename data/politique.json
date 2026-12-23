@@ -2268,7 +2268,8 @@
    "mort": null,
    "pays": "Inde",
    "courants": [
-    "liberalisme-egalitaire"
+    "liberalisme-egalitaire",
+    "developpement-humain"
    ],
    "influences": [
     "john-rawls",
@@ -2284,7 +2285,8 @@
    "pays": "États-Unis",
    "courants": [
     "liberalisme-egalitaire",
-    "ethique-contemporaine"
+    "ethique-contemporaine",
+    "developpement-humain"
    ],
    "influences": [
     "amartya-sen",
@@ -3901,7 +3903,8 @@
    "mort": 1948,
    "pays": "Inde",
    "courants": [
-    "anticolonialisme"
+    "anticolonialisme",
+    "economie-gandhienne"
    ],
    "influences": [
     "giuseppe-mazzini",
@@ -3961,7 +3964,8 @@
    "pays": "Sénégal",
    "courants": [
     "anticolonialisme",
-    "negritude"
+    "negritude",
+    "ujamaa"
    ],
    "influences": [
     "web-du-bois"
@@ -3976,7 +3980,8 @@
    "pays": "Ghana",
    "courants": [
     "anticolonialisme",
-    "philosophie-africaine"
+    "philosophie-africaine",
+    "ujamaa"
    ],
    "influences": [
     "web-du-bois",
@@ -4854,7 +4859,8 @@
     "martha-nussbaum"
    ],
    "courants": [
-    "liberalisme-egalitaire"
+    "liberalisme-egalitaire",
+    "developpement-humain"
    ],
    "note": "Dix capabilités centrales que toute société juste doit garantir."
   },
@@ -6307,7 +6313,8 @@
     "gandhi"
    ],
    "courants": [
-    "anticolonialisme"
+    "anticolonialisme",
+    "economie-gandhienne"
    ],
    "note": "L'autonomie de l'Inde par la non-violence et le refus de la civilisation industrielle."
   },

@@ -3379,7 +3379,8 @@
    "mort": -355,
    "pays": "Grèce",
    "courants": [
-    "socratisme"
+    "socratisme",
+    "oikonomia-grecque"
    ],
    "resume": "Disciple de Socrate, historien et soldat, auteur des Mémorables.",
    "naissanceApprox": true,
@@ -3416,7 +3417,8 @@
    "pays": "Grèce",
    "courants": [
     "aristotelisme",
-    "grece-classique"
+    "grece-classique",
+    "oikonomia-grecque"
    ],
    "resume": "Élève de Platon et précepteur d’Alexandre ; logique, physique, biologie, morale, politique, poétique.",
    "influences": [
@@ -4465,7 +4467,8 @@
    "mort": 1111,
    "pays": "Iran",
    "courants": [
-    "kalam"
+    "kalam",
+    "pensee-economique-islamique"
    ],
    "resume": "Théologien qui réfute les philosophes, puis se tourne vers la mystique soufie.",
    "influences": [
@@ -4720,7 +4723,8 @@
    "pays": "Italie",
    "courants": [
     "thomisme",
-    "scolastique"
+    "scolastique",
+    "scolastique-economique"
    ],
    "resume": "Dominicain et maître à Paris, docteur de l’Église.",
    "naissanceApprox": true,
@@ -7003,7 +7007,8 @@
     "aristote"
    ],
    "courants": [
-    "aristotelisme"
+    "aristotelisme",
+    "oikonomia-grecque"
    ],
    "note": "L’homme, animal politique, et les régimes de la cité.",
    "anneeApprox": true
@@ -7847,7 +7852,8 @@
     "thomas-d-aquin"
    ],
    "courants": [
-    "thomisme"
+    "thomisme",
+    "scolastique-economique"
    ],
    "note": "Inachevée : Dieu, l’homme et le Christ en questions et articles.",
    "titreOriginal": "Summa theologiae",

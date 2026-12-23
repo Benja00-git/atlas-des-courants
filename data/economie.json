@@ -1,6 +1,14 @@
 {
  "familles": [
   {
+   "id": "eco-anciennes",
+   "nom": "Pensées anciennes et non occidentales",
+   "ordre": 0,
+   "slot": 9,
+   "domaine": "economie",
+   "description": "Avant le mercantilisme et hors d'Europe : comment la Grèce, l'Inde, la Chine, l'islam médiéval et la scolastique ont pensé la richesse, l'impôt, la monnaie et le juste prix."
+  },
+  {
    "id": "preclassiques",
    "nom": "Pré-classiques",
    "ordre": 1,
@@ -63,6 +71,14 @@
    "slot": 8,
    "domaine": "economie",
    "description": "Des premiers socialismes à Marx et à ses héritiers : propriété, exploitation, planification."
+  },
+  {
+   "id": "eco-developpement",
+   "nom": "Économie du développement",
+   "ordre": 9,
+   "slot": 10,
+   "domaine": "economie",
+   "description": "Après 1945, comment sortir de la pauvreté les pays d'Asie, d'Afrique et d'Amérique latine : industrialisation, rôle de l'État, villages, capabilités, microcrédit."
   }
  ],
  "courants": [
@@ -92,7 +108,9 @@
     "L'afflux d'or américain fait monter les prix : quand la monnaie abonde, elle vaut moins (Azpilcueta, 1556)",
     "Altérer la monnaie est un impôt déguisé (Mariana, 1609)"
    ],
-   "influences": [],
+   "influences": [
+    "scolastique-economique"
+   ],
    "oppositions": [],
    "wiki": "École de Salamanque"
   },
@@ -1033,7 +1051,7 @@
   {
    "id": "structuralisme-cepal",
    "nom": "Structuralisme latino-américain",
-   "famille": "institutionnalistes",
+   "famille": "eco-developpement",
    "domaines": [
     "economie"
    ],
@@ -1264,10 +1282,435 @@
    ],
    "influences": [
     "structuralisme-cepal",
-    "marxisme"
+    "marxisme",
+    "pionniers-developpement"
    ],
    "oppositions": [],
    "wiki": "Théorie de la dépendance"
+  },
+  {
+   "id": "oikonomia-grecque",
+   "nom": "Économie domestique grecque (oikonomia)",
+   "famille": "eco-anciennes",
+   "domaines": [
+    "economie"
+   ],
+   "debut": -400,
+   "debutApprox": true,
+   "fin": -320,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Athènes",
+     "pays": "Grèce",
+     "lat": 37.984,
+     "lon": 23.728
+    }
+   ],
+   "resume": "Le mot « économie » vient du grec oikonomia, l'administration de la maison. Xénophon y décrit la bonne gestion d'un domaine agricole et remarque que le travail se divise davantage dans les grandes villes ; Aristote distingue l'économie domestique, qui vise le nécessaire, de la chrématistique, l'art d'accumuler l'argent sans limite, qu'il condamne comme le prêt à intérêt.",
+   "idees": [
+    "L'oikonomia : la gestion de la maison et du domaine",
+    "La division du travail, plus poussée dans les grandes villes (Xénophon)",
+    "Valeur d'usage et valeur d'échange (Aristote)",
+    "La condamnation de la chrématistique et de l'intérêt, « argent né de l'argent »"
+   ],
+   "influences": [],
+   "oppositions": [],
+   "wiki": "Chrématistique"
+  },
+  {
+   "id": "arthashastra",
+   "nom": "Arthashastra (Inde ancienne)",
+   "famille": "eco-anciennes",
+   "domaines": [
+    "economie"
+   ],
+   "debut": -300,
+   "debutApprox": true,
+   "fin": 300,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Patna",
+     "pays": "Inde",
+     "lat": 25.594,
+     "lon": 85.138
+    }
+   ],
+   "resume": "L'Arthashastra, traité sanscrit attribué à Kautilya, conseiller du fondateur de l'empire Maurya à Pataliputra (Patna), fait de la prospérité (artha) le socle du pouvoir. Il décrit un État très présent : il perçoit l'impôt foncier et les douanes, tient des entrepôts, contrôle les poids, les prix et les marchés, exploite mines et ateliers. Remanié jusqu'aux premiers siècles de notre ère, le texte n'a été retrouvé qu'en 1905.",
+   "idees": [
+    "La richesse (artha), fondement de l'ordre et de la puissance",
+    "Un trésor bien rempli : impôt foncier, douanes, monopoles d'État",
+    "Le contrôle des marchés, des prix, des poids et des mesures",
+    "Des greniers publics contre la famine"
+   ],
+   "influences": [],
+   "oppositions": [],
+   "wiki": "Arthashastra"
+  },
+  {
+   "id": "pensee-economique-chinoise",
+   "nom": "Pensée économique chinoise classique",
+   "famille": "eco-anciennes",
+   "domaines": [
+    "economie"
+   ],
+   "debut": -400,
+   "debutApprox": true,
+   "fin": 1086,
+   "finApprox": false,
+   "lieux": [
+    {
+     "ville": "Linzi",
+     "pays": "Chine",
+     "lat": 36.87,
+     "lon": 118.35
+    },
+    {
+     "ville": "Xi'an",
+     "pays": "Chine",
+     "lat": 34.341,
+     "lon": 108.94
+    },
+    {
+     "ville": "Kaifeng",
+     "pays": "Chine",
+     "lat": 34.797,
+     "lon": 114.307
+    }
+   ],
+   "resume": "Le Guanzi, recueil placé sous le nom de Guan Zhong, ministre de l'État de Qi, veut que l'État achète les grains quand ils abondent et les revende en disette pour tenir les prix. Sous les Han, le ministre Sang Hongyang instaure les monopoles du sel et du fer ; le débat de 81 av. J.-C. l'oppose aux lettrés confucéens, partisans de la frugalité et du commerce privé. La querelle renaît au XIe siècle avec les réformes de Wang Anshi.",
+   "idees": [
+    "Le « léger et le lourd » : l'État achète bon marché et revend cher pour tenir les prix",
+    "Des greniers publics pour régulariser les cours du grain",
+    "Les monopoles d'État du sel, du fer et de l'alcool",
+    "Le débat entre l'État marchand des légistes et la vertu frugale des confucéens"
+   ],
+   "influences": [
+    "legisme"
+   ],
+   "oppositions": [],
+   "wiki": "Guanzi"
+  },
+  {
+   "id": "pensee-economique-islamique",
+   "nom": "Pensée économique de l'islam médiéval",
+   "famille": "eco-anciennes",
+   "domaines": [
+    "economie"
+   ],
+   "debut": 790,
+   "debutApprox": true,
+   "fin": 1442,
+   "finApprox": false,
+   "lieux": [
+    {
+     "ville": "Bagdad",
+     "pays": "Irak",
+     "lat": 33.315,
+     "lon": 44.366
+    },
+    {
+     "ville": "Tunis",
+     "pays": "Tunisie",
+     "lat": 36.806,
+     "lon": 10.181
+    },
+    {
+     "ville": "Le Caire",
+     "pays": "Égypte",
+     "lat": 30.044,
+     "lon": 31.236
+    }
+   ],
+   "resume": "Des juristes et des historiens de l'islam médiéval réfléchissent à l'impôt, aux marchés et à la monnaie. Abou Youssouf écrit pour Haroun al-Rachid un traité de l'impôt foncier ; Ibn Taymiyya admet que les prix suivent l'offre et la demande ; Ibn Khaldoun, dans la Muqaddima, relie la prospérité des villes à la division du travail et montre qu'un impôt trop lourd tarit les recettes ; son élève al-Maqrizi impute la crise égyptienne de 1403-1406 à la monnaie de cuivre.",
+   "idees": [
+    "L'impôt foncier (kharaj), juste et proportionné à la récolte",
+    "Des prix fixés par l'offre et la demande, sauf abus (Ibn Taymiyya)",
+    "Le travail, source de la richesse ; la division du travail fait la prospérité des villes (Ibn Khaldoun)",
+    "Trop d'impôt tue l'impôt : les recettes baissent quand les taux montent",
+    "La monnaie de cuivre, cause de la hausse des prix (al-Maqrizi)"
+   ],
+   "influences": [],
+   "oppositions": [],
+   "wiki": "Ibn Khaldoun"
+  },
+  {
+   "id": "scolastique-economique",
+   "nom": "Scolastique médiévale : juste prix et usure",
+   "famille": "eco-anciennes",
+   "domaines": [
+    "economie"
+   ],
+   "debut": 1250,
+   "debutApprox": true,
+   "fin": 1500,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Narbonne",
+     "pays": "France",
+     "lat": 43.184,
+     "lon": 3.004
+    },
+    {
+     "ville": "Sienne",
+     "pays": "Italie",
+     "lat": 43.318,
+     "lon": 11.331
+    }
+   ],
+   "resume": "Dans les universités et les couvents, les théologiens se demandent ce qu'est un juste prix, si le prêt à intérêt est permis et à qui appartient la monnaie. Thomas d'Aquin reprend Aristote ; le franciscain Pierre de Jean Olivi justifie le profit marchand et l'intérêt sur un capital qui aurait rapporté ; Nicole Oresme soutient que la monnaie appartient à la communauté et que le prince ne doit pas l'altérer.",
+   "idees": [
+    "Le juste prix, souvent le prix courant du marché",
+    "L'interdiction de l'usure et ses exceptions (manque à gagner, risque)",
+    "Une valeur liée à l'utilité, à la rareté et au désir (Olivi)",
+    "La monnaie appartient à la communauté : contre les mutations monétaires (Oresme)"
+   ],
+   "influences": [
+    "oikonomia-grecque",
+    "aristotelisme",
+    "scolastique"
+   ],
+   "oppositions": [],
+   "wiki": "Juste prix"
+  },
+  {
+   "id": "pionniers-developpement",
+   "nom": "Économie du développement (pionniers)",
+   "famille": "eco-developpement",
+   "domaines": [
+    "economie"
+   ],
+   "debut": 1943,
+   "debutApprox": false,
+   "fin": 1970,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Londres",
+     "pays": "Royaume-Uni",
+     "lat": 51.507,
+     "lon": -0.128
+    },
+    {
+     "ville": "Manchester",
+     "pays": "Royaume-Uni",
+     "lat": 53.48,
+     "lon": -2.242
+    }
+   ],
+   "resume": "Pendant la guerre et la décolonisation, des économistes font du retard des pays pauvres un objet d'étude. Rosenstein-Rodan plaide pour une « grande poussée » d'investissements coordonnés ; Nurkse décrit le cercle vicieux de la pauvreté ; Arthur Lewis montre une économie duale où l'industrie puise dans une réserve de main-d'œuvre rurale ; Hirschman préfère des déséquilibres bien choisis, qui entraînent le reste.",
+   "idees": [
+    "La « grande poussée » : investir dans plusieurs secteurs à la fois",
+    "Le cercle vicieux de la pauvreté : peu de revenu, peu d'épargne, peu de capital (Nurkse)",
+    "L'économie duale : un secteur moderne nourri par la main-d'œuvre agricole (Lewis, 1954)",
+    "Les effets d'entraînement en amont et en aval (Hirschman)"
+   ],
+   "influences": [
+    "keynesianisme"
+   ],
+   "oppositions": [],
+   "wiki": "Économie du développement"
+  },
+  {
+   "id": "economie-gandhienne",
+   "nom": "Économie gandhienne",
+   "famille": "eco-developpement",
+   "domaines": [
+    "economie"
+   ],
+   "debut": 1934,
+   "debutApprox": false,
+   "fin": 1960,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Wardha",
+     "pays": "Inde",
+     "lat": 20.745,
+     "lon": 78.602
+    }
+   ],
+   "resume": "Pour Gandhi, l'Inde doit se libérer par ses villages : filer et tisser soi-même (le khadi), acheter ce qui est fait près de chez soi (swadeshi), produire pour ses besoins plutôt que pour le marché mondial. En 1934, il fonde à Wardha l'Association des industries de village, que dirige J. C. Kumarappa ; celui-ci en tire une « économie de la permanence », sobre et décentralisée, qui inspirera Schumacher.",
+   "idees": [
+    "Le swadeshi : produire et acheter près de chez soi",
+    "Le rouet et le khadi, symboles d'autonomie face aux tissus anglais",
+    "Des villages autosuffisants plutôt que la grande industrie",
+    "Une économie de la permanence, à l'image de la nature (Kumarappa)",
+    "La tutelle : le riche n'est que le gérant de sa fortune"
+   ],
+   "influences": [
+    "anticolonialisme"
+   ],
+   "oppositions": [],
+   "wiki": "Swadeshi"
+  },
+  {
+   "id": "etat-developpeur",
+   "nom": "État développeur (Asie de l'Est)",
+   "famille": "eco-developpement",
+   "domaines": [
+    "economie"
+   ],
+   "debut": 1949,
+   "debutApprox": false,
+   "fin": null,
+   "finApprox": false,
+   "lieux": [
+    {
+     "ville": "Tokyo",
+     "pays": "Japon",
+     "lat": 35.682,
+     "lon": 139.759
+    },
+    {
+     "ville": "Séoul",
+     "pays": "Corée du Sud",
+     "lat": 37.566,
+     "lon": 126.978
+    }
+   ],
+   "resume": "Au Japon puis en Corée du Sud et à Taïwan, l'État oriente la croissance : une administration d'élite, comme le MITI japonais, choisit les industries à soutenir, dirige le crédit, protège puis pousse à l'exportation. Akamatsu avait décrit dès 1935 le « vol d'oies sauvages » des pays qui remontent la gamme des produits ; Chalmers Johnson nomme le modèle en 1982, et Ha-Joon Chang rappelle que les pays riches se sont eux-mêmes développés à l'abri des droits de douane.",
+   "idees": [
+    "Une bureaucratie d'élite qui choisit les industries stratégiques",
+    "Protéger les industries naissantes, puis les pousser à l'exportation",
+    "Le vol d'oies sauvages : imiter, puis monter en gamme (Akamatsu)",
+    "« Retirer l'échelle » : les pays riches refusent aux pauvres les politiques qui les ont enrichis (Chang)"
+   ],
+   "influences": [
+    "ecole-historique-allemande"
+   ],
+   "oppositions": [
+    "neoliberalisme"
+   ],
+   "wiki": "Miracle économique japonais"
+  },
+  {
+   "id": "ujamaa",
+   "nom": "Socialisme africain (ujamaa)",
+   "famille": "eco-developpement",
+   "domaines": [
+    "economie"
+   ],
+   "debut": 1962,
+   "debutApprox": false,
+   "fin": 1985,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Dar es Salaam",
+     "pays": "Tanzanie",
+     "lat": -6.792,
+     "lon": 39.208
+    },
+    {
+     "ville": "Arusha",
+     "pays": "Tanzanie",
+     "lat": -3.387,
+     "lon": 36.683
+    },
+    {
+     "ville": "Dakar",
+     "pays": "Sénégal",
+     "lat": 14.716,
+     "lon": -17.467
+    }
+   ],
+   "resume": "Au lendemain des indépendances, des dirigeants africains cherchent un socialisme sans lutte des classes, fondé sur la solidarité du village. En Tanzanie, Nyerere en fait la politique de l'ujamaa (la « famille élargie ») : la déclaration d'Arusha (1967) nationalise banques et grandes entreprises, puis les paysans sont regroupés, souvent de force, dans des villages collectifs. La production recule et le pays se tourne vers le FMI en 1986.",
+   "idees": [
+    "Un socialisme issu de la solidarité villageoise, sans lutte des classes",
+    "Compter sur ses propres forces plutôt que sur l'aide extérieure",
+    "Les villages ujamaa : produire et vivre en commun",
+    "Nationaliser les grandes entreprises et les banques"
+   ],
+   "influences": [
+    "anticolonialisme",
+    "marxisme"
+   ],
+   "oppositions": [],
+   "wiki": "Ujamaa"
+  },
+  {
+   "id": "developpement-humain",
+   "nom": "Développement humain et capabilités",
+   "famille": "eco-developpement",
+   "domaines": [
+    "economie"
+   ],
+   "debut": 1985,
+   "debutApprox": false,
+   "fin": null,
+   "finApprox": false,
+   "lieux": [
+    {
+     "ville": "Oxford",
+     "pays": "Royaume-Uni",
+     "lat": 51.752,
+     "lon": -1.258
+    },
+    {
+     "ville": "New York",
+     "pays": "États-Unis",
+     "lat": 40.713,
+     "lon": -74.006
+    }
+   ],
+   "resume": "Contre la mesure du progrès par le seul revenu, Amartya Sen propose de juger le développement aux « capabilités » : ce que les gens sont réellement libres de faire et d'être. Son ami Mahbub ul Haq en tire en 1990, au Programme des Nations unies pour le développement, le Rapport mondial sur le développement humain et l'indice de développement humain (IDH), qui combine revenu, santé et instruction.",
+   "idees": [
+    "Le développement comme expansion des libertés réelles",
+    "Les capabilités : ce qu'une personne peut faire et être",
+    "L'IDH : revenu, espérance de vie et instruction",
+    "Les famines viennent moins du manque de nourriture que de la perte des moyens d'y accéder (Sen, 1981)"
+   ],
+   "influences": [
+    "liberalisme-egalitaire",
+    "pionniers-developpement"
+   ],
+   "oppositions": [],
+   "wiki": "Approche par les capabilités"
+  },
+  {
+   "id": "microcredit",
+   "nom": "Microcrédit et microfinance",
+   "famille": "eco-developpement",
+   "domaines": [
+    "economie"
+   ],
+   "debut": 1976,
+   "debutApprox": false,
+   "fin": null,
+   "finApprox": false,
+   "lieux": [
+    {
+     "ville": "Chittagong",
+     "pays": "Bangladesh",
+     "lat": 22.357,
+     "lon": 91.783
+    },
+    {
+     "ville": "Dacca",
+     "pays": "Bangladesh",
+     "lat": 23.81,
+     "lon": 90.413
+    }
+   ],
+   "resume": "En 1976, l'économiste Muhammad Yunus prête de petites sommes, sans garantie, à des femmes pauvres du village de Jobra, près de l'université de Chittagong ; les prêts sont remboursés grâce à des groupes d'emprunteuses solidaires. La Grameen Bank, la « banque des villages », devient une banque en 1983 et le modèle gagne le monde entier. Ses effets réels sur la pauvreté restent discutés.",
+   "idees": [
+    "Le crédit, un droit pour les pauvres",
+    "Des groupes d'emprunteurs solidaires à la place des garanties",
+    "Prêter d'abord aux femmes",
+    "L'entreprise sociale, qui sert un but plutôt que le profit"
+   ],
+   "influences": [],
+   "oppositions": [],
+   "wiki": "Microcrédit"
   }
  ],
  "personnes": [
@@ -2896,6 +3339,326 @@
     "frantz-fanon"
    ],
    "resume": "Sociologue ; analyse des systèmes-monde."
+  },
+  {
+   "id": "kautilya",
+   "nom": "Kautilya (Chanakya)",
+   "naissance": -375,
+   "naissanceApprox": true,
+   "mort": -283,
+   "mortApprox": true,
+   "pays": "Inde",
+   "courants": [
+    "arthashastra",
+    "empire-maurya"
+   ],
+   "resume": "Brahmane, conseiller de Chandragupta Maurya selon la tradition ; l'attribution de l'Arthashastra à sa seule main est discutée."
+  },
+  {
+   "id": "guan-zhong",
+   "nom": "Guan Zhong",
+   "naissance": -720,
+   "naissanceApprox": true,
+   "mort": -645,
+   "pays": "Chine",
+   "courants": [
+    "pensee-economique-chinoise"
+   ],
+   "resume": "Ministre du duc Huan de Qi ; la tradition lui prête le Guanzi, compilé bien après sa mort."
+  },
+  {
+   "id": "sang-hongyang",
+   "nom": "Sang Hongyang",
+   "naissance": -152,
+   "mort": -80,
+   "pays": "Chine",
+   "courants": [
+    "pensee-economique-chinoise",
+    "han"
+   ],
+   "resume": "Fils de marchand devenu grand argentier de l'empereur Wu ; crée les monopoles du sel et du fer et l'achat public des grains ; exécuté en 80 av. J.-C.",
+   "influences": [
+    "shang-yang"
+   ]
+  },
+  {
+   "id": "wang-anshi",
+   "nom": "Wang Anshi",
+   "naissance": 1021,
+   "mort": 1086,
+   "pays": "Chine",
+   "courants": [
+    "pensee-economique-chinoise",
+    "song"
+   ],
+   "resume": "Chancelier des Song et poète ; ses « nouvelles lois » (1069-1085) prêtent aux paysans, remplacent la corvée par un impôt et font intervenir l'État sur les marchés."
+  },
+  {
+   "id": "abou-youssouf",
+   "nom": "Abou Youssouf",
+   "naissance": 731,
+   "mort": 798,
+   "pays": "Irak",
+   "courants": [
+    "pensee-economique-islamique",
+    "abbassides"
+   ],
+   "resume": "Disciple d'Abou Hanifa, grand cadi de Bagdad sous Haroun al-Rachid ; son Livre de l'impôt foncier fonde la fiscalité islamique."
+  },
+  {
+   "id": "ibn-taymiyya",
+   "nom": "Ibn Taymiyya",
+   "naissance": 1263,
+   "mort": 1328,
+   "pays": "Turquie",
+   "courants": [
+    "pensee-economique-islamique",
+    "mamelouks"
+   ],
+   "resume": "Théologien hanbalite de Damas ; dans son traité sur l'inspection des marchés (hisba), il laisse les prix suivre l'offre et la demande et ne permet de les fixer qu'en cas d'abus."
+  },
+  {
+   "id": "ibn-khaldoun",
+   "nom": "Ibn Khaldoun",
+   "naissance": 1332,
+   "mort": 1406,
+   "pays": "Tunisie",
+   "courants": [
+    "pensee-economique-islamique",
+    "mamelouks"
+   ],
+   "resume": "Historien et juriste né à Tunis, mort cadi au Caire ; la Muqaddima, introduction à son histoire universelle, étudie l'essor et le déclin des dynasties, le travail, les prix et l'impôt."
+  },
+  {
+   "id": "al-maqrizi",
+   "nom": "Al-Maqrizi",
+   "naissance": 1364,
+   "mort": 1442,
+   "pays": "Égypte",
+   "courants": [
+    "pensee-economique-islamique",
+    "mamelouks"
+   ],
+   "resume": "Historien du Caire mamelouk, élève d'Ibn Khaldoun ; il impute la crise de 1403-1406 à la mauvaise administration et à l'excès de monnaie de cuivre.",
+   "influences": [
+    "ibn-khaldoun"
+   ]
+  },
+  {
+   "id": "pierre-de-jean-olivi",
+   "nom": "Pierre de Jean Olivi",
+   "naissance": 1248,
+   "mort": 1298,
+   "pays": "France",
+   "courants": [
+    "scolastique-economique"
+   ],
+   "resume": "Franciscain languedocien ; son Traité des contrats analyse la valeur, le prix et le capital marchand avec une finesse rare pour son temps.",
+   "influences": [
+    "thomas-d-aquin"
+   ]
+  },
+  {
+   "id": "nicole-oresme",
+   "nom": "Nicole Oresme",
+   "naissance": 1320,
+   "naissanceApprox": true,
+   "mort": 1382,
+   "pays": "France",
+   "courants": [
+    "scolastique-economique"
+   ],
+   "resume": "Maître parisien, conseiller de Charles V, puis évêque de Lisieux ; traduit Aristote en français et écrit le premier traité consacré à la monnaie.",
+   "influences": [
+    "jean-buridan",
+    "aristote"
+   ]
+  },
+  {
+   "id": "bernardin-de-sienne",
+   "nom": "Bernardin de Sienne",
+   "naissance": 1380,
+   "mort": 1444,
+   "pays": "Italie",
+   "courants": [
+    "scolastique-economique"
+   ],
+   "resume": "Prédicateur franciscain ; ses sermons sur les contrats et l'usure reprennent, sans le citer, l'analyse d'Olivi.",
+   "influences": [
+    "pierre-de-jean-olivi"
+   ]
+  },
+  {
+   "id": "paul-rosenstein-rodan",
+   "nom": "Paul Rosenstein-Rodan",
+   "naissance": 1902,
+   "mort": 1985,
+   "pays": "Pologne",
+   "courants": [
+    "pionniers-developpement"
+   ],
+   "resume": "Économiste formé à Vienne ; son article de 1943 sur l'industrialisation de l'Europe de l'Est fonde la théorie de la grande poussée ; il conseille ensuite la Banque mondiale."
+  },
+  {
+   "id": "ragnar-nurkse",
+   "nom": "Ragnar Nurkse",
+   "naissance": 1907,
+   "mort": 1959,
+   "pays": "Estonie",
+   "courants": [
+    "pionniers-developpement"
+   ],
+   "resume": "Économiste estonien de la Société des Nations puis de l'université Columbia ; décrit le cercle vicieux de la pauvreté."
+  },
+  {
+   "id": "arthur-lewis",
+   "nom": "Arthur Lewis",
+   "naissance": 1915,
+   "mort": 1991,
+   "pays": "Sainte-Lucie",
+   "courants": [
+    "pionniers-developpement"
+   ],
+   "resume": "Né à Sainte-Lucie, premier Noir titulaire d'une chaire dans une université britannique ; prix Nobel d'économie 1979 avec Theodore Schultz."
+  },
+  {
+   "id": "albert-hirschman",
+   "nom": "Albert Hirschman",
+   "naissance": 1915,
+   "mort": 2012,
+   "pays": "Allemagne",
+   "courants": [
+    "pionniers-developpement"
+   ],
+   "resume": "Né à Berlin, il fuit le nazisme, aide des réfugiés à quitter Marseille, puis conseille la Colombie ; théoricien du développement « déséquilibré » et de l'alternative entre défection et prise de parole.",
+   "influences": [
+    "paul-rosenstein-rodan"
+   ]
+  },
+  {
+   "id": "jc-kumarappa",
+   "nom": "J. C. Kumarappa",
+   "naissance": 1892,
+   "mort": 1960,
+   "pays": "Inde",
+   "courants": [
+    "economie-gandhienne"
+   ],
+   "resume": "Expert-comptable formé à Londres et à New York, rallié à Gandhi en 1929 ; organise les industries de village et défend une économie fondée sur l'agriculture et l'artisanat.",
+   "influences": [
+    "gandhi"
+   ]
+  },
+  {
+   "id": "ef-schumacher",
+   "nom": "E. F. Schumacher",
+   "naissance": 1911,
+   "mort": 1977,
+   "pays": "Allemagne",
+   "courants": [
+    "economie-gandhienne",
+    "economie-ecologique"
+   ],
+   "resume": "Économiste allemand établi en Angleterre, conseiller du Charbonnage britannique ; son « économie bouddhiste » et Small is beautiful défendent des techniques à taille humaine.",
+   "influences": [
+    "jc-kumarappa",
+    "gandhi",
+    "john-maynard-keynes"
+   ]
+  },
+  {
+   "id": "kaname-akamatsu",
+   "nom": "Kaname Akamatsu",
+   "naissance": 1896,
+   "mort": 1974,
+   "pays": "Japon",
+   "courants": [
+    "etat-developpeur"
+   ],
+   "resume": "Économiste de Nagoya puis de l'université Hitotsubashi ; formule en 1935 le modèle du « vol d'oies sauvages ».",
+   "influences": [
+    "friedrich-list"
+   ]
+  },
+  {
+   "id": "chalmers-johnson",
+   "nom": "Chalmers Johnson",
+   "naissance": 1931,
+   "mort": 2010,
+   "pays": "États-Unis",
+   "courants": [
+    "etat-developpeur"
+   ],
+   "resume": "Politologue américain spécialiste du Japon ; son livre sur le MITI (1982) définit l'« État développeur »."
+  },
+  {
+   "id": "alice-amsden",
+   "nom": "Alice Amsden",
+   "naissance": 1943,
+   "mort": 2012,
+   "pays": "États-Unis",
+   "courants": [
+    "etat-developpeur"
+   ],
+   "resume": "Économiste du MIT ; montre comment la Corée du Sud s'est industrialisée en « faussant les prix » à dessein.",
+   "influences": [
+    "chalmers-johnson"
+   ]
+  },
+  {
+   "id": "ha-joon-chang",
+   "nom": "Ha-Joon Chang",
+   "naissance": 1963,
+   "mort": null,
+   "pays": "Corée du Sud",
+   "courants": [
+    "etat-developpeur"
+   ],
+   "resume": "Économiste coréen, à Cambridge puis à Londres ; critique les politiques de libre-échange imposées aux pays pauvres.",
+   "influences": [
+    "friedrich-list",
+    "alice-amsden"
+   ]
+  },
+  {
+   "id": "julius-nyerere",
+   "nom": "Julius Nyerere",
+   "naissance": 1922,
+   "mort": 1999,
+   "pays": "Tanzanie",
+   "courants": [
+    "ujamaa",
+    "anticolonialisme"
+   ],
+   "resume": "Instituteur, surnommé Mwalimu (« le maître ») ; dirige le Tanganyika indépendant dès 1961, puis la Tanzanie jusqu'en 1985 ; père de l'ujamaa.",
+   "influences": [
+    "gandhi"
+   ]
+  },
+  {
+   "id": "mahbub-ul-haq",
+   "nom": "Mahbub ul Haq",
+   "naissance": 1934,
+   "mort": 1998,
+   "pays": "Pakistan",
+   "courants": [
+    "developpement-humain"
+   ],
+   "resume": "Économiste pakistanais, ministre des Finances, puis conseiller au PNUD ; crée en 1990 le Rapport mondial sur le développement humain et l'IDH.",
+   "influences": [
+    "amartya-sen"
+   ]
+  },
+  {
+   "id": "muhammad-yunus",
+   "nom": "Muhammad Yunus",
+   "naissance": 1940,
+   "mort": null,
+   "pays": "Bangladesh",
+   "courants": [
+    "microcredit"
+   ],
+   "resume": "Économiste formé aux États-Unis ; fonde la Grameen Bank, prix Nobel de la paix 2006 avec elle ; prend en 2024 la tête du gouvernement intérimaire du Bangladesh."
   }
  ],
  "oeuvres": [
@@ -4227,6 +4990,321 @@
     "economie-comportementale"
    ],
    "note": "Avec le juriste Cass Sunstein."
+  },
+  {
+   "id": "xenophon-economique",
+   "titre": "Économique",
+   "titreOriginal": "Oikonomikos",
+   "annee": -362,
+   "anneeApprox": true,
+   "auteurs": [
+    "xenophon"
+   ],
+   "courants": [
+    "oikonomia-grecque"
+   ],
+   "note": "Dialogue sur la gestion d'un domaine ; il a donné son nom à l'économie."
+  },
+  {
+   "id": "arthashastra-traite",
+   "titre": "Arthashastra",
+   "titreOriginal": "Arthaśāstra",
+   "annee": -300,
+   "anneeApprox": true,
+   "auteurs": [
+    "kautilya"
+   ],
+   "courants": [
+    "arthashastra"
+   ],
+   "note": "Traité de gouvernement et d'économie en quinze livres ; sa rédaction s'étale sur plusieurs siècles."
+  },
+  {
+   "id": "guanzi",
+   "titre": "Guanzi",
+   "annee": -300,
+   "anneeApprox": true,
+   "auteurs": [],
+   "attribution": "Placé sous le nom de Guan Zhong",
+   "courants": [
+    "pensee-economique-chinoise"
+   ],
+   "note": "Recueil de textes politiques et économiques de l'État de Qi, mis en forme vers 26 av. J.-C."
+  },
+  {
+   "id": "dispute-sel-fer",
+   "titre": "Discussions sur le sel et le fer",
+   "titreOriginal": "Yantie lun",
+   "annee": -60,
+   "anneeApprox": true,
+   "auteurs": [],
+   "attribution": "Huan Kuan",
+   "courants": [
+    "pensee-economique-chinoise",
+    "han"
+   ],
+   "note": "Compte rendu du débat de 81 av. J.-C. entre les ministres et les lettrés confucéens."
+  },
+  {
+   "id": "kitab-al-kharaj",
+   "titre": "Le Livre de l'impôt foncier",
+   "titreOriginal": "Kitāb al-kharāj",
+   "annee": 790,
+   "anneeApprox": true,
+   "auteurs": [
+    "abou-youssouf"
+   ],
+   "courants": [
+    "pensee-economique-islamique"
+   ],
+   "note": "Écrit pour le calife Haroun al-Rachid : comment lever un impôt juste sur les terres."
+  },
+  {
+   "id": "muqaddima",
+   "titre": "Muqaddima",
+   "titreOriginal": "al-Muqaddima",
+   "annee": 1377,
+   "auteurs": [
+    "ibn-khaldoun"
+   ],
+   "courants": [
+    "pensee-economique-islamique"
+   ],
+   "note": "Introduction à l'histoire universelle d'Ibn Khaldoun ; souvent lue comme un précurseur de la sociologie et de l'économie."
+  },
+  {
+   "id": "maqrizi-famines",
+   "titre": "Le Traité des famines",
+   "titreOriginal": "Ighāthat al-umma bi-kashf al-ghumma",
+   "annee": 1405,
+   "auteurs": [
+    "al-maqrizi"
+   ],
+   "courants": [
+    "pensee-economique-islamique"
+   ],
+   "note": "Histoire des disettes d'Égypte et diagnostic de la crise monétaire de son temps."
+  },
+  {
+   "id": "olivi-contrats",
+   "titre": "Traité des contrats",
+   "titreOriginal": "Tractatus de contractibus",
+   "annee": 1295,
+   "anneeApprox": true,
+   "auteurs": [
+    "pierre-de-jean-olivi"
+   ],
+   "courants": [
+    "scolastique-economique"
+   ],
+   "note": "Achats, ventes, usure et restitutions : une théorie de la valeur fondée sur l'utilité et la rareté."
+  },
+  {
+   "id": "oresme-monnaies",
+   "titre": "Traité des monnaies",
+   "titreOriginal": "De moneta",
+   "annee": 1360,
+   "anneeApprox": true,
+   "auteurs": [
+    "nicole-oresme"
+   ],
+   "courants": [
+    "scolastique-economique"
+   ],
+   "note": "Premier traité consacré à la monnaie : le prince n'en est pas le propriétaire et ne doit pas l'altérer."
+  },
+  {
+   "id": "rosenstein-industrialisation",
+   "titre": "Problèmes d'industrialisation de l'Europe de l'Est et du Sud-Est",
+   "titreOriginal": "Problems of Industrialisation of Eastern and South-Eastern Europe",
+   "annee": 1943,
+   "auteurs": [
+    "paul-rosenstein-rodan"
+   ],
+   "courants": [
+    "pionniers-developpement"
+   ],
+   "note": "L'article fondateur de la « grande poussée »."
+  },
+  {
+   "id": "nurkse-capital",
+   "titre": "Les Problèmes de la formation du capital dans les pays sous-développés",
+   "titreOriginal": "Problems of Capital Formation in Underdeveloped Countries",
+   "annee": 1953,
+   "auteurs": [
+    "ragnar-nurkse"
+   ],
+   "courants": [
+    "pionniers-developpement"
+   ],
+   "note": "Le cercle vicieux de la pauvreté et la croissance équilibrée."
+  },
+  {
+   "id": "lewis-offre-illimitee",
+   "titre": "Le Développement économique avec une offre illimitée de travail",
+   "titreOriginal": "Economic Development with Unlimited Supplies of Labour",
+   "annee": 1954,
+   "auteurs": [
+    "arthur-lewis"
+   ],
+   "courants": [
+    "pionniers-developpement"
+   ],
+   "note": "Le modèle de l'économie duale."
+  },
+  {
+   "id": "hirschman-strategie",
+   "titre": "Stratégie du développement économique",
+   "titreOriginal": "The Strategy of Economic Development",
+   "annee": 1958,
+   "auteurs": [
+    "albert-hirschman"
+   ],
+   "courants": [
+    "pionniers-developpement"
+   ],
+   "note": "Plaidoyer pour une croissance déséquilibrée, par effets d'entraînement."
+  },
+  {
+   "id": "kumarappa-permanence",
+   "titre": "L'Économie de la permanence",
+   "titreOriginal": "Economy of Permanence",
+   "annee": 1945,
+   "auteurs": [
+    "jc-kumarappa"
+   ],
+   "courants": [
+    "economie-gandhienne"
+   ],
+   "note": "Écrit en prison : une économie qui imite les cycles de la nature."
+  },
+  {
+   "id": "schumacher-small",
+   "titre": "Small is beautiful",
+   "titreOriginal": "Small Is Beautiful: A Study of Economics as if People Mattered",
+   "annee": 1973,
+   "auteurs": [
+    "ef-schumacher"
+   ],
+   "courants": [
+    "economie-gandhienne",
+    "economie-ecologique"
+   ],
+   "note": "« Une société à la mesure de l'homme » : des techniques simples et locales."
+  },
+  {
+   "id": "johnson-miti",
+   "titre": "Le MITI et le miracle japonais",
+   "titreOriginal": "MITI and the Japanese Miracle",
+   "annee": 1982,
+   "auteurs": [
+    "chalmers-johnson"
+   ],
+   "courants": [
+    "etat-developpeur"
+   ],
+   "note": "Comment le ministère du Commerce international et de l'Industrie a guidé la croissance japonaise."
+  },
+  {
+   "id": "amsden-geant",
+   "titre": "Le Prochain Géant de l'Asie",
+   "titreOriginal": "Asia's Next Giant",
+   "annee": 1989,
+   "auteurs": [
+    "alice-amsden"
+   ],
+   "courants": [
+    "etat-developpeur"
+   ],
+   "note": "L'industrialisation tardive de la Corée du Sud."
+  },
+  {
+   "id": "chang-echelle",
+   "titre": "Du protectionnisme au libre-échangisme, une conversion opportuniste",
+   "titreOriginal": "Kicking Away the Ladder",
+   "annee": 2002,
+   "auteurs": [
+    "ha-joon-chang"
+   ],
+   "courants": [
+    "etat-developpeur"
+   ],
+   "note": "Les pays riches se sont développés en protégeant leurs industries, puis ont « retiré l'échelle »."
+  },
+  {
+   "id": "nyerere-ujamaa",
+   "titre": "Ujamaa, fondement du socialisme africain",
+   "titreOriginal": "Ujamaa: The Basis of African Socialism",
+   "annee": 1962,
+   "auteurs": [
+    "julius-nyerere"
+   ],
+   "courants": [
+    "ujamaa"
+   ],
+   "note": "Le texte qui définit le socialisme villageois tanzanien."
+  },
+  {
+   "id": "declaration-arusha",
+   "titre": "Déclaration d'Arusha",
+   "annee": 1967,
+   "auteurs": [
+    "julius-nyerere"
+   ],
+   "courants": [
+    "ujamaa"
+   ],
+   "note": "Programme du parti au pouvoir : nationalisations et développement par ses propres forces."
+  },
+  {
+   "id": "sen-pauvrete-famines",
+   "titre": "Pauvreté et famines",
+   "titreOriginal": "Poverty and Famines",
+   "annee": 1981,
+   "auteurs": [
+    "amartya-sen"
+   ],
+   "courants": [
+    "developpement-humain"
+   ],
+   "note": "Les famines, dont celle du Bengale en 1943, s'expliquent par l'effondrement des droits d'accès à la nourriture."
+  },
+  {
+   "id": "rapport-developpement-humain",
+   "titre": "Rapport mondial sur le développement humain",
+   "annee": 1990,
+   "auteurs": [
+    "mahbub-ul-haq"
+   ],
+   "courants": [
+    "developpement-humain"
+   ],
+   "note": "Publié chaque année par le PNUD depuis 1990 ; introduit l'IDH."
+  },
+  {
+   "id": "sen-developpement-liberte",
+   "titre": "Un nouveau modèle économique : développement, justice, liberté",
+   "titreOriginal": "Development as Freedom",
+   "annee": 1999,
+   "auteurs": [
+    "amartya-sen"
+   ],
+   "courants": [
+    "developpement-humain"
+   ],
+   "note": "Le développement comme expansion des libertés."
+  },
+  {
+   "id": "yunus-monde-sans-pauvrete",
+   "titre": "Vers un monde sans pauvreté",
+   "annee": 1997,
+   "auteurs": [
+    "muhammad-yunus"
+   ],
+   "courants": [
+    "microcredit"
+   ],
+   "note": "Autobiographie et histoire de la Grameen Bank."
   }
  ],
  "evenements": [
@@ -4584,6 +5662,69 @@
    "domaine": "societe",
    "lieu": "Monde",
    "description": "Confinements, plans de soutien massifs, puis retour de l'inflation en 2021–2022."
+  },
+  {
+   "id": "debat-sel-fer",
+   "titre": "Débat sur le sel et le fer",
+   "debut": -81,
+   "fin": null,
+   "domaine": "economie",
+   "lieu": "Xi'an (Chine)",
+   "description": "À la cour des Han, à Chang'an, des lettrés confucéens réclament la fin des monopoles d'État ; les ministres, menés par Sang Hongyang, les défendent. Seul le monopole de l'alcool est aboli."
+  },
+  {
+   "id": "reformes-wang-anshi",
+   "titre": "Nouvelles lois de Wang Anshi",
+   "debut": 1069,
+   "fin": 1085,
+   "domaine": "economie",
+   "lieu": "Kaifeng (Chine)",
+   "description": "Le chancelier des Song réforme l'impôt, prête aux paysans à la soudure et fait intervenir l'État sur les marchés. Combattues par Sima Guang, ses lois sont abolies à la mort de l'empereur Shenzong."
+  },
+  {
+   "id": "creation-miti",
+   "titre": "Création du MITI",
+   "debut": 1949,
+   "fin": null,
+   "domaine": "economie",
+   "lieu": "Tokyo (Japon)",
+   "description": "Le Japon crée le ministère du Commerce international et de l'Industrie, qui guidera l'industrialisation par le crédit, les licences et les quotas d'importation."
+  },
+  {
+   "id": "creation-cnuced",
+   "titre": "Création de la CNUCED",
+   "debut": 1964,
+   "fin": null,
+   "domaine": "economie",
+   "lieu": "Genève (Suisse)",
+   "description": "La Conférence des Nations unies sur le commerce et le développement se réunit à Genève, avec Raúl Prebisch pour secrétaire général ; les pays du Sud y forment le Groupe des 77."
+  },
+  {
+   "id": "villagisation-tanzanie",
+   "titre": "Villagisation en Tanzanie",
+   "debut": 1973,
+   "fin": 1976,
+   "domaine": "economie",
+   "lieu": "Dodoma (Tanzanie)",
+   "description": "Des millions de paysans sont regroupés, souvent par la force, dans des villages ujamaa ; la production agricole recule."
+  },
+  {
+   "id": "nouvel-ordre-economique",
+   "titre": "Appel à un nouvel ordre économique international",
+   "debut": 1974,
+   "fin": null,
+   "domaine": "economie",
+   "lieu": "New York (États-Unis)",
+   "description": "L'Assemblée générale de l'ONU réclame des prix plus justes pour les matières premières, la souveraineté des États sur leurs ressources et un meilleur accès aux techniques."
+  },
+  {
+   "id": "fondation-grameen",
+   "titre": "Fondation de la Grameen Bank",
+   "debut": 1983,
+   "fin": null,
+   "domaine": "economie",
+   "lieu": "Dacca (Bangladesh)",
+   "description": "L'expérience de microcrédit de Muhammad Yunus devient une banque à part entière, détenue en grande partie par ses emprunteuses."
   }
  ]
 }
