@@ -1838,7 +1838,8 @@
    "nom": "Arthashastra (Inde ancienne)",
    "famille": "eco-anciennes",
    "domaines": [
-    "economie"
+    "economie",
+    "politique"
    ],
    "debut": -300,
    "debutApprox": true,
@@ -1878,6 +1879,9 @@
      "texte": "Thomas R. Trautmann, The Structure and Composition of the Kauṭilīya Arthaśāstra, thèse, SOAS, 1968 (en anglais)",
      "url": "https://eprints.soas.ac.uk/29462"
     }
+   ],
+   "autresFamilles": [
+    "pol-traditions"
    ]
   },
   {
@@ -2157,7 +2161,8 @@
    ],
    "debat": "Programme sérieux ou rêve du passé ? Socialistes et marxistes l'ont jugée tournée vers un village idéal, et l'Inde indépendante a choisi l'industrie lourde. Des historiens la relisent aujourd'hui comme une pensée de l'autonomie et de la nature.",
    "influences": [
-    "anticolonialisme"
+    "anticolonialisme",
+    "satyagraha"
    ],
    "oppositions": [],
    "wiki": "Swadeshi",
@@ -2166,7 +2171,8 @@
    ],
    "raisons": {
     "anticolonialisme": "Le rouet et le village sont les armes économiques de la lutte pour l'indépendance.",
-    "inde-britannique": "Gandhi oppose le rouet et le tissu fait au village aux cotonnades venues d'Angleterre."
+    "inde-britannique": "Gandhi oppose le rouet et le tissu fait au village aux cotonnades venues d'Angleterre.",
+    "satyagraha": "Le rouet fait partie de la lutte non violente de Gandhi."
    },
    "sources": [
     {
@@ -2236,7 +2242,8 @@
    "nom": "Socialisme africain (ujamaa)",
    "famille": "eco-developpement",
    "domaines": [
-    "economie"
+    "economie",
+    "politique"
    ],
    "debut": 1962,
    "debutApprox": false,
@@ -2290,6 +2297,9 @@
      "texte": "James C. Scott, L'Œil de l'État. Moderniser, uniformiser, détruire, La Découverte, 2021 (édition anglaise de 1998)",
      "url": "https://legrandcontinent.eu/fr/2021/01/30/loeil-de-james-scott/"
     }
+   ],
+   "autresFamilles": [
+    "pol-socialismes"
    ]
   },
   {
@@ -5880,7 +5890,8 @@
     },
     {
      "debut": 1964,
-     "texte": "Contraint à l'exil par le coup d'État militaire, enseigne à Paris"
+     "texte": "Contraint à l'exil par le coup d'État militaire, enseigne à Paris",
+     "evenement": "coup-etat-bresil"
     },
     {
      "debut": 1986,
@@ -6062,7 +6073,8 @@
     },
     {
      "debut": 1973,
-     "texte": "Fuit le Chili après le coup d'État de Pinochet"
+     "texte": "Fuit le Chili après le coup d'État de Pinochet",
+     "evenement": "coup-etat-chili"
     },
     {
      "debut": 1998,
@@ -6122,7 +6134,8 @@
    "moments": [
     {
      "debut": 1964,
-     "texte": "S'exile au Chili après le coup d'État militaire"
+     "texte": "S'exile au Chili après le coup d'État militaire",
+     "evenement": "coup-etat-bresil"
     },
     {
      "debut": 1969,
@@ -6311,7 +6324,8 @@
    "pays": "Turquie",
    "courants": [
     "pensee-economique-islamique",
-    "mamelouks"
+    "mamelouks",
+    "califat-sunnite"
    ],
    "resume": "Théologien hanbalite de Damas ; dans son traité sur l'inspection des marchés (hisba), il laisse les prix suivre l'offre et la demande et ne permet de les fixer qu'en cas d'abus.",
    "moments": [
@@ -6341,7 +6355,8 @@
    "pays": "Tunisie",
    "courants": [
     "pensee-economique-islamique",
-    "mamelouks"
+    "mamelouks",
+    "califat-sunnite"
    ],
    "resume": "Historien et juriste né à Tunis, mort cadi au Caire ; la Muqaddima, introduction à son histoire universelle, étudie l'essor et le déclin des dynasties, le travail, les prix et l'impôt.",
    "moments": [
@@ -6657,7 +6672,8 @@
     },
     {
      "debut": 1942,
-     "texte": "Emprisonné pendant le mouvement « Quit India »"
+     "texte": "Emprisonné pendant le mouvement « Quit India »",
+     "evenement": "quit-india"
     }
    ]
   },
@@ -6738,7 +6754,8 @@
    "moments": [
     {
      "debut": 1953,
-     "texte": "Officier de marine, découvre le Japon pendant la guerre de Corée"
+     "texte": "Officier de marine, découvre le Japon pendant la guerre de Corée",
+     "evenement": "guerre-coree"
     },
     {
      "debut": 1962,
@@ -8339,7 +8356,8 @@
     "ibn-khaldoun"
    ],
    "courants": [
-    "pensee-economique-islamique"
+    "pensee-economique-islamique",
+    "califat-sunnite"
    ],
    "note": "Introduction à l'histoire universelle d'Ibn Khaldoun ; souvent lue comme un précurseur de la sociologie et de l'économie."
   },

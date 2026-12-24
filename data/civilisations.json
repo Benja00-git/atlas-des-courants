@@ -8184,7 +8184,8 @@
    "mort": 634,
    "pays": "Arabie saoudite",
    "courants": [
-    "premiers-califes"
+    "premiers-califes",
+    "califat-sunnite"
    ],
    "resume": "Compagnon et beau-père de Mahomet, premier calife ; il soumet les tribus révoltées et lance les conquêtes.",
    "naissanceApprox": true,
@@ -8211,7 +8212,8 @@
    "mort": 644,
    "pays": "Arabie saoudite",
    "courants": [
-    "premiers-califes"
+    "premiers-califes",
+    "califat-sunnite"
    ],
    "resume": "Deuxième calife, sous qui les Arabes conquièrent la Syrie, l’Égypte et la Perse ; il fixe le calendrier de l’Hégire.",
    "naissanceApprox": true,
@@ -8244,7 +8246,8 @@
    "mort": 661,
    "pays": "Arabie saoudite",
    "courants": [
-    "premiers-califes"
+    "premiers-califes",
+    "imamat-chiite"
    ],
    "resume": "Cousin et gendre de Mahomet, quatrième calife ; assassiné en 661. Les chiites voient en lui le premier imam.",
    "naissanceApprox": true,
@@ -8273,7 +8276,8 @@
    "mort": 680,
    "pays": "Arabie saoudite",
    "courants": [
-    "omeyyades"
+    "omeyyades",
+    "califat-sunnite"
    ],
    "resume": "Gouverneur de Syrie, rival d’Ali, il fonde la dynastie omeyyade et fait de Damas sa capitale.",
    "naissanceApprox": true,
@@ -8459,7 +8463,8 @@
    "mort": 1092,
    "pays": "Iran",
    "courants": [
-    "seldjoukides"
+    "seldjoukides",
+    "miroirs-des-princes"
    ],
    "resume": "Vizir persan des sultans seldjoukides pendant trente ans, fondateur des madrasas Nizamiyya.",
    "moments": [
@@ -8837,7 +8842,8 @@
    "mort": 1524,
    "pays": "Iran",
    "courants": [
-    "safavides"
+    "safavides",
+    "imamat-chiite"
    ],
    "resume": "Fondateur de la dynastie safavide, qui impose le chiisme à l’Iran ; il est battu par les Ottomans à Tchaldiran.",
    "moments": [
@@ -9093,7 +9099,8 @@
    "mort": -232,
    "pays": "Inde",
    "courants": [
-    "empire-maurya"
+    "empire-maurya",
+    "royaute-bouddhique"
    ],
    "resume": "Empereur maurya qui, après la conquête sanglante du Kalinga, adopte le bouddhisme et fait graver ses édits de tolérance dans tout l’empire.",
    "naissanceApprox": true,
@@ -9892,7 +9899,8 @@
    "mort": 1908,
    "pays": "Chine",
    "courants": [
-    "qing"
+    "qing",
+    "reformes-qing"
    ],
    "resume": "Impératrice douairière qui domine la cour Qing pendant près d’un demi-siècle et s’oppose aux réformes.",
    "moments": [
@@ -9906,7 +9914,8 @@
     },
     {
      "debut": 1898,
-     "texte": "Met fin à la réforme des Cent Jours"
+     "texte": "Met fin à la réforme des Cent Jours",
+     "evenement": "reforme-cent-jours"
     },
     {
      "debut": 1900,
@@ -10103,7 +10112,8 @@
     },
     {
      "debut": 1895,
-     "texte": "Victoire sur la Chine"
+     "texte": "Victoire sur la Chine",
+     "evenement": "guerre-sino-japonaise-1894"
     },
     {
      "debut": 1905,
@@ -10118,7 +10128,8 @@
    "mort": 1909,
    "pays": "Japon",
    "courants": [
-    "japon-imperial"
+    "japon-imperial",
+    "lumieres-meiji"
    ],
    "resume": "Premier Premier ministre du Japon, rédacteur de la constitution de 1889 ; assassiné par un nationaliste coréen.",
    "moments": [
@@ -10132,7 +10143,8 @@
     },
     {
      "debut": 1895,
-     "texte": "Négocie la paix avec la Chine"
+     "texte": "Négocie la paix avec la Chine",
+     "evenement": "guerre-sino-japonaise-1894"
     },
     {
      "debut": 1905,
@@ -10228,7 +10240,8 @@
    "mort": 1218,
    "pays": "Cambodge",
    "courants": [
-    "khmers"
+    "khmers",
+    "royaute-bouddhique"
    ],
    "resume": "Roi bouddhiste qui chasse les Chams d’Angkor, fait bâtir le Bayon, des hôpitaux et des routes.",
    "naissanceApprox": true,
@@ -10305,7 +10318,8 @@
    "mort": 1255,
    "pays": "Mali",
    "courants": [
-    "empire-mali"
+    "empire-mali",
+    "charte-du-mande"
    ],
    "resume": "Fondateur de l’Empire du Mali après sa victoire sur le roi sosso Soumaoro Kanté ; héros de l’épopée transmise par les griots.",
    "naissanceApprox": true,
@@ -10501,7 +10515,8 @@
    "mort": 1975,
    "pays": "Éthiopie",
    "courants": [
-    "ethiopie-salomonide"
+    "ethiopie-salomonide",
+    "panafricanisme"
    ],
    "resume": "Dernier empereur d’Éthiopie (1930-1974), qui plaide devant la Société des Nations contre l’invasion italienne de 1935.",
    "influences": [
@@ -10530,7 +10545,8 @@
     },
     {
      "debut": 1963,
-     "texte": "Accueille la fondation de l’Organisation de l’unité africaine"
+     "texte": "Accueille la fondation de l’Organisation de l’unité africaine",
+     "evenement": "creation-oua"
     },
     {
      "debut": 1974,
@@ -11506,7 +11522,8 @@
     "nizam-al-mulk"
    ],
    "courants": [
-    "seldjoukides"
+    "seldjoukides",
+    "miroirs-des-princes"
    ],
    "note": "Miroir des princes écrit pour le sultan Malik Shah : conseils de justice et d’administration.",
    "titreOriginal": "Siyāsat-nāma",
@@ -11650,7 +11667,8 @@
     "ashoka"
    ],
    "courants": [
-    "empire-maurya"
+    "empire-maurya",
+    "royaute-bouddhique"
    ],
    "note": "Inscriptions gravées sur des rochers et des piliers dans tout l’empire, où Ashoka prône le respect de la vie et la tolérance.",
    "anneeApprox": true,
@@ -11693,7 +11711,8 @@
    "annee": 500,
    "auteurs": [],
    "courants": [
-    "anuradhapura"
+    "anuradhapura",
+    "royaute-bouddhique"
    ],
    "note": "Grande chronique en pali des rois de Ceylan et du bouddhisme dans l’île.",
    "anneeApprox": true,
@@ -11869,7 +11888,8 @@
     "ito-hirobumi"
    ],
    "courants": [
-    "japon-imperial"
+    "japon-imperial",
+    "lumieres-meiji"
    ],
    "note": "Première constitution d’Asie de type occidental, inspirée de la Prusse."
   },

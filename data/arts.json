@@ -1961,7 +1961,8 @@
    "influences": [
     "haute-renaissance",
     "marxisme",
-    "azteques"
+    "azteques",
+    "zapatisme"
    ],
    "oppositions": [],
    "wiki": "Muralisme mexicain",
@@ -1971,7 +1972,8 @@
    "raisons": {
     "marxisme": "Rivera et Siqueiros, membres du Parti communiste, peignent la lutte des classes.",
     "azteques": "Rivera peint la capitale aztèque et son marché au Palais national de Mexico (1945).",
-    "etats-unis": "Rivera peint les usines automobiles sur les murs du musée de Detroit (1932-1933)."
+    "etats-unis": "Rivera peint les usines automobiles sur les murs du musée de Detroit (1932-1933).",
+    "zapatisme": "Diego Rivera peint Zapata et ses paysans armés sur ses murs."
    },
    "sources": [
     {
@@ -4695,13 +4697,15 @@
    "influences": [
     "soul-funk",
     "ethiopie-salomonide",
-    "neo-babylonien"
+    "neo-babylonien",
+    "panafricanisme"
    ],
    "oppositions": [],
    "wiki": "Reggae",
    "raisons": {
     "ethiopie-salomonide": "Les rastas voient le Messie dans Haïlé Sélassié, couronné en 1930.",
-    "neo-babylonien": "« Babylone », la ville où les Juifs furent exilés, désigne dans les chansons l'ordre qui opprime."
+    "neo-babylonien": "« Babylone », la ville où les Juifs furent exilés, désigne dans les chansons l'ordre qui opprime.",
+    "panafricanisme": "Le reggae chante Marcus Garvey, prophète du retour en Afrique pour les rastas."
    },
    "sources": [
     {
@@ -10169,7 +10173,8 @@
    "moments": [
     {
      "debut": 1914,
-     "texte": "Combat dans la révolution mexicaine"
+     "texte": "Combat dans la révolution mexicaine",
+     "evenement": "revolution-mexicaine"
     },
     {
      "debut": 1922,

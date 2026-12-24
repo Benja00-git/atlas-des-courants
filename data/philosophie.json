@@ -1422,7 +1422,8 @@
    "nom": "Légisme",
    "famille": "ph-asie",
    "domaines": [
-    "philosophie"
+    "philosophie",
+    "politique"
    ],
    "debut": -360,
    "debutApprox": true,
@@ -1460,6 +1461,9 @@
      "texte": "Stanford Encyclopedia of Philosophy, « Legalism in Chinese Philosophy », par Yuri Pines (en anglais)",
      "url": "https://plato.stanford.edu/entries/chinese-legalism/"
     }
+   ],
+   "autresFamilles": [
+    "pol-traditions"
    ]
   },
   {
@@ -2530,7 +2534,8 @@
    "nom": "Réformisme musulman (Nahda)",
    "famille": "ph-religions",
    "domaines": [
-    "philosophie"
+    "philosophie",
+    "politique"
    ],
    "debut": 1870,
    "debutApprox": true,
@@ -2577,6 +2582,9 @@
      "texte": "Henri Lauzière, « The Construction of Salafiyya: Reconsidering Salafism from the Perspective of Conceptual History », International Journal of Middle East Studies, 2010 (en anglais)",
      "url": "https://www.cambridge.org/core/product/66CCD646C4CF983740ADC9FD6DC354FA/core-reader"
     }
+   ],
+   "autresFamilles": [
+    "pol-islams"
    ]
   },
   {
@@ -4340,14 +4348,16 @@
     "negritude",
     "phenomenologie",
     "marxisme",
-    "anticolonialisme"
+    "anticolonialisme",
+    "panafricanisme"
    ],
    "oppositions": [],
    "wiki": "Philosophie africaine",
    "raisons": {
     "negritude": "Senghor fait de la négritude une pensée ; Paulin Hountondji la critique.",
     "marxisme": "Nkrumah veut unir le matérialisme et les valeurs africaines (Le Consciencisme, 1964).",
-    "anticolonialisme": "Nkrumah, philosophe de formation, est aussi le premier président du Ghana."
+    "anticolonialisme": "Nkrumah, philosophe de formation, est aussi le premier président du Ghana.",
+    "panafricanisme": "Kwame Nkrumah veut donner une philosophie à l’Afrique unie."
    },
    "sources": [
     {
@@ -5596,7 +5606,8 @@
    "pays": "Chine",
    "courants": [
     "confucianisme",
-    "zhou"
+    "zhou",
+    "mandat-du-ciel"
    ],
    "resume": "Maître Kong, lettré de l’État de Lu, éducateur et conseiller sans grand succès politique de son vivant.",
    "moments": [
@@ -5622,7 +5633,8 @@
    "pays": "Chine",
    "courants": [
     "confucianisme",
-    "zhou"
+    "zhou",
+    "mandat-du-ciel"
    ],
    "resume": "Le « second sage » du confucianisme : la nature humaine est bonne.",
    "naissanceApprox": true,
@@ -5668,7 +5680,8 @@
    "mort": -104,
    "pays": "Chine",
    "courants": [
-    "confucianisme"
+    "confucianisme",
+    "mandat-du-ciel"
    ],
    "resume": "Conseiller de l’empereur Han Wudi, artisan du confucianisme d’État.",
    "naissanceApprox": true,
@@ -6520,7 +6533,8 @@
    "pays": "Iran",
    "courants": [
     "kalam",
-    "pensee-economique-islamique"
+    "pensee-economique-islamique",
+    "miroirs-des-princes"
    ],
    "resume": "Théologien qui réfute les philosophes, puis se tourne vers la mystique soufie.",
    "influences": [
@@ -7398,7 +7412,8 @@
    "mort": 1938,
    "pays": "Pakistan",
    "courants": [
-    "reformisme-musulman"
+    "reformisme-musulman",
+    "theorie-deux-nations"
    ],
    "resume": "Poète et philosophe, inspirateur de l’idée du Pakistan.",
    "influences": [
@@ -10186,7 +10201,8 @@
     },
     {
      "debut": 1966,
-     "texte": "Organise un tribunal sur la guerre du Viêt Nam"
+     "texte": "Organise un tribunal sur la guerre du Viêt Nam",
+     "evenement": "guerre-vietnam"
     }
    ]
   },
@@ -11657,7 +11673,8 @@
     },
     {
      "debut": 1964,
-     "texte": "Emprisonné puis exilé par la dictature militaire"
+     "texte": "Emprisonné puis exilé par la dictature militaire",
+     "evenement": "coup-etat-bresil"
     },
     {
      "debut": 1970,
@@ -12293,7 +12310,8 @@
    ],
    "courants": [
     "confucianisme",
-    "zhou"
+    "zhou",
+    "mandat-du-ciel"
    ],
    "note": "Paroles de Confucius recueillies par ses disciples.",
    "titreOriginal": "Lunyu",
@@ -12307,7 +12325,8 @@
     "mencius"
    ],
    "courants": [
-    "confucianisme"
+    "confucianisme",
+    "mandat-du-ciel"
    ],
    "note": "Dialogues de Mencius avec les rois de son temps.",
    "titreOriginal": "Mengzi",
