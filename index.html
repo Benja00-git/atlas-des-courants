@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas des courants</title>
-<meta name="description" content="Frise interactive des courants de pensée économique, politique et philosophique et des mouvements artistiques, et des civilisations du monde entier, avec un graphe des influences, une carte aux frontières de l’époque et un suivi de lecture.">
+<meta name="description" content="Frise interactive des courants de pensée économique, politique et philosophique et des mouvements artistiques, et des civilisations du monde entier, avec la ligne du temps de chaque personne, un graphe des influences, une carte aux frontières de l’époque et un suivi de lecture.">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Atlas des courants">
-<meta property="og:description" content="Frise interactive des courants de pensée économique, politique et philosophique et des mouvements artistiques, et des civilisations du monde entier, avec un graphe des influences, une carte aux frontières de l’époque et un suivi de lecture.">
+<meta property="og:description" content="Frise interactive des courants de pensée économique, politique et philosophique et des mouvements artistiques, et des civilisations du monde entier, avec la ligne du temps de chaque personne, un graphe des influences, une carte aux frontières de l’époque et un suivi de lecture.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg stroke-width='6' stroke-linecap='round'%3E%3Cpath d='M5 8h14' stroke='%232f6fb3'/%3E%3Cpath d='M11 16h16' stroke='%23d1622b'/%3E%3Cpath d='M7 24h11' stroke='%232f8a5b'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -351,6 +351,89 @@ button.tag:hover{border-color:var(--ink)}
 .ll{position:relative;height:12px}
 .ll .bd{position:absolute;top:0;bottom:0;border-radius:2px;background:color-mix(in srgb,var(--c) 20%,transparent)}
 .ll .ln{position:absolute;top:4px;height:4px;border-radius:2px;background:var(--c)}
+/* Ligne du temps d'une personne : un même axe pour ses influences, ses courants, sa vie, son temps et sa descendance, puis le fil daté */
+.vie{margin-top:26px}
+.vieh{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.panel .vieh h3{margin:0}
+.vt{position:relative}
+.vax{position:relative;height:24px;border-bottom:1px solid var(--line)}
+.vax .tick{bottom:3px;font-size:12px}
+.vov{position:absolute;inset:24px 0 0;pointer-events:none}
+.vov .lb{border-color:color-mix(in srgb,var(--ink) 22%,transparent);background:color-mix(in srgb,var(--ink) 5%,transparent)}
+.vl{position:relative}
+.vlt{margin:0;padding:9px 0 1px;color:var(--mute);font-size:12px;font-weight:600;line-height:1.3}
+.vtr{position:relative}
+.vb .lbl{background:none}
+.vb .lbl small{margin:0;color:var(--mute);font-size:12px;font-weight:400;letter-spacing:0;text-transform:none}
+.vb:hover .lbl{text-decoration:none}
+.vb:hover .lbl,.vb:focus-visible .lbl{background:var(--soft)}
+.vfar{display:flex;flex-wrap:wrap;gap:0 14px}
+.vfar.next{justify-content:flex-end}
+.vfar button{display:inline-flex;align-items:center;gap:6px;min-height:26px;padding:3px 0;border:0;background:none;font-size:13px;font-weight:500;text-align:left}
+.vfar button:hover span{text-decoration:underline}
+.vfar small{color:var(--mute);font-size:12px;font-weight:400}
+.vfar.past button::before,.vfar.next button::after{content:"";flex:none;border:5px solid transparent}
+.vfar.past button::before{border-right:7px solid var(--c);border-left:0}
+.vfar.next button::after{border-left:7px solid var(--c);border-right:0}
+.vlife{margin:8px 0 2px;cursor:default}
+.vnm{position:absolute;top:0;font-size:14px;line-height:18px;white-space:nowrap}
+.vnm small{color:var(--mute);font-size:12px}
+.vln{position:absolute;height:4px;border-radius:2px;background:color-mix(in srgb,var(--ink) 30%,transparent)}
+.vln.open{border-radius:2px 0 0 2px}
+.vln.open::after{content:"";position:absolute;left:100%;top:50%;margin-top:-5px;border:5px solid transparent;border-left:7px solid color-mix(in srgb,var(--ink) 30%,transparent);border-right:0}
+.vsg{position:absolute;height:4px;border-radius:2px;background:var(--ink)}
+.vsg.e{height:2px;background:var(--s0)}
+.vpt{flex:none;display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 2px var(--bg)}
+.vpt.o{background:var(--bg);box-shadow:inset 0 0 0 2.5px var(--c),0 0 0 2px var(--bg)}
+.vpt.e{width:8px;height:8px;border-radius:1px;background:var(--mute);transform:rotate(45deg)}
+.vlife .vpt{position:absolute;margin-left:-5px}
+.vlife .vpt.e{margin-left:-4px}
+.vlife .vpt.hot{z-index:2;outline:2px solid var(--ink);outline-offset:2px}
+.vlg{display:flex;flex-wrap:wrap;gap:2px 14px;margin:8px 0 0;color:var(--mute);font-size:12px}
+.vlg span{display:inline-flex;align-items:center;gap:6px}
+.vlife .vtr{cursor:pointer}
+/* La même, en grand */
+.vdlg{width:min(1560px,calc(100vw - 32px));max-width:none;height:fit-content;max-height:calc(100dvh - 32px);padding:0;overflow:hidden}
+.vdlg[open]{display:flex;flex-direction:column}
+.vgh{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:16px 20px 10px}
+.vgh .phl{flex-wrap:wrap;gap:6px 14px}
+.vgh h2{margin:2px 0 0;font:400 30px/1.1 var(--serif);outline:0}
+.vgs{flex:1 1 auto;min-height:0;padding:0 20px 14px;overflow:auto;overscroll-behavior:contain}
+.vgs:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.vgs .vax{position:sticky;top:0;z-index:4;background:var(--bg)}
+.vgs .vlt{position:sticky;left:0;width:max-content}
+.vgs .vb{display:flex;align-items:flex-start}
+.vgs .vb:not(.r) .lbl{position:sticky;top:auto;left:0;flex:none;margin-top:1px}
+.vgs .vfar{position:sticky;left:0;width:var(--vw)}
+.vgf{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 24px;padding:8px 20px 12px;border-top:1px solid var(--line)}
+.vgf .vlg{margin:4px 0}
+.vgb{display:flex;flex-wrap:wrap;gap:0 24px}
+.vgb .add{margin:0}
+.vwide{margin:16px 0 6px}
+.vwide .vnm{font-size:16px;line-height:20px}
+.vwide .vnm small{font-size:13px}
+.vld{position:absolute;width:1px;background:color-mix(in srgb,var(--ink) 26%,transparent)}
+.vt1{position:absolute;z-index:1;display:block;margin:0;padding:0 0 4px 10px;border:0;background:none;color:inherit;font-size:13px;line-height:17px;text-align:left;white-space:nowrap}
+.vt1 .ln{display:block}
+.vt1 .vpt{position:absolute;left:-4.5px;top:4px}
+.vt1 .vpt.e{left:-3.5px;top:5px}
+button.vt1{cursor:pointer}
+@media(hover:hover){button.vt1:hover .ln{text-decoration:underline}}
+button.vt1:focus-visible{outline:2px solid var(--ink);outline-offset:1px;border-radius:4px}
+@media(max-width:760px){.vdlg{width:100vw;height:100dvh;max-height:none;margin:0;border:0;border-radius:0}.vgh{padding:10px 14px 8px}.vgh h2{font-size:24px}.vgs{padding:0 20px 14px}.vgf{padding:6px 14px 10px}}
+.vf{margin:14px 0 0;padding:0;font-size:15px;line-height:1.4;list-style:none}
+.vf li{position:relative}
+.vf li::before{content:"";position:absolute;left:calc(3.6em + 14px);top:0;bottom:0;width:2px;background:var(--line)}
+.vf li:first-child::before{top:18px}
+.vf li:last-child::before{bottom:auto;height:18px}
+.vf li>*{position:relative;display:grid;grid-template-columns:3.6em 10px minmax(0,1fr);gap:0 10px;align-items:baseline;width:100%;padding:6px 0;border:0;background:none;text-align:left}
+.vf li.hot>*{border-radius:6px;background:var(--soft)}
+.vf .y{font-weight:700;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.vf small{grid-column:3;color:var(--mute);font-size:13px}
+.vf .w .t{font-weight:600}
+.vf .e .t,.vf .e .y{color:var(--mute);font-weight:500}
+.vf button:hover .t{text-decoration:underline}
+.vf li.hot{background:var(--soft)}
 .wl{margin:0;padding:0;list-style:none}
 .wl button{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:1px 10px;align-items:baseline;width:100%;padding:6px 0;border:0;background:none;text-align:left;font-size:15px}
 .wl button:hover span{text-decoration:underline}
@@ -639,7 +722,7 @@ dialog input[type=file]{max-width:100%;margin:6px 0;font-size:15px}
   </section>
 </main>
 <footer class="foot">
-  <p>Le corpus (courants, dates, figures, œuvres) a été rédigé avec Claude et n’a pas été vérifié fiche par fiche : mieux vaut vérifier avant de citer. Les dates de début et de fin d’un courant sont des repères, souvent discutés. Les sources d’un courant aident à vérifier et à aller plus loin ; elles n’ont pas servi à contrôler chaque date de sa fiche. Le code et les fiches sont <a href="https://github.com/Benja00-git/atlas-des-courants">sur GitHub</a>.</p>
+  <p>Le corpus (courants, dates, figures, œuvres) a été rédigé avec Claude et n’a pas été vérifié fiche par fiche : mieux vaut vérifier avant de citer. Les dates de début et de fin d’un courant sont des repères, souvent discutés. Les sources d’un courant aident à vérifier et à aller plus loin ; elles n’ont pas servi à contrôler chaque date de sa fiche. Les dates des moments d’une vie ont été comparées à Wikipédia, Wikidata, Larousse et l’encyclopédie de Stanford : quatre sur cinq y ont été retrouvées, les autres ont seulement été relues. Le code et les fiches sont <a href="https://github.com/Benja00-git/atlas-des-courants">sur GitHub</a>.</p>
   <p>Raccourcis : Ctrl + molette sur la frise ou la carte pour zoomer, Échap pour fermer une fiche.</p>
 </footer>
 </div>
@@ -648,6 +731,7 @@ dialog input[type=file]{max-width:100%;margin:6px 0;font-size:15px}
 <div id="tip" class="tip" hidden></div>
 <div id="toast" class="toast" role="status" hidden></div>
 <dialog id="dlg" aria-label="Fenêtre"></dialog>
+<dialog id="vdlg" class="vdlg" aria-labelledby="vdlgK vdlgT"></dialog>
 <script src="web.js"></script>
 <script src="app.js"></script>
 </body>

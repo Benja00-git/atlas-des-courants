@@ -1,6 +1,6 @@
 // Vérifie le corpus réuni (tous les fichiers de data/, ou un seul fichier donné en argument) :
 // identifiants uniques et valides, références existantes, dates cohérentes, couleurs par domaine, œuvres en double,
-// débats et sources de chaque courant, et les autres noms de la recherche (noms.json).
+// moments de la vie de chaque personne, débats et sources de chaque courant, et les autres noms de la recherche (noms.json).
 const fs = require('fs');
 const path = require('path');
 const { loadCorpus } = require('./corpus');
@@ -68,6 +68,44 @@ for (const c of cols) for (const r of d[c] || []) typed(c, r, ['debutApprox', 'f
 for (const f of d.familles || []) if (!DOMS.includes(f.domaine)) err(`famille ${f.id}: domaine inconnu ${f.domaine}`);
 for (const e of d.evenements) if (e.domaine != null && !DOMS.includes(e.domaine)) err(`événement ${e.id}: domaine inconnu ${e.domaine}`);
 for (const p of d.personnes) if (p.mort == null && p.naissance < 1910) err(`personne ${p.id}: née en ${p.naissance} sans date de mort`);
+// Les moments de sa vie : des années entières dans ses dates, un texte court, un événement de l'atlas qui a lieu à ce moment-là,
+// et pas de moment qui répète une œuvre déjà dans l'atlas.
+{
+  const evs = new Map(d.evenements.map((e) => [e.id, e]));
+  const plat = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const titres = new Map();
+  for (const o of d.oeuvres) for (const a of o.auteurs || []) titres.set(a, [...(titres.get(a) || []), [o.annee, plat(o.titre)]]);
+  let sans = 0;
+  for (const p of d.personnes) {
+    if (p.moments == null) { sans++; continue; }
+    if (!Array.isArray(p.moments) || !p.moments.length) { err(`personne ${p.id}: moments vide`); continue; }
+    const vus = new Set();
+    p.moments.forEach((m, i) => {
+      const q = `personne ${p.id}, moment ${m && m.debut}`;
+      if (!m || !Number.isInteger(m.debut) || typeof m.texte !== 'string' || !m.texte.trim()) { err(`${q}: année ou texte manquant`); return; }
+      for (const k of Object.keys(m)) if (!['debut', 'fin', 'approx', 'texte', 'evenement'].includes(k)) err(`${q}: champ inconnu ${k}`);
+      if (m.fin != null && (!Number.isInteger(m.fin) || m.fin <= m.debut)) err(`${q}: fin ${m.fin}`);
+      if (m.approx != null && m.approx !== true) err(`${q}: approx doit être true ou absent`);
+      if (Number.isFinite(p.naissance) && m.debut < p.naissance) err(`${q}: avant sa naissance (${p.naissance})`);
+      if ((m.fin ?? m.debut) > (p.mort ?? new Date().getFullYear())) err(`${q}: après sa mort (${p.mort})`);
+      if (m.texte.length > 90) err(`${q}: texte de ${m.texte.length} caractères (90 au plus)`);
+      if (m.texte !== m.texte.trim() || /\.$/.test(m.texte.replace(/(J\.-C|etc)\.$/, '')) || /^[a-zà-ÿ]/.test(m.texte)) err(`${q}: une majuscule au début, pas de point à la fin`);
+      const cle = `${m.debut}|${plat(m.texte)}`;
+      if (vus.has(cle)) err(`${q}: en double`);
+      vus.add(cle);
+      if (i && m.debut < p.moments[i - 1].debut) err(`${q}: les moments vont du plus ancien au plus récent`);
+      if (m.evenement != null) {
+        const e = evs.get(m.evenement);
+        if (!e) err(`${q}: événement ${m.evenement} introuvable`);
+        else if (e.debut > (m.fin ?? m.debut) + 1 || (e.fin ?? e.debut) < m.debut - 1) err(`${q}: l'événement ${e.id} (${e.debut}) n'a pas lieu à ce moment-là`);
+      }
+      const t = plat(m.texte).replace(/^(publie|ecrit|peint|compose|fait paraitre) (la |le |les |l |un |une )?/, '');
+      for (const [y, o] of titres.get(p.id) || []) if (Math.abs(y - m.debut) <= 1 && o && t === o.replace(/^(la|le|les|l|un|une) /, '')) err(`${q}: répète l'œuvre « ${o} »`);
+    });
+  }
+  if (sans) console.log(`NOTE ${sans} personnes sans moment`);
+  for (const e of d.evenements) if (e.majeur != null && e.majeur !== true) err(`événement ${e.id}: majeur doit être true ou absent`);
+}
 for (const r of d.oeuvres) {
   typed('oeuvre', r, ['titre', 'titreOriginal', 'attribution', 'conservation', 'ville', 'note'], 'string');
   if (r.type != null && !TYPES.includes(r.type)) err(`œuvre ${r.id}: genre inconnu ${r.type}`);

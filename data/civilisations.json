@@ -5646,7 +5646,21 @@
     "babylone-ancienne"
    ],
    "resume": "Roi de Babylone de 1792 à 1750 av. J.-C. Par la guerre et la diplomatie, il unifie la Mésopotamie et fait graver un recueil de lois qui porte son nom.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": -1792,
+     "texte": "Devient roi de Babylone"
+    },
+    {
+     "debut": -1763,
+     "texte": "Conquiert le royaume de Larsa"
+    },
+    {
+     "debut": -1761,
+     "texte": "Prend la ville de Mari, son ancienne alliée"
+    }
+   ]
   },
   {
    "id": "assurbanipal",
@@ -5659,7 +5673,26 @@
    ],
    "resume": "Dernier grand roi d’Assyrie (668-631 av. J.-C. environ). Il soumet l’Égypte et l’Élam, et réunit à Ninive une bibliothèque de milliers de tablettes, d’où vient l’essentiel de ce que l’on sait de la littérature mésopotamienne.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": -669,
+     "texte": "Succède à son père Assarhaddon"
+    },
+    {
+     "debut": -663,
+     "texte": "Prend et pille Thèbes, en Égypte"
+    },
+    {
+     "debut": -648,
+     "texte": "Reprend Babylone, révoltée avec son frère"
+    },
+    {
+     "debut": -646,
+     "approx": true,
+     "texte": "Saccage Suse, capitale de l’Élam"
+    }
+   ]
   },
   {
    "id": "nabuchodonosor-ii",
@@ -5671,7 +5704,22 @@
     "neo-babylonien"
    ],
    "resume": "Roi de Babylone de 605 à 562 av. J.-C. Il prend Jérusalem, déporte une partie de ses habitants et reconstruit Babylone avec faste.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": -605,
+     "texte": "Bat les Égyptiens à Karkemish et devient roi"
+    },
+    {
+     "debut": -597,
+     "texte": "Prend Jérusalem une première fois"
+    },
+    {
+     "debut": -587,
+     "texte": "Détruit Jérusalem et son temple",
+     "evenement": "prise-jerusalem-587"
+    }
+   ]
   },
   {
    "id": "cyrus-le-grand",
@@ -5683,7 +5731,27 @@
     "perse-achemenide"
    ],
    "resume": "Fondateur de l’Empire perse. Il soumet les Mèdes, la Lydie et Babylone, et laisse les Judéens exilés rentrer à Jérusalem, ce qui lui vaut une image de souverain tolérant.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": -559,
+     "texte": "Devient roi des Perses"
+    },
+    {
+     "debut": -550,
+     "texte": "Renverse le roi des Mèdes"
+    },
+    {
+     "debut": -546,
+     "approx": true,
+     "texte": "Conquiert la Lydie du roi Crésus"
+    },
+    {
+     "debut": -539,
+     "texte": "Prend Babylone",
+     "evenement": "prise-babylone-539"
+    }
+   ]
   },
   {
    "id": "darius-ier",
@@ -5698,6 +5766,25 @@
    "naissanceApprox": true,
    "influences": [
     "cyrus-le-grand"
+   ],
+   "moments": [
+    {
+     "debut": -522,
+     "texte": "Prend le pouvoir et écrase les révoltes"
+    },
+    {
+     "debut": -513,
+     "texte": "Mène une expédition contre les Scythes"
+    },
+    {
+     "debut": -494,
+     "texte": "Détruit Milet, qui s’était soulevée"
+    },
+    {
+     "debut": -490,
+     "texte": "Son armée est battue à Marathon",
+     "evenement": "guerres-mediques"
+    }
    ]
   },
   {
@@ -5713,6 +5800,21 @@
    "naissanceApprox": true,
    "influences": [
     "darius-ier"
+   ],
+   "moments": [
+    {
+     "debut": -486,
+     "texte": "Succède à Darius"
+    },
+    {
+     "debut": -480,
+     "texte": "Prend Athènes, puis perd sa flotte à Salamine",
+     "evenement": "guerres-mediques"
+    },
+    {
+     "debut": -465,
+     "texte": "Meurt assassiné"
+    }
    ]
   },
   {
@@ -5726,7 +5828,23 @@
    ],
    "resume": "Roi des Parthes qui conquiert la Médie et la Mésopotamie sur les Séleucides et fait de son royaume un empire.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "wiki": "Mithridate Ier de Parthie",
+   "moments": [
+    {
+     "debut": -171,
+     "approx": true,
+     "texte": "Devient roi des Parthes"
+    },
+    {
+     "debut": -148,
+     "texte": "Conquiert la Médie"
+    },
+    {
+     "debut": -141,
+     "texte": "Prend Séleucie, en Mésopotamie"
+    }
+   ]
   },
   {
    "id": "ardashir-ier",
@@ -5738,7 +5856,17 @@
     "sassanides"
    ],
    "resume": "Fondateur de l’Empire sassanide. Il renverse le dernier roi parthe en 224 et se proclame « roi des rois d’Iran ».",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 224,
+     "texte": "Bat et tue le dernier roi parthe"
+    },
+    {
+     "debut": 226,
+     "texte": "Couronné roi des rois à Ctésiphon"
+    }
+   ]
   },
   {
    "id": "shapur-ier",
@@ -5754,6 +5882,20 @@
    "mortApprox": true,
    "influences": [
     "ardashir-ier"
+   ],
+   "moments": [
+    {
+     "debut": 240,
+     "texte": "Associé au pouvoir par son père"
+    },
+    {
+     "debut": 244,
+     "texte": "Impose la paix à l’empereur Philippe l’Arabe"
+    },
+    {
+     "debut": 260,
+     "texte": "Capture l’empereur Valérien"
+    }
    ]
   },
   {
@@ -5766,7 +5908,25 @@
     "sassanides"
    ],
    "resume": "Roi sassanide (531-579), réformateur de l’impôt et de l’armée, protecteur des savants ; sous son règne la cour accueille les philosophes chassés d’Athènes.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 531,
+     "texte": "Devient roi"
+    },
+    {
+     "debut": 532,
+     "texte": "Conclut avec Justinien une « paix éternelle »"
+    },
+    {
+     "debut": 540,
+     "texte": "Prend et pille Antioche"
+    },
+    {
+     "debut": 562,
+     "texte": "Signe une nouvelle paix avec Justinien"
+    }
+   ]
   },
   {
    "id": "hatchepsout",
@@ -5779,7 +5939,19 @@
    ],
    "resume": "Reine devenue pharaon, elle règne une vingtaine d’années, envoie une expédition au pays de Pount et fait bâtir le temple de Deir el-Bahari.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": -1479,
+     "approx": true,
+     "texte": "Régente du jeune Thoutmosis III"
+    },
+    {
+     "debut": -1472,
+     "approx": true,
+     "texte": "Se fait couronner pharaon"
+    }
+   ]
   },
   {
    "id": "thoutmosis-iii",
@@ -5792,7 +5964,19 @@
    ],
    "resume": "Pharaon conquérant, vainqueur à Megiddo ; il porte l’empire égyptien à son extension maximale.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": -1479,
+     "approx": true,
+     "texte": "Monte sur le trône enfant, sous la régence d’Hatchepsout"
+    },
+    {
+     "debut": -1458,
+     "approx": true,
+     "texte": "Règne seul et remporte la bataille de Megiddo"
+    }
+   ]
   },
   {
    "id": "toutankhamon",
@@ -5805,7 +5989,14 @@
    ],
    "resume": "Jeune pharaon qui rétablit le culte d’Amon après Akhénaton ; sa tombe, découverte intacte en 1922, l’a rendu célèbre.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": -1332,
+     "approx": true,
+     "texte": "Devient pharaon vers l’âge de neuf ans"
+    }
+   ]
   },
   {
    "id": "ramses-ii",
@@ -5817,7 +6008,22 @@
     "egypte-nouvel-empire"
    ],
    "resume": "Pharaon pendant 66 ans, il combat les Hittites à Qadesh puis signe la paix avec eux, et couvre l’Égypte de monuments, dont Abou Simbel.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": -1279,
+     "texte": "Devient pharaon"
+    },
+    {
+     "debut": -1274,
+     "texte": "Affronte les Hittites",
+     "evenement": "bataille-qadesh"
+    },
+    {
+     "debut": -1259,
+     "texte": "Conclut la paix avec les Hittites"
+    }
+   ]
   },
   {
    "id": "ptolemee-ier",
@@ -5833,6 +6039,26 @@
    "naissanceApprox": true,
    "influences": [
     "alexandre-le-grand"
+   ],
+   "moments": [
+    {
+     "debut": -323,
+     "texte": "Reçoit l’Égypte à la mort d’Alexandre"
+    },
+    {
+     "debut": -321,
+     "texte": "Détourne vers l’Égypte le corps d’Alexandre"
+    },
+    {
+     "debut": -305,
+     "texte": "Prend le titre de roi"
+    },
+    {
+     "debut": -288,
+     "approx": true,
+     "texte": "Fonde la bibliothèque d’Alexandrie",
+     "evenement": "bibliotheque-alexandrie"
+    }
    ]
   },
   {
@@ -5844,7 +6070,30 @@
    "courants": [
     "egypte-ptolemaique"
    ],
-   "resume": "Dernière reine d’Égypte, alliée de César puis d’Antoine. Vaincue à Actium par Octavien, elle se donne la mort ; l’Égypte devient romaine."
+   "resume": "Dernière reine d’Égypte, alliée de César puis d’Antoine. Vaincue à Actium par Octavien, elle se donne la mort ; l’Égypte devient romaine.",
+   "moments": [
+    {
+     "debut": -51,
+     "texte": "Devient reine avec son frère Ptolémée XIII"
+    },
+    {
+     "debut": -48,
+     "texte": "S’allie à Jules César"
+    },
+    {
+     "debut": -41,
+     "texte": "Rencontre Marc Antoine à Tarse"
+    },
+    {
+     "debut": -31,
+     "texte": "Vaincue avec Antoine",
+     "evenement": "bataille-actium"
+    },
+    {
+     "debut": -30,
+     "texte": "Se donne la mort à Alexandrie"
+    }
+   ]
   },
   {
    "id": "solon",
@@ -5857,7 +6106,13 @@
    ],
    "resume": "Législateur athénien qui abolit l’esclavage pour dettes et répartit les droits politiques selon la fortune.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": -594,
+     "texte": "Élu archonte, il abolit l’esclavage pour dettes"
+    }
+   ]
   },
   {
    "id": "clisthene",
@@ -5873,6 +6128,18 @@
    "mortApprox": true,
    "influences": [
     "solon"
+   ],
+   "wiki": "Clisthène (Athènes)",
+   "moments": [
+    {
+     "debut": -525,
+     "texte": "Archonte à Athènes"
+    },
+    {
+     "debut": -508,
+     "texte": "Fait adopter ses réformes",
+     "evenement": "reformes-clisthene"
+    }
    ]
   },
   {
@@ -5885,7 +6152,14 @@
     "grece-classique"
    ],
    "resume": "Roi de Sparte, mort avec ses hoplites en défendant le défilé des Thermopyles contre l’armée de Xerxès.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": -480,
+     "texte": "Meurt aux Thermopyles",
+     "evenement": "guerres-mediques"
+    }
+   ]
   },
   {
    "id": "pericles",
@@ -5900,6 +6174,33 @@
    "naissanceApprox": true,
    "influences": [
     "clisthene"
+   ],
+   "moments": [
+    {
+     "debut": -472,
+     "texte": "Finance la représentation des Perses d’Eschyle"
+    },
+    {
+     "debut": -461,
+     "texte": "S’impose à la tête des démocrates d’Athènes"
+    },
+    {
+     "debut": -451,
+     "texte": "Réserve la citoyenneté aux enfants de deux Athéniens"
+    },
+    {
+     "debut": -447,
+     "texte": "Lance le chantier du Parthénon"
+    },
+    {
+     "debut": -431,
+     "texte": "Engage Athènes contre Sparte",
+     "evenement": "guerre-peloponnese"
+    },
+    {
+     "debut": -429,
+     "texte": "Meurt de la peste"
+    }
    ]
   },
   {
@@ -5913,7 +6214,14 @@
    ],
    "resume": "Né à Halicarnasse, il enquête sur les guerres médiques et sur les peuples du monde connu ; Cicéron l’appelle « le père de l’histoire ».",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": -444,
+     "approx": true,
+     "texte": "Rejoint la colonie de Thourioi, en Italie du Sud"
+    }
+   ]
   },
   {
    "id": "thucydide",
@@ -5929,6 +6237,17 @@
    "mortApprox": true,
    "influences": [
     "herodote"
+   ],
+   "moments": [
+    {
+     "debut": -430,
+     "texte": "Survit à la peste d’Athènes",
+     "evenement": "guerre-peloponnese"
+    },
+    {
+     "debut": -424,
+     "texte": "Élu stratège, perd Amphipolis et part vingt ans en exil"
+    }
    ]
   },
   {
@@ -5940,7 +6259,33 @@
    "courants": [
     "monde-hellenistique"
    ],
-   "resume": "Roi de Macédoine qui réforme l’armée (la phalange) et soumet les cités grecques à Chéronée ; assassiné alors qu’il préparait la guerre contre la Perse."
+   "resume": "Roi de Macédoine qui réforme l’armée (la phalange) et soumet les cités grecques à Chéronée ; assassiné alors qu’il préparait la guerre contre la Perse.",
+   "moments": [
+    {
+     "debut": -368,
+     "texte": "Otage à Thèbes, où il découvre l’art de la guerre"
+    },
+    {
+     "debut": -359,
+     "texte": "Prend le pouvoir en Macédoine"
+    },
+    {
+     "debut": -357,
+     "texte": "Épouse Olympias, future mère d’Alexandre"
+    },
+    {
+     "debut": -343,
+     "texte": "Confie l’éducation d’Alexandre à Aristote"
+    },
+    {
+     "debut": -338,
+     "texte": "Bat Athènes et Thèbes à Chéronée"
+    },
+    {
+     "debut": -336,
+     "texte": "Assassiné au mariage de sa fille"
+    }
+   ]
   },
   {
    "id": "alexandre-le-grand",
@@ -5955,6 +6300,35 @@
    "influences": [
     "philippe-ii-macedoine",
     "aristote"
+   ],
+   "moments": [
+    {
+     "debut": -343,
+     "fin": -340,
+     "texte": "Élève d’Aristote"
+    },
+    {
+     "debut": -336,
+     "texte": "Devient roi de Macédoine"
+    },
+    {
+     "debut": -334,
+     "texte": "Passe en Asie à la tête de son armée",
+     "evenement": "conquetes-alexandre"
+    },
+    {
+     "debut": -331,
+     "texte": "Fonde Alexandrie et bat Darius III à Gaugamèles"
+    },
+    {
+     "debut": -327,
+     "texte": "Épouse Roxane, princesse de Bactriane"
+    },
+    {
+     "debut": -326,
+     "texte": "Bat le roi indien Poros, puis fait demi-tour",
+     "evenement": "hydaspe"
+    }
    ]
   },
   {
@@ -5967,7 +6341,38 @@
     "carthage"
    ],
    "resume": "Général carthaginois qui traverse les Alpes avec des éléphants et écrase les Romains à Cannes en 216 av. J.-C., avant d’être vaincu à Zama.",
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": -237,
+     "texte": "Part pour l’Espagne avec son père Hamilcar"
+    },
+    {
+     "debut": -221,
+     "texte": "Prend le commandement de l’armée d’Espagne"
+    },
+    {
+     "debut": -218,
+     "texte": "Traverse les Alpes",
+     "evenement": "guerres-puniques"
+    },
+    {
+     "debut": -216,
+     "texte": "Écrase les Romains à Cannes"
+    },
+    {
+     "debut": -202,
+     "texte": "Battu à Zama"
+    },
+    {
+     "debut": -195,
+     "texte": "S’exile auprès du roi séleucide"
+    },
+    {
+     "debut": -183,
+     "texte": "S’empoisonne pour ne pas être livré aux Romains"
+    }
+   ]
   },
   {
    "id": "scipion-l-africain",
@@ -5978,7 +6383,31 @@
    "courants": [
     "rome-republique"
    ],
-   "resume": "Général romain vainqueur d’Hannibal à Zama en 202 av. J.-C., ce qui met fin à la deuxième guerre punique."
+   "resume": "Général romain vainqueur d’Hannibal à Zama en 202 av. J.-C., ce qui met fin à la deuxième guerre punique.",
+   "wiki": "Scipion l'Africain",
+   "moments": [
+    {
+     "debut": -216,
+     "texte": "Survit au désastre de Cannes"
+    },
+    {
+     "debut": -209,
+     "texte": "Prend Carthagène, en Espagne"
+    },
+    {
+     "debut": -204,
+     "texte": "Débarque en Afrique"
+    },
+    {
+     "debut": -202,
+     "texte": "Bat Hannibal à Zama",
+     "evenement": "guerres-puniques"
+    },
+    {
+     "debut": -184,
+     "texte": "Accusé par ses adversaires, se retire en Campanie"
+    }
+   ]
   },
   {
    "id": "polybe",
@@ -5995,6 +6424,21 @@
    "mortApprox": true,
    "influences": [
     "thucydide"
+   ],
+   "moments": [
+    {
+     "debut": -167,
+     "texte": "Déporté à Rome parmi mille otages grecs"
+    },
+    {
+     "debut": -150,
+     "texte": "Autorisé à rentrer en Grèce"
+    },
+    {
+     "debut": -146,
+     "texte": "Assiste à la destruction de Carthage",
+     "evenement": "guerres-puniques"
+    }
    ]
   },
   {
@@ -6006,7 +6450,35 @@
    "courants": [
     "rome-republique"
    ],
-   "resume": "Général et homme politique romain : il conquiert la Gaule, franchit le Rubicon, devient dictateur et meurt assassiné aux ides de mars 44 av. J.-C."
+   "resume": "Général et homme politique romain : il conquiert la Gaule, franchit le Rubicon, devient dictateur et meurt assassiné aux ides de mars 44 av. J.-C.",
+   "moments": [
+    {
+     "debut": -60,
+     "texte": "S’allie à Pompée et à Crassus"
+    },
+    {
+     "debut": -58,
+     "fin": -51,
+     "texte": "Conquiert la Gaule"
+    },
+    {
+     "debut": -49,
+     "texte": "Franchit le Rubicon : début de la guerre civile"
+    },
+    {
+     "debut": -48,
+     "texte": "Bat Pompée à Pharsale et rejoint Cléopâtre"
+    },
+    {
+     "debut": -46,
+     "texte": "Réforme le calendrier"
+    },
+    {
+     "debut": -44,
+     "texte": "Assassiné en plein Sénat",
+     "evenement": "assassinat-cesar"
+    }
+   ]
   },
   {
    "id": "auguste",
@@ -6021,6 +6493,30 @@
    "resume": "Petit-neveu et héritier de César, vainqueur d’Antoine et de Cléopâtre, il devient le premier empereur romain et règne plus de quarante ans.",
    "influences": [
     "jules-cesar"
+   ],
+   "moments": [
+    {
+     "debut": -44,
+     "texte": "Apprend qu’il est l’héritier de César",
+     "evenement": "assassinat-cesar"
+    },
+    {
+     "debut": -43,
+     "texte": "S’allie à Antoine et à Lépide"
+    },
+    {
+     "debut": -31,
+     "texte": "Vainqueur d’Antoine et de Cléopâtre",
+     "evenement": "bataille-actium"
+    },
+    {
+     "debut": -27,
+     "texte": "Reçoit le titre d’Auguste"
+    },
+    {
+     "debut": 9,
+     "texte": "Perd trois légions en Germanie"
+    }
    ]
   },
   {
@@ -6036,6 +6532,12 @@
    "naissanceApprox": true,
    "influences": [
     "polybe"
+   ],
+   "moments": [
+    {
+     "debut": 17,
+     "texte": "Meurt à Padoue, sa ville natale"
+    }
    ]
   },
   {
@@ -6049,7 +6551,21 @@
    ],
    "resume": "Sénateur et historien des premiers empereurs, dont il peint sans complaisance la tyrannie ; il décrit aussi les Germains.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": 88,
+     "texte": "Préteur"
+    },
+    {
+     "debut": 97,
+     "texte": "Consul"
+    },
+    {
+     "debut": 98,
+     "texte": "Publie La Vie d’Agricola et La Germanie"
+    }
+   ]
   },
   {
    "id": "trajan",
@@ -6060,7 +6576,31 @@
    "courants": [
     "empire-romain"
    ],
-   "resume": "Premier empereur né hors d’Italie ; il conquiert la Dacie et porte l’empire à son extension maximale."
+   "resume": "Premier empereur né hors d’Italie ; il conquiert la Dacie et porte l’empire à son extension maximale.",
+   "moments": [
+    {
+     "debut": 97,
+     "texte": "Adopté par l’empereur Nerva"
+    },
+    {
+     "debut": 98,
+     "texte": "Devient empereur"
+    },
+    {
+     "debut": 101,
+     "fin": 106,
+     "texte": "Conquiert la Dacie"
+    },
+    {
+     "debut": 113,
+     "texte": "Inaugure la colonne qui porte son nom"
+    },
+    {
+     "debut": 114,
+     "fin": 117,
+     "texte": "Fait la guerre aux Parthes"
+    }
+   ]
   },
   {
    "id": "hadrien",
@@ -6074,6 +6614,25 @@
    "resume": "Empereur voyageur et amoureux de la Grèce, il renonce aux conquêtes et fortifie les frontières, dont le mur qui porte son nom.",
    "influences": [
     "trajan"
+   ],
+   "moments": [
+    {
+     "debut": 117,
+     "texte": "Devient empereur à la mort de Trajan"
+    },
+    {
+     "debut": 121,
+     "texte": "Commence ses grands voyages dans l’empire"
+    },
+    {
+     "debut": 130,
+     "texte": "Mort de son favori Antinoüs, noyé dans le Nil"
+    },
+    {
+     "debut": 132,
+     "fin": 135,
+     "texte": "Écrase la révolte juive de Bar Kokhba"
+    }
    ]
   },
   {
@@ -6086,7 +6645,34 @@
     "empire-romain"
    ],
    "resume": "Empereur qui se convertit au christianisme, accorde la liberté de culte aux chrétiens et fonde Constantinople, nouvelle capitale de l’empire.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "wiki": "Constantin Ier (empereur romain)",
+   "moments": [
+    {
+     "debut": 306,
+     "texte": "Proclamé empereur par ses troupes à York"
+    },
+    {
+     "debut": 312,
+     "texte": "Bat Maxence au pont Milvius"
+    },
+    {
+     "debut": 313,
+     "texte": "Accorde la liberté de culte aux chrétiens"
+    },
+    {
+     "debut": 324,
+     "texte": "Devient seul maître de l’empire"
+    },
+    {
+     "debut": 325,
+     "texte": "Réunit le concile de Nicée"
+    },
+    {
+     "debut": 330,
+     "texte": "Inaugure Constantinople"
+    }
+   ]
   },
   {
    "id": "justinien-ier",
@@ -6097,7 +6683,34 @@
    "courants": [
     "empire-byzantin"
    ],
-   "resume": "Empereur byzantin qui reconquiert l’Italie et l’Afrique, fait rédiger le Code de Justinien et bâtir Sainte-Sophie."
+   "resume": "Empereur byzantin qui reconquiert l’Italie et l’Afrique, fait rédiger le Code de Justinien et bâtir Sainte-Sophie.",
+   "moments": [
+    {
+     "debut": 525,
+     "texte": "Épouse Théodora"
+    },
+    {
+     "debut": 527,
+     "texte": "Devient empereur"
+    },
+    {
+     "debut": 529,
+     "texte": "Interdit l’enseignement de la philosophie à Athènes",
+     "evenement": "fermeture-ecoles-athenes"
+    },
+    {
+     "debut": 532,
+     "texte": "Écrase dans le sang la sédition Nika"
+    },
+    {
+     "debut": 533,
+     "texte": "Reprend l’Afrique aux Vandales"
+    },
+    {
+     "debut": 542,
+     "texte": "La peste frappe Constantinople"
+    }
+   ]
   },
   {
    "id": "theodora",
@@ -6109,7 +6722,22 @@
     "empire-byzantin"
    ],
    "resume": "Ancienne actrice devenue impératrice, épouse et conseillère de Justinien ; lors de la sédition Nika, elle le convainc de rester et de combattre.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "wiki": "Théodora (impératrice, épouse de Justinien Ier)",
+   "moments": [
+    {
+     "debut": 525,
+     "texte": "Épouse Justinien"
+    },
+    {
+     "debut": 527,
+     "texte": "Couronnée impératrice"
+    },
+    {
+     "debut": 532,
+     "texte": "Décide Justinien à résister à la sédition Nika"
+    }
+   ]
   },
   {
    "id": "procope-de-cesaree",
@@ -6122,7 +6750,21 @@
    ],
    "resume": "Historien des guerres de Justinien, auteur aussi d’une Histoire secrète féroce contre l’empereur et Théodora.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": 527,
+     "texte": "Secrétaire du général Bélisaire"
+    },
+    {
+     "debut": 533,
+     "texte": "Accompagne Bélisaire dans la conquête de l’Afrique"
+    },
+    {
+     "debut": 542,
+     "texte": "Témoin de la peste à Constantinople"
+    }
+   ]
   },
   {
    "id": "basile-ii",
@@ -6133,7 +6775,25 @@
    "courants": [
     "empire-byzantin"
    ],
-   "resume": "Empereur byzantin qui soumet la Bulgarie et laisse un empire à son apogée médiéval."
+   "resume": "Empereur byzantin qui soumet la Bulgarie et laisse un empire à son apogée médiéval.",
+   "moments": [
+    {
+     "debut": 976,
+     "texte": "Commence à régner"
+    },
+    {
+     "debut": 989,
+     "texte": "Écrase la révolte de Bardas Phocas"
+    },
+    {
+     "debut": 1014,
+     "texte": "Bat les Bulgares à Kleidion"
+    },
+    {
+     "debut": 1018,
+     "texte": "Annexe la Bulgarie"
+    }
+   ]
   },
   {
    "id": "anne-comnene",
@@ -6144,7 +6804,18 @@
    "courants": [
     "empire-byzantin"
    ],
-   "resume": "Princesse byzantine, l’une des premières historiennes connues ; son Alexiade raconte le règne de son père et le passage de la première croisade."
+   "resume": "Princesse byzantine, l’une des premières historiennes connues ; son Alexiade raconte le règne de son père et le passage de la première croisade.",
+   "moments": [
+    {
+     "debut": 1097,
+     "approx": true,
+     "texte": "Épouse Nicéphore Bryenne"
+    },
+    {
+     "debut": 1118,
+     "texte": "Échoue à écarter son frère du trône, puis se retire dans un couvent"
+    }
+   ]
   },
   {
    "id": "constantin-xi",
@@ -6155,7 +6826,22 @@
    "courants": [
     "empire-byzantin"
    ],
-   "resume": "Dernier empereur byzantin, mort en défendant Constantinople contre les Ottomans de Mehmed II."
+   "resume": "Dernier empereur byzantin, mort en défendant Constantinople contre les Ottomans de Mehmed II.",
+   "moments": [
+    {
+     "debut": 1443,
+     "texte": "Despote de Morée, dans le Péloponnèse"
+    },
+    {
+     "debut": 1449,
+     "texte": "Devient empereur"
+    },
+    {
+     "debut": 1453,
+     "texte": "Meurt sur les remparts",
+     "evenement": "prise-constantinople-1453"
+    }
+   ]
   },
   {
    "id": "vercingetorix",
@@ -6167,7 +6853,17 @@
     "monde-celtique"
    ],
    "resume": "Chef arverne qui unit les peuples gaulois contre César en 52 av. J.-C. ; assiégé à Alésia, il se rend et meurt à Rome après le triomphe du vainqueur.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": -52,
+     "texte": "Soulève la Gaule, l’emporte à Gergovie et se rend à Alésia"
+    },
+    {
+     "debut": -46,
+     "texte": "Exécuté à Rome après le triomphe de César"
+    }
+   ]
   },
   {
    "id": "clovis-ier",
@@ -6179,7 +6875,36 @@
     "francs-merovingiens"
    ],
    "resume": "Roi des Francs qui conquiert la plus grande partie de la Gaule et se fait baptiser à Reims, ce qui lui vaut l’appui des évêques.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 481,
+     "texte": "Devient roi des Francs"
+    },
+    {
+     "debut": 486,
+     "texte": "Bat le général romain Syagrius à Soissons"
+    },
+    {
+     "debut": 493,
+     "approx": true,
+     "texte": "Épouse Clotilde, princesse burgonde et catholique"
+    },
+    {
+     "debut": 496,
+     "approx": true,
+     "texte": "Se fait baptiser",
+     "evenement": "bapteme-clovis"
+    },
+    {
+     "debut": 507,
+     "texte": "Bat les Wisigoths à Vouillé"
+    },
+    {
+     "debut": 508,
+     "texte": "Fait de Paris sa résidence"
+    }
+   ]
   },
   {
    "id": "gregoire-de-tours",
@@ -6191,7 +6916,17 @@
     "francs-merovingiens"
    ],
    "resume": "Évêque de Tours, auteur d’une Histoire des Francs qui est la principale source sur les Mérovingiens.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 573,
+     "texte": "Évêque de Tours"
+    },
+    {
+     "debut": 580,
+     "texte": "Accusé d’avoir calomnié la reine Frédégonde, puis acquitté"
+    }
+   ]
   },
   {
    "id": "charles-martel",
@@ -6204,7 +6939,21 @@
     "empire-carolingien"
    ],
    "resume": "Maire du palais qui gouverne le royaume franc ; il arrête une armée arabe près de Poitiers en 732. Père de Pépin le Bref, il donne son nom à la dynastie carolingienne.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 717,
+     "texte": "Bat les Neustriens à Vinchy"
+    },
+    {
+     "debut": 732,
+     "texte": "Arrête une armée arabe près de Poitiers"
+    },
+    {
+     "debut": 737,
+     "texte": "Gouverne sans roi à la mort de Thierry IV"
+    }
+   ]
   },
   {
    "id": "charlemagne",
@@ -6219,6 +6968,29 @@
    "naissanceApprox": true,
    "influences": [
     "charles-martel"
+   ],
+   "moments": [
+    {
+     "debut": 768,
+     "texte": "Devient roi des Francs avec son frère Carloman"
+    },
+    {
+     "debut": 774,
+     "texte": "Conquiert le royaume des Lombards"
+    },
+    {
+     "debut": 778,
+     "texte": "Son arrière-garde est écrasée à Roncevaux"
+    },
+    {
+     "debut": 782,
+     "texte": "Confie à Alcuin l’école du palais"
+    },
+    {
+     "debut": 800,
+     "texte": "Couronné empereur par le pape",
+     "evenement": "couronnement-charlemagne"
+    }
    ]
   },
   {
@@ -6234,6 +7006,17 @@
    "naissanceApprox": true,
    "influences": [
     "charlemagne"
+   ],
+   "moments": [
+    {
+     "debut": 791,
+     "approx": true,
+     "texte": "Entre à la cour de Charlemagne"
+    },
+    {
+     "debut": 827,
+     "texte": "Fait venir de Rome des reliques de saints"
+    }
    ]
   },
   {
@@ -6247,7 +7030,14 @@
    ],
    "resume": "Explorateur viking né en Islande, qui atteint vers l’an mille le Vinland, sur la côte de l’Amérique du Nord.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": 1000,
+     "approx": true,
+     "texte": "Atteint les côtes de l’Amérique du Nord"
+    }
+   ]
   },
   {
    "id": "canut-le-grand",
@@ -6260,7 +7050,25 @@
     "royaume-angleterre"
    ],
    "resume": "Roi d’Angleterre, du Danemark et de Norvège, à la tête d’un empire de la mer du Nord.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1016,
+     "texte": "Devient roi d’Angleterre"
+    },
+    {
+     "debut": 1018,
+     "texte": "Devient roi du Danemark"
+    },
+    {
+     "debut": 1027,
+     "texte": "Se rend à Rome pour le couronnement de l’empereur"
+    },
+    {
+     "debut": 1028,
+     "texte": "Conquiert la Norvège"
+    }
+   ]
   },
   {
    "id": "snorri-sturluson",
@@ -6271,7 +7079,26 @@
    "courants": [
     "vikings"
    ],
-   "resume": "Chef et lettré islandais qui met par écrit la mythologie nordique et l’histoire des rois de Norvège."
+   "resume": "Chef et lettré islandais qui met par écrit la mythologie nordique et l’histoire des rois de Norvège.",
+   "moments": [
+    {
+     "debut": 1215,
+     "texte": "Élu « diseur des lois » de l’Islande"
+    },
+    {
+     "debut": 1218,
+     "texte": "Voyage en Norvège"
+    },
+    {
+     "debut": 1220,
+     "approx": true,
+     "texte": "Écrit l’Edda, manuel de poésie et de mythologie"
+    },
+    {
+     "debut": 1241,
+     "texte": "Assassiné sur ordre du roi de Norvège"
+    }
+   ]
   },
   {
    "id": "otton-ier",
@@ -6282,7 +7109,26 @@
    "courants": [
     "saint-empire"
    ],
-   "resume": "Roi de Germanie, vainqueur des Hongrois au Lechfeld (955), couronné empereur à Rome en 962."
+   "resume": "Roi de Germanie, vainqueur des Hongrois au Lechfeld (955), couronné empereur à Rome en 962.",
+   "wiki": "Otton Ier (empereur du Saint-Empire)",
+   "moments": [
+    {
+     "debut": 936,
+     "texte": "Couronné roi à Aix-la-Chapelle"
+    },
+    {
+     "debut": 951,
+     "texte": "Épouse Adélaïde, veuve du roi d’Italie"
+    },
+    {
+     "debut": 955,
+     "texte": "Arrête les Hongrois au Lechfeld"
+    },
+    {
+     "debut": 962,
+     "texte": "Couronné empereur à Rome"
+    }
+   ]
   },
   {
    "id": "frederic-barberousse",
@@ -6294,7 +7140,30 @@
     "saint-empire"
    ],
    "resume": "Empereur qui lutte contre les villes d’Italie du Nord et la papauté ; il meurt noyé pendant la troisième croisade.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1152,
+     "texte": "Élu roi des Romains"
+    },
+    {
+     "debut": 1155,
+     "texte": "Couronné empereur à Rome"
+    },
+    {
+     "debut": 1162,
+     "texte": "Fait raser Milan"
+    },
+    {
+     "debut": 1176,
+     "texte": "Battu à Legnano par les villes lombardes"
+    },
+    {
+     "debut": 1190,
+     "texte": "Se noie en route vers la Terre sainte",
+     "evenement": "croisades"
+    }
+   ]
   },
   {
    "id": "charles-quint",
@@ -6306,7 +7175,33 @@
     "saint-empire",
     "empire-espagnol"
    ],
-   "resume": "Né à Gand, roi d’Espagne et empereur, il règne sur un empire « où le soleil ne se couche jamais » et affronte la France, les Ottomans et la Réforme."
+   "resume": "Né à Gand, roi d’Espagne et empereur, il règne sur un empire « où le soleil ne se couche jamais » et affronte la France, les Ottomans et la Réforme.",
+   "moments": [
+    {
+     "debut": 1516,
+     "texte": "Devient roi d’Espagne"
+    },
+    {
+     "debut": 1519,
+     "texte": "Élu empereur"
+    },
+    {
+     "debut": 1521,
+     "texte": "Entend Luther à la diète de Worms"
+    },
+    {
+     "debut": 1525,
+     "texte": "Son armée capture François Ier à Pavie"
+    },
+    {
+     "debut": 1547,
+     "texte": "Bat les princes protestants à Mühlberg"
+    },
+    {
+     "debut": 1556,
+     "texte": "Abdique et se retire au monastère de Yuste"
+    }
+   ]
   },
   {
    "id": "hugues-capet",
@@ -6318,7 +7213,17 @@
     "royaume-france"
    ],
    "resume": "Élu roi des Francs en 987, il fonde la dynastie capétienne qui règnera sur la France jusqu’en 1848.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 956,
+     "texte": "Succède à son père Hugues le Grand"
+    },
+    {
+     "debut": 987,
+     "texte": "Élu roi des Francs"
+    }
+   ]
   },
   {
    "id": "philippe-auguste",
@@ -6329,7 +7234,27 @@
    "courants": [
     "royaume-france"
    ],
-   "resume": "Roi qui reprend la Normandie aux Plantagenêts et bat l’empereur et ses alliés à Bouvines en 1214."
+   "resume": "Roi qui reprend la Normandie aux Plantagenêts et bat l’empereur et ses alliés à Bouvines en 1214.",
+   "moments": [
+    {
+     "debut": 1180,
+     "texte": "Devient roi de France"
+    },
+    {
+     "debut": 1190,
+     "fin": 1191,
+     "texte": "Prend part à la troisième croisade",
+     "evenement": "croisades"
+    },
+    {
+     "debut": 1204,
+     "texte": "Conquiert la Normandie"
+    },
+    {
+     "debut": 1214,
+     "texte": "Bat l’empereur et ses alliés à Bouvines"
+    }
+   ]
   },
   {
    "id": "louis-ix",
@@ -6340,7 +7265,34 @@
    "courants": [
     "royaume-france"
    ],
-   "resume": "Roi justicier et croisé, mort devant Tunis pendant la huitième croisade ; canonisé en 1297."
+   "resume": "Roi justicier et croisé, mort devant Tunis pendant la huitième croisade ; canonisé en 1297.",
+   "moments": [
+    {
+     "debut": 1226,
+     "texte": "Devient roi à douze ans, sous la régence de Blanche de Castille"
+    },
+    {
+     "debut": 1239,
+     "texte": "Reçoit à Paris la couronne d’épines"
+    },
+    {
+     "debut": 1248,
+     "texte": "Part pour l’Égypte, où il est fait prisonnier en 1250",
+     "evenement": "croisades"
+    },
+    {
+     "debut": 1254,
+     "texte": "Rentre et réforme la justice du royaume"
+    },
+    {
+     "debut": 1259,
+     "texte": "Signe avec l’Angleterre le traité de Paris"
+    },
+    {
+     "debut": 1270,
+     "texte": "Meurt devant Tunis"
+    }
+   ]
   },
   {
    "id": "jeanne-d-arc",
@@ -6352,7 +7304,26 @@
     "royaume-france"
    ],
    "resume": "Jeune paysanne lorraine qui fait lever le siège d’Orléans et sacrer Charles VII à Reims ; capturée, elle est brûlée à Rouen.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1425,
+     "texte": "Entend ses premières voix"
+    },
+    {
+     "debut": 1429,
+     "texte": "Délivre Orléans et mène Charles VII au sacre",
+     "evenement": "guerre-cent-ans"
+    },
+    {
+     "debut": 1430,
+     "texte": "Capturée à Compiègne"
+    },
+    {
+     "debut": 1431,
+     "texte": "Brûlée vive à Rouen"
+    }
+   ]
   },
   {
    "id": "henri-iv",
@@ -6363,7 +7334,39 @@
    "courants": [
     "royaume-france"
    ],
-   "resume": "Roi de Navarre devenu roi de France, il met fin aux guerres de Religion par l’édit de Nantes (1598) ; assassiné par Ravaillac."
+   "resume": "Roi de Navarre devenu roi de France, il met fin aux guerres de Religion par l’édit de Nantes (1598) ; assassiné par Ravaillac.",
+   "wiki": "Henri IV (roi de France)",
+   "moments": [
+    {
+     "debut": 1572,
+     "texte": "Épouse Marguerite de Valois ; échappe au massacre",
+     "evenement": "saint-barthelemy"
+    },
+    {
+     "debut": 1589,
+     "texte": "Devient roi de France"
+    },
+    {
+     "debut": 1593,
+     "texte": "Abjure le protestantisme"
+    },
+    {
+     "debut": 1594,
+     "texte": "Sacré à Chartres, entre dans Paris"
+    },
+    {
+     "debut": 1598,
+     "texte": "Signe l’édit de Nantes"
+    },
+    {
+     "debut": 1600,
+     "texte": "Épouse Marie de Médicis"
+    },
+    {
+     "debut": 1610,
+     "texte": "Assassiné par Ravaillac"
+    }
+   ]
   },
   {
    "id": "guillaume-le-conquerant",
@@ -6375,7 +7378,22 @@
     "royaume-angleterre"
    ],
    "resume": "Duc de Normandie qui conquiert l’Angleterre en 1066 à Hastings et en fait recenser les terres dans le Domesday Book.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1035,
+     "texte": "Devient duc de Normandie, enfant"
+    },
+    {
+     "debut": 1047,
+     "texte": "Bat les barons révoltés au Val-ès-Dunes"
+    },
+    {
+     "debut": 1066,
+     "texte": "Devient roi d’Angleterre",
+     "evenement": "bataille-hastings"
+    }
+   ]
   },
   {
    "id": "henri-viii",
@@ -6386,7 +7404,29 @@
    "courants": [
     "royaume-angleterre"
    ],
-   "resume": "Roi qui rompt avec Rome pour divorcer et se proclame chef de l’Église d’Angleterre."
+   "resume": "Roi qui rompt avec Rome pour divorcer et se proclame chef de l’Église d’Angleterre.",
+   "moments": [
+    {
+     "debut": 1509,
+     "texte": "Devient roi et épouse Catherine d’Aragon"
+    },
+    {
+     "debut": 1520,
+     "texte": "Rencontre François Ier au Camp du Drap d’or"
+    },
+    {
+     "debut": 1533,
+     "texte": "Épouse Anne Boleyn et est excommunié"
+    },
+    {
+     "debut": 1534,
+     "texte": "Se proclame chef de l’Église d’Angleterre"
+    },
+    {
+     "debut": 1536,
+     "texte": "Fait décapiter Anne Boleyn et fermer des monastères"
+    }
+   ]
   },
   {
    "id": "elisabeth-ire",
@@ -6400,6 +7440,34 @@
    "resume": "Fille d’Henri VIII, reine pendant 45 ans : elle établit l’anglicanisme, voit l’Invincible Armada repoussée et l’Angleterre prendre la mer.",
    "influences": [
     "henri-viii"
+   ],
+   "wiki": "Élisabeth Ire (reine d'Angleterre)",
+   "moments": [
+    {
+     "debut": 1554,
+     "texte": "Enfermée à la Tour de Londres par sa sœur Marie"
+    },
+    {
+     "debut": 1558,
+     "texte": "Devient reine"
+    },
+    {
+     "debut": 1559,
+     "texte": "Rétablit l’Église anglicane"
+    },
+    {
+     "debut": 1587,
+     "texte": "Fait exécuter Marie Stuart"
+    },
+    {
+     "debut": 1588,
+     "texte": "L’Invincible Armada est repoussée"
+    },
+    {
+     "debut": 1600,
+     "texte": "Accorde sa charte à la Compagnie des Indes",
+     "evenement": "compagnie-indes-orientales"
+    }
    ]
   },
   {
@@ -6411,7 +7479,30 @@
    "courants": [
     "empire-britannique"
    ],
-   "resume": "Reine du Royaume-Uni de 1837 à 1901 et impératrice des Indes ; son règne correspond à l’apogée de l’Empire britannique."
+   "resume": "Reine du Royaume-Uni de 1837 à 1901 et impératrice des Indes ; son règne correspond à l’apogée de l’Empire britannique.",
+   "wiki": "Victoria (reine)",
+   "moments": [
+    {
+     "debut": 1837,
+     "texte": "Devient reine à dix-huit ans"
+    },
+    {
+     "debut": 1840,
+     "texte": "Épouse le prince Albert"
+    },
+    {
+     "debut": 1861,
+     "texte": "Mort d’Albert, dont elle portera le deuil toute sa vie"
+    },
+    {
+     "debut": 1876,
+     "texte": "Devient impératrice des Indes"
+    },
+    {
+     "debut": 1897,
+     "texte": "Fête ses soixante ans de règne"
+    }
+   ]
   },
   {
    "id": "vladimir-ier",
@@ -6423,7 +7514,17 @@
     "rus-de-kiev"
    ],
    "resume": "Grand-prince de Kiev qui se convertit au christianisme byzantin en 988 et fait baptiser son peuple.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 980,
+     "texte": "S’empare de Kiev"
+    },
+    {
+     "debut": 988,
+     "texte": "Se convertit au christianisme byzantin"
+    }
+   ]
   },
   {
    "id": "iaroslav-le-sage",
@@ -6438,6 +7539,24 @@
    "naissanceApprox": true,
    "influences": [
     "vladimir-ier"
+   ],
+   "moments": [
+    {
+     "debut": 1019,
+     "texte": "S’impose à Kiev contre son frère"
+    },
+    {
+     "debut": 1036,
+     "texte": "Bat les Petchénègues"
+    },
+    {
+     "debut": 1037,
+     "texte": "Fait bâtir la cathédrale Sainte-Sophie de Kiev"
+    },
+    {
+     "debut": 1051,
+     "texte": "Marie sa fille Anne au roi de France Henri Ier"
+    }
    ]
   },
   {
@@ -6449,7 +7568,34 @@
    "courants": [
     "russie-tsars"
    ],
-   "resume": "Premier grand-prince de Moscou couronné tsar ; il conquiert Kazan et Astrakhan et terrorise la noblesse."
+   "resume": "Premier grand-prince de Moscou couronné tsar ; il conquiert Kazan et Astrakhan et terrorise la noblesse.",
+   "wiki": "Ivan le Terrible",
+   "moments": [
+    {
+     "debut": 1533,
+     "texte": "Grand-prince de Moscou à trois ans"
+    },
+    {
+     "debut": 1547,
+     "texte": "Couronné tsar"
+    },
+    {
+     "debut": 1552,
+     "texte": "Prend Kazan"
+    },
+    {
+     "debut": 1565,
+     "texte": "Crée l’opritchnina, instrument de sa terreur"
+    },
+    {
+     "debut": 1570,
+     "texte": "Fait massacrer des habitants de Novgorod"
+    },
+    {
+     "debut": 1581,
+     "texte": "Tue son fils dans un accès de colère"
+    }
+   ]
   },
   {
    "id": "pierre-le-grand",
@@ -6460,7 +7606,36 @@
    "courants": [
     "russie-tsars"
    ],
-   "resume": "Tsar réformateur qui modernise l’armée et l’État sur le modèle européen et fonde Saint-Pétersbourg."
+   "resume": "Tsar réformateur qui modernise l’armée et l’État sur le modèle européen et fonde Saint-Pétersbourg.",
+   "wiki": "Pierre Ier le Grand",
+   "moments": [
+    {
+     "debut": 1682,
+     "texte": "Devient tsar à dix ans, avec son demi-frère"
+    },
+    {
+     "debut": 1697,
+     "fin": 1698,
+     "texte": "Voyage en Europe et y travaille dans des chantiers navals"
+    },
+    {
+     "debut": 1703,
+     "texte": "Fonde sa nouvelle capitale",
+     "evenement": "fondation-saint-petersbourg"
+    },
+    {
+     "debut": 1709,
+     "texte": "Bat les Suédois à Poltava"
+    },
+    {
+     "debut": 1718,
+     "texte": "Son fils Alexis meurt en prison, condamné pour trahison"
+    },
+    {
+     "debut": 1721,
+     "texte": "Prend le titre d’empereur"
+    }
+   ]
   },
   {
    "id": "catherine-ii",
@@ -6475,6 +7650,34 @@
    "influences": [
     "pierre-le-grand",
     "voltaire"
+   ],
+   "moments": [
+    {
+     "debut": 1745,
+     "texte": "Épouse le futur Pierre III"
+    },
+    {
+     "debut": 1762,
+     "texte": "Renverse son mari et prend le pouvoir"
+    },
+    {
+     "debut": 1767,
+     "texte": "Rédige une instruction pour réformer les lois"
+    },
+    {
+     "debut": 1772,
+     "texte": "Prend part au premier partage",
+     "evenement": "partages-pologne"
+    },
+    {
+     "debut": 1773,
+     "fin": 1775,
+     "texte": "Écrase la révolte de Pougatchev"
+    },
+    {
+     "debut": 1783,
+     "texte": "Annexe la Crimée"
+    }
    ]
   },
   {
@@ -6487,7 +7690,26 @@
     "republique-venise"
    ],
    "resume": "Doge de Venise qui, presque aveugle et nonagénaire, détourne la quatrième croisade sur Constantinople.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1172,
+     "texte": "Ambassadeur à Constantinople"
+    },
+    {
+     "debut": 1192,
+     "texte": "Élu doge"
+    },
+    {
+     "debut": 1202,
+     "texte": "Conduit les croisés à la prise de Zara"
+    },
+    {
+     "debut": 1204,
+     "texte": "Prend part à la prise de Constantinople",
+     "evenement": "prise-constantinople-1204"
+    }
+   ]
   },
   {
    "id": "marco-polo",
@@ -6499,7 +7721,25 @@
     "republique-venise",
     "empire-mongol"
    ],
-   "resume": "Marchand vénitien qui passe dix-sept ans en Chine au service de Koubilaï Khan et en rapporte le récit de son voyage."
+   "resume": "Marchand vénitien qui passe dix-sept ans en Chine au service de Koubilaï Khan et en rapporte le récit de son voyage.",
+   "moments": [
+    {
+     "debut": 1271,
+     "texte": "Quitte Venise avec son père et son oncle"
+    },
+    {
+     "debut": 1275,
+     "texte": "Arrive à la cour de Koubilaï Khan"
+    },
+    {
+     "debut": 1295,
+     "texte": "Rentre à Venise"
+    },
+    {
+     "debut": 1298,
+     "texte": "Prisonnier à Gênes, dicte le récit de ses voyages"
+    }
+   ]
   },
   {
    "id": "isabelle-la-catholique",
@@ -6510,7 +7750,26 @@
    "courants": [
     "empire-espagnol"
    ],
-   "resume": "Reine de Castille qui, avec son époux Ferdinand d’Aragon, prend Grenade, expulse les Juifs et finance le voyage de Colomb."
+   "resume": "Reine de Castille qui, avec son époux Ferdinand d’Aragon, prend Grenade, expulse les Juifs et finance le voyage de Colomb.",
+   "moments": [
+    {
+     "debut": 1469,
+     "texte": "Épouse Ferdinand d’Aragon"
+    },
+    {
+     "debut": 1474,
+     "texte": "Devient reine de Castille"
+    },
+    {
+     "debut": 1478,
+     "texte": "Obtient du pape la création de l’Inquisition espagnole"
+    },
+    {
+     "debut": 1492,
+     "texte": "Prend Grenade, expulse les Juifs, soutient Colomb",
+     "evenement": "chute-grenade"
+    }
+   ]
   },
   {
    "id": "christophe-colomb",
@@ -6522,7 +7781,36 @@
     "empire-espagnol"
    ],
    "resume": "Navigateur génois qui, pour le compte des Rois catholiques, atteint les Antilles en 1492 en croyant toucher l’Asie.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1476,
+     "texte": "S’installe au Portugal"
+    },
+    {
+     "debut": 1486,
+     "texte": "Présente son projet aux Rois catholiques"
+    },
+    {
+     "debut": 1492,
+     "texte": "Atteint les Antilles",
+     "evenement": "premier-voyage-colomb"
+    },
+    {
+     "debut": 1493,
+     "fin": 1496,
+     "texte": "Deuxième voyage"
+    },
+    {
+     "debut": 1500,
+     "texte": "Arrêté à Saint-Domingue et renvoyé en Espagne enchaîné"
+    },
+    {
+     "debut": 1502,
+     "fin": 1504,
+     "texte": "Dernier voyage, le long de l’Amérique centrale"
+    }
+   ]
   },
   {
    "id": "hernan-cortes",
@@ -6533,7 +7821,34 @@
    "courants": [
     "empire-espagnol"
    ],
-   "resume": "Conquistador qui renverse l’Empire aztèque entre 1519 et 1521 avec quelques centaines d’Espagnols et des milliers d’alliés indigènes."
+   "resume": "Conquistador qui renverse l’Empire aztèque entre 1519 et 1521 avec quelques centaines d’Espagnols et des milliers d’alliés indigènes.",
+   "moments": [
+    {
+     "debut": 1504,
+     "texte": "Part pour Hispaniola"
+    },
+    {
+     "debut": 1519,
+     "texte": "Débarque au Mexique et rencontre Moctezuma"
+    },
+    {
+     "debut": 1520,
+     "texte": "Chassé de Tenochtitlan pendant la « Triste Nuit »"
+    },
+    {
+     "debut": 1521,
+     "texte": "Prend Tenochtitlan",
+     "evenement": "chute-tenochtitlan"
+    },
+    {
+     "debut": 1522,
+     "texte": "Gouverneur de la Nouvelle-Espagne"
+    },
+    {
+     "debut": 1528,
+     "texte": "Rentre se défendre devant Charles Quint"
+    }
+   ]
   },
   {
    "id": "francisco-pizarro",
@@ -6545,7 +7860,30 @@
     "empire-espagnol"
    ],
    "resume": "Conquistador qui capture l’empereur inca Atahualpa à Cajamarca en 1532 et conquiert le Pérou.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1513,
+     "texte": "Découvre le Pacifique avec Balboa"
+    },
+    {
+     "debut": 1529,
+     "texte": "Obtient de la Couronne le droit de conquérir le Pérou"
+    },
+    {
+     "debut": 1532,
+     "texte": "Capture l’empereur inca",
+     "evenement": "capture-atahualpa"
+    },
+    {
+     "debut": 1535,
+     "texte": "Fonde Lima"
+    },
+    {
+     "debut": 1541,
+     "texte": "Assassiné par les partisans de son rival Almagro"
+    }
+   ]
   },
   {
    "id": "philippe-ii-espagne",
@@ -6559,6 +7897,32 @@
    "resume": "Fils de Charles Quint, roi d’un empire mondial qu’il gouverne depuis l’Escurial ; il échoue contre l’Angleterre et les Pays-Bas révoltés.",
    "influences": [
     "charles-quint"
+   ],
+   "moments": [
+    {
+     "debut": 1554,
+     "texte": "Épouse Marie Tudor, reine d’Angleterre"
+    },
+    {
+     "debut": 1556,
+     "texte": "Devient roi d’Espagne"
+    },
+    {
+     "debut": 1561,
+     "texte": "Fait de Madrid sa capitale"
+    },
+    {
+     "debut": 1571,
+     "texte": "Sa flotte bat les Ottomans à Lépante"
+    },
+    {
+     "debut": 1580,
+     "texte": "Devient aussi roi du Portugal"
+    },
+    {
+     "debut": 1588,
+     "texte": "Échec de l’Invincible Armada"
+    }
    ]
   },
   {
@@ -6571,7 +7935,22 @@
     "empire-espagnol"
    ],
    "resume": "Soldat de Cortés qui écrit, dans sa vieillesse, l’histoire de la conquête du Mexique vue par un simple conquistador.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1514,
+     "texte": "Part pour l’Amérique"
+    },
+    {
+     "debut": 1519,
+     "texte": "S’engage dans l’expédition de Cortés"
+    },
+    {
+     "debut": 1521,
+     "texte": "Prend part au siège de Tenochtitlan",
+     "evenement": "chute-tenochtitlan"
+    }
+   ]
   },
   {
    "id": "bernardino-de-sahagun",
@@ -6583,7 +7962,26 @@
     "empire-espagnol"
    ],
    "resume": "Franciscain qui recueille auprès des Aztèques, dans leur langue, une encyclopédie de leur monde : le Codex de Florence.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1529,
+     "texte": "Arrive au Mexique"
+    },
+    {
+     "debut": 1536,
+     "texte": "Enseigne au collège de Tlatelolco"
+    },
+    {
+     "debut": 1558,
+     "approx": true,
+     "texte": "Commence ses enquêtes auprès des anciens aztèques"
+    },
+    {
+     "debut": 1577,
+     "texte": "Philippe II fait saisir ses manuscrits"
+    }
+   ]
   },
   {
    "id": "henri-le-navigateur",
@@ -6594,7 +7992,29 @@
    "courants": [
     "empire-portugais"
    ],
-   "resume": "Prince portugais qui organise l’exploration des côtes africaines."
+   "resume": "Prince portugais qui organise l’exploration des côtes africaines.",
+   "moments": [
+    {
+     "debut": 1415,
+     "texte": "Prend part à la conquête de Ceuta"
+    },
+    {
+     "debut": 1420,
+     "texte": "Fait coloniser Madère"
+    },
+    {
+     "debut": 1434,
+     "texte": "Un de ses navigateurs passe le cap Bojador"
+    },
+    {
+     "debut": 1437,
+     "texte": "Échoue devant Tanger"
+    },
+    {
+     "debut": 1444,
+     "texte": "Les premiers captifs africains sont vendus à Lagos, au Portugal"
+    }
+   ]
   },
   {
    "id": "vasco-de-gama",
@@ -6606,7 +8026,25 @@
     "empire-portugais"
    ],
    "resume": "Navigateur qui ouvre la route maritime de l’Inde en contournant l’Afrique (1497-1498).",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1497,
+     "texte": "Quitte Lisbonne avec quatre navires"
+    },
+    {
+     "debut": 1498,
+     "texte": "Atteint Calicut, en Inde"
+    },
+    {
+     "debut": 1502,
+     "texte": "Revient en Inde avec une flotte de guerre"
+    },
+    {
+     "debut": 1524,
+     "texte": "Nommé vice-roi des Indes, meurt à Cochin"
+    }
+   ]
   },
   {
    "id": "guillaume-d-orange",
@@ -6617,7 +8055,34 @@
    "courants": [
     "provinces-unies"
    ],
-   "resume": "Chef de la révolte des Pays-Bas contre l’Espagne, assassiné en 1584 ; il est considéré comme le père de la nation néerlandaise."
+   "resume": "Chef de la révolte des Pays-Bas contre l’Espagne, assassiné en 1584 ; il est considéré comme le père de la nation néerlandaise.",
+   "wiki": "Guillaume Ier d'Orange-Nassau",
+   "moments": [
+    {
+     "debut": 1544,
+     "texte": "Hérite de la principauté d’Orange"
+    },
+    {
+     "debut": 1559,
+     "texte": "Gouverneur de la Hollande"
+    },
+    {
+     "debut": 1568,
+     "texte": "Prend les armes contre l’Espagne"
+    },
+    {
+     "debut": 1576,
+     "texte": "Réunit les provinces par la Pacification de Gand"
+    },
+    {
+     "debut": 1581,
+     "texte": "Les provinces du Nord rejettent Philippe II"
+    },
+    {
+     "debut": 1584,
+     "texte": "Assassiné à Delft"
+    }
+   ]
   },
   {
    "id": "sigismond-ii-auguste",
@@ -6628,7 +8093,22 @@
    "courants": [
     "pologne-lituanie"
    ],
-   "resume": "Dernier roi Jagellon, qui scelle l’union de la Pologne et de la Lituanie à Lublin en 1569."
+   "resume": "Dernier roi Jagellon, qui scelle l’union de la Pologne et de la Lituanie à Lublin en 1569.",
+   "moments": [
+    {
+     "debut": 1547,
+     "texte": "Épouse en secret Barbara Radziwiłł"
+    },
+    {
+     "debut": 1548,
+     "texte": "Commence à régner seul"
+    },
+    {
+     "debut": 1569,
+     "texte": "Unit la Pologne et la Lituanie",
+     "evenement": "union-lublin"
+    }
+   ]
   },
   {
    "id": "jean-iii-sobieski",
@@ -6639,7 +8119,26 @@
    "courants": [
     "pologne-lituanie"
    ],
-   "resume": "Roi de Pologne qui commande l’armée chrétienne victorieuse des Ottomans devant Vienne en 1683."
+   "resume": "Roi de Pologne qui commande l’armée chrétienne victorieuse des Ottomans devant Vienne en 1683.",
+   "moments": [
+    {
+     "debut": 1665,
+     "texte": "Épouse la Française Marie-Casimire de La Grange d’Arquien"
+    },
+    {
+     "debut": 1673,
+     "texte": "Bat les Ottomans à Khotin"
+    },
+    {
+     "debut": 1674,
+     "texte": "Élu roi de Pologne"
+    },
+    {
+     "debut": 1683,
+     "texte": "Délivre Vienne",
+     "evenement": "siege-vienne-1683"
+    }
+   ]
   },
   {
    "id": "mahomet",
@@ -6651,7 +8150,32 @@
     "premiers-califes"
    ],
    "resume": "Prophète de l’islam, né à La Mecque. Il prêche un dieu unique, émigre à Médine en 622, y fonde une communauté et rallie l’Arabie avant sa mort.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 595,
+     "approx": true,
+     "texte": "Épouse Khadija, riche veuve"
+    },
+    {
+     "debut": 610,
+     "approx": true,
+     "texte": "Reçoit ses premières révélations"
+    },
+    {
+     "debut": 622,
+     "texte": "Émigre à Médine avec ses fidèles",
+     "evenement": "hegire"
+    },
+    {
+     "debut": 624,
+     "texte": "Bat les Mecquois à Badr"
+    },
+    {
+     "debut": 630,
+     "texte": "Entre à La Mecque"
+    }
+   ]
   },
   {
    "id": "abou-bakr",
@@ -6666,6 +8190,18 @@
    "naissanceApprox": true,
    "influences": [
     "mahomet"
+   ],
+   "wiki": "Abou Bakr As-Siddiq",
+   "moments": [
+    {
+     "debut": 622,
+     "texte": "Accompagne Mahomet dans son départ pour Médine",
+     "evenement": "hegire"
+    },
+    {
+     "debut": 632,
+     "texte": "Choisi comme premier calife"
+    }
    ]
   },
   {
@@ -6681,6 +8217,24 @@
    "naissanceApprox": true,
    "influences": [
     "mahomet"
+   ],
+   "moments": [
+    {
+     "debut": 634,
+     "texte": "Deuxième calife"
+    },
+    {
+     "debut": 636,
+     "texte": "Ses armées battent les Byzantins au Yarmouk"
+    },
+    {
+     "debut": 638,
+     "texte": "Reçoit la reddition de Jérusalem"
+    },
+    {
+     "debut": 644,
+     "texte": "Assassiné par un esclave persan"
+    }
    ]
   },
   {
@@ -6696,6 +8250,20 @@
    "naissanceApprox": true,
    "influences": [
     "mahomet"
+   ],
+   "moments": [
+    {
+     "debut": 656,
+     "texte": "Quatrième calife ; gagne la bataille du Chameau"
+    },
+    {
+     "debut": 657,
+     "texte": "Affronte Muawiya à Siffin"
+    },
+    {
+     "debut": 661,
+     "texte": "Assassiné à Koufa"
+    }
    ]
   },
   {
@@ -6708,7 +8276,22 @@
     "omeyyades"
    ],
    "resume": "Gouverneur de Syrie, rival d’Ali, il fonde la dynastie omeyyade et fait de Damas sa capitale.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "wiki": "Muʿawiya Ier",
+   "moments": [
+    {
+     "debut": 639,
+     "texte": "Gouverneur de Syrie"
+    },
+    {
+     "debut": 657,
+     "texte": "Affronte Ali à Siffin"
+    },
+    {
+     "debut": 661,
+     "texte": "Devient calife à Damas"
+    }
+   ]
   },
   {
    "id": "abd-al-malik",
@@ -6720,7 +8303,18 @@
     "omeyyades"
    ],
    "resume": "Calife omeyyade qui arabise l’administration, crée une monnaie islamique et fait bâtir le Dôme du Rocher.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "wiki": "Abd Al-Malik (calife omeyyade)",
+   "moments": [
+    {
+     "debut": 685,
+     "texte": "Devient calife"
+    },
+    {
+     "debut": 692,
+     "texte": "Reprend La Mecque à un calife rival"
+    }
+   ]
   },
   {
    "id": "haroun-al-rachid",
@@ -6732,7 +8326,21 @@
     "abbassides"
    ],
    "resume": "Calife abbasside dont la cour fastueuse de Bagdad inspire les Mille et Une Nuits.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 786,
+     "texte": "Devient calife"
+    },
+    {
+     "debut": 803,
+     "texte": "Fait tomber la famille de ses vizirs, les Barmécides"
+    },
+    {
+     "debut": 806,
+     "texte": "Mène une grande campagne contre l’Empire byzantin"
+    }
+   ]
   },
   {
    "id": "al-mamun",
@@ -6746,6 +8354,26 @@
    "resume": "Calife, fils d’Haroun al-Rachid, qui encourage la traduction des œuvres grecques et les sciences à Bagdad.",
    "influences": [
     "haroun-al-rachid"
+   ],
+   "moments": [
+    {
+     "debut": 813,
+     "texte": "Devient calife après avoir vaincu son frère"
+    },
+    {
+     "debut": 819,
+     "texte": "S’installe à Bagdad"
+    },
+    {
+     "debut": 830,
+     "approx": true,
+     "texte": "Soutient les traducteurs de Bagdad",
+     "evenement": "maison-sagesse-bagdad"
+    },
+    {
+     "debut": 833,
+     "texte": "Impose aux juges le dogme du Coran créé"
+    }
    ]
   },
   {
@@ -6757,7 +8385,21 @@
    "courants": [
     "omeyyades-cordoue"
    ],
-   "resume": "Prince omeyyade échappé au massacre des siens, il fonde l’émirat de Cordoue en 756."
+   "resume": "Prince omeyyade échappé au massacre des siens, il fonde l’émirat de Cordoue en 756.",
+   "moments": [
+    {
+     "debut": 750,
+     "texte": "Échappe au massacre de sa famille par les Abbassides"
+    },
+    {
+     "debut": 755,
+     "texte": "Débarque en Espagne"
+    },
+    {
+     "debut": 756,
+     "texte": "Prend Cordoue et se proclame émir"
+    }
+   ]
   },
   {
    "id": "abd-al-rahman-iii",
@@ -6768,7 +8410,21 @@
    "courants": [
     "omeyyades-cordoue"
    ],
-   "resume": "Émir puis premier calife de Cordoue (929) ; son règne marque l’apogée d’al-Andalus."
+   "resume": "Émir puis premier calife de Cordoue (929) ; son règne marque l’apogée d’al-Andalus.",
+   "moments": [
+    {
+     "debut": 912,
+     "texte": "Émir de Cordoue à vingt et un ans"
+    },
+    {
+     "debut": 928,
+     "texte": "Prend Bobastro, bastion des rebelles"
+    },
+    {
+     "debut": 929,
+     "texte": "Se proclame calife"
+    }
+   ]
   },
   {
    "id": "al-muizz",
@@ -6779,7 +8435,22 @@
    "courants": [
     "fatimides"
    ],
-   "resume": "Calife fatimide sous qui ses troupes conquièrent l’Égypte ; il s’installe au Caire en 973."
+   "resume": "Calife fatimide sous qui ses troupes conquièrent l’Égypte ; il s’installe au Caire en 973.",
+   "wiki": "Al-Muʿizz li-Dīn Allāh",
+   "moments": [
+    {
+     "debut": 953,
+     "texte": "Devient calife"
+    },
+    {
+     "debut": 969,
+     "texte": "Son général Jawhar prend l’Égypte et fonde Le Caire"
+    },
+    {
+     "debut": 973,
+     "texte": "S’installe au Caire"
+    }
+   ]
   },
   {
    "id": "nizam-al-mulk",
@@ -6790,7 +8461,21 @@
    "courants": [
     "seldjoukides"
    ],
-   "resume": "Vizir persan des sultans seldjoukides pendant trente ans, fondateur des madrasas Nizamiyya."
+   "resume": "Vizir persan des sultans seldjoukides pendant trente ans, fondateur des madrasas Nizamiyya.",
+   "moments": [
+    {
+     "debut": 1064,
+     "texte": "Vizir du sultan Alp Arslan"
+    },
+    {
+     "debut": 1067,
+     "texte": "Ouvre à Bagdad la madrasa Nizamiyya"
+    },
+    {
+     "debut": 1092,
+     "texte": "Assassiné"
+    }
+   ]
   },
   {
    "id": "alp-arslan",
@@ -6802,7 +8487,26 @@
     "seldjoukides"
    ],
    "resume": "Sultan seldjoukide vainqueur de l’empereur byzantin à Manzikert en 1071.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1063,
+     "texte": "Devient sultan"
+    },
+    {
+     "debut": 1064,
+     "texte": "Prend Ani, capitale de l’Arménie"
+    },
+    {
+     "debut": 1071,
+     "texte": "Bat et capture l’empereur byzantin",
+     "evenement": "bataille-manzikert"
+    },
+    {
+     "debut": 1072,
+     "texte": "Assassiné par un prisonnier"
+    }
+   ]
   },
   {
    "id": "youssef-ibn-tachfine",
@@ -6814,7 +8518,22 @@
     "almoravides-almohades"
    ],
    "resume": "Chef almoravide qui fonde Marrakech et vient au secours d’al-Andalus contre les chrétiens (bataille de Zalaca, 1086).",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1062,
+     "approx": true,
+     "texte": "Fonde Marrakech"
+    },
+    {
+     "debut": 1086,
+     "texte": "Bat Alphonse VI de Castille à Zalaca"
+    },
+    {
+     "debut": 1090,
+     "texte": "Annexe les royaumes musulmans d’Espagne"
+    }
+   ]
   },
   {
    "id": "saladin",
@@ -6826,7 +8545,30 @@
     "ayyoubides"
    ],
    "resume": "Sultan d’Égypte et de Syrie, d’origine kurde, qui bat les croisés à Hattin et reprend Jérusalem en 1187.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1169,
+     "texte": "Vizir d’Égypte"
+    },
+    {
+     "debut": 1171,
+     "texte": "Met fin au califat fatimide"
+    },
+    {
+     "debut": 1174,
+     "texte": "Prend Damas"
+    },
+    {
+     "debut": 1187,
+     "texte": "Bat les croisés à Hattin et reprend Jérusalem",
+     "evenement": "croisades"
+    },
+    {
+     "debut": 1192,
+     "texte": "Conclut une trêve avec Richard Cœur de Lion"
+    }
+   ]
   },
   {
    "id": "muhammad-xii",
@@ -6839,7 +8581,27 @@
    ],
    "resume": "Dernier émir de Grenade, qui remet la ville aux Rois catholiques en 1492.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "wiki": "Boabdil",
+   "moments": [
+    {
+     "debut": 1482,
+     "texte": "Prend le pouvoir à son père"
+    },
+    {
+     "debut": 1483,
+     "texte": "Capturé par les Castillans à Lucena"
+    },
+    {
+     "debut": 1492,
+     "texte": "Remet Grenade aux Rois catholiques",
+     "evenement": "chute-grenade"
+    },
+    {
+     "debut": 1493,
+     "texte": "S’exile à Fès"
+    }
+   ]
   },
   {
    "id": "baybars",
@@ -6851,7 +8613,27 @@
     "mamelouks"
    ],
    "resume": "Esclave turc devenu sultan d’Égypte, vainqueur des Mongols à Aïn Djalout et des croisés.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1250,
+     "texte": "Bat l’armée de Louis IX à Mansourah",
+     "evenement": "croisades"
+    },
+    {
+     "debut": 1260,
+     "texte": "Bat les Mongols, puis prend le pouvoir au Caire",
+     "evenement": "ain-djalout"
+    },
+    {
+     "debut": 1268,
+     "texte": "Prend Antioche"
+    },
+    {
+     "debut": 1271,
+     "texte": "Prend le Krak des Chevaliers"
+    }
+   ]
   },
   {
    "id": "tamerlan",
@@ -6862,7 +8644,29 @@
    "courants": [
     "timourides"
    ],
-   "resume": "Conquérant turco-mongol qui bâtit un empire de Delhi à Ankara en ravageant les villes qui lui résistent."
+   "resume": "Conquérant turco-mongol qui bâtit un empire de Delhi à Ankara en ravageant les villes qui lui résistent.",
+   "moments": [
+    {
+     "debut": 1370,
+     "texte": "S’impose à Samarcande"
+    },
+    {
+     "debut": 1387,
+     "texte": "Fait massacrer la population d’Ispahan"
+    },
+    {
+     "debut": 1398,
+     "texte": "Prend et pille Delhi"
+    },
+    {
+     "debut": 1402,
+     "texte": "Bat et capture le sultan ottoman Bajazet à Ankara"
+    },
+    {
+     "debut": 1405,
+     "texte": "Meurt en route vers la Chine"
+    }
+   ]
   },
   {
    "id": "ulugh-beg",
@@ -6876,6 +8680,28 @@
    "resume": "Petit-fils de Tamerlan, astronome, qui fait bâtir à Samarcande un observatoire et une madrasa.",
    "influences": [
     "tamerlan"
+   ],
+   "moments": [
+    {
+     "debut": 1409,
+     "texte": "Gouverneur de Samarcande"
+    },
+    {
+     "debut": 1420,
+     "texte": "Ouvre sa madrasa à Samarcande"
+    },
+    {
+     "debut": 1429,
+     "texte": "Fait bâtir son observatoire"
+    },
+    {
+     "debut": 1447,
+     "texte": "Succède à son père Shah Rukh"
+    },
+    {
+     "debut": 1449,
+     "texte": "Assassiné sur ordre de son fils"
+    }
    ]
   },
   {
@@ -6889,7 +8715,18 @@
    ],
    "resume": "Chef d’une principauté turque de Bithynie qui a donné son nom à la dynastie ottomane.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": 1299,
+     "approx": true,
+     "texte": "Se rend indépendant des Seldjoukides, selon la tradition"
+    },
+    {
+     "debut": 1302,
+     "texte": "Bat une armée byzantine à Bapheus"
+    }
+   ]
   },
   {
    "id": "mehmed-ii",
@@ -6900,7 +8737,30 @@
    "courants": [
     "empire-ottoman"
    ],
-   "resume": "Sultan qui prend Constantinople en 1453 et en fait sa capitale."
+   "resume": "Sultan qui prend Constantinople en 1453 et en fait sa capitale.",
+   "moments": [
+    {
+     "debut": 1444,
+     "texte": "Sultan une première fois, à douze ans"
+    },
+    {
+     "debut": 1451,
+     "texte": "Revient au pouvoir"
+    },
+    {
+     "debut": 1453,
+     "texte": "Prend Constantinople",
+     "evenement": "prise-constantinople-1453"
+    },
+    {
+     "debut": 1461,
+     "texte": "Prend Trébizonde"
+    },
+    {
+     "debut": 1480,
+     "texte": "Pose pour le peintre vénitien Gentile Bellini"
+    }
+   ]
   },
   {
    "id": "soliman-le-magnifique",
@@ -6911,7 +8771,33 @@
    "courants": [
     "empire-ottoman"
    ],
-   "resume": "Sultan législateur ; il conquiert Belgrade, la Hongrie et Bagdad, et assiège Vienne en 1529."
+   "resume": "Sultan législateur ; il conquiert Belgrade, la Hongrie et Bagdad, et assiège Vienne en 1529.",
+   "moments": [
+    {
+     "debut": 1520,
+     "texte": "Devient sultan"
+    },
+    {
+     "debut": 1521,
+     "texte": "Prend Belgrade"
+    },
+    {
+     "debut": 1526,
+     "texte": "Bat les Hongrois à Mohács"
+    },
+    {
+     "debut": 1529,
+     "texte": "Assiège Vienne sans succès"
+    },
+    {
+     "debut": 1534,
+     "texte": "Prend Bagdad"
+    },
+    {
+     "debut": 1536,
+     "texte": "S’allie à François Ier"
+    }
+   ]
   },
   {
    "id": "sinan",
@@ -6923,7 +8809,26 @@
     "empire-ottoman"
    ],
    "resume": "Architecte des sultans pendant cinquante ans, auteur de plus de 300 édifices, dont la Süleymaniye et la Selimiye.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1512,
+     "approx": true,
+     "texte": "Enrôlé de force dans l’armée ottomane"
+    },
+    {
+     "debut": 1539,
+     "texte": "Architecte en chef de l’empire"
+    },
+    {
+     "debut": 1548,
+     "texte": "Achève la mosquée Şehzade"
+    },
+    {
+     "debut": 1575,
+     "texte": "Achève la mosquée Selimiye, à Edirne"
+    }
+   ]
   },
   {
    "id": "ismail-ier",
@@ -6934,7 +8839,26 @@
    "courants": [
     "safavides"
    ],
-   "resume": "Fondateur de la dynastie safavide, qui impose le chiisme à l’Iran ; il est battu par les Ottomans à Tchaldiran."
+   "resume": "Fondateur de la dynastie safavide, qui impose le chiisme à l’Iran ; il est battu par les Ottomans à Tchaldiran.",
+   "moments": [
+    {
+     "debut": 1501,
+     "texte": "Prend Tabriz et se proclame shah"
+    },
+    {
+     "debut": 1508,
+     "texte": "Prend Bagdad"
+    },
+    {
+     "debut": 1510,
+     "texte": "Bat les Ouzbeks à Merv"
+    },
+    {
+     "debut": 1514,
+     "texte": "Vaincu par les Ottomans",
+     "evenement": "bataille-tchaldiran"
+    }
+   ]
   },
   {
    "id": "abbas-ier",
@@ -6945,7 +8869,25 @@
    "courants": [
     "safavides"
    ],
-   "resume": "Shah qui réforme l’armée, reprend des terres aux Ottomans et fait d’Ispahan sa capitale."
+   "resume": "Shah qui réforme l’armée, reprend des terres aux Ottomans et fait d’Ispahan sa capitale.",
+   "moments": [
+    {
+     "debut": 1588,
+     "texte": "Devient shah"
+    },
+    {
+     "debut": 1598,
+     "texte": "Fait d’Ispahan sa capitale"
+    },
+    {
+     "debut": 1603,
+     "texte": "Reprend Tabriz aux Ottomans"
+    },
+    {
+     "debut": 1622,
+     "texte": "Reprend Ormuz aux Portugais"
+    }
+   ]
   },
   {
    "id": "babur",
@@ -6956,7 +8898,26 @@
    "courants": [
     "moghols"
    ],
-   "resume": "Descendant de Tamerlan et de Gengis Khan, il fonde l’Empire moghol après sa victoire de Panipat (1526) et écrit ses mémoires."
+   "resume": "Descendant de Tamerlan et de Gengis Khan, il fonde l’Empire moghol après sa victoire de Panipat (1526) et écrit ses mémoires.",
+   "moments": [
+    {
+     "debut": 1494,
+     "texte": "Hérite de la principauté de Ferghana à onze ans"
+    },
+    {
+     "debut": 1504,
+     "texte": "Prend Kaboul"
+    },
+    {
+     "debut": 1526,
+     "texte": "Bat le sultan de Delhi",
+     "evenement": "bataille-panipat-1526"
+    },
+    {
+     "debut": 1527,
+     "texte": "Bat les princes rajpoutes à Khanwa"
+    }
+   ]
   },
   {
    "id": "akbar",
@@ -6970,6 +8931,28 @@
    "resume": "Empereur moghol qui unifie le nord de l’Inde, associe les nobles hindous au pouvoir et invite les religions au débat.",
    "influences": [
     "babur"
+   ],
+   "moments": [
+    {
+     "debut": 1556,
+     "texte": "Devient empereur à treize ans"
+    },
+    {
+     "debut": 1564,
+     "texte": "Supprime l’impôt sur les non-musulmans"
+    },
+    {
+     "debut": 1571,
+     "texte": "Fonde Fatehpur Sikri"
+    },
+    {
+     "debut": 1575,
+     "texte": "Fait débattre les religions devant lui"
+    },
+    {
+     "debut": 1582,
+     "texte": "Propose une foi nouvelle, le Din-i-Ilahi"
+    }
    ]
   },
   {
@@ -6984,6 +8967,28 @@
    "resume": "Empereur bâtisseur du Taj Mahal, à la mémoire de son épouse Mumtaz Mahal, et du Fort Rouge de Delhi.",
    "influences": [
     "akbar"
+   ],
+   "moments": [
+    {
+     "debut": 1612,
+     "texte": "Épouse Mumtaz Mahal"
+    },
+    {
+     "debut": 1628,
+     "texte": "Devient empereur"
+    },
+    {
+     "debut": 1631,
+     "texte": "Mort de Mumtaz Mahal"
+    },
+    {
+     "debut": 1639,
+     "texte": "Fonde une nouvelle ville à Delhi, avec le Fort Rouge"
+    },
+    {
+     "debut": 1658,
+     "texte": "Emprisonné par son fils Aurangzeb"
+    }
    ]
   },
   {
@@ -6995,7 +9000,25 @@
    "courants": [
     "moghols"
    ],
-   "resume": "Dernier grand empereur moghol, qui porte l’empire à sa plus grande extension mais impose une politique religieuse sévère."
+   "resume": "Dernier grand empereur moghol, qui porte l’empire à sa plus grande extension mais impose une politique religieuse sévère.",
+   "moments": [
+    {
+     "debut": 1658,
+     "texte": "Prend le pouvoir et emprisonne son père"
+    },
+    {
+     "debut": 1659,
+     "texte": "Fait exécuter son frère Dara Shikoh"
+    },
+    {
+     "debut": 1679,
+     "texte": "Rétablit l’impôt sur les non-musulmans"
+    },
+    {
+     "debut": 1687,
+     "texte": "Conquiert Golconde"
+    }
+   ]
   },
   {
    "id": "ibn-battuta",
@@ -7008,7 +9031,30 @@
     "empire-mali"
    ],
    "resume": "Voyageur de Tanger qui parcourt pendant près de trente ans le monde musulman, de l’Afrique de l’Ouest à la Chine ; il est juge à Delhi et visite le Mali.",
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": 1325,
+     "texte": "Quitte Tanger pour La Mecque"
+    },
+    {
+     "debut": 1334,
+     "approx": true,
+     "texte": "Nommé juge à Delhi"
+    },
+    {
+     "debut": 1341,
+     "texte": "Envoyé en ambassade vers la Chine"
+    },
+    {
+     "debut": 1349,
+     "texte": "Rentre au Maroc"
+    },
+    {
+     "debut": 1352,
+     "texte": "Traverse le Sahara jusqu’au Mali"
+    }
+   ]
   },
   {
    "id": "chandragupta-maurya",
@@ -7021,7 +9067,24 @@
    ],
    "resume": "Fondateur de l’Empire maurya ; il bat les successeurs d’Alexandre et finit sa vie, selon la tradition, en ascète jaïn.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": -321,
+     "approx": true,
+     "texte": "Renverse la dynastie Nanda"
+    },
+    {
+     "debut": -305,
+     "approx": true,
+     "texte": "Traite avec Séleucos, qui lui cède ses provinces orientales"
+    },
+    {
+     "debut": -297,
+     "approx": true,
+     "texte": "Laisse le trône à son fils et devient ascète, selon la tradition jaïne"
+    }
+   ]
   },
   {
    "id": "ashoka",
@@ -7036,6 +9099,23 @@
    "naissanceApprox": true,
    "influences": [
     "chandragupta-maurya"
+   ],
+   "moments": [
+    {
+     "debut": -268,
+     "approx": true,
+     "texte": "Devient empereur"
+    },
+    {
+     "debut": -261,
+     "texte": "Conquiert le Kalinga, puis se tourne vers le bouddhisme",
+     "evenement": "guerre-kalinga"
+    },
+    {
+     "debut": -250,
+     "approx": true,
+     "texte": "Réunit un concile bouddhique à Pataliputra, selon la tradition"
+    }
    ]
   },
   {
@@ -7048,7 +9128,17 @@
     "empire-chola"
    ],
    "resume": "Roi chola qui conquiert le nord de Ceylan et fait bâtir le grand temple de Thanjavur.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 985,
+     "texte": "Devient roi des Chola"
+    },
+    {
+     "debut": 993,
+     "texte": "Conquiert le nord de Ceylan"
+    }
+   ]
   },
   {
    "id": "rajendra-ier",
@@ -7063,6 +9153,16 @@
    "naissanceApprox": true,
    "influences": [
     "rajaraja-ier"
+   ],
+   "moments": [
+    {
+     "debut": 1014,
+     "texte": "Succède à son père"
+    },
+    {
+     "debut": 1025,
+     "texte": "Envoie sa flotte contre l’empire de Srivijaya"
+    }
    ]
   },
   {
@@ -7075,7 +9175,21 @@
     "sultanat-delhi"
    ],
    "resume": "Esclave turc devenu général, fondateur du sultanat de Delhi en 1206 ; il commence le Qutb Minar.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1192,
+     "texte": "Reçoit le gouvernement des terres conquises en Inde"
+    },
+    {
+     "debut": 1206,
+     "texte": "Devient le premier sultan de Delhi"
+    },
+    {
+     "debut": 1210,
+     "texte": "Meurt d’une chute de cheval en jouant au polo"
+    }
+   ]
   },
   {
    "id": "alauddin-khalji",
@@ -7087,7 +9201,22 @@
     "sultanat-delhi"
    ],
    "resume": "Sultan de Delhi qui repousse plusieurs invasions mongoles et soumet le Deccan.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "wiki": "Alâ ud-Dîn Khaljî",
+   "moments": [
+    {
+     "debut": 1296,
+     "texte": "Fait assassiner son oncle et devient sultan"
+    },
+    {
+     "debut": 1303,
+     "texte": "Prend Chittor"
+    },
+    {
+     "debut": 1310,
+     "texte": "Envoie son armée jusqu’au sud de l’Inde"
+    }
+   ]
   },
   {
    "id": "muhammad-ibn-tughluq",
@@ -7099,7 +9228,23 @@
     "sultanat-delhi"
    ],
    "resume": "Sultan lettré aux projets audacieux (monnaie de cuivre, transfert de la capitale), qui accueille Ibn Battuta.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "wiki": "Mouhammed ibn Tughlûq",
+   "moments": [
+    {
+     "debut": 1325,
+     "texte": "Devient sultan de Delhi"
+    },
+    {
+     "debut": 1327,
+     "texte": "Déplace la capitale à Daulatabad"
+    },
+    {
+     "debut": 1334,
+     "approx": true,
+     "texte": "Nomme Ibn Battuta juge à Delhi"
+    }
+   ]
   },
   {
    "id": "krishnadevaraya",
@@ -7110,7 +9255,18 @@
    "courants": [
     "vijayanagara"
    ],
-   "resume": "Empereur de Vijayanagara à son apogée, conquérant et poète en télougou."
+   "resume": "Empereur de Vijayanagara à son apogée, conquérant et poète en télougou.",
+   "wiki": "Krishna Deva Raya",
+   "moments": [
+    {
+     "debut": 1509,
+     "texte": "Devient empereur"
+    },
+    {
+     "debut": 1520,
+     "texte": "Bat le sultan de Bijapur à Raichur"
+    }
+   ]
   },
   {
    "id": "shivaji",
@@ -7121,7 +9277,25 @@
    "courants": [
     "empire-maratha"
    ],
-   "resume": "Fondateur du royaume marathe, couronné en 1674 après des années de guérilla contre les Moghols."
+   "resume": "Fondateur du royaume marathe, couronné en 1674 après des années de guérilla contre les Moghols.",
+   "moments": [
+    {
+     "debut": 1659,
+     "texte": "Tue le général Afzal Khan"
+    },
+    {
+     "debut": 1664,
+     "texte": "Pille le port de Surate"
+    },
+    {
+     "debut": 1666,
+     "texte": "S’évade d’Agra, où Aurangzeb le retenait"
+    },
+    {
+     "debut": 1674,
+     "texte": "Couronné roi à Raigad"
+    }
+   ]
   },
   {
    "id": "ranjit-singh",
@@ -7132,7 +9306,29 @@
    "courants": [
     "empire-sikh"
    ],
-   "resume": "Maharaja qui unifie le Pendjab et fonde l’Empire sikh, surnommé le « lion du Pendjab »."
+   "resume": "Maharaja qui unifie le Pendjab et fonde l’Empire sikh, surnommé le « lion du Pendjab ».",
+   "moments": [
+    {
+     "debut": 1799,
+     "texte": "Prend Lahore"
+    },
+    {
+     "debut": 1801,
+     "texte": "Proclamé maharaja du Pendjab"
+    },
+    {
+     "debut": 1809,
+     "texte": "Signe un traité d’amitié avec les Britanniques"
+    },
+    {
+     "debut": 1813,
+     "texte": "Obtient le diamant Koh-i-Noor"
+    },
+    {
+     "debut": 1819,
+     "texte": "Prend le Cachemire"
+    }
+   ]
   },
   {
    "id": "robert-clive",
@@ -7144,7 +9340,30 @@
     "inde-britannique",
     "empire-britannique"
    ],
-   "resume": "Officier de la Compagnie des Indes, vainqueur à Plassey en 1757 ; il pose les bases de la domination britannique sur le Bengale."
+   "resume": "Officier de la Compagnie des Indes, vainqueur à Plassey en 1757 ; il pose les bases de la domination britannique sur le Bengale.",
+   "moments": [
+    {
+     "debut": 1744,
+     "texte": "Arrive à Madras comme employé de la Compagnie"
+    },
+    {
+     "debut": 1751,
+     "texte": "Prend et défend Arcot"
+    },
+    {
+     "debut": 1757,
+     "texte": "Bat le nawab du Bengale",
+     "evenement": "bataille-plassey"
+    },
+    {
+     "debut": 1765,
+     "texte": "Obtient pour la Compagnie les impôts du Bengale"
+    },
+    {
+     "debut": 1773,
+     "texte": "Doit se justifier devant le Parlement"
+    }
+   ]
   },
   {
    "id": "aryabhata",
@@ -7166,7 +9385,27 @@
    "courants": [
     "qin"
    ],
-   "resume": "Roi de Qin qui unifie la Chine et devient en 221 av. J.-C. le premier empereur ; il se fait enterrer avec une armée de terre cuite."
+   "resume": "Roi de Qin qui unifie la Chine et devient en 221 av. J.-C. le premier empereur ; il se fait enterrer avec une armée de terre cuite.",
+   "moments": [
+    {
+     "debut": -246,
+     "texte": "Devient roi de Qin à treize ans"
+    },
+    {
+     "debut": -221,
+     "texte": "Se proclame premier empereur",
+     "evenement": "unification-qin"
+    },
+    {
+     "debut": -213,
+     "texte": "Ordonne de brûler les livres",
+     "evenement": "autodafe-qin"
+    },
+    {
+     "debut": -210,
+     "texte": "Meurt au cours d’une tournée dans l’est de l’empire"
+    }
+   ]
   },
   {
    "id": "li-si",
@@ -7178,7 +9417,27 @@
     "qin"
    ],
    "resume": "Chancelier légiste du Premier Empereur, artisan de l’unification de l’écriture et de l’autodafé des livres.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": -247,
+     "texte": "Quitte Chu pour le royaume de Qin"
+    },
+    {
+     "debut": -221,
+     "texte": "Aide à organiser l’empire unifié",
+     "evenement": "unification-qin"
+    },
+    {
+     "debut": -213,
+     "texte": "Fait brûler les livres",
+     "evenement": "autodafe-qin"
+    },
+    {
+     "debut": -208,
+     "texte": "Exécuté après des luttes de cour"
+    }
+   ]
   },
   {
    "id": "liu-bang",
@@ -7190,7 +9449,26 @@
     "han"
    ],
    "resume": "Paysan devenu chef rebelle, fondateur de la dynastie Han en 202 av. J.-C.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "wiki": "Han Gaozu",
+   "moments": [
+    {
+     "debut": -209,
+     "texte": "Se soulève contre les Qin"
+    },
+    {
+     "debut": -206,
+     "texte": "Entre le premier dans la capitale des Qin"
+    },
+    {
+     "debut": -202,
+     "texte": "Bat Xiang Yu et devient empereur"
+    },
+    {
+     "debut": -200,
+     "texte": "Encerclé par les Xiongnu, doit négocier"
+    }
+   ]
   },
   {
    "id": "han-wudi",
@@ -7201,7 +9479,30 @@
    "courants": [
     "han"
    ],
-   "resume": "Empereur Han qui fait du confucianisme la doctrine de l’État et repousse les Xiongnu vers l’ouest, ouvrant la route de la soie."
+   "resume": "Empereur Han qui fait du confucianisme la doctrine de l’État et repousse les Xiongnu vers l’ouest, ouvrant la route de la soie.",
+   "moments": [
+    {
+     "debut": -141,
+     "texte": "Devient empereur à quinze ans"
+    },
+    {
+     "debut": -139,
+     "texte": "Envoie Zhang Qian vers l’ouest chercher des alliés"
+    },
+    {
+     "debut": -136,
+     "texte": "Fait du confucianisme la doctrine de l’État",
+     "evenement": "confucianisme-doctrine-etat"
+    },
+    {
+     "debut": -111,
+     "texte": "Annexe le Nanyue, au sud"
+    },
+    {
+     "debut": -108,
+     "texte": "Conquiert le nord de la Corée"
+    }
+   ]
   },
   {
    "id": "sima-qian",
@@ -7217,6 +9518,20 @@
    "mortApprox": true,
    "influences": [
     "confucius"
+   ],
+   "moments": [
+    {
+     "debut": -108,
+     "texte": "Succède à son père comme grand scribe de la cour"
+    },
+    {
+     "debut": -104,
+     "texte": "Participe à la réforme du calendrier"
+    },
+    {
+     "debut": -99,
+     "texte": "Défend le général Li Ling et est condamné à la castration"
+    }
    ]
   },
   {
@@ -7229,7 +9544,13 @@
     "empire-tibetain"
    ],
    "resume": "Roi qui unifie le Tibet, fonde Lhassa et épouse une princesse chinoise et une princesse népalaise.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 641,
+     "texte": "Épouse la princesse chinoise Wencheng"
+    }
+   ]
   },
   {
    "id": "tang-taizong",
@@ -7240,7 +9561,21 @@
    "courants": [
     "tang"
    ],
-   "resume": "Deuxième empereur Tang, modèle du souverain confucéen ; il étend l’empire vers l’Asie centrale."
+   "resume": "Deuxième empereur Tang, modèle du souverain confucéen ; il étend l’empire vers l’Asie centrale.",
+   "moments": [
+    {
+     "debut": 626,
+     "texte": "Tue deux de ses frères et devient empereur"
+    },
+    {
+     "debut": 630,
+     "texte": "Soumet les Turcs orientaux"
+    },
+    {
+     "debut": 645,
+     "texte": "Échoue à conquérir le royaume coréen de Goguryeo"
+    }
+   ]
   },
   {
    "id": "wu-zetian",
@@ -7251,7 +9586,21 @@
    "courants": [
     "tang"
    ],
-   "resume": "Seule femme de l’histoire chinoise à avoir régné en son nom comme impératrice (690-705) ; elle favorise le bouddhisme et les examens."
+   "resume": "Seule femme de l’histoire chinoise à avoir régné en son nom comme impératrice (690-705) ; elle favorise le bouddhisme et les examens.",
+   "moments": [
+    {
+     "debut": 655,
+     "texte": "Devient l’épouse de l’empereur Gaozong"
+    },
+    {
+     "debut": 690,
+     "texte": "Se proclame « empereur » et fonde sa propre dynastie"
+    },
+    {
+     "debut": 705,
+     "texte": "Renversée par un coup d’État"
+    }
+   ]
   },
   {
    "id": "song-taizu",
@@ -7262,7 +9611,17 @@
    "courants": [
     "song"
    ],
-   "resume": "Général qui fonde la dynastie Song et soumet l’armée au pouvoir civil."
+   "resume": "Général qui fonde la dynastie Song et soumet l’armée au pouvoir civil.",
+   "moments": [
+    {
+     "debut": 960,
+     "texte": "Porté au trône par ses soldats"
+    },
+    {
+     "debut": 961,
+     "texte": "Convainc ses généraux de rendre leur commandement"
+    }
+   ]
   },
   {
    "id": "sima-guang",
@@ -7273,7 +9632,26 @@
    "courants": [
     "song"
    ],
-   "resume": "Lettré et ministre conservateur, auteur d’une histoire générale de la Chine sur 1 362 ans."
+   "resume": "Lettré et ministre conservateur, auteur d’une histoire générale de la Chine sur 1 362 ans.",
+   "moments": [
+    {
+     "debut": 1038,
+     "texte": "Reçu aux examens impériaux"
+    },
+    {
+     "debut": 1070,
+     "texte": "S’oppose aux nouvelles lois de Wang Anshi",
+     "evenement": "reformes-wang-anshi"
+    },
+    {
+     "debut": 1071,
+     "texte": "Se retire à Luoyang pour écrire"
+    },
+    {
+     "debut": 1085,
+     "texte": "Rappelé au pouvoir, abolit les nouvelles lois"
+    }
+   ]
   },
   {
    "id": "gengis-khan",
@@ -7285,7 +9663,30 @@
     "empire-mongol"
    ],
    "resume": "Témudjin unifie les tribus mongoles, prend le titre de Gengis Khan en 1206 et conquiert la Chine du Nord et l’Asie centrale.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1206,
+     "texte": "Proclamé souverain de tous les Mongols"
+    },
+    {
+     "debut": 1211,
+     "texte": "Attaque les Jin, maîtres de la Chine du Nord"
+    },
+    {
+     "debut": 1215,
+     "texte": "Prend Pékin"
+    },
+    {
+     "debut": 1219,
+     "fin": 1221,
+     "texte": "Ravage le Khwarezm, en Asie centrale"
+    },
+    {
+     "debut": 1227,
+     "texte": "Meurt pendant une campagne contre les Tangoutes"
+    }
+   ]
   },
   {
    "id": "koubilai-khan",
@@ -7299,6 +9700,25 @@
    "resume": "Petit-fils de Gengis Khan, il achève la conquête de la Chine, fonde la dynastie Yuan et s’installe à Pékin.",
    "influences": [
     "gengis-khan"
+   ],
+   "moments": [
+    {
+     "debut": 1260,
+     "texte": "Proclamé grand khan"
+    },
+    {
+     "debut": 1271,
+     "texte": "Donne à sa dynastie le nom de Yuan"
+    },
+    {
+     "debut": 1274,
+     "texte": "Lance une première flotte contre le Japon",
+     "evenement": "invasions-mongoles-japon"
+    },
+    {
+     "debut": 1279,
+     "texte": "Achève la conquête de la Chine des Song"
+    }
    ]
   },
   {
@@ -7310,7 +9730,29 @@
    "courants": [
     "ming"
    ],
-   "resume": "Paysan orphelin devenu chef rebelle, il chasse les Mongols et fonde la dynastie Ming en 1368."
+   "resume": "Paysan orphelin devenu chef rebelle, il chasse les Mongols et fonde la dynastie Ming en 1368.",
+   "moments": [
+    {
+     "debut": 1344,
+     "texte": "Perd sa famille dans une épidémie et entre dans un monastère"
+    },
+    {
+     "debut": 1352,
+     "texte": "Rejoint la révolte des Turbans rouges"
+    },
+    {
+     "debut": 1356,
+     "texte": "Prend Nankin"
+    },
+    {
+     "debut": 1368,
+     "texte": "Devient empereur et chasse les Mongols de Pékin"
+    },
+    {
+     "debut": 1380,
+     "texte": "Supprime le poste de chancelier"
+    }
+   ]
   },
   {
    "id": "yongle",
@@ -7324,6 +9766,25 @@
    "resume": "Empereur Ming qui transfère la capitale à Pékin, fait bâtir la Cité interdite et lance les expéditions de Zheng He.",
    "influences": [
     "hongwu"
+   ],
+   "moments": [
+    {
+     "debut": 1402,
+     "texte": "Prend le trône à son neveu"
+    },
+    {
+     "debut": 1405,
+     "texte": "Lance les expéditions de Zheng He",
+     "evenement": "voyages-zheng-he"
+    },
+    {
+     "debut": 1421,
+     "texte": "Fait de Pékin la capitale"
+    },
+    {
+     "debut": 1424,
+     "texte": "Meurt au retour d’une campagne contre les Mongols"
+    }
    ]
   },
   {
@@ -7336,7 +9797,23 @@
     "ming"
    ],
    "resume": "Amiral eunuque musulman qui conduit sept expéditions de la flotte Ming jusqu’en Arabie et en Afrique de l’Est.",
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": 1381,
+     "approx": true,
+     "texte": "Capturé enfant au Yunnan par les troupes Ming"
+    },
+    {
+     "debut": 1405,
+     "texte": "Part pour la première de ses sept expéditions",
+     "evenement": "voyages-zheng-he"
+    },
+    {
+     "debut": 1431,
+     "texte": "Entreprend son dernier voyage"
+    }
+   ]
   },
   {
    "id": "kangxi",
@@ -7347,7 +9824,30 @@
    "courants": [
     "qing"
    ],
-   "resume": "Empereur Qing pendant 61 ans, qui consolide la conquête, signe un traité avec la Russie et protège lettrés et jésuites."
+   "resume": "Empereur Qing pendant 61 ans, qui consolide la conquête, signe un traité avec la Russie et protège lettrés et jésuites.",
+   "moments": [
+    {
+     "debut": 1661,
+     "texte": "Devient empereur à sept ans"
+    },
+    {
+     "debut": 1669,
+     "texte": "Écarte le régent Oboi"
+    },
+    {
+     "debut": 1673,
+     "fin": 1681,
+     "texte": "Écrase la révolte des Trois Feudataires"
+    },
+    {
+     "debut": 1683,
+     "texte": "Soumet Taïwan"
+    },
+    {
+     "debut": 1689,
+     "texte": "Signe avec la Russie le traité de Nertchinsk"
+    }
+   ]
   },
   {
    "id": "qianlong",
@@ -7361,6 +9861,28 @@
    "resume": "Empereur Qing sous qui l’empire atteint sa plus grande étendue ; il refuse l’ambassade britannique de Macartney en 1793.",
    "influences": [
     "kangxi"
+   ],
+   "moments": [
+    {
+     "debut": 1735,
+     "texte": "Devient empereur"
+    },
+    {
+     "debut": 1759,
+     "texte": "Achève la conquête du Turkestan oriental"
+    },
+    {
+     "debut": 1773,
+     "texte": "Lance une immense collection de livres, les Quatre Trésors"
+    },
+    {
+     "debut": 1793,
+     "texte": "Reçoit et éconduit l’ambassade britannique de Macartney"
+    },
+    {
+     "debut": 1796,
+     "texte": "Abdique"
+    }
    ]
   },
   {
@@ -7372,7 +9894,25 @@
    "courants": [
     "qing"
    ],
-   "resume": "Impératrice douairière qui domine la cour Qing pendant près d’un demi-siècle et s’oppose aux réformes."
+   "resume": "Impératrice douairière qui domine la cour Qing pendant près d’un demi-siècle et s’oppose aux réformes.",
+   "moments": [
+    {
+     "debut": 1856,
+     "texte": "Donne à l’empereur son seul fils"
+    },
+    {
+     "debut": 1861,
+     "texte": "Prend le pouvoir comme régente"
+    },
+    {
+     "debut": 1898,
+     "texte": "Met fin à la réforme des Cent Jours"
+    },
+    {
+     "debut": 1900,
+     "texte": "Soutient les Boxers, puis fuit Pékin"
+    }
+   ]
   },
   {
    "id": "shotoku-taishi",
@@ -7383,7 +9923,17 @@
    "courants": [
     "japon-ancien"
    ],
-   "resume": "Prince régent qui promeut le bouddhisme et les institutions chinoises ; on lui attribue la Constitution en dix-sept articles."
+   "resume": "Prince régent qui promeut le bouddhisme et les institutions chinoises ; on lui attribue la Constitution en dix-sept articles.",
+   "moments": [
+    {
+     "debut": 593,
+     "texte": "Régent de l’impératrice Suiko"
+    },
+    {
+     "debut": 607,
+     "texte": "Envoie une ambassade à la cour de Chine"
+    }
+   ]
   },
   {
    "id": "minamoto-no-yoritomo",
@@ -7394,7 +9944,25 @@
    "courants": [
     "japon-shoguns"
    ],
-   "resume": "Vainqueur de la guerre de Genpei, il fonde à Kamakura le premier shogunat (1192)."
+   "resume": "Vainqueur de la guerre de Genpei, il fonde à Kamakura le premier shogunat (1192).",
+   "moments": [
+    {
+     "debut": 1160,
+     "texte": "Exilé à treize ans dans la province d’Izu"
+    },
+    {
+     "debut": 1180,
+     "texte": "Se soulève contre les Taira"
+    },
+    {
+     "debut": 1185,
+     "texte": "Son frère Yoshitsune écrase les Taira à Dan-no-ura"
+    },
+    {
+     "debut": 1192,
+     "texte": "Nommé shogun"
+    }
+   ]
   },
   {
    "id": "oda-nobunaga",
@@ -7405,7 +9973,33 @@
    "courants": [
     "japon-shoguns"
    ],
-   "resume": "Seigneur de guerre qui commence l’unification du Japon en utilisant les armes à feu."
+   "resume": "Seigneur de guerre qui commence l’unification du Japon en utilisant les armes à feu.",
+   "moments": [
+    {
+     "debut": 1560,
+     "texte": "Bat une armée bien plus nombreuse à Okehazama"
+    },
+    {
+     "debut": 1568,
+     "texte": "Entre à Kyoto"
+    },
+    {
+     "debut": 1571,
+     "texte": "Brûle les monastères du mont Hiei"
+    },
+    {
+     "debut": 1573,
+     "texte": "Chasse le dernier shogun Ashikaga"
+    },
+    {
+     "debut": 1575,
+     "texte": "Ses arquebusiers l’emportent à Nagashino"
+    },
+    {
+     "debut": 1582,
+     "texte": "Trahi par un vassal, se donne la mort"
+    }
+   ]
   },
   {
    "id": "toyotomi-hideyoshi",
@@ -7419,6 +10013,29 @@
    "resume": "Fils de paysan, successeur de Nobunaga, il achève l’unification du Japon et envahit la Corée.",
    "influences": [
     "oda-nobunaga"
+   ],
+   "moments": [
+    {
+     "debut": 1582,
+     "texte": "Venge Nobunaga et prend sa suite"
+    },
+    {
+     "debut": 1585,
+     "texte": "Nommé régent par l’empereur"
+    },
+    {
+     "debut": 1588,
+     "texte": "Fait confisquer les armes des paysans"
+    },
+    {
+     "debut": 1590,
+     "texte": "Achève l’unification du Japon"
+    },
+    {
+     "debut": 1592,
+     "texte": "Envahit la Corée",
+     "evenement": "guerre-imjin"
+    }
    ]
   },
   {
@@ -7434,6 +10051,29 @@
    "influences": [
     "oda-nobunaga",
     "toyotomi-hideyoshi"
+   ],
+   "moments": [
+    {
+     "debut": 1590,
+     "texte": "S’installe à Edo, la future Tokyo"
+    },
+    {
+     "debut": 1600,
+     "texte": "L’emporte sur ses rivaux",
+     "evenement": "bataille-sekigahara"
+    },
+    {
+     "debut": 1603,
+     "texte": "Nommé shogun"
+    },
+    {
+     "debut": 1614,
+     "texte": "Interdit le christianisme"
+    },
+    {
+     "debut": 1615,
+     "texte": "Prend le château d’Osaka et élimine les Toyotomi"
+    }
    ]
   },
   {
@@ -7445,7 +10085,31 @@
    "courants": [
     "japon-imperial"
    ],
-   "resume": "Empereur dont le règne voit la fin du shogunat et la transformation du Japon en puissance industrielle et militaire."
+   "resume": "Empereur dont le règne voit la fin du shogunat et la transformation du Japon en puissance industrielle et militaire.",
+   "wiki": "Meiji (empereur)",
+   "moments": [
+    {
+     "debut": 1867,
+     "texte": "Devient empereur à quatorze ans"
+    },
+    {
+     "debut": 1868,
+     "texte": "Le shogunat prend fin",
+     "evenement": "restauration-meiji"
+    },
+    {
+     "debut": 1889,
+     "texte": "Accorde une Constitution"
+    },
+    {
+     "debut": 1895,
+     "texte": "Victoire sur la Chine"
+    },
+    {
+     "debut": 1905,
+     "texte": "Victoire sur la Russie"
+    }
+   ]
   },
   {
    "id": "ito-hirobumi",
@@ -7456,7 +10120,29 @@
    "courants": [
     "japon-imperial"
    ],
-   "resume": "Premier Premier ministre du Japon, rédacteur de la constitution de 1889 ; assassiné par un nationaliste coréen."
+   "resume": "Premier Premier ministre du Japon, rédacteur de la constitution de 1889 ; assassiné par un nationaliste coréen.",
+   "moments": [
+    {
+     "debut": 1863,
+     "texte": "Part étudier en secret à Londres"
+    },
+    {
+     "debut": 1885,
+     "texte": "Premier Premier ministre du Japon"
+    },
+    {
+     "debut": 1895,
+     "texte": "Négocie la paix avec la Chine"
+    },
+    {
+     "debut": 1905,
+     "texte": "Résident général en Corée"
+    },
+    {
+     "debut": 1909,
+     "texte": "Assassiné à Harbin"
+    }
+   ]
   },
   {
    "id": "kim-yu-sin",
@@ -7467,7 +10153,18 @@
    "courants": [
     "silla"
    ],
-   "resume": "Général de Silla, artisan de l’unification de la Corée."
+   "resume": "Général de Silla, artisan de l’unification de la Corée.",
+   "wiki": "Kim Yusin",
+   "moments": [
+    {
+     "debut": 660,
+     "texte": "Prend part à la conquête du royaume de Baekje"
+    },
+    {
+     "debut": 668,
+     "texte": "La chute de Goguryeo achève l’unification de la Corée"
+    }
+   ]
   },
   {
    "id": "sejong-le-grand",
@@ -7478,7 +10175,21 @@
    "courants": [
     "joseon"
    ],
-   "resume": "Roi de Joseon qui fait créer l’alphabet hangeul et encourage les sciences."
+   "resume": "Roi de Joseon qui fait créer l’alphabet hangeul et encourage les sciences.",
+   "moments": [
+    {
+     "debut": 1418,
+     "texte": "Devient roi de Joseon"
+    },
+    {
+     "debut": 1420,
+     "texte": "Crée une académie royale, la « Salle des sages »"
+    },
+    {
+     "debut": 1443,
+     "texte": "Achève l’alphabet coréen"
+    }
+   ]
   },
   {
    "id": "yi-sun-sin",
@@ -7489,7 +10200,26 @@
    "courants": [
     "joseon"
    ],
-   "resume": "Amiral coréen invaincu face aux flottes japonaises, grâce notamment à ses « bateaux-tortues » ; tué lors de sa dernière victoire."
+   "resume": "Amiral coréen invaincu face aux flottes japonaises, grâce notamment à ses « bateaux-tortues » ; tué lors de sa dernière victoire.",
+   "moments": [
+    {
+     "debut": 1576,
+     "texte": "Reçu aux examens militaires"
+    },
+    {
+     "debut": 1592,
+     "texte": "Bat plusieurs fois la flotte japonaise",
+     "evenement": "guerre-imjin"
+    },
+    {
+     "debut": 1597,
+     "texte": "Dégradé puis rappelé, il l’emporte à Myeongnyang"
+    },
+    {
+     "debut": 1598,
+     "texte": "Tué à la bataille de Noryang"
+    }
+   ]
   },
   {
    "id": "jayavarman-vii",
@@ -7502,7 +10232,21 @@
    ],
    "resume": "Roi bouddhiste qui chasse les Chams d’Angkor, fait bâtir le Bayon, des hôpitaux et des routes.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": 1177,
+     "texte": "Les Chams pillent Angkor"
+    },
+    {
+     "debut": 1181,
+     "texte": "Devient roi"
+    },
+    {
+     "debut": 1203,
+     "texte": "Soumet le Champa"
+    }
+   ]
   },
   {
    "id": "ly-thai-to",
@@ -7513,7 +10257,17 @@
    "courants": [
     "dai-viet"
    ],
-   "resume": "Fondateur de la dynastie Lý, qui installe en 1010 la capitale à Thăng Long, l’actuelle Hanoï."
+   "resume": "Fondateur de la dynastie Lý, qui installe en 1010 la capitale à Thăng Long, l’actuelle Hanoï.",
+   "moments": [
+    {
+     "debut": 1009,
+     "texte": "Porté au trône par la cour"
+    },
+    {
+     "debut": 1010,
+     "texte": "Déplace la capitale à Thăng Long"
+    }
+   ]
   },
   {
    "id": "naresuan",
@@ -7524,7 +10278,25 @@
    "courants": [
     "ayutthaya"
    ],
-   "resume": "Roi d’Ayutthaya qui libère le Siam de la tutelle birmane."
+   "resume": "Roi d’Ayutthaya qui libère le Siam de la tutelle birmane.",
+   "moments": [
+    {
+     "debut": 1564,
+     "texte": "Emmené comme otage en Birmanie"
+    },
+    {
+     "debut": 1584,
+     "texte": "Proclame l’indépendance du Siam"
+    },
+    {
+     "debut": 1590,
+     "texte": "Devient roi d’Ayutthaya"
+    },
+    {
+     "debut": 1593,
+     "texte": "Tue le prince birman dans un duel à dos d’éléphant, selon la tradition"
+    }
+   ]
   },
   {
    "id": "soundiata-keita",
@@ -7537,7 +10309,13 @@
    ],
    "resume": "Fondateur de l’Empire du Mali après sa victoire sur le roi sosso Soumaoro Kanté ; héros de l’épopée transmise par les griots.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": 1235,
+     "texte": "Bat Soumaoro Kanté à Kirina"
+    }
+   ]
   },
   {
    "id": "mansa-moussa",
@@ -7553,6 +10331,17 @@
    "mortApprox": true,
    "influences": [
     "soundiata-keita"
+   ],
+   "moments": [
+    {
+     "debut": 1312,
+     "texte": "Devient empereur du Mali"
+    },
+    {
+     "debut": 1324,
+     "texte": "Traverse Le Caire en route vers La Mecque",
+     "evenement": "pelerinage-mansa-moussa"
+    }
    ]
   },
   {
@@ -7565,7 +10354,21 @@
     "empire-songhai"
    ],
    "resume": "Général qui prend le pouvoir en 1493 et porte l’Empire songhaï à son apogée ; il fait le pèlerinage de La Mecque.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1493,
+     "texte": "Prend le pouvoir à la dynastie des Sonni"
+    },
+    {
+     "debut": 1496,
+     "texte": "Part en pèlerinage à La Mecque"
+    },
+    {
+     "debut": 1528,
+     "texte": "Renversé par son fils"
+    }
+   ]
   },
   {
    "id": "ahmed-baba",
@@ -7576,7 +10379,21 @@
    "courants": [
     "empire-songhai"
    ],
-   "resume": "Savant de Tombouctou, juriste et biographe, déporté au Maroc après la conquête de 1591."
+   "resume": "Savant de Tombouctou, juriste et biographe, déporté au Maroc après la conquête de 1591.",
+   "moments": [
+    {
+     "debut": 1594,
+     "texte": "Déporté à Marrakech"
+    },
+    {
+     "debut": 1608,
+     "texte": "Rentre à Tombouctou"
+    },
+    {
+     "debut": 1615,
+     "texte": "Répond à une question sur l’esclavage dans un traité célèbre"
+    }
+   ]
   },
   {
    "id": "afonso-ier-kongo",
@@ -7589,7 +10406,18 @@
    ],
    "resume": "Roi chrétien du Kongo qui écrit au roi du Portugal pour dénoncer la traite des esclaves.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "wiki": "Alphonse Ier (manikongo)",
+   "moments": [
+    {
+     "debut": 1491,
+     "texte": "Baptisé avec son père par des missionnaires portugais"
+    },
+    {
+     "debut": 1518,
+     "texte": "Son fils Henrique est nommé évêque"
+    }
+   ]
   },
   {
    "id": "zara-yaqob-negus",
@@ -7600,7 +10428,22 @@
    "courants": [
     "ethiopie-salomonide"
    ],
-   "resume": "Empereur réformateur et théologien, qui renforce l’Église et le pouvoir central."
+   "resume": "Empereur réformateur et théologien, qui renforce l’Église et le pouvoir central.",
+   "wiki": "Zara Yaqob",
+   "moments": [
+    {
+     "debut": 1434,
+     "texte": "Devient empereur"
+    },
+    {
+     "debut": 1441,
+     "texte": "Ses envoyés participent au concile de Florence"
+    },
+    {
+     "debut": 1445,
+     "texte": "Bat le sultan d’Adal"
+    }
+   ]
   },
   {
    "id": "fasilides",
@@ -7612,7 +10455,14 @@
     "ethiopie-salomonide"
    ],
    "resume": "Empereur qui chasse les jésuites et fonde Gondar, sa capitale fortifiée.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "wiki": "Fasiladas d'Éthiopie",
+   "moments": [
+    {
+     "debut": 1632,
+     "texte": "Devient empereur à l’abdication de son père"
+    }
+   ]
   },
   {
    "id": "menelik-ii",
@@ -7623,7 +10473,26 @@
    "courants": [
     "ethiopie-salomonide"
    ],
-   "resume": "Empereur qui fonde Addis-Abeba, agrandit le pays et bat l’armée italienne à Adoua en 1896."
+   "resume": "Empereur qui fonde Addis-Abeba, agrandit le pays et bat l’armée italienne à Adoua en 1896.",
+   "moments": [
+    {
+     "debut": 1865,
+     "texte": "S’évade de Magdala et devient roi du Choa"
+    },
+    {
+     "debut": 1886,
+     "texte": "Fonde Addis-Abeba"
+    },
+    {
+     "debut": 1889,
+     "texte": "Devient empereur d’Éthiopie"
+    },
+    {
+     "debut": 1896,
+     "texte": "Bat les Italiens",
+     "evenement": "bataille-adoua"
+    }
+   ]
   },
   {
    "id": "haile-selassie",
@@ -7637,6 +10506,36 @@
    "resume": "Dernier empereur d’Éthiopie (1930-1974), qui plaide devant la Société des Nations contre l’invasion italienne de 1935.",
    "influences": [
     "menelik-ii"
+   ],
+   "moments": [
+    {
+     "debut": 1916,
+     "texte": "Devient régent"
+    },
+    {
+     "debut": 1923,
+     "texte": "Fait entrer l’Éthiopie à la Société des Nations"
+    },
+    {
+     "debut": 1930,
+     "texte": "Couronné empereur"
+    },
+    {
+     "debut": 1936,
+     "texte": "Plaide à Genève contre l’invasion italienne"
+    },
+    {
+     "debut": 1941,
+     "texte": "Rentre à Addis-Abeba"
+    },
+    {
+     "debut": 1963,
+     "texte": "Accueille la fondation de l’Organisation de l’unité africaine"
+    },
+    {
+     "debut": 1974,
+     "texte": "Renversé par l’armée"
+    }
    ]
   },
   {
@@ -7650,7 +10549,13 @@
    ],
    "resume": "Fondateur de l’Empire ashanti, qui unit les chefs akan autour du Tabouret d’or.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": 1701,
+     "texte": "Bat le royaume de Denkyira"
+    }
+   ]
   },
   {
    "id": "chaka",
@@ -7662,7 +10567,22 @@
     "royaume-zoulou"
    ],
    "resume": "Roi qui fait des Zoulous la principale puissance d’Afrique australe ; assassiné par ses demi-frères.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "wiki": "Chaka (roi zoulou)",
+   "moments": [
+    {
+     "debut": 1816,
+     "texte": "Prend la tête des Zoulous"
+    },
+    {
+     "debut": 1824,
+     "texte": "Reçoit les premiers marchands britanniques"
+    },
+    {
+     "debut": 1828,
+     "texte": "Assassiné par ses demi-frères"
+    }
+   ]
   },
   {
    "id": "cetshwayo",
@@ -7674,7 +10594,26 @@
     "royaume-zoulou"
    ],
    "resume": "Roi zoulou vainqueur des Britanniques à Isandhlwana, puis vaincu à Ulundi en 1879.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1856,
+     "texte": "Bat son frère à la bataille de Ndondakusuka"
+    },
+    {
+     "debut": 1873,
+     "texte": "Devient roi des Zoulous"
+    },
+    {
+     "debut": 1879,
+     "texte": "Bat les Britanniques, puis est capturé",
+     "evenement": "bataille-isandhlwana"
+    },
+    {
+     "debut": 1882,
+     "texte": "Rencontre la reine Victoria à Londres"
+    }
+   ]
   },
   {
    "id": "pakal",
@@ -7685,7 +10624,14 @@
    "courants": [
     "mayas"
    ],
-   "resume": "Roi de Palenque pendant 68 ans, qui relève sa cité ; son tombeau, sous le temple des Inscriptions, est découvert en 1952."
+   "resume": "Roi de Palenque pendant 68 ans, qui relève sa cité ; son tombeau, sous le temple des Inscriptions, est découvert en 1952.",
+   "wiki": "K'inich Janaab' Pakal Ier",
+   "moments": [
+    {
+     "debut": 615,
+     "texte": "Devient roi de Palenque à douze ans"
+    }
+   ]
   },
   {
    "id": "tlacaelel",
@@ -7696,7 +10642,13 @@
    "courants": [
     "azteques"
    ],
-   "resume": "Conseiller de plusieurs souverains mexica, artisan de la Triple Alliance et de l’idéologie impériale aztèque."
+   "resume": "Conseiller de plusieurs souverains mexica, artisan de la Triple Alliance et de l’idéologie impériale aztèque.",
+   "moments": [
+    {
+     "debut": 1428,
+     "texte": "Contribue à la victoire sur Azcapotzalco, naissance de la Triple Alliance"
+    }
+   ]
   },
   {
    "id": "moctezuma-ier",
@@ -7708,7 +10660,17 @@
     "azteques"
    ],
    "resume": "Souverain mexica qui étend l’empire jusqu’au golfe du Mexique.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1440,
+     "texte": "Devient souverain de Tenochtitlan"
+    },
+    {
+     "debut": 1454,
+     "texte": "Affronte une grande famine"
+    }
+   ]
   },
   {
    "id": "moctezuma-ii",
@@ -7720,7 +10682,21 @@
     "azteques"
    ],
    "resume": "Souverain aztèque qui reçoit Cortés à Tenochtitlan en 1519 ; il meurt pendant la révolte de la ville contre les Espagnols.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1502,
+     "texte": "Devient souverain de Tenochtitlan"
+    },
+    {
+     "debut": 1519,
+     "texte": "Accueille Cortés, qui le retient prisonnier"
+    },
+    {
+     "debut": 1520,
+     "texte": "Meurt pendant le soulèvement de la ville"
+    }
+   ]
   },
   {
    "id": "cuauhtemoc",
@@ -7732,7 +10708,18 @@
     "azteques"
    ],
    "resume": "Dernier souverain aztèque, défenseur de Tenochtitlan assiégée ; capturé, il est exécuté par Cortés.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1521,
+     "texte": "Capturé à la chute de la ville",
+     "evenement": "chute-tenochtitlan"
+    },
+    {
+     "debut": 1525,
+     "texte": "Pendu sur ordre de Cortés"
+    }
+   ]
   },
   {
    "id": "pachacutec",
@@ -7745,7 +10732,13 @@
    ],
    "resume": "Souverain qui transforme le royaume de Cuzco en empire et reconstruit Cuzco ; on lui attribue Machu Picchu.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": 1438,
+     "texte": "Repousse les Chancas et prend le pouvoir"
+    }
+   ]
   },
   {
    "id": "tupac-yupanqui",
@@ -7761,6 +10754,18 @@
    "mortApprox": true,
    "influences": [
     "pachacutec"
+   ],
+   "moments": [
+    {
+     "debut": 1470,
+     "approx": true,
+     "texte": "Conquiert le royaume chimú"
+    },
+    {
+     "debut": 1471,
+     "approx": true,
+     "texte": "Succède à Pachacútec"
+    }
    ]
   },
   {
@@ -7774,7 +10779,14 @@
    ],
    "resume": "Empereur inca sous qui l’empire atteint sa plus grande extension ; sa mort, sans doute de la variole, déclenche une guerre de succession.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": 1493,
+     "approx": true,
+     "texte": "Devient empereur"
+    }
+   ]
   },
   {
    "id": "atahualpa",
@@ -7786,7 +10798,18 @@
     "incas"
    ],
    "resume": "Dernier empereur inca, vainqueur de son frère Huáscar, capturé par Pizarro à Cajamarca et exécuté malgré une rançon d’or.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1532,
+     "texte": "Bat son frère Huáscar, puis est capturé",
+     "evenement": "capture-atahualpa"
+    },
+    {
+     "debut": 1533,
+     "texte": "Exécuté malgré une énorme rançon"
+    }
+   ]
   },
   {
    "id": "garcilaso-de-la-vega",
@@ -7798,7 +10821,17 @@
     "incas",
     "empire-espagnol"
    ],
-   "resume": "Fils d’un conquistador et d’une princesse inca, il écrit en Espagne l’histoire des Incas."
+   "resume": "Fils d’un conquistador et d’une princesse inca, il écrit en Espagne l’histoire des Incas.",
+   "moments": [
+    {
+     "debut": 1560,
+     "texte": "Quitte le Pérou pour l’Espagne"
+    },
+    {
+     "debut": 1605,
+     "texte": "Publie La Florida del Inca"
+    }
+   ]
   },
   {
    "id": "guaman-poma",
@@ -7823,7 +10856,34 @@
    "courants": [
     "etats-unis"
    ],
-   "resume": "Commandant de l’armée de la guerre d’Indépendance, puis premier président des États-Unis (1789-1797)."
+   "resume": "Commandant de l’armée de la guerre d’Indépendance, puis premier président des États-Unis (1789-1797).",
+   "moments": [
+    {
+     "debut": 1754,
+     "texte": "Combat les Français dans la vallée de l’Ohio"
+    },
+    {
+     "debut": 1775,
+     "texte": "Commande l’armée des insurgés"
+    },
+    {
+     "debut": 1781,
+     "texte": "Victoire décisive à Yorktown"
+    },
+    {
+     "debut": 1787,
+     "texte": "Préside la Convention",
+     "evenement": "convention-philadelphie"
+    },
+    {
+     "debut": 1789,
+     "texte": "Premier président des États-Unis"
+    },
+    {
+     "debut": 1797,
+     "texte": "Se retire après deux mandats"
+    }
+   ]
   },
   {
    "id": "abraham-lincoln",
@@ -7834,7 +10894,30 @@
    "courants": [
     "etats-unis"
    ],
-   "resume": "Président pendant la guerre de Sécession, il proclame l’émancipation des esclaves ; assassiné à la fin de la guerre."
+   "resume": "Président pendant la guerre de Sécession, il proclame l’émancipation des esclaves ; assassiné à la fin de la guerre.",
+   "moments": [
+    {
+     "debut": 1834,
+     "texte": "Élu à l’assemblée de l’Illinois"
+    },
+    {
+     "debut": 1858,
+     "texte": "Affronte Stephen Douglas dans des débats sur l’esclavage"
+    },
+    {
+     "debut": 1860,
+     "texte": "Élu président des États-Unis"
+    },
+    {
+     "debut": 1863,
+     "texte": "Proclame l’émancipation des esclaves du Sud",
+     "evenement": "guerre-de-secession"
+    },
+    {
+     "debut": 1865,
+     "texte": "Assassiné dans un théâtre de Washington"
+    }
+   ]
   }
  ],
  "oeuvres": [
@@ -9285,7 +12368,8 @@
    "domaine": "civilisations",
    "lieu": "Memphis (Égypte)",
    "description": "La Haute et la Basse-Égypte sont réunies sous un seul roi ; Memphis devient la capitale.",
-   "debutApprox": true
+   "debutApprox": true,
+   "majeur": true
   },
   {
    "id": "premiers-jeux-olympiques",
@@ -9312,7 +12396,8 @@
    "fin": -479,
    "domaine": "civilisations",
    "lieu": "Athènes (Grèce)",
-   "description": "Les Grecs repoussent deux invasions perses : Marathon (490), les Thermopyles et Salamine (480), Platées (479)."
+   "description": "Les Grecs repoussent deux invasions perses : Marathon (490), les Thermopyles et Salamine (480), Platées (479).",
+   "majeur": true
   },
   {
    "id": "guerre-peloponnese",
@@ -9321,7 +12406,8 @@
    "fin": -404,
    "domaine": "civilisations",
    "lieu": "Athènes (Grèce)",
-   "description": "Guerre entre Athènes et Sparte et leurs alliés ; elle s’achève par la défaite d’Athènes."
+   "description": "Guerre entre Athènes et Sparte et leurs alliés ; elle s’achève par la défaite d’Athènes.",
+   "majeur": true
   },
   {
    "id": "conquetes-alexandre",
@@ -9330,7 +12416,8 @@
    "fin": -323,
    "domaine": "civilisations",
    "lieu": "Pella (Grèce)",
-   "description": "Alexandre conquiert l’Empire perse, l’Égypte et pousse jusqu’à l’Indus."
+   "description": "Alexandre conquiert l’Empire perse, l’Égypte et pousse jusqu’à l’Indus.",
+   "majeur": true
   },
   {
    "id": "guerres-puniques",
@@ -9339,7 +12426,8 @@
    "fin": -146,
    "domaine": "civilisations",
    "lieu": "Carthage (Tunisie)",
-   "description": "Trois guerres entre Rome et Carthage ; la dernière s’achève par la destruction de Carthage."
+   "description": "Trois guerres entre Rome et Carthage ; la dernière s’achève par la destruction de Carthage.",
+   "majeur": true
   },
   {
    "id": "assassinat-cesar",
@@ -9348,7 +12436,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Rome (Italie)",
-   "description": "César est poignardé en plein Sénat aux ides de mars par des conjurés républicains."
+   "description": "César est poignardé en plein Sénat aux ides de mars par des conjurés républicains.",
+   "majeur": true
   },
   {
    "id": "bataille-actium",
@@ -9357,7 +12446,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Actium (Grèce)",
-   "description": "Octavien bat la flotte d’Antoine et de Cléopâtre ; il reste seul maître du monde romain."
+   "description": "Octavien bat la flotte d’Antoine et de Cléopâtre ; il reste seul maître du monde romain.",
+   "majeur": true
   },
   {
    "id": "sac-de-rome-410",
@@ -9375,7 +12465,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Ravenne (Italie)",
-   "description": "Le chef germanique Odoacre dépose le jeune empereur Romulus Augustule et renvoie les insignes impériaux à Constantinople."
+   "description": "Le chef germanique Odoacre dépose le jeune empereur Romulus Augustule et renvoie les insignes impériaux à Constantinople.",
+   "majeur": true
   },
   {
    "id": "prise-constantinople-1204",
@@ -9384,7 +12475,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Constantinople (Turquie)",
-   "description": "Détournée de son but, la quatrième croisade pille Constantinople et fonde un Empire latin."
+   "description": "Détournée de son but, la quatrième croisade pille Constantinople et fonde un Empire latin.",
+   "majeur": true
   },
   {
    "id": "prise-constantinople-1453",
@@ -9393,7 +12485,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Constantinople (Turquie)",
-   "description": "Après un siège de près de deux mois, Mehmed II prend la ville : fin de l’Empire byzantin."
+   "description": "Après un siège de près de deux mois, Mehmed II prend la ville : fin de l’Empire byzantin.",
+   "majeur": true
   },
   {
    "id": "bapteme-clovis",
@@ -9412,7 +12505,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Rome (Italie)",
-   "description": "Le pape Léon III couronne Charlemagne empereur le jour de Noël."
+   "description": "Le pape Léon III couronne Charlemagne empereur le jour de Noël.",
+   "majeur": true
   },
   {
    "id": "traite-verdun",
@@ -9439,7 +12533,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Hastings (Royaume-Uni)",
-   "description": "Guillaume de Normandie bat le roi Harold et conquiert l’Angleterre."
+   "description": "Guillaume de Normandie bat le roi Harold et conquiert l’Angleterre.",
+   "majeur": true
   },
   {
    "id": "peste-noire",
@@ -9448,7 +12543,8 @@
    "fin": 1352,
    "domaine": "civilisations",
    "lieu": "Marseille (France)",
-   "description": "La peste, venue d’Asie par la mer Noire, tue entre un tiers et la moitié des Européens en cinq ans."
+   "description": "La peste, venue d’Asie par la mer Noire, tue entre un tiers et la moitié des Européens en cinq ans.",
+   "majeur": true
   },
   {
    "id": "guerre-cent-ans",
@@ -9457,7 +12553,8 @@
    "fin": 1453,
    "domaine": "civilisations",
    "lieu": "Paris (France)",
-   "description": "Les rois d’Angleterre disputent la couronne de France aux Valois ; la guerre s’achève par le départ des Anglais."
+   "description": "Les rois d’Angleterre disputent la couronne de France aux Valois ; la guerre s’achève par le départ des Anglais.",
+   "majeur": true
   },
   {
    "id": "premier-voyage-colomb",
@@ -9466,7 +12563,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Palos de la Frontera (Espagne)",
-   "description": "Parti d’Andalousie le 3 août, Colomb aborde les Bahamas le 12 octobre."
+   "description": "Parti d’Andalousie le 3 août, Colomb aborde les Bahamas le 12 octobre.",
+   "majeur": true
   },
   {
    "id": "union-lublin",
@@ -9493,7 +12591,8 @@
    "fin": 1795,
    "domaine": "civilisations",
    "lieu": "Varsovie (Pologne)",
-   "description": "La Russie, la Prusse et l’Autriche se partagent la Pologne en trois fois ; elle disparaît de la carte jusqu’en 1918."
+   "description": "La Russie, la Prusse et l’Autriche se partagent la Pologne en trois fois ; elle disparaît de la carte jusqu’en 1918.",
+   "majeur": true
   },
   {
    "id": "hegire",
@@ -9502,7 +12601,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Médine (Arabie saoudite)",
-   "description": "Mahomet et ses fidèles quittent La Mecque pour Médine ; c’est l’an 1 du calendrier musulman."
+   "description": "Mahomet et ses fidèles quittent La Mecque pour Médine ; c’est l’an 1 du calendrier musulman.",
+   "majeur": true
   },
   {
    "id": "bataille-talas",
@@ -9538,7 +12638,8 @@
    "fin": 1291,
    "domaine": "civilisations",
    "lieu": "Jérusalem (Israël)",
-   "description": "Des armées venues d’Europe fondent des États latins au Levant ; Jérusalem est prise en 1099, reprise par Saladin en 1187, et la dernière place, Acre, tombe en 1291."
+   "description": "Des armées venues d’Europe fondent des États latins au Levant ; Jérusalem est prise en 1099, reprise par Saladin en 1187, et la dernière place, Acre, tombe en 1291.",
+   "majeur": true
   },
   {
    "id": "prise-bagdad-1258",
@@ -9547,7 +12648,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Bagdad (Irak)",
-   "description": "Houlagou, petit-fils de Gengis Khan, saccage Bagdad et fait exécuter le dernier calife abbasside."
+   "description": "Houlagou, petit-fils de Gengis Khan, saccage Bagdad et fait exécuter le dernier calife abbasside.",
+   "majeur": true
   },
   {
    "id": "ain-djalout",
@@ -9565,7 +12667,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Grenade (Espagne)",
-   "description": "Les Rois catholiques reçoivent la reddition de Boabdil : fin d’al-Andalus."
+   "description": "Les Rois catholiques reçoivent la reddition de Boabdil : fin d’al-Andalus.",
+   "majeur": true
   },
   {
    "id": "bataille-tchaldiran",
@@ -9592,7 +12695,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Ankara (Turquie)",
-   "description": "L’assemblée de Mustafa Kemal abolit le sultanat ; la République turque est proclamée l’année suivante."
+   "description": "L’assemblée de Mustafa Kemal abolit le sultanat ; la République turque est proclamée l’année suivante.",
+   "majeur": true
   },
   {
    "id": "hydaspe",
@@ -9647,7 +12751,8 @@
    "fin": 1858,
    "domaine": "civilisations",
    "lieu": "Meerut (Inde)",
-   "description": "Soulèvement des soldats indiens de la Compagnie, puis de régions entières ; écrasé, il entraîne la fin de la Compagnie et du dernier empereur moghol."
+   "description": "Soulèvement des soldats indiens de la Compagnie, puis de régions entières ; écrasé, il entraîne la fin de la Compagnie et du dernier empereur moghol.",
+   "majeur": true
   },
   {
    "id": "unification-qin",
@@ -9656,7 +12761,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Xianyang (Chine)",
-   "description": "Le roi de Qin soumet le dernier royaume rival et se proclame Premier Empereur."
+   "description": "Le roi de Qin soumet le dernier royaume rival et se proclame Premier Empereur.",
+   "majeur": true
   },
   {
    "id": "revolte-an-lushan",
@@ -9665,7 +12771,8 @@
    "fin": 763,
    "domaine": "civilisations",
    "lieu": "Xi’an (Chine)",
-   "description": "Un général se révolte contre les Tang et prend la capitale ; la guerre fait des millions de morts."
+   "description": "Un général se révolte contre les Tang et prend la capitale ; la guerre fait des millions de morts.",
+   "majeur": true
   },
   {
    "id": "invasions-mongoles-japon",
@@ -9702,7 +12809,8 @@
    "fin": 1598,
    "domaine": "civilisations",
    "lieu": "Busan (Corée du Sud)",
-   "description": "Hideyoshi envahit la Corée ; les flottes de Yi Sun-sin et l’aide des Ming finissent par repousser les Japonais."
+   "description": "Hideyoshi envahit la Corée ; les flottes de Yi Sun-sin et l’aide des Ming finissent par repousser les Japonais.",
+   "majeur": true
   },
   {
    "id": "bataille-sekigahara",
@@ -9711,7 +12819,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Sekigahara (Japon)",
-   "description": "Tokugawa Ieyasu bat ses rivaux et devient maître du Japon."
+   "description": "Tokugawa Ieyasu bat ses rivaux et devient maître du Japon.",
+   "majeur": true
   },
   {
    "id": "revolte-taiping",
@@ -9720,7 +12829,8 @@
    "fin": 1864,
    "domaine": "civilisations",
    "lieu": "Nankin (Chine)",
-   "description": "Une rébellion millénariste fonde un royaume à Nankin ; la guerre fait au moins vingt millions de morts."
+   "description": "Une rébellion millénariste fonde un royaume à Nankin ; la guerre fait au moins vingt millions de morts.",
+   "majeur": true
   },
   {
    "id": "restauration-meiji",
@@ -9729,7 +12839,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Tokyo (Japon)",
-   "description": "Le dernier shogun remet le pouvoir à l’empereur ; Edo devient Tokyo."
+   "description": "Le dernier shogun remet le pouvoir à l’empereur ; Edo devient Tokyo.",
+   "majeur": true
   },
   {
    "id": "pharaons-koush",
@@ -9824,7 +12935,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Mexico (Mexique)",
-   "description": "Après trois mois de siège, Cortés et ses alliés indigènes prennent la capitale aztèque, ravagée par la variole."
+   "description": "Après trois mois de siège, Cortés et ses alliés indigènes prennent la capitale aztèque, ravagée par la variole.",
+   "majeur": true
   },
   {
    "id": "capture-atahualpa",
@@ -9833,7 +12945,8 @@
    "fin": null,
    "domaine": "civilisations",
    "lieu": "Cajamarca (Pérou)",
-   "description": "Pizarro et 170 Espagnols capturent l’empereur inca au milieu de son armée."
+   "description": "Pizarro et 170 Espagnols capturent l’empereur inca au milieu de son armée.",
+   "majeur": true
   }
  ]
 }

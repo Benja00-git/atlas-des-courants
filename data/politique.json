@@ -2533,7 +2533,33 @@
     "realisme-politique",
     "republicanisme-classique"
    ],
-   "resume": "Secrétaire de la République de Florence ; fonde la pensée politique moderne avec Le Prince et les Discours sur Tite-Live."
+   "resume": "Secrétaire de la République de Florence ; fonde la pensée politique moderne avec Le Prince et les Discours sur Tite-Live.",
+   "moments": [
+    {
+     "debut": 1498,
+     "texte": "Secrétaire de la deuxième chancellerie de Florence"
+    },
+    {
+     "debut": 1502,
+     "texte": "En mission auprès de César Borgia"
+    },
+    {
+     "debut": 1506,
+     "texte": "Organise la milice de Florence"
+    },
+    {
+     "debut": 1512,
+     "texte": "Chassé de son poste au retour des Médicis"
+    },
+    {
+     "debut": 1513,
+     "texte": "Emprisonné et torturé, puis se retire à la campagne et écrit Le Prince"
+    },
+    {
+     "debut": 1520,
+     "texte": "Chargé d'écrire l'histoire de Florence"
+    }
+   ]
   },
   {
    "id": "giovanni-botero",
@@ -2547,7 +2573,21 @@
    "influences": [
     "jean-bodin"
    ],
-   "resume": "Ancien jésuite piémontais ; popularise l'expression « raison d'État » (1589)."
+   "resume": "Ancien jésuite piémontais ; popularise l'expression « raison d'État » (1589).",
+   "moments": [
+    {
+     "debut": 1580,
+     "texte": "Quitte les jésuites"
+    },
+    {
+     "debut": 1588,
+     "texte": "Publie Des causes de la grandeur des villes"
+    },
+    {
+     "debut": 1599,
+     "texte": "Précepteur des fils du duc de Savoie, à Turin"
+    }
+   ]
   },
   {
    "id": "richelieu",
@@ -2560,7 +2600,34 @@
     "absolutisme"
    ],
    "resume": "Principal ministre de Louis XIII ; fait primer la raison d'État et renforce le pouvoir royal.",
-   "wiki": "Armand Jean du Plessis de Richelieu"
+   "wiki": "Armand Jean du Plessis de Richelieu",
+   "moments": [
+    {
+     "debut": 1607,
+     "texte": "Sacré évêque de Luçon"
+    },
+    {
+     "debut": 1622,
+     "texte": "Cardinal"
+    },
+    {
+     "debut": 1624,
+     "texte": "Entre au Conseil du roi, dont il devient le principal ministre"
+    },
+    {
+     "debut": 1628,
+     "texte": "Prend La Rochelle aux protestants"
+    },
+    {
+     "debut": 1630,
+     "texte": "Triomphe de ses ennemis lors de la journée des Dupes"
+    },
+    {
+     "debut": 1635,
+     "texte": "Fonde l'Académie française et engage la guerre contre l'Espagne",
+     "evenement": "academie-francaise"
+    }
+   ]
   },
   {
    "id": "hans-morgenthau",
@@ -2575,7 +2642,25 @@
     "max-weber",
     "carl-schmitt"
    ],
-   "resume": "Juriste allemand émigré à Chicago ; fondateur de l'école réaliste des relations internationales."
+   "resume": "Juriste allemand émigré à Chicago ; fondateur de l'école réaliste des relations internationales.",
+   "moments": [
+    {
+     "debut": 1932,
+     "texte": "Enseigne à Genève"
+    },
+    {
+     "debut": 1937,
+     "texte": "Émigre aux États-Unis"
+    },
+    {
+     "debut": 1943,
+     "texte": "Professeur à Chicago"
+    },
+    {
+     "debut": 1965,
+     "texte": "S'oppose publiquement à la guerre du Vietnam"
+    }
+   ]
   },
   {
    "id": "henry-kissinger",
@@ -2589,7 +2674,29 @@
    "influences": [
     "hans-morgenthau"
    ],
-   "resume": "Conseiller puis secrétaire d'État de Nixon ; incarne la Realpolitik américaine (détente, ouverture à la Chine)."
+   "resume": "Conseiller puis secrétaire d'État de Nixon ; incarne la Realpolitik américaine (détente, ouverture à la Chine).",
+   "moments": [
+    {
+     "debut": 1938,
+     "texte": "Fuit l'Allemagne nazie pour New York"
+    },
+    {
+     "debut": 1954,
+     "texte": "Docteur à Harvard"
+    },
+    {
+     "debut": 1969,
+     "texte": "Conseiller à la sécurité nationale de Nixon"
+    },
+    {
+     "debut": 1971,
+     "texte": "Se rend en secret à Pékin"
+    },
+    {
+     "debut": 1973,
+     "texte": "Secrétaire d'État ; prix Nobel de la paix pour les accords sur le Viêt Nam"
+    }
+   ]
   },
   {
    "id": "francois-hotman",
@@ -2600,7 +2707,22 @@
    "courants": [
     "monarchomaques"
    ],
-   "resume": "Juriste protestant ; sa Francogallia oppose à l'absolutisme une ancienne constitution du royaume."
+   "resume": "Juriste protestant ; sa Francogallia oppose à l'absolutisme une ancienne constitution du royaume.",
+   "moments": [
+    {
+     "debut": 1547,
+     "texte": "Se rallie à la Réforme"
+    },
+    {
+     "debut": 1567,
+     "texte": "Professeur de droit à Bourges"
+    },
+    {
+     "debut": 1572,
+     "texte": "Échappe au massacre et se réfugie à Genève",
+     "evenement": "saint-barthelemy"
+    }
+   ]
   },
   {
    "id": "theodore-de-beze",
@@ -2611,7 +2733,25 @@
    "courants": [
     "monarchomaques"
    ],
-   "resume": "Successeur de Calvin à Genève ; justifie la résistance des magistrats au tyran."
+   "resume": "Successeur de Calvin à Genève ; justifie la résistance des magistrats au tyran.",
+   "moments": [
+    {
+     "debut": 1548,
+     "texte": "Rompt avec le catholicisme et gagne Genève"
+    },
+    {
+     "debut": 1559,
+     "texte": "Premier recteur de l'académie de Genève"
+    },
+    {
+     "debut": 1561,
+     "texte": "Défend les protestants au colloque de Poissy"
+    },
+    {
+     "debut": 1564,
+     "texte": "Succède à Calvin"
+    }
+   ]
   },
   {
    "id": "george-buchanan",
@@ -2622,7 +2762,26 @@
    "courants": [
     "monarchomaques"
    ],
-   "resume": "Humaniste, précepteur du jeune Jacques VI ; soutient que le peuple peut déposer un roi tyrannique."
+   "resume": "Humaniste, précepteur du jeune Jacques VI ; soutient que le peuple peut déposer un roi tyrannique.",
+   "wiki": "George Buchanan (humaniste)",
+   "moments": [
+    {
+     "debut": 1539,
+     "texte": "Arrêté pour ses satires contre les franciscains, s'enfuit d'Écosse"
+    },
+    {
+     "debut": 1550,
+     "texte": "Arrêté par l'Inquisition au Portugal"
+    },
+    {
+     "debut": 1561,
+     "texte": "Rentre en Écosse"
+    },
+    {
+     "debut": 1570,
+     "texte": "Précepteur du jeune roi Jacques VI"
+    }
+   ]
   },
   {
    "id": "philippe-duplessis-mornay",
@@ -2637,7 +2796,30 @@
     "theodore-de-beze",
     "francois-hotman"
    ],
-   "resume": "Conseiller protestant d'Henri de Navarre ; auteur présumé des Vindiciae contra tyrannos."
+   "resume": "Conseiller protestant d'Henri de Navarre ; auteur présumé des Vindiciae contra tyrannos.",
+   "moments": [
+    {
+     "debut": 1572,
+     "texte": "Échappe au massacre et passe en Angleterre",
+     "evenement": "saint-barthelemy"
+    },
+    {
+     "debut": 1589,
+     "texte": "Gouverneur de Saumur"
+    },
+    {
+     "debut": 1599,
+     "texte": "Fonde l'académie protestante de Saumur"
+    },
+    {
+     "debut": 1600,
+     "texte": "Affronte l'évêque Du Perron devant Henri IV, à Fontainebleau"
+    },
+    {
+     "debut": 1621,
+     "texte": "Perd le gouvernement de Saumur"
+    }
+   ]
   },
   {
    "id": "jacques-vi-ier",
@@ -2649,7 +2831,25 @@
     "absolutisme"
    ],
    "resume": "Roi d'Écosse puis d'Angleterre (1603) ; théoricien de la monarchie de droit divin.",
-   "wiki": "Jacques Ier (roi d'Angleterre)"
+   "wiki": "Jacques Ier (roi d'Angleterre)",
+   "moments": [
+    {
+     "debut": 1567,
+     "texte": "Devient roi d'Écosse à un an, après l'abdication de Marie Stuart"
+    },
+    {
+     "debut": 1603,
+     "texte": "Devient aussi roi d'Angleterre"
+    },
+    {
+     "debut": 1605,
+     "texte": "Échappe à la conspiration des Poudres"
+    },
+    {
+     "debut": 1611,
+     "texte": "Parution de la Bible anglaise qui porte son nom"
+    }
+   ]
   },
   {
    "id": "robert-filmer",
@@ -2664,7 +2864,18 @@
    "influences": [
     "jean-bodin"
    ],
-   "resume": "Fonde le pouvoir royal sur l'autorité paternelle d'Adam ; Locke le réfute."
+   "resume": "Fonde le pouvoir royal sur l'autorité paternelle d'Adam ; Locke le réfute.",
+   "moments": [
+    {
+     "debut": 1619,
+     "texte": "Anobli par Jacques Ier"
+    },
+    {
+     "debut": 1643,
+     "texte": "Emprisonné par les partisans du Parlement",
+     "evenement": "revolution-anglaise"
+    }
+   ]
   },
   {
    "id": "bossuet",
@@ -2675,7 +2886,33 @@
    "courants": [
     "absolutisme"
    ],
-   "resume": "Évêque de Meaux et précepteur du Dauphin ; théoricien de la monarchie de droit divin."
+   "resume": "Évêque de Meaux et précepteur du Dauphin ; théoricien de la monarchie de droit divin.",
+   "moments": [
+    {
+     "debut": 1652,
+     "texte": "Ordonné prêtre"
+    },
+    {
+     "debut": 1670,
+     "texte": "Précepteur du Dauphin"
+    },
+    {
+     "debut": 1671,
+     "texte": "Entre à l'Académie française"
+    },
+    {
+     "debut": 1681,
+     "texte": "Évêque de Meaux"
+    },
+    {
+     "debut": 1682,
+     "texte": "Rédige la déclaration des Quatre Articles, charte du gallicanisme"
+    },
+    {
+     "debut": 1699,
+     "texte": "Obtient la condamnation de Fénelon dans l'affaire du quiétisme"
+    }
+   ]
   },
   {
    "id": "louis-xiv",
@@ -2687,7 +2924,35 @@
     "absolutisme",
     "royaume-france"
    ],
-   "resume": "Roi de France de 1643 à 1715 ; incarne la monarchie absolue à Versailles."
+   "resume": "Roi de France de 1643 à 1715 ; incarne la monarchie absolue à Versailles.",
+   "moments": [
+    {
+     "debut": 1643,
+     "texte": "Devient roi à quatre ans"
+    },
+    {
+     "debut": 1648,
+     "fin": 1653,
+     "texte": "La Fronde trouble son enfance"
+    },
+    {
+     "debut": 1661,
+     "texte": "Gouverne seul après la mort de Mazarin"
+    },
+    {
+     "debut": 1682,
+     "texte": "Installe la cour à Versailles"
+    },
+    {
+     "debut": 1685,
+     "texte": "Révoque l'édit de Nantes"
+    },
+    {
+     "debut": 1701,
+     "fin": 1714,
+     "texte": "Guerre de Succession d'Espagne"
+    }
+   ]
   },
   {
    "id": "hugo-grotius",
@@ -2701,7 +2966,29 @@
    "influences": [
     "francisco-de-vitoria"
    ],
-   "resume": "Juriste hollandais ; père du droit international moderne."
+   "resume": "Juriste hollandais ; père du droit international moderne.",
+   "moments": [
+    {
+     "debut": 1598,
+     "texte": "Présenté à Henri IV, qui l'appelle « le miracle de Hollande »"
+    },
+    {
+     "debut": 1613,
+     "texte": "Pensionnaire de Rotterdam"
+    },
+    {
+     "debut": 1619,
+     "texte": "Condamné à la prison à vie dans la querelle entre calvinistes"
+    },
+    {
+     "debut": 1621,
+     "texte": "S'évade du château de Loevestein, caché dans un coffre à livres"
+    },
+    {
+     "debut": 1634,
+     "texte": "Ambassadeur de Suède à Paris"
+    }
+   ]
   },
   {
    "id": "samuel-von-pufendorf",
@@ -2716,7 +3003,29 @@
     "hugo-grotius",
     "thomas-hobbes"
    ],
-   "resume": "Professeur à Heidelberg puis à Lund ; systématise le droit naturel et les devoirs de l'homme."
+   "resume": "Professeur à Heidelberg puis à Lund ; systématise le droit naturel et les devoirs de l'homme.",
+   "moments": [
+    {
+     "debut": 1658,
+     "texte": "Emprisonné à Copenhague, y conçoit son premier traité"
+    },
+    {
+     "debut": 1661,
+     "texte": "Première chaire de droit naturel et des gens, à Heidelberg"
+    },
+    {
+     "debut": 1668,
+     "texte": "Professeur à Lund, en Suède"
+    },
+    {
+     "debut": 1677,
+     "texte": "Historiographe du roi de Suède"
+    },
+    {
+     "debut": 1688,
+     "texte": "Historiographe à Berlin"
+    }
+   ]
   },
   {
    "id": "emer-de-vattel",
@@ -2731,7 +3040,18 @@
     "hugo-grotius",
     "samuel-von-pufendorf"
    ],
-   "resume": "Diplomate neuchâtelois ; son Droit des gens fait référence chez les diplomates et les révolutionnaires américains."
+   "resume": "Diplomate neuchâtelois ; son Droit des gens fait référence chez les diplomates et les révolutionnaires américains.",
+   "moments": [
+    {
+     "debut": 1747,
+     "texte": "Représente l'électeur de Saxe à Berne"
+    },
+    {
+     "debut": 1758,
+     "approx": true,
+     "texte": "Conseiller à la cour de Dresde"
+    }
+   ]
   },
   {
    "id": "thomas-hobbes",
@@ -2747,7 +3067,31 @@
     "jean-bodin",
     "hugo-grotius"
    ],
-   "resume": "Philosophe de la guerre civile anglaise ; fonde la souveraineté absolue sur un contrat né de la peur."
+   "resume": "Philosophe de la guerre civile anglaise ; fonde la souveraineté absolue sur un contrat né de la peur.",
+   "moments": [
+    {
+     "debut": 1608,
+     "texte": "Précepteur dans la famille Cavendish"
+    },
+    {
+     "debut": 1636,
+     "texte": "Rencontre Galilée en Italie"
+    },
+    {
+     "debut": 1640,
+     "fin": 1651,
+     "texte": "Exil à Paris, avant et pendant la guerre civile",
+     "evenement": "revolution-anglaise"
+    },
+    {
+     "debut": 1646,
+     "texte": "Enseigne les mathématiques au futur Charles II"
+    },
+    {
+     "debut": 1666,
+     "texte": "Le Parlement veut le poursuivre pour athéisme"
+    }
+   ]
   },
   {
    "id": "john-locke",
@@ -2765,7 +3109,31 @@
     "thomas-hobbes",
     "samuel-von-pufendorf"
    ],
-   "resume": "Médecin et philosophe ; théoricien des droits naturels, du gouvernement limité et de la tolérance."
+   "resume": "Médecin et philosophe ; théoricien des droits naturels, du gouvernement limité et de la tolérance.",
+   "moments": [
+    {
+     "debut": 1667,
+     "texte": "Médecin et secrétaire du futur comte de Shaftesbury"
+    },
+    {
+     "debut": 1675,
+     "fin": 1679,
+     "texte": "Séjour en France"
+    },
+    {
+     "debut": 1683,
+     "texte": "S'exile aux Provinces-Unies"
+    },
+    {
+     "debut": 1689,
+     "texte": "Rentre en Angleterre après la chute de Jacques II",
+     "evenement": "glorieuse-revolution"
+    },
+    {
+     "debut": 1696,
+     "texte": "Commissaire au Commerce"
+    }
+   ]
   },
   {
    "id": "jean-jacques-rousseau",
@@ -2785,7 +3153,37 @@
     "montesquieu",
     "nicolas-machiavel"
    ],
-   "resume": "« Citoyen de Genève » ; pense la souveraineté du peuple et la volonté générale."
+   "resume": "« Citoyen de Genève » ; pense la souveraineté du peuple et la volonté générale.",
+   "moments": [
+    {
+     "debut": 1728,
+     "texte": "Quitte Genève et rencontre Mme de Warens"
+    },
+    {
+     "debut": 1742,
+     "texte": "S'installe à Paris"
+    },
+    {
+     "debut": 1749,
+     "texte": "« Illumination de Vincennes », en allant voir Diderot en prison"
+    },
+    {
+     "debut": 1750,
+     "texte": "Primé par l'académie de Dijon pour son Discours sur les sciences et les arts"
+    },
+    {
+     "debut": 1762,
+     "texte": "L'Émile est condamné : il fuit la France"
+    },
+    {
+     "debut": 1766,
+     "texte": "Se réfugie en Angleterre, puis se brouille avec Hume"
+    },
+    {
+     "debut": 1770,
+     "texte": "Revient vivre à Paris"
+    }
+   ]
   },
   {
    "id": "montesquieu",
@@ -2803,7 +3201,30 @@
     "jean-bodin",
     "nicolas-machiavel"
    ],
-   "resume": "Magistrat bordelais ; théorise la séparation des pouvoirs dans De l'esprit des lois."
+   "resume": "Magistrat bordelais ; théorise la séparation des pouvoirs dans De l'esprit des lois.",
+   "moments": [
+    {
+     "debut": 1716,
+     "texte": "Président au parlement de Bordeaux"
+    },
+    {
+     "debut": 1728,
+     "texte": "Élu à l'Académie française, part voyager en Europe"
+    },
+    {
+     "debut": 1729,
+     "fin": 1731,
+     "texte": "Séjour en Angleterre"
+    },
+    {
+     "debut": 1734,
+     "texte": "Publie ses Considérations sur la grandeur et la décadence des Romains"
+    },
+    {
+     "debut": 1751,
+     "texte": "De l'esprit des lois est mis à l'Index"
+    }
+   ]
   },
   {
    "id": "voltaire",
@@ -2819,7 +3240,45 @@
    "influences": [
     "john-locke"
    ],
-   "resume": "Écrivain des Lumières ; combat l'intolérance religieuse et l'arbitraire (affaire Calas)."
+   "resume": "Écrivain des Lumières ; combat l'intolérance religieuse et l'arbitraire (affaire Calas).",
+   "moments": [
+    {
+     "debut": 1717,
+     "texte": "Onze mois à la Bastille pour des vers contre le Régent"
+    },
+    {
+     "debut": 1726,
+     "fin": 1728,
+     "texte": "Exil en Angleterre, après une querelle avec le chevalier de Rohan"
+    },
+    {
+     "debut": 1734,
+     "fin": 1749,
+     "texte": "Vit retiré à Cirey, chez Émilie du Châtelet"
+    },
+    {
+     "debut": 1746,
+     "texte": "Entre à l'Académie française"
+    },
+    {
+     "debut": 1750,
+     "fin": 1753,
+     "texte": "Séjour à la cour de Frédéric II de Prusse"
+    },
+    {
+     "debut": 1758,
+     "texte": "Achète le domaine de Ferney, à la frontière suisse"
+    },
+    {
+     "debut": 1762,
+     "fin": 1765,
+     "texte": "Obtient la réhabilitation de Jean Calas, protestant exécuté à tort"
+    },
+    {
+     "debut": 1778,
+     "texte": "Meurt à Paris, après un retour triomphal"
+    }
+   ]
   },
   {
    "id": "germaine-de-stael",
@@ -2835,7 +3294,25 @@
     "jean-jacques-rousseau",
     "montesquieu"
    ],
-   "resume": "Romancière et essayiste, opposante à Napoléon ; inspire le libéralisme de la Restauration."
+   "resume": "Romancière et essayiste, opposante à Napoléon ; inspire le libéralisme de la Restauration.",
+   "moments": [
+    {
+     "debut": 1800,
+     "texte": "Publie De la littérature"
+    },
+    {
+     "debut": 1803,
+     "texte": "Exilée de Paris par Bonaparte"
+    },
+    {
+     "debut": 1810,
+     "texte": "Napoléon fait détruire l'édition de De l'Allemagne"
+    },
+    {
+     "debut": 1812,
+     "texte": "S'échappe de Coppet et traverse l'Europe jusqu'à Saint-Pétersbourg"
+    }
+   ]
   },
   {
    "id": "benjamin-constant",
@@ -2851,7 +3328,29 @@
     "montesquieu",
     "germaine-de-stael"
    ],
-   "resume": "Écrivain et député né à Lausanne ; théoricien de la liberté des Modernes et du régime représentatif."
+   "resume": "Écrivain et député né à Lausanne ; théoricien de la liberté des Modernes et du régime représentatif.",
+   "moments": [
+    {
+     "debut": 1794,
+     "texte": "Rencontre Germaine de Staël"
+    },
+    {
+     "debut": 1799,
+     "texte": "Membre du Tribunat, dont Bonaparte l'écarte en 1802"
+    },
+    {
+     "debut": 1815,
+     "texte": "Rédige l'Acte additionnel pendant les Cent-Jours"
+    },
+    {
+     "debut": 1819,
+     "texte": "Élu député"
+    },
+    {
+     "debut": 1830,
+     "texte": "Soutient la révolution de Juillet, quelques mois avant sa mort"
+    }
+   ]
   },
   {
    "id": "francois-guizot",
@@ -2862,7 +3361,26 @@
    "courants": [
     "liberalisme-classique"
    ],
-   "resume": "Historien et chef du gouvernement sous Louis-Philippe ; libéral conservateur, attaché au suffrage censitaire."
+   "resume": "Historien et chef du gouvernement sous Louis-Philippe ; libéral conservateur, attaché au suffrage censitaire.",
+   "moments": [
+    {
+     "debut": 1812,
+     "texte": "Professeur d'histoire à la Sorbonne"
+    },
+    {
+     "debut": 1833,
+     "texte": "Loi sur l'instruction primaire"
+    },
+    {
+     "debut": 1840,
+     "texte": "Ministre des Affaires étrangères, homme fort du gouvernement"
+    },
+    {
+     "debut": 1848,
+     "texte": "Renversé par la révolution de Février",
+     "evenement": "printemps-des-peuples"
+    }
+   ]
   },
   {
    "id": "alexis-de-tocqueville",
@@ -2878,7 +3396,30 @@
     "francois-guizot",
     "jean-jacques-rousseau"
    ],
-   "resume": "Magistrat et député ; analyse la démocratie américaine et le risque d'une tyrannie de la majorité."
+   "resume": "Magistrat et député ; analyse la démocratie américaine et le risque d'une tyrannie de la majorité.",
+   "moments": [
+    {
+     "debut": 1831,
+     "fin": 1832,
+     "texte": "Voyage aux États-Unis avec Gustave de Beaumont"
+    },
+    {
+     "debut": 1839,
+     "texte": "Élu député"
+    },
+    {
+     "debut": 1841,
+     "texte": "Entre à l'Académie française"
+    },
+    {
+     "debut": 1849,
+     "texte": "Ministre des Affaires étrangères"
+    },
+    {
+     "debut": 1851,
+     "texte": "Arrêté lors du coup d'État, quitte la politique"
+    }
+   ]
   },
   {
    "id": "thomas-hill-green",
@@ -2889,7 +3430,21 @@
    "courants": [
     "liberalisme-social"
    ],
-   "resume": "Philosophe d'Oxford ; définit la liberté comme capacité positive de se réaliser."
+   "resume": "Philosophe d'Oxford ; définit la liberté comme capacité positive de se réaliser.",
+   "moments": [
+    {
+     "debut": 1860,
+     "texte": "Fellow de Balliol College, à Oxford"
+    },
+    {
+     "debut": 1876,
+     "texte": "Élu au conseil municipal d'Oxford"
+    },
+    {
+     "debut": 1878,
+     "texte": "Professeur de philosophie morale à Oxford"
+    }
+   ]
   },
   {
    "id": "leonard-hobhouse",
@@ -2904,7 +3459,17 @@
     "thomas-hill-green",
     "john-stuart-mill"
    ],
-   "resume": "Sociologue ; théoricien du nouveau libéralisme dans Liberalism (1911)."
+   "resume": "Sociologue ; théoricien du nouveau libéralisme dans Liberalism (1911).",
+   "moments": [
+    {
+     "debut": 1897,
+     "texte": "Entre au Manchester Guardian"
+    },
+    {
+     "debut": 1907,
+     "texte": "Première chaire de sociologie de l'université de Londres"
+    }
+   ]
   },
   {
    "id": "john-a-hobson",
@@ -2915,7 +3480,17 @@
    "courants": [
     "liberalisme-social"
    ],
-   "resume": "Économiste hétérodoxe ; critique la sous-consommation et l'impérialisme (1902)."
+   "resume": "Économiste hétérodoxe ; critique la sous-consommation et l'impérialisme (1902).",
+   "moments": [
+    {
+     "debut": 1889,
+     "texte": "Publie The Physiology of Industry, qui l'écarte de l'enseignement"
+    },
+    {
+     "debut": 1899,
+     "texte": "Correspondant du Manchester Guardian en Afrique du Sud"
+    }
+   ]
   },
   {
    "id": "david-lloyd-george",
@@ -2926,7 +3501,35 @@
    "courants": [
     "liberalisme-social"
    ],
-   "resume": "Chancelier de l'Échiquier puis Premier ministre ; « budget du peuple » de 1909 et assurance nationale de 1911."
+   "resume": "Chancelier de l'Échiquier puis Premier ministre ; « budget du peuple » de 1909 et assurance nationale de 1911.",
+   "moments": [
+    {
+     "debut": 1890,
+     "texte": "Élu à la Chambre des communes"
+    },
+    {
+     "debut": 1908,
+     "texte": "Chancelier de l'Échiquier"
+    },
+    {
+     "debut": 1909,
+     "texte": "Présente le « budget du peuple »"
+    },
+    {
+     "debut": 1916,
+     "fin": 1922,
+     "texte": "Premier ministre"
+    },
+    {
+     "debut": 1919,
+     "texte": "Négocie la paix",
+     "evenement": "traite-de-versailles"
+    },
+    {
+     "debut": 1921,
+     "texte": "Signe le traité qui crée l'État libre d'Irlande"
+    }
+   ]
   },
   {
    "id": "william-beveridge",
@@ -2941,7 +3544,26 @@
     "sidney-webb",
     "beatrice-webb"
    ],
-   "resume": "Économiste libéral ; son rapport de 1942 fonde l'État-providence britannique."
+   "resume": "Économiste libéral ; son rapport de 1942 fonde l'État-providence britannique.",
+   "moments": [
+    {
+     "debut": 1909,
+     "texte": "Publie Unemployment et dirige les bourses du travail"
+    },
+    {
+     "debut": 1919,
+     "fin": 1937,
+     "texte": "Dirige la London School of Economics"
+    },
+    {
+     "debut": 1944,
+     "texte": "Élu à la Chambre des communes"
+    },
+    {
+     "debut": 1946,
+     "texte": "Entre à la Chambre des lords"
+    }
+   ]
   },
   {
    "id": "walter-lippmann",
@@ -2952,7 +3574,30 @@
    "courants": [
     "neoliberalisme"
    ],
-   "resume": "Journaliste ; son livre La Cité libre suscite le colloque de Paris de 1938."
+   "resume": "Journaliste ; son livre La Cité libre suscite le colloque de Paris de 1938.",
+   "moments": [
+    {
+     "debut": 1914,
+     "texte": "Participe à la fondation de la revue The New Republic"
+    },
+    {
+     "debut": 1917,
+     "texte": "Conseille Wilson et prépare les Quatorze Points"
+    },
+    {
+     "debut": 1922,
+     "texte": "Publie Public Opinion"
+    },
+    {
+     "debut": 1938,
+     "texte": "Un colloque réunit à Paris les lecteurs de son livre",
+     "evenement": "colloque-lippmann"
+    },
+    {
+     "debut": 1947,
+     "texte": "Popularise l'expression « guerre froide »"
+    }
+   ]
   },
   {
    "id": "louis-rougier",
@@ -2966,7 +3611,26 @@
    "influences": [
     "walter-lippmann"
    ],
-   "resume": "Philosophe ; organise le colloque Walter Lippmann à Paris en 1938."
+   "resume": "Philosophe ; organise le colloque Walter Lippmann à Paris en 1938.",
+   "moments": [
+    {
+     "debut": 1920,
+     "texte": "Soutient sa thèse sur les paralogismes du rationalisme"
+    },
+    {
+     "debut": 1935,
+     "texte": "Organise à Paris un congrès de philosophie scientifique"
+    },
+    {
+     "debut": 1938,
+     "texte": "Organise le colloque Lippmann",
+     "evenement": "colloque-lippmann"
+    },
+    {
+     "debut": 1940,
+     "texte": "Mène à Londres une mission pour Vichy"
+    }
+   ]
   },
   {
    "id": "margaret-thatcher",
@@ -2981,7 +3645,35 @@
     "friedrich-hayek",
     "milton-friedman"
    ],
-   "resume": "Première ministre britannique de 1979 à 1990 ; privatisations et affrontement avec les syndicats."
+   "resume": "Première ministre britannique de 1979 à 1990 ; privatisations et affrontement avec les syndicats.",
+   "moments": [
+    {
+     "debut": 1959,
+     "texte": "Élue à la Chambre des communes"
+    },
+    {
+     "debut": 1975,
+     "texte": "Prend la tête du Parti conservateur"
+    },
+    {
+     "debut": 1979,
+     "texte": "Première femme Premier ministre du Royaume-Uni",
+     "evenement": "thatcher-reagan"
+    },
+    {
+     "debut": 1982,
+     "texte": "Reprend les îles Malouines à l'Argentine"
+    },
+    {
+     "debut": 1984,
+     "fin": 1985,
+     "texte": "Fait plier les mineurs en grève"
+    },
+    {
+     "debut": 1990,
+     "texte": "Démissionne, lâchée par son parti"
+    }
+   ]
   },
   {
    "id": "ronald-reagan",
@@ -2996,7 +3688,34 @@
     "milton-friedman",
     "friedrich-hayek"
    ],
-   "resume": "Président des États-Unis de 1981 à 1989 ; baisses d'impôts et déréglementation."
+   "resume": "Président des États-Unis de 1981 à 1989 ; baisses d'impôts et déréglementation.",
+   "moments": [
+    {
+     "debut": 1937,
+     "texte": "Commence une carrière d'acteur à Hollywood"
+    },
+    {
+     "debut": 1947,
+     "texte": "Préside le syndicat des acteurs"
+    },
+    {
+     "debut": 1967,
+     "fin": 1975,
+     "texte": "Gouverneur de Californie"
+    },
+    {
+     "debut": 1980,
+     "texte": "Élu président des États-Unis"
+    },
+    {
+     "debut": 1981,
+     "texte": "Blessé par balle dans un attentat"
+    },
+    {
+     "debut": 1987,
+     "texte": "Signe avec Gorbatchev un traité sur les missiles nucléaires"
+    }
+   ]
   },
   {
    "id": "john-rawls",
@@ -3013,7 +3732,27 @@
     "emmanuel-kant",
     "henry-sidgwick"
    ],
-   "resume": "Philosophe de Harvard ; sa Théorie de la justice renouvelle la philosophie politique."
+   "resume": "Philosophe de Harvard ; sa Théorie de la justice renouvelle la philosophie politique.",
+   "wiki": "John Rawls (philosophe)",
+   "moments": [
+    {
+     "debut": 1943,
+     "fin": 1945,
+     "texte": "Combat dans le Pacifique"
+    },
+    {
+     "debut": 1950,
+     "texte": "Docteur à Princeton"
+    },
+    {
+     "debut": 1962,
+     "texte": "Professeur à Harvard"
+    },
+    {
+     "debut": 1999,
+     "texte": "Publie Le Droit des peuples"
+    }
+   ]
   },
   {
    "id": "ronald-dworkin",
@@ -3027,7 +3766,21 @@
    "influences": [
     "john-rawls"
    ],
-   "resume": "Juriste et philosophe ; défend l'égale considération due à chacun et les droits comme « atouts »."
+   "resume": "Juriste et philosophe ; défend l'égale considération due à chacun et les droits comme « atouts ».",
+   "moments": [
+    {
+     "debut": 1962,
+     "texte": "Enseigne à Yale"
+    },
+    {
+     "debut": 1969,
+     "texte": "Professeur à Oxford"
+    },
+    {
+     "debut": 1986,
+     "texte": "Publie L'Empire du droit"
+    }
+   ]
   },
   {
    "id": "amartya-sen",
@@ -3043,7 +3796,29 @@
     "john-rawls",
     "adam-smith"
    ],
-   "resume": "Économiste et philosophe, prix Nobel d'économie 1998 ; fonde l'approche par les capabilités."
+   "resume": "Économiste et philosophe, prix Nobel d'économie 1998 ; fonde l'approche par les capabilités.",
+   "moments": [
+    {
+     "debut": 1943,
+     "texte": "Témoin, enfant, de la famine du Bengale"
+    },
+    {
+     "debut": 1959,
+     "texte": "Docteur à Cambridge"
+    },
+    {
+     "debut": 1970,
+     "texte": "Publie Collective Choice and Social Welfare"
+    },
+    {
+     "debut": 1987,
+     "texte": "Professeur à Harvard"
+    },
+    {
+     "debut": 1998,
+     "texte": "Prix Nobel d'économie ; dirige Trinity College, à Cambridge"
+    }
+   ]
   },
   {
    "id": "martha-nussbaum",
@@ -3061,7 +3836,29 @@
     "john-rawls",
     "aristote"
    ],
-   "resume": "Philosophe ; dresse une liste des capabilités humaines fondamentales."
+   "resume": "Philosophe ; dresse une liste des capabilités humaines fondamentales.",
+   "moments": [
+    {
+     "debut": 1975,
+     "texte": "Docteure à Harvard"
+    },
+    {
+     "debut": 1986,
+     "texte": "Publie La Fragilité du bien"
+    },
+    {
+     "debut": 1987,
+     "texte": "Commence à travailler avec Amartya Sen aux Nations unies"
+    },
+    {
+     "debut": 1995,
+     "texte": "Professeure à l'université de Chicago"
+    },
+    {
+     "debut": 2016,
+     "texte": "Prix de Kyoto"
+    }
+   ]
   },
   {
    "id": "ayn-rand",
@@ -3072,7 +3869,25 @@
    "courants": [
     "libertarianisme"
    ],
-   "resume": "Romancière née à Saint-Pétersbourg ; exalte l'individualisme et l'égoïsme rationnel."
+   "resume": "Romancière née à Saint-Pétersbourg ; exalte l'individualisme et l'égoïsme rationnel.",
+   "moments": [
+    {
+     "debut": 1926,
+     "texte": "Quitte l'URSS pour les États-Unis"
+    },
+    {
+     "debut": 1943,
+     "texte": "Publie La Source vive"
+    },
+    {
+     "debut": 1947,
+     "texte": "Témoigne contre l'influence communiste à Hollywood"
+    },
+    {
+     "debut": 1964,
+     "texte": "Publie La Vertu d'égoïsme"
+    }
+   ]
   },
   {
    "id": "robert-nozick",
@@ -3088,7 +3903,21 @@
     "murray-rothbard",
     "emmanuel-kant"
    ],
-   "resume": "Philosophe de Harvard ; défend l'État minimal contre Rawls."
+   "resume": "Philosophe de Harvard ; défend l'État minimal contre Rawls.",
+   "moments": [
+    {
+     "debut": 1963,
+     "texte": "Docteur à Princeton"
+    },
+    {
+     "debut": 1969,
+     "texte": "Professeur à Harvard"
+    },
+    {
+     "debut": 1981,
+     "texte": "Publie Philosophical Explanations"
+    }
+   ]
   },
   {
    "id": "david-friedman",
@@ -3103,7 +3932,17 @@
     "milton-friedman"
    ],
    "resume": "Économiste, fils de Milton Friedman ; théoricien de l'anarcho-capitalisme.",
-   "wiki": "David D. Friedman"
+   "wiki": "David D. Friedman",
+   "moments": [
+    {
+     "debut": 1971,
+     "texte": "Docteur en physique à Chicago"
+    },
+    {
+     "debut": 1986,
+     "texte": "Publie un manuel de théorie des prix"
+    }
+   ]
   },
   {
    "id": "james-harrington",
@@ -3117,7 +3956,21 @@
    "influences": [
     "nicolas-machiavel"
    ],
-   "resume": "Penseur républicain ; lie la liberté politique à la répartition des terres dans Oceana."
+   "resume": "Penseur républicain ; lie la liberté politique à la répartition des terres dans Oceana.",
+   "moments": [
+    {
+     "debut": 1647,
+     "texte": "Attaché à la personne de Charles Ier prisonnier"
+    },
+    {
+     "debut": 1659,
+     "texte": "Anime le Rota Club"
+    },
+    {
+     "debut": 1661,
+     "texte": "Emprisonné à la Tour de Londres"
+    }
+   ]
   },
   {
    "id": "john-milton",
@@ -3133,7 +3986,31 @@
     "nicolas-machiavel",
     "george-buchanan"
    ],
-   "resume": "Poète du Paradis perdu ; défend la liberté de la presse et la république anglaise."
+   "resume": "Poète du Paradis perdu ; défend la liberté de la presse et la république anglaise.",
+   "moments": [
+    {
+     "debut": 1638,
+     "fin": 1639,
+     "texte": "Voyage en Italie, où il rencontre Galilée"
+    },
+    {
+     "debut": 1643,
+     "texte": "Publie un plaidoyer pour le divorce"
+    },
+    {
+     "debut": 1649,
+     "texte": "Secrétaire de la République pour les langues étrangères",
+     "evenement": "revolution-anglaise"
+    },
+    {
+     "debut": 1652,
+     "texte": "Devient aveugle"
+    },
+    {
+     "debut": 1660,
+     "texte": "Arrêté à la Restauration, puis relâché"
+    }
+   ]
   },
   {
    "id": "algernon-sidney",
@@ -3147,7 +4024,27 @@
    "influences": [
     "nicolas-machiavel"
    ],
-   "resume": "Républicain anglais exécuté pour complot ; ses Discourses inspirent les révolutionnaires américains."
+   "resume": "Républicain anglais exécuté pour complot ; ses Discourses inspirent les révolutionnaires américains.",
+   "moments": [
+    {
+     "debut": 1644,
+     "texte": "Blessé à la bataille de Marston Moor",
+     "evenement": "revolution-anglaise"
+    },
+    {
+     "debut": 1653,
+     "texte": "Chassé du Parlement par Cromwell"
+    },
+    {
+     "debut": 1660,
+     "fin": 1677,
+     "texte": "Exil sur le continent"
+    },
+    {
+     "debut": 1683,
+     "texte": "Meurt décapité, accusé d'avoir comploté contre Charles II"
+    }
+   ]
   },
   {
    "id": "thomas-paine",
@@ -3158,7 +4055,30 @@
    "courants": [
     "republicanisme-classique"
    ],
-   "resume": "Pamphlétaire des révolutions américaine et française (Le Sens commun, Les Droits de l'homme)."
+   "resume": "Pamphlétaire des révolutions américaine et française (Le Sens commun, Les Droits de l'homme).",
+   "moments": [
+    {
+     "debut": 1774,
+     "texte": "Émigre en Amérique"
+    },
+    {
+     "debut": 1792,
+     "texte": "Élu à la Convention française"
+    },
+    {
+     "debut": 1793,
+     "texte": "Emprisonné à Paris, après s'être opposé à l'exécution du roi",
+     "evenement": "terreur"
+    },
+    {
+     "debut": 1794,
+     "texte": "Commence à publier Le Siècle de la raison"
+    },
+    {
+     "debut": 1802,
+     "texte": "Rentre aux États-Unis"
+    }
+   ]
   },
   {
    "id": "thomas-jefferson",
@@ -3173,7 +4093,34 @@
     "john-locke",
     "algernon-sidney"
    ],
-   "resume": "Rédacteur de la Déclaration d'indépendance, président des États-Unis de 1801 à 1809."
+   "resume": "Rédacteur de la Déclaration d'indépendance, président des États-Unis de 1801 à 1809.",
+   "moments": [
+    {
+     "debut": 1779,
+     "texte": "Gouverneur de Virginie"
+    },
+    {
+     "debut": 1785,
+     "fin": 1789,
+     "texte": "Ambassadeur à Paris"
+    },
+    {
+     "debut": 1790,
+     "texte": "Premier secrétaire d'État des États-Unis"
+    },
+    {
+     "debut": 1801,
+     "texte": "Président des États-Unis"
+    },
+    {
+     "debut": 1803,
+     "texte": "Achète la Louisiane à la France"
+    },
+    {
+     "debut": 1819,
+     "texte": "Fonde l'université de Virginie"
+    }
+   ]
   },
   {
    "id": "john-lilburne",
@@ -3185,7 +4132,26 @@
    "courants": [
     "niveleurs"
    ],
-   "resume": "Pamphlétaire surnommé « Free-born John », figure de proue des Niveleurs."
+   "resume": "Pamphlétaire surnommé « Free-born John », figure de proue des Niveleurs.",
+   "moments": [
+    {
+     "debut": 1638,
+     "texte": "Fouetté et mis au pilori pour avoir diffusé des livres interdits"
+    },
+    {
+     "debut": 1642,
+     "texte": "Combat dans l'armée du Parlement",
+     "evenement": "revolution-anglaise"
+    },
+    {
+     "debut": 1649,
+     "texte": "Jugé pour trahison et acquitté"
+    },
+    {
+     "debut": 1653,
+     "texte": "Rentré d'exil, acquitté de nouveau mais gardé en prison"
+    }
+   ]
   },
   {
    "id": "william-walwyn",
@@ -3196,7 +4162,13 @@
    "courants": [
     "niveleurs"
    ],
-   "resume": "Marchand et pamphlétaire niveleur ; défenseur de la tolérance religieuse."
+   "resume": "Marchand et pamphlétaire niveleur ; défenseur de la tolérance religieuse.",
+   "moments": [
+    {
+     "debut": 1649,
+     "texte": "Emprisonné à la Tour de Londres avec les autres chefs niveleurs"
+    }
+   ]
   },
   {
    "id": "james-madison",
@@ -3211,7 +4183,32 @@
     "montesquieu",
     "david-hume"
    ],
-   "resume": "« Père de la Constitution », coauteur du Fédéraliste, président de 1809 à 1817."
+   "resume": "« Père de la Constitution », coauteur du Fédéraliste, président de 1809 à 1817.",
+   "moments": [
+    {
+     "debut": 1787,
+     "texte": "Inspire le projet de Constitution",
+     "evenement": "convention-philadelphie"
+    },
+    {
+     "debut": 1789,
+     "texte": "Rédige les amendements qui deviendront la Déclaration des droits"
+    },
+    {
+     "debut": 1801,
+     "fin": 1809,
+     "texte": "Secrétaire d'État de Jefferson"
+    },
+    {
+     "debut": 1809,
+     "fin": 1817,
+     "texte": "Président des États-Unis"
+    },
+    {
+     "debut": 1812,
+     "texte": "Déclare la guerre au Royaume-Uni"
+    }
+   ]
   },
   {
    "id": "alexander-hamilton",
@@ -3226,7 +4223,30 @@
    "influences": [
     "david-hume"
    ],
-   "resume": "Coauteur du Fédéraliste et premier secrétaire au Trésor ; partisan d'un pouvoir fédéral fort."
+   "resume": "Coauteur du Fédéraliste et premier secrétaire au Trésor ; partisan d'un pouvoir fédéral fort.",
+   "moments": [
+    {
+     "debut": 1777,
+     "texte": "Aide de camp de Washington"
+    },
+    {
+     "debut": 1787,
+     "texte": "Délégué de New York",
+     "evenement": "convention-philadelphie"
+    },
+    {
+     "debut": 1789,
+     "texte": "Premier secrétaire au Trésor"
+    },
+    {
+     "debut": 1791,
+     "texte": "Crée la première banque nationale des États-Unis"
+    },
+    {
+     "debut": 1804,
+     "texte": "Meurt après un duel avec Aaron Burr"
+    }
+   ]
   },
   {
    "id": "john-jay",
@@ -3237,7 +4257,30 @@
    "courants": [
     "federalistes"
    ],
-   "resume": "Diplomate, coauteur du Fédéraliste et premier président de la Cour suprême."
+   "resume": "Diplomate, coauteur du Fédéraliste et premier président de la Cour suprême.",
+   "moments": [
+    {
+     "debut": 1778,
+     "texte": "Préside le Congrès continental"
+    },
+    {
+     "debut": 1783,
+     "texte": "Négocie à Paris la paix avec la Grande-Bretagne"
+    },
+    {
+     "debut": 1789,
+     "texte": "Premier président de la Cour suprême"
+    },
+    {
+     "debut": 1794,
+     "texte": "Négocie avec Londres le traité qui porte son nom"
+    },
+    {
+     "debut": 1795,
+     "fin": 1801,
+     "texte": "Gouverneur de New York"
+    }
+   ]
   },
   {
    "id": "maximilien-de-robespierre",
@@ -3251,7 +4294,27 @@
    "influences": [
     "jean-jacques-rousseau"
    ],
-   "resume": "Avocat d'Arras, chef des Jacobins ; domine le Comité de salut public pendant la Terreur."
+   "resume": "Avocat d'Arras, chef des Jacobins ; domine le Comité de salut public pendant la Terreur.",
+   "moments": [
+    {
+     "debut": 1789,
+     "texte": "Élu du tiers état aux états généraux",
+     "evenement": "revolution-francaise"
+    },
+    {
+     "debut": 1791,
+     "texte": "Plaide pour l'abolition de la peine de mort"
+    },
+    {
+     "debut": 1793,
+     "texte": "Entre au Comité de salut public",
+     "evenement": "terreur"
+    },
+    {
+     "debut": 1794,
+     "texte": "Meurt guillotiné, au lendemain du 9 Thermidor"
+    }
+   ]
   },
   {
    "id": "saint-just",
@@ -3266,7 +4329,23 @@
     "jean-jacques-rousseau",
     "maximilien-de-robespierre"
    ],
-   "resume": "Député montagnard et membre du Comité de salut public, guillotiné avec Robespierre."
+   "resume": "Député montagnard et membre du Comité de salut public, guillotiné avec Robespierre.",
+   "moments": [
+    {
+     "debut": 1792,
+     "texte": "Élu à la Convention, dont il est le plus jeune membre",
+     "evenement": "revolution-francaise"
+    },
+    {
+     "debut": 1793,
+     "texte": "Entre au Comité de salut public",
+     "evenement": "terreur"
+    },
+    {
+     "debut": 1794,
+     "texte": "Meurt guillotiné avec Robespierre"
+    }
+   ]
   },
   {
    "id": "georges-danton",
@@ -3277,7 +4356,27 @@
    "courants": [
     "jacobinisme"
    ],
-   "resume": "Tribun de la Révolution, ministre de la Justice en 1792 ; guillotiné pour avoir réclamé l'indulgence."
+   "resume": "Tribun de la Révolution, ministre de la Justice en 1792 ; guillotiné pour avoir réclamé l'indulgence.",
+   "moments": [
+    {
+     "debut": 1790,
+     "texte": "Participe à la fondation du club des Cordeliers"
+    },
+    {
+     "debut": 1792,
+     "texte": "Ministre de la Justice après la chute du roi",
+     "evenement": "revolution-francaise"
+    },
+    {
+     "debut": 1793,
+     "texte": "Fait créer le Tribunal révolutionnaire"
+    },
+    {
+     "debut": 1794,
+     "texte": "Meurt guillotiné avec ses partisans",
+     "evenement": "terreur"
+    }
+   ]
   },
   {
    "id": "leon-gambetta",
@@ -3288,7 +4387,26 @@
    "courants": [
     "radicalisme-republicain"
    ],
-   "resume": "Avocat et tribun ; candidat du programme de Belleville, l'un des fondateurs de la IIIᵉ République."
+   "resume": "Avocat et tribun ; candidat du programme de Belleville, l'un des fondateurs de la IIIᵉ République.",
+   "moments": [
+    {
+     "debut": 1868,
+     "texte": "Se fait connaître en plaidant contre le Second Empire"
+    },
+    {
+     "debut": 1870,
+     "texte": "Proclame la République, puis quitte Paris assiégé en ballon"
+    },
+    {
+     "debut": 1879,
+     "texte": "Préside la Chambre des députés"
+    },
+    {
+     "debut": 1881,
+     "fin": 1882,
+     "texte": "Dirige le « Grand Ministère », renversé en deux mois"
+    }
+   ]
   },
   {
    "id": "jules-ferry",
@@ -3299,7 +4417,31 @@
    "courants": [
     "radicalisme-republicain"
    ],
-   "resume": "Ministre républicain des lois scolaires de 1881–1882, mais aussi de l'expansion coloniale."
+   "resume": "Ministre républicain des lois scolaires de 1881–1882, mais aussi de l'expansion coloniale.",
+   "moments": [
+    {
+     "debut": 1870,
+     "texte": "Maire de Paris pendant le siège"
+    },
+    {
+     "debut": 1879,
+     "texte": "Ministre de l'Instruction publique"
+    },
+    {
+     "debut": 1881,
+     "fin": 1882,
+     "texte": "Rend l'école primaire gratuite, laïque et obligatoire",
+     "evenement": "lois-ferry"
+    },
+    {
+     "debut": 1885,
+     "texte": "Renversé après un revers au Tonkin"
+    },
+    {
+     "debut": 1893,
+     "texte": "Élu président du Sénat quelques semaines avant sa mort"
+    }
+   ]
   },
   {
    "id": "georges-clemenceau",
@@ -3313,7 +4455,33 @@
    "influences": [
     "john-stuart-mill"
    ],
-   "resume": "Chef radical et dreyfusard, président du Conseil pendant la Grande Guerre."
+   "resume": "Chef radical et dreyfusard, président du Conseil pendant la Grande Guerre.",
+   "moments": [
+    {
+     "debut": 1870,
+     "texte": "Maire de Montmartre"
+    },
+    {
+     "debut": 1898,
+     "texte": "Publie « J'accuse… ! » de Zola dans L'Aurore",
+     "evenement": "affaire-dreyfus"
+    },
+    {
+     "debut": 1906,
+     "fin": 1909,
+     "texte": "Président du Conseil"
+    },
+    {
+     "debut": 1917,
+     "texte": "Rappelé à la tête du gouvernement",
+     "evenement": "premiere-guerre-mondiale"
+    },
+    {
+     "debut": 1919,
+     "texte": "Négocie la paix",
+     "evenement": "traite-de-versailles"
+    }
+   ]
   },
   {
    "id": "ferdinand-buisson",
@@ -3324,7 +4492,31 @@
    "courants": [
     "radicalisme-republicain"
    ],
-   "resume": "Pédagogue, artisan de l'école laïque ; prix Nobel de la paix 1927."
+   "resume": "Pédagogue, artisan de l'école laïque ; prix Nobel de la paix 1927.",
+   "moments": [
+    {
+     "debut": 1866,
+     "texte": "S'exile en Suisse pour ne pas prêter serment à l'Empire"
+    },
+    {
+     "debut": 1879,
+     "fin": 1896,
+     "texte": "Dirige l'enseignement primaire au ministère"
+    },
+    {
+     "debut": 1902,
+     "texte": "Élu député"
+    },
+    {
+     "debut": 1914,
+     "fin": 1926,
+     "texte": "Préside la Ligue des droits de l'homme"
+    },
+    {
+     "debut": 1927,
+     "texte": "Prix Nobel de la paix"
+    }
+   ]
   },
   {
    "id": "leon-bourgeois",
@@ -3335,7 +4527,30 @@
    "courants": [
     "radicalisme-republicain"
    ],
-   "resume": "Président du Conseil radical ; théoricien du solidarisme, prix Nobel de la paix 1920."
+   "resume": "Président du Conseil radical ; théoricien du solidarisme, prix Nobel de la paix 1920.",
+   "moments": [
+    {
+     "debut": 1888,
+     "texte": "Élu député"
+    },
+    {
+     "debut": 1895,
+     "fin": 1896,
+     "texte": "Président du Conseil, échoue à créer l'impôt sur le revenu"
+    },
+    {
+     "debut": 1899,
+     "texte": "Dirige la délégation française à la conférence de La Haye"
+    },
+    {
+     "debut": 1919,
+     "texte": "Représente la France à la Société des Nations"
+    },
+    {
+     "debut": 1920,
+     "texte": "Prix Nobel de la paix"
+    }
+   ]
   },
   {
    "id": "jga-pocock",
@@ -3346,7 +4561,21 @@
    "courants": [
     "neo-republicanisme"
    ],
-   "resume": "Historien ; retrace dans Le Moment machiavélien la tradition républicaine atlantique."
+   "resume": "Historien ; retrace dans Le Moment machiavélien la tradition républicaine atlantique.",
+   "moments": [
+    {
+     "debut": 1952,
+     "texte": "Docteur à Cambridge"
+    },
+    {
+     "debut": 1957,
+     "texte": "Publie L'Ancienne Constitution et le droit féodal"
+    },
+    {
+     "debut": 1975,
+     "texte": "Professeur à l'université Johns-Hopkins"
+    }
+   ]
   },
   {
    "id": "quentin-skinner",
@@ -3360,7 +4589,26 @@
    "influences": [
     "jga-pocock"
    ],
-   "resume": "Historien de Cambridge ; oppose la liberté républicaine à la liberté libérale."
+   "resume": "Historien de Cambridge ; oppose la liberté républicaine à la liberté libérale.",
+   "moments": [
+    {
+     "debut": 1962,
+     "texte": "Fellow de Christ's College, à Cambridge"
+    },
+    {
+     "debut": 1974,
+     "fin": 1979,
+     "texte": "Séjour à l'Institute for Advanced Study de Princeton"
+    },
+    {
+     "debut": 1996,
+     "texte": "Professeur d'histoire à Cambridge, à la chaire Regius"
+    },
+    {
+     "debut": 2008,
+     "texte": "Enseigne à Queen Mary, à Londres"
+    }
+   ]
   },
   {
    "id": "philip-pettit",
@@ -3374,7 +4622,17 @@
    "influences": [
     "quentin-skinner"
    ],
-   "resume": "Philosophe ; théorise la liberté comme non-domination."
+   "resume": "Philosophe ; théorise la liberté comme non-domination.",
+   "moments": [
+    {
+     "debut": 1983,
+     "texte": "Professeur à l'Université nationale australienne"
+    },
+    {
+     "debut": 2002,
+     "texte": "Professeur à Princeton"
+    }
+   ]
   },
   {
    "id": "johann-gottfried-herder",
@@ -3390,7 +4648,26 @@
     "jean-jacques-rousseau",
     "montesquieu"
    ],
-   "resume": "Philosophe ; chaque peuple a un esprit propre (Volksgeist), exprimé par sa langue."
+   "resume": "Philosophe ; chaque peuple a un esprit propre (Volksgeist), exprimé par sa langue.",
+   "moments": [
+    {
+     "debut": 1762,
+     "fin": 1764,
+     "texte": "Étudie à Königsberg, élève de Kant"
+    },
+    {
+     "debut": 1770,
+     "texte": "Rencontre Goethe à Strasbourg"
+    },
+    {
+     "debut": 1772,
+     "texte": "Publie son Traité sur l'origine de la langue"
+    },
+    {
+     "debut": 1776,
+     "texte": "S'installe à Weimar, où Goethe l'a fait venir"
+    }
+   ]
   },
   {
    "id": "johann-gottlieb-fichte",
@@ -3407,7 +4684,29 @@
     "johann-gottfried-herder",
     "emmanuel-kant"
    ],
-   "resume": "Philosophe ; ses Discours à la nation allemande appellent au réveil national contre Napoléon."
+   "resume": "Philosophe ; ses Discours à la nation allemande appellent au réveil national contre Napoléon.",
+   "moments": [
+    {
+     "debut": 1791,
+     "texte": "Rend visite à Kant à Königsberg"
+    },
+    {
+     "debut": 1794,
+     "texte": "Professeur à Iéna"
+    },
+    {
+     "debut": 1799,
+     "texte": "Perd sa chaire, accusé d'athéisme"
+    },
+    {
+     "debut": 1811,
+     "texte": "Premier recteur élu de l'université de Berlin"
+    },
+    {
+     "debut": 1814,
+     "texte": "Meurt du typhus"
+    }
+   ]
   },
   {
    "id": "giuseppe-mazzini",
@@ -3418,7 +4717,26 @@
    "courants": [
     "principe-des-nationalites"
    ],
-   "resume": "Fondateur de la Jeune Italie ; apôtre d'une Italie unie et républicaine."
+   "resume": "Fondateur de la Jeune Italie ; apôtre d'une Italie unie et républicaine.",
+   "moments": [
+    {
+     "debut": 1831,
+     "texte": "Fonde la Jeune Italie, à Marseille"
+    },
+    {
+     "debut": 1837,
+     "texte": "S'exile à Londres"
+    },
+    {
+     "debut": 1849,
+     "texte": "L'un des trois chefs de la République romaine",
+     "evenement": "printemps-des-peuples"
+    },
+    {
+     "debut": 1872,
+     "texte": "Meurt à Pise, où il vivait sous un faux nom"
+    }
+   ]
   },
   {
    "id": "ernest-renan",
@@ -3429,7 +4747,30 @@
    "courants": [
     "principe-des-nationalites"
    ],
-   "resume": "Historien ; définit la nation par la volonté de vivre ensemble (1882)."
+   "resume": "Historien ; définit la nation par la volonté de vivre ensemble (1882).",
+   "moments": [
+    {
+     "debut": 1845,
+     "texte": "Quitte le séminaire"
+    },
+    {
+     "debut": 1860,
+     "fin": 1861,
+     "texte": "Mission archéologique en Phénicie"
+    },
+    {
+     "debut": 1862,
+     "texte": "Professeur au Collège de France, son cours est aussitôt suspendu"
+    },
+    {
+     "debut": 1863,
+     "texte": "Publie la Vie de Jésus, qui fait scandale"
+    },
+    {
+     "debut": 1878,
+     "texte": "Élu à l'Académie française"
+    }
+   ]
   },
   {
    "id": "woodrow-wilson",
@@ -3443,7 +4784,35 @@
    "influences": [
     "edmund-burke"
    ],
-   "resume": "Président des États-Unis ; ses Quatorze Points (1918) défendent le droit des peuples à disposer d'eux-mêmes."
+   "resume": "Président des États-Unis ; ses Quatorze Points (1918) défendent le droit des peuples à disposer d'eux-mêmes.",
+   "moments": [
+    {
+     "debut": 1902,
+     "texte": "Préside l'université de Princeton"
+    },
+    {
+     "debut": 1912,
+     "texte": "Élu président des États-Unis"
+    },
+    {
+     "debut": 1917,
+     "texte": "Fait entrer les États-Unis dans la guerre",
+     "evenement": "premiere-guerre-mondiale"
+    },
+    {
+     "debut": 1919,
+     "texte": "Négocie la paix et la Société des Nations",
+     "evenement": "traite-de-versailles"
+    },
+    {
+     "debut": 1919,
+     "texte": "Une attaque le laisse diminué"
+    },
+    {
+     "debut": 1920,
+     "texte": "Reçoit le prix Nobel de la paix"
+    }
+   ]
   },
   {
    "id": "maurice-barres",
@@ -3457,7 +4826,30 @@
    "influences": [
     "ernest-renan"
    ],
-   "resume": "Écrivain antidreyfusard ; chantre de l'enracinement et du culte de « la terre et les morts »."
+   "resume": "Écrivain antidreyfusard ; chantre de l'enracinement et du culte de « la terre et les morts ».",
+   "moments": [
+    {
+     "debut": 1889,
+     "texte": "Élu député boulangiste de Nancy"
+    },
+    {
+     "debut": 1897,
+     "texte": "Publie Les Déracinés"
+    },
+    {
+     "debut": 1898,
+     "texte": "S'engage contre Dreyfus",
+     "evenement": "affaire-dreyfus"
+    },
+    {
+     "debut": 1906,
+     "texte": "Entre à l'Académie française et retourne à la Chambre"
+    },
+    {
+     "debut": 1914,
+     "texte": "Préside la Ligue des patriotes"
+    }
+   ]
   },
   {
    "id": "charles-maurras",
@@ -3473,7 +4865,34 @@
     "louis-de-bonald",
     "maurice-barres"
    ],
-   "resume": "Doctrinaire de l'Action française ; condamné en 1945 pour intelligence avec l'ennemi."
+   "resume": "Doctrinaire de l'Action française ; condamné en 1945 pour intelligence avec l'ennemi.",
+   "moments": [
+    {
+     "debut": 1898,
+     "texte": "Prend parti contre Dreyfus",
+     "evenement": "affaire-dreyfus"
+    },
+    {
+     "debut": 1908,
+     "texte": "Lance le quotidien L'Action française"
+    },
+    {
+     "debut": 1926,
+     "texte": "Le pape condamne l'Action française"
+    },
+    {
+     "debut": 1936,
+     "texte": "Emprisonné pour menaces de mort contre Léon Blum"
+    },
+    {
+     "debut": 1938,
+     "texte": "Élu à l'Académie française"
+    },
+    {
+     "debut": 1945,
+     "texte": "Condamné à la réclusion à perpétuité"
+    }
+   ]
   },
   {
    "id": "leon-daudet",
@@ -3487,7 +4906,26 @@
    "influences": [
     "charles-maurras"
    ],
-   "resume": "Journaliste et polémiste, cofondateur du quotidien L'Action française."
+   "resume": "Journaliste et polémiste, cofondateur du quotidien L'Action française.",
+   "moments": [
+    {
+     "debut": 1894,
+     "texte": "Publie Les Morticoles, satire de la médecine"
+    },
+    {
+     "debut": 1908,
+     "texte": "Lance le quotidien L'Action française avec Maurras"
+    },
+    {
+     "debut": 1919,
+     "fin": 1924,
+     "texte": "Député de Paris"
+    },
+    {
+     "debut": 1927,
+     "texte": "S'évade de la prison de la Santé et s'exile en Belgique"
+    }
+   ]
   },
   {
    "id": "oswald-spengler",
@@ -3498,7 +4936,25 @@
    "courants": [
     "revolution-conservatrice"
    ],
-   "resume": "Philosophe de l'histoire ; annonce Le Déclin de l'Occident."
+   "resume": "Philosophe de l'histoire ; annonce Le Déclin de l'Occident.",
+   "moments": [
+    {
+     "debut": 1904,
+     "texte": "Docteur en philosophie à Halle"
+    },
+    {
+     "debut": 1911,
+     "texte": "S'installe à Munich pour écrire"
+    },
+    {
+     "debut": 1919,
+     "texte": "Publie Prussianité et socialisme"
+    },
+    {
+     "debut": 1933,
+     "texte": "Publie Années décisives, vite interdit par les nazis"
+    }
+   ]
   },
   {
    "id": "arthur-moeller-van-den-bruck",
@@ -3509,7 +4965,25 @@
    "courants": [
     "revolution-conservatrice"
    ],
-   "resume": "Essayiste ; son livre Le Troisième Reich (1923) fournit un slogan aux nazis."
+   "resume": "Essayiste ; son livre Le Troisième Reich (1923) fournit un slogan aux nazis.",
+   "moments": [
+    {
+     "debut": 1902,
+     "texte": "Quitte l'Allemagne pour Paris"
+    },
+    {
+     "debut": 1906,
+     "texte": "Lance une édition allemande de Dostoïevski"
+    },
+    {
+     "debut": 1919,
+     "texte": "Participe à la fondation du « club de Juin »"
+    },
+    {
+     "debut": 1925,
+     "texte": "Se suicide à Berlin"
+    }
+   ]
   },
   {
    "id": "ernst-junger",
@@ -3520,7 +4994,30 @@
    "courants": [
     "revolution-conservatrice"
    ],
-   "resume": "Écrivain ; exalte l'expérience de la guerre dans Orages d'acier, puis prend ses distances avec le nazisme."
+   "resume": "Écrivain ; exalte l'expérience de la guerre dans Orages d'acier, puis prend ses distances avec le nazisme.",
+   "moments": [
+    {
+     "debut": 1913,
+     "texte": "S'engage dans la Légion étrangère, d'où son père le fait revenir"
+    },
+    {
+     "debut": 1918,
+     "texte": "Reçoit la plus haute décoration militaire allemande"
+    },
+    {
+     "debut": 1932,
+     "texte": "Publie Le Travailleur"
+    },
+    {
+     "debut": 1939,
+     "texte": "Publie Sur les falaises de marbre"
+    },
+    {
+     "debut": 1941,
+     "fin": 1944,
+     "texte": "En poste à Paris, tient un journal"
+    }
+   ]
   },
   {
    "id": "carl-schmitt",
@@ -3536,7 +5033,29 @@
     "juan-donoso-cortes",
     "max-weber"
    ],
-   "resume": "Juriste ; théoricien de la souveraineté et de l'exception, rallié au nazisme en 1933."
+   "resume": "Juriste ; théoricien de la souveraineté et de l'exception, rallié au nazisme en 1933.",
+   "moments": [
+    {
+     "debut": 1921,
+     "texte": "Publie La Dictature"
+    },
+    {
+     "debut": 1928,
+     "texte": "Publie la Théorie de la Constitution"
+    },
+    {
+     "debut": 1933,
+     "texte": "Adhère au parti nazi et devient conseiller d'État de Prusse"
+    },
+    {
+     "debut": 1936,
+     "texte": "Attaqué par la SS, perd ses fonctions dans le parti"
+    },
+    {
+     "debut": 1945,
+     "texte": "Arrêté et privé de sa chaire"
+    }
+   ]
   },
   {
    "id": "benito-mussolini",
@@ -3553,7 +5072,38 @@
     "nicolas-machiavel",
     "giovanni-gentile"
    ],
-   "resume": "Ancien socialiste, fondateur du fascisme ; chef du gouvernement italien de 1922 à 1943, dictateur à partir de 1925."
+   "resume": "Ancien socialiste, fondateur du fascisme ; chef du gouvernement italien de 1922 à 1943, dictateur à partir de 1925.",
+   "moments": [
+    {
+     "debut": 1912,
+     "texte": "Dirige Avanti!, le quotidien du Parti socialiste"
+    },
+    {
+     "debut": 1914,
+     "texte": "Exclu du parti pour avoir défendu l'entrée en guerre"
+    },
+    {
+     "debut": 1919,
+     "texte": "Fonde les Faisceaux de combat à Milan"
+    },
+    {
+     "debut": 1922,
+     "texte": "Nommé chef du gouvernement",
+     "evenement": "marche-sur-rome"
+    },
+    {
+     "debut": 1938,
+     "texte": "Promulgue des lois raciales contre les Juifs"
+    },
+    {
+     "debut": 1943,
+     "texte": "Destitué, puis placé par Hitler à la tête de la république de Salo"
+    },
+    {
+     "debut": 1945,
+     "texte": "Fusillé par des partisans"
+    }
+   ]
   },
   {
    "id": "giovanni-gentile",
@@ -3564,7 +5114,29 @@
    "courants": [
     "fascisme"
    ],
-   "resume": "Philosophe néo-hégélien ; principal idéologue du fascisme et coauteur de sa Doctrine."
+   "resume": "Philosophe néo-hégélien ; principal idéologue du fascisme et coauteur de sa Doctrine.",
+   "moments": [
+    {
+     "debut": 1903,
+     "texte": "Fonde la revue La Critica avec Croce"
+    },
+    {
+     "debut": 1922,
+     "texte": "Ministre de l'Instruction publique de Mussolini"
+    },
+    {
+     "debut": 1923,
+     "texte": "Réforme l'école italienne"
+    },
+    {
+     "debut": 1925,
+     "texte": "Dirige l'Encyclopédie italienne"
+    },
+    {
+     "debut": 1944,
+     "texte": "Tué à Florence par des partisans"
+    }
+   ]
   },
   {
    "id": "gabriele-dannunzio",
@@ -3576,7 +5148,31 @@
     "fascisme",
     "symbolisme-litteraire"
    ],
-   "resume": "Poète nationaliste ; son occupation de Fiume (1919–1920) préfigure le style fasciste."
+   "resume": "Poète nationaliste ; son occupation de Fiume (1919–1920) préfigure le style fasciste.",
+   "moments": [
+    {
+     "debut": 1897,
+     "texte": "Élu député"
+    },
+    {
+     "debut": 1910,
+     "texte": "S'installe en France, poursuivi par ses créanciers"
+    },
+    {
+     "debut": 1915,
+     "texte": "Appelle l'Italie à entrer en guerre",
+     "evenement": "premiere-guerre-mondiale"
+    },
+    {
+     "debut": 1918,
+     "texte": "Survole Vienne en lâchant des tracts"
+    },
+    {
+     "debut": 1919,
+     "fin": 1920,
+     "texte": "Occupe la ville de Fiume avec ses partisans"
+    }
+   ]
   },
   {
    "id": "adolf-hitler",
@@ -3591,7 +5187,35 @@
     "benito-mussolini",
     "alfred-rosenberg"
    ],
-   "resume": "Chef du parti nazi, maître de l'Allemagne de 1933 à 1945 ; responsable de la guerre et de la Shoah."
+   "resume": "Chef du parti nazi, maître de l'Allemagne de 1933 à 1945 ; responsable de la guerre et de la Shoah.",
+   "moments": [
+    {
+     "debut": 1919,
+     "texte": "Adhère à un petit parti de Munich, futur parti nazi"
+    },
+    {
+     "debut": 1923,
+     "texte": "Échoue à prendre le pouvoir à Munich, puis est emprisonné"
+    },
+    {
+     "debut": 1933,
+     "texte": "Nommé chancelier",
+     "evenement": "hitler-chancelier"
+    },
+    {
+     "debut": 1935,
+     "texte": "Promulgue les lois raciales de Nuremberg"
+    },
+    {
+     "debut": 1939,
+     "texte": "Envahit la Pologne",
+     "evenement": "seconde-guerre-mondiale"
+    },
+    {
+     "debut": 1945,
+     "texte": "Se suicide dans Berlin assiégé"
+    }
+   ]
   },
   {
    "id": "alfred-rosenberg",
@@ -3602,7 +5226,29 @@
    "courants": [
     "nazisme"
    ],
-   "resume": "Idéologue raciste du parti nazi ; condamné à mort à Nuremberg."
+   "resume": "Idéologue raciste du parti nazi ; condamné à mort à Nuremberg.",
+   "moments": [
+    {
+     "debut": 1919,
+     "texte": "Rejoint le futur parti nazi"
+    },
+    {
+     "debut": 1923,
+     "texte": "Dirige le journal du parti"
+    },
+    {
+     "debut": 1940,
+     "texte": "Dirige le pillage des œuvres d'art et des bibliothèques en Europe"
+    },
+    {
+     "debut": 1941,
+     "texte": "Ministre des Territoires occupés de l'Est"
+    },
+    {
+     "debut": 1946,
+     "texte": "Exécuté à l'issue du procès de Nuremberg"
+    }
+   ]
   },
   {
    "id": "jean-marie-le-pen",
@@ -3613,7 +5259,30 @@
    "courants": [
     "national-populisme"
    ],
-   "resume": "Fondateur du Front national, qu'il préside de 1972 à 2011."
+   "resume": "Fondateur du Front national, qu'il préside de 1972 à 2011.",
+   "moments": [
+    {
+     "debut": 1956,
+     "texte": "Élu député"
+    },
+    {
+     "debut": 1972,
+     "texte": "Préside le Front national à sa fondation",
+     "evenement": "fondation-front-national"
+    },
+    {
+     "debut": 1984,
+     "texte": "Élu au Parlement européen"
+    },
+    {
+     "debut": 2002,
+     "texte": "Qualifié pour le second tour de l'élection présidentielle"
+    },
+    {
+     "debut": 2015,
+     "texte": "Exclu du Front national"
+    }
+   ]
   },
   {
    "id": "jorg-haider",
@@ -3624,7 +5293,29 @@
    "courants": [
     "national-populisme"
    ],
-   "resume": "Chef du FPÖ autrichien, qui obtient 27 % des voix en 1999 et entre au gouvernement en 2000."
+   "resume": "Chef du FPÖ autrichien, qui obtient 27 % des voix en 1999 et entre au gouvernement en 2000.",
+   "moments": [
+    {
+     "debut": 1986,
+     "texte": "Prend la tête du FPÖ"
+    },
+    {
+     "debut": 1989,
+     "texte": "Gouverneur de Carinthie, renversé deux ans plus tard"
+    },
+    {
+     "debut": 1999,
+     "texte": "Redevient gouverneur de Carinthie"
+    },
+    {
+     "debut": 2005,
+     "texte": "Quitte le FPÖ et fonde un autre parti"
+    },
+    {
+     "debut": 2008,
+     "texte": "Meurt dans un accident de voiture"
+    }
+   ]
   },
   {
    "id": "edmund-burke",
@@ -3638,7 +5329,25 @@
    "influences": [
     "montesquieu"
    ],
-   "resume": "Député whig ; ses Réflexions sur la Révolution de France fondent le conservatisme moderne."
+   "resume": "Député whig ; ses Réflexions sur la Révolution de France fondent le conservatisme moderne.",
+   "moments": [
+    {
+     "debut": 1757,
+     "texte": "Publie sa Recherche sur le sublime et le beau"
+    },
+    {
+     "debut": 1765,
+     "texte": "Élu à la Chambre des communes"
+    },
+    {
+     "debut": 1775,
+     "texte": "Plaide pour la conciliation avec les colonies d'Amérique"
+    },
+    {
+     "debut": 1788,
+     "texte": "Ouvre le procès de Warren Hastings, ancien gouverneur du Bengale"
+    }
+   ]
   },
   {
    "id": "benjamin-disraeli",
@@ -3652,7 +5361,30 @@
    "influences": [
     "edmund-burke"
    ],
-   "resume": "Romancier et Premier ministre ; promoteur d'un conservatisme social, celui de la « nation unique »."
+   "resume": "Romancier et Premier ministre ; promoteur d'un conservatisme social, celui de la « nation unique ».",
+   "moments": [
+    {
+     "debut": 1837,
+     "texte": "Élu à la Chambre des communes"
+    },
+    {
+     "debut": 1867,
+     "texte": "Fait voter l'élargissement du droit de vote"
+    },
+    {
+     "debut": 1874,
+     "fin": 1880,
+     "texte": "Premier ministre, après un bref passage en 1868"
+    },
+    {
+     "debut": 1875,
+     "texte": "Achète des parts du canal de Suez"
+    },
+    {
+     "debut": 1876,
+     "texte": "Fait proclamer Victoria impératrice des Indes"
+    }
+   ]
   },
   {
    "id": "michael-oakeshott",
@@ -3666,7 +5398,25 @@
    "influences": [
     "thomas-hobbes"
    ],
-   "resume": "Philosophe ; critique le « rationalisme en politique »."
+   "resume": "Philosophe ; critique le « rationalisme en politique ».",
+   "moments": [
+    {
+     "debut": 1933,
+     "texte": "Publie Experience and Its Modes"
+    },
+    {
+     "debut": 1947,
+     "texte": "Fonde le Cambridge Journal"
+    },
+    {
+     "debut": 1951,
+     "texte": "Professeur à la London School of Economics"
+    },
+    {
+     "debut": 1975,
+     "texte": "Publie De la conduite humaine"
+    }
+   ]
   },
   {
    "id": "roger-scruton",
@@ -3681,7 +5431,26 @@
     "edmund-burke",
     "michael-oakeshott"
    ],
-   "resume": "Philosophe ; défend un conservatisme culturel attaché au foyer, à la nation et à la tradition."
+   "resume": "Philosophe ; défend un conservatisme culturel attaché au foyer, à la nation et à la tradition.",
+   "moments": [
+    {
+     "debut": 1968,
+     "texte": "Témoin de Mai 68 à Paris, en tire son conservatisme",
+     "evenement": "mai-68"
+    },
+    {
+     "debut": 1980,
+     "texte": "Publie The Meaning of Conservatism"
+    },
+    {
+     "debut": 1982,
+     "texte": "Dirige la Salisbury Review"
+    },
+    {
+     "debut": 2016,
+     "texte": "Anobli"
+    }
+   ]
   },
   {
    "id": "joseph-de-maistre",
@@ -3695,7 +5464,22 @@
    "influences": [
     "edmund-burke"
    ],
-   "resume": "Magistrat savoyard ; théoricien providentialiste de la contre-révolution."
+   "resume": "Magistrat savoyard ; théoricien providentialiste de la contre-révolution.",
+   "moments": [
+    {
+     "debut": 1792,
+     "texte": "Fuit la Savoie envahie par les armées françaises"
+    },
+    {
+     "debut": 1803,
+     "fin": 1817,
+     "texte": "Ambassadeur du roi de Sardaigne à Saint-Pétersbourg"
+    },
+    {
+     "debut": 1819,
+     "texte": "Publie Du pape"
+    }
+   ]
   },
   {
    "id": "louis-de-bonald",
@@ -3706,7 +5490,26 @@
    "courants": [
     "contre-revolution"
    ],
-   "resume": "Philosophe et député ultra ; défenseur de la monarchie, de la religion et de la famille."
+   "resume": "Philosophe et député ultra ; défenseur de la monarchie, de la religion et de la famille.",
+   "moments": [
+    {
+     "debut": 1785,
+     "texte": "Maire de Millau"
+    },
+    {
+     "debut": 1791,
+     "texte": "Émigre"
+    },
+    {
+     "debut": 1815,
+     "fin": 1823,
+     "texte": "Député de l'Aveyron"
+    },
+    {
+     "debut": 1816,
+     "texte": "Fait abolir le divorce ; entre à l'Académie française"
+    }
+   ]
   },
   {
    "id": "juan-donoso-cortes",
@@ -3721,7 +5524,17 @@
     "joseph-de-maistre",
     "louis-de-bonald"
    ],
-   "resume": "Diplomate espagnol ; oppose le catholicisme au libéralisme et au socialisme."
+   "resume": "Diplomate espagnol ; oppose le catholicisme au libéralisme et au socialisme.",
+   "moments": [
+    {
+     "debut": 1849,
+     "texte": "Prononce aux Cortès son Discours sur la dictature"
+    },
+    {
+     "debut": 1851,
+     "texte": "Ambassadeur d'Espagne à Paris"
+    }
+   ]
   },
   {
    "id": "napoleon-bonaparte",
@@ -3736,7 +5549,39 @@
     "jean-jacques-rousseau"
    ],
    "resume": "Général, Premier consul puis empereur des Français de 1804 à 1815.",
-   "wiki": "Napoléon Ier"
+   "wiki": "Napoléon Ier",
+   "moments": [
+    {
+     "debut": 1796,
+     "fin": 1797,
+     "texte": "Campagne d'Italie"
+    },
+    {
+     "debut": 1798,
+     "texte": "Expédition d'Égypte"
+    },
+    {
+     "debut": 1799,
+     "texte": "Prend le pouvoir",
+     "evenement": "dix-huit-brumaire"
+    },
+    {
+     "debut": 1804,
+     "texte": "Se fait couronner empereur à Notre-Dame"
+    },
+    {
+     "debut": 1805,
+     "texte": "Victoire d'Austerlitz"
+    },
+    {
+     "debut": 1812,
+     "texte": "Campagne de Russie"
+    },
+    {
+     "debut": 1815,
+     "texte": "Vaincu à Waterloo, exilé à Sainte-Hélène"
+    }
+   ]
   },
   {
    "id": "napoleon-iii",
@@ -3751,7 +5596,34 @@
     "napoleon-bonaparte",
     "saint-simon"
    ],
-   "resume": "Neveu de Napoléon Iᵉʳ, président élu en 1848 puis empereur de 1852 à 1870."
+   "resume": "Neveu de Napoléon Iᵉʳ, président élu en 1848 puis empereur de 1852 à 1870.",
+   "moments": [
+    {
+     "debut": 1836,
+     "texte": "Échoue à soulever Strasbourg"
+    },
+    {
+     "debut": 1840,
+     "texte": "Échoue à Boulogne et est enfermé au fort de Ham"
+    },
+    {
+     "debut": 1846,
+     "texte": "S'évade du fort de Ham"
+    },
+    {
+     "debut": 1848,
+     "texte": "Élu président de la République",
+     "evenement": "printemps-des-peuples"
+    },
+    {
+     "debut": 1851,
+     "texte": "Prend le pouvoir par le coup d'État du 2 décembre"
+    },
+    {
+     "debut": 1870,
+     "texte": "Capturé par les Prussiens à Sedan"
+    }
+   ]
   },
   {
    "id": "leon-xiii",
@@ -3762,7 +5634,30 @@
    "courants": [
     "democratie-chretienne"
    ],
-   "resume": "Pape de 1878 à 1903 ; fonde la doctrine sociale de l'Église avec Rerum novarum."
+   "resume": "Pape de 1878 à 1903 ; fonde la doctrine sociale de l'Église avec Rerum novarum.",
+   "moments": [
+    {
+     "debut": 1843,
+     "texte": "Nonce en Belgique"
+    },
+    {
+     "debut": 1846,
+     "texte": "Évêque de Pérouse"
+    },
+    {
+     "debut": 1878,
+     "texte": "Élu pape"
+    },
+    {
+     "debut": 1879,
+     "texte": "Remet la philosophie de Thomas d'Aquin à l'honneur",
+     "evenement": "aeterni-patris"
+    },
+    {
+     "debut": 1892,
+     "texte": "Appelle les catholiques français à se rallier à la République"
+    }
+   ]
   },
   {
    "id": "marc-sangnier",
@@ -3776,7 +5671,29 @@
    "influences": [
     "leon-xiii"
    ],
-   "resume": "Fondateur du Sillon, pionnier de la démocratie chrétienne en France."
+   "resume": "Fondateur du Sillon, pionnier de la démocratie chrétienne en France.",
+   "moments": [
+    {
+     "debut": 1894,
+     "texte": "Lance la revue Le Sillon"
+    },
+    {
+     "debut": 1910,
+     "texte": "Se soumet à la condamnation du Sillon par le pape"
+    },
+    {
+     "debut": 1912,
+     "texte": "Fonde la Jeune République"
+    },
+    {
+     "debut": 1919,
+     "texte": "Élu député"
+    },
+    {
+     "debut": 1929,
+     "texte": "Crée à Bierville la première auberge de jeunesse de France"
+    }
+   ]
   },
   {
    "id": "luigi-sturzo",
@@ -3790,7 +5707,33 @@
    "influences": [
     "leon-xiii"
    ],
-   "resume": "Prêtre sicilien, fondateur du Parti populaire italien (1919), exilé sous le fascisme."
+   "resume": "Prêtre sicilien, fondateur du Parti populaire italien (1919), exilé sous le fascisme.",
+   "moments": [
+    {
+     "debut": 1894,
+     "texte": "Ordonné prêtre"
+    },
+    {
+     "debut": 1905,
+     "texte": "Dirige la mairie de Caltagirone"
+    },
+    {
+     "debut": 1919,
+     "texte": "Fonde le Parti populaire italien"
+    },
+    {
+     "debut": 1924,
+     "texte": "S'exile à Londres, puis à New York"
+    },
+    {
+     "debut": 1946,
+     "texte": "Rentre en Italie"
+    },
+    {
+     "debut": 1952,
+     "texte": "Sénateur à vie"
+    }
+   ]
   },
   {
    "id": "emmanuel-mounier",
@@ -3806,6 +5749,24 @@
    "influences": [
     "jacques-maritain",
     "charles-peguy"
+   ],
+   "moments": [
+    {
+     "debut": 1928,
+     "texte": "Reçu deuxième à l'agrégation, derrière Raymond Aron"
+    },
+    {
+     "debut": 1932,
+     "texte": "Fonde la revue Esprit"
+    },
+    {
+     "debut": 1942,
+     "texte": "Emprisonné par Vichy, fait la grève de la faim"
+    },
+    {
+     "debut": 1949,
+     "texte": "Publie Le Personnalisme"
+    }
    ]
   },
   {
@@ -3817,7 +5778,34 @@
    "courants": [
     "democratie-chretienne"
    ],
-   "resume": "Premier chancelier de la RFA (1949–1963), chef de la CDU."
+   "resume": "Premier chancelier de la RFA (1949–1963), chef de la CDU.",
+   "moments": [
+    {
+     "debut": 1917,
+     "fin": 1933,
+     "texte": "Maire de Cologne, destitué par les nazis"
+    },
+    {
+     "debut": 1944,
+     "texte": "Arrêté par la Gestapo"
+    },
+    {
+     "debut": 1946,
+     "texte": "Préside la CDU en zone britannique"
+    },
+    {
+     "debut": 1949,
+     "texte": "Élu chancelier"
+    },
+    {
+     "debut": 1955,
+     "texte": "Obtient à Moscou le retour des derniers prisonniers"
+    },
+    {
+     "debut": 1963,
+     "texte": "Signe le traité de l'Élysée avec de Gaulle"
+    }
+   ]
   },
   {
    "id": "alcide-de-gasperi",
@@ -3831,7 +5819,33 @@
    "influences": [
     "luigi-sturzo"
    ],
-   "resume": "Fondateur de la Démocratie chrétienne italienne, chef du gouvernement de 1945 à 1953."
+   "resume": "Fondateur de la Démocratie chrétienne italienne, chef du gouvernement de 1945 à 1953.",
+   "moments": [
+    {
+     "debut": 1911,
+     "texte": "Élu au parlement de Vienne"
+    },
+    {
+     "debut": 1921,
+     "texte": "Député du Parti populaire italien"
+    },
+    {
+     "debut": 1927,
+     "texte": "Emprisonné par le régime fasciste"
+    },
+    {
+     "debut": 1929,
+     "texte": "Trouve refuge à la bibliothèque du Vatican"
+    },
+    {
+     "debut": 1945,
+     "texte": "Chef du gouvernement italien"
+    },
+    {
+     "debut": 1954,
+     "texte": "Préside l'assemblée de la Communauté du charbon et de l'acier"
+    }
+   ]
   },
   {
    "id": "robert-schuman",
@@ -3843,7 +5857,36 @@
     "democratie-chretienne"
    ],
    "resume": "Ministre des Affaires étrangères ; sa déclaration du 9 mai 1950 lance la construction européenne.",
-   "wiki": "Robert Schuman"
+   "wiki": "Robert Schuman",
+   "moments": [
+    {
+     "debut": 1919,
+     "texte": "Élu député de la Moselle"
+    },
+    {
+     "debut": 1940,
+     "texte": "Arrêté par la Gestapo ; s'évade en 1942"
+    },
+    {
+     "debut": 1947,
+     "texte": "Président du Conseil"
+    },
+    {
+     "debut": 1948,
+     "fin": 1952,
+     "texte": "Ministre des Affaires étrangères"
+    },
+    {
+     "debut": 1950,
+     "texte": "Propose de mettre en commun le charbon et l'acier",
+     "evenement": "declaration-schuman"
+    },
+    {
+     "debut": 1958,
+     "fin": 1960,
+     "texte": "Préside l'Assemblée parlementaire européenne"
+    }
+   ]
   },
   {
    "id": "charles-de-gaulle",
@@ -3854,7 +5897,40 @@
    "courants": [
     "gaullisme"
    ],
-   "resume": "Chef de la France libre, fondateur de la Vᵉ République, président de 1959 à 1969."
+   "resume": "Chef de la France libre, fondateur de la Vᵉ République, président de 1959 à 1969.",
+   "moments": [
+    {
+     "debut": 1916,
+     "texte": "Blessé et fait prisonnier à Verdun"
+    },
+    {
+     "debut": 1940,
+     "texte": "Lance de Londres l'appel du 18 Juin",
+     "evenement": "appel-18-juin"
+    },
+    {
+     "debut": 1944,
+     "texte": "Préside le Gouvernement provisoire"
+    },
+    {
+     "debut": 1946,
+     "texte": "Démissionne"
+    },
+    {
+     "debut": 1958,
+     "texte": "Revient au pouvoir",
+     "evenement": "ve-republique"
+    },
+    {
+     "debut": 1962,
+     "texte": "Met fin à la guerre d'Algérie",
+     "evenement": "independance-algerie"
+    },
+    {
+     "debut": 1969,
+     "texte": "Quitte le pouvoir après un référendum perdu"
+    }
+   ]
   },
   {
    "id": "michel-debre",
@@ -3868,7 +5944,28 @@
    "influences": [
     "charles-de-gaulle"
    ],
-   "resume": "Principal rédacteur de la Constitution de 1958, Premier ministre de 1959 à 1962."
+   "resume": "Principal rédacteur de la Constitution de 1958, Premier ministre de 1959 à 1962.",
+   "moments": [
+    {
+     "debut": 1945,
+     "texte": "Prépare la création de l'École nationale d'administration"
+    },
+    {
+     "debut": 1958,
+     "texte": "Dirige la rédaction de la Constitution",
+     "evenement": "ve-republique"
+    },
+    {
+     "debut": 1959,
+     "fin": 1962,
+     "texte": "Premier ministre"
+    },
+    {
+     "debut": 1969,
+     "fin": 1973,
+     "texte": "Ministre de la Défense"
+    }
+   ]
   },
   {
    "id": "andre-malraux",
@@ -3883,7 +5980,34 @@
    "influences": [
     "charles-de-gaulle"
    ],
-   "resume": "Écrivain, compagnon du général de Gaulle, ministre des Affaires culturelles de 1959 à 1969."
+   "resume": "Écrivain, compagnon du général de Gaulle, ministre des Affaires culturelles de 1959 à 1969.",
+   "moments": [
+    {
+     "debut": 1923,
+     "texte": "Arrêté au Cambodge pour un vol de bas-reliefs"
+    },
+    {
+     "debut": 1933,
+     "texte": "Reçoit le prix Goncourt"
+    },
+    {
+     "debut": 1936,
+     "texte": "Commande une escadrille en Espagne",
+     "evenement": "guerre-espagne"
+    },
+    {
+     "debut": 1944,
+     "texte": "Commande la brigade Alsace-Lorraine"
+    },
+    {
+     "debut": 1959,
+     "texte": "Premier ministre des Affaires culturelles"
+    },
+    {
+     "debut": 1964,
+     "texte": "Prononce l'hommage à Jean Moulin au Panthéon"
+    }
+   ]
   },
   {
    "id": "georges-pompidou",
@@ -3897,7 +6021,35 @@
    "influences": [
     "charles-de-gaulle"
    ],
-   "resume": "Premier ministre de 1962 à 1968, puis président de la République de 1969 à 1974."
+   "resume": "Premier ministre de 1962 à 1968, puis président de la République de 1969 à 1974.",
+   "moments": [
+    {
+     "debut": 1944,
+     "texte": "Rejoint le cabinet du général de Gaulle"
+    },
+    {
+     "debut": 1961,
+     "texte": "Publie une Anthologie de la poésie française"
+    },
+    {
+     "debut": 1962,
+     "fin": 1968,
+     "texte": "Premier ministre"
+    },
+    {
+     "debut": 1968,
+     "texte": "Négocie les accords de Grenelle",
+     "evenement": "mai-68"
+    },
+    {
+     "debut": 1969,
+     "texte": "Élu président de la République"
+    },
+    {
+     "debut": 1974,
+     "texte": "Meurt en fonctions"
+    }
+   ]
   },
   {
    "id": "irving-kristol",
@@ -3911,7 +6063,21 @@
    "influences": [
     "leon-trotski"
    ],
-   "resume": "Ancien trotskiste devenu le « parrain » du néoconservatisme, fondateur de The Public Interest."
+   "resume": "Ancien trotskiste devenu le « parrain » du néoconservatisme, fondateur de The Public Interest.",
+   "moments": [
+    {
+     "debut": 1953,
+     "texte": "Participe à la fondation de la revue Encounter"
+    },
+    {
+     "debut": 1965,
+     "texte": "Lance The Public Interest avec Daniel Bell"
+    },
+    {
+     "debut": 2002,
+     "texte": "Reçoit la médaille présidentielle de la Liberté"
+    }
+   ]
   },
   {
    "id": "jeane-kirkpatrick",
@@ -3922,7 +6088,22 @@
    "courants": [
     "neoconservatisme"
    ],
-   "resume": "Politiste, ambassadrice de Ronald Reagan à l'ONU."
+   "resume": "Politiste, ambassadrice de Ronald Reagan à l'ONU.",
+   "moments": [
+    {
+     "debut": 1967,
+     "texte": "Professeure à l'université de Georgetown"
+    },
+    {
+     "debut": 1968,
+     "texte": "Docteure à Columbia"
+    },
+    {
+     "debut": 1981,
+     "fin": 1985,
+     "texte": "Ambassadrice aux Nations unies"
+    }
+   ]
   },
   {
    "id": "ferdinand-lassalle",
@@ -3938,7 +6119,22 @@
     "johann-gottlieb-fichte",
     "david-ricardo"
    ],
-   "resume": "Fondateur de l'Association générale des travailleurs allemands (1863), ancêtre du SPD."
+   "resume": "Fondateur de l'Association générale des travailleurs allemands (1863), ancêtre du SPD.",
+   "moments": [
+    {
+     "debut": 1848,
+     "texte": "Emprisonné pour avoir appelé à la résistance à Düsseldorf",
+     "evenement": "printemps-des-peuples"
+    },
+    {
+     "debut": 1863,
+     "texte": "Fonde l'Association générale des travailleurs allemands"
+    },
+    {
+     "debut": 1864,
+     "texte": "Meurt des suites d'un duel, près de Genève"
+    }
+   ]
   },
   {
    "id": "eduard-bernstein",
@@ -3954,7 +6150,26 @@
     "friedrich-engels",
     "sidney-webb"
    ],
-   "resume": "Théoricien du « révisionnisme » : réformer le capitalisme plutôt que l'abattre."
+   "resume": "Théoricien du « révisionnisme » : réformer le capitalisme plutôt que l'abattre.",
+   "moments": [
+    {
+     "debut": 1878,
+     "texte": "Quitte l'Allemagne pour la Suisse"
+    },
+    {
+     "debut": 1888,
+     "fin": 1901,
+     "texte": "Vit à Londres, proche d'Engels"
+    },
+    {
+     "debut": 1902,
+     "texte": "Élu au Reichstag"
+    },
+    {
+     "debut": 1917,
+     "texte": "Rejoint les socialistes indépendants, hostiles à la guerre"
+    }
+   ]
   },
   {
    "id": "karl-kautsky",
@@ -3969,7 +6184,25 @@
     "karl-marx",
     "friedrich-engels"
    ],
-   "resume": "Gardien du marxisme orthodoxe au SPD ; critique de la dictature bolchevique."
+   "resume": "Gardien du marxisme orthodoxe au SPD ; critique de la dictature bolchevique.",
+   "moments": [
+    {
+     "debut": 1883,
+     "texte": "Fonde la revue Die Neue Zeit"
+    },
+    {
+     "debut": 1891,
+     "texte": "Rédige la partie théorique du programme d'Erfurt"
+    },
+    {
+     "debut": 1917,
+     "texte": "Rejoint les socialistes indépendants"
+    },
+    {
+     "debut": 1938,
+     "texte": "Fuit Vienne pour Amsterdam, où il meurt"
+    }
+   ]
   },
   {
    "id": "jean-jaures",
@@ -3983,7 +6216,34 @@
    "influences": [
     "karl-marx"
    ],
-   "resume": "Fondateur de L'Humanité et artisan de l'unité socialiste (SFIO, 1905), assassiné à la veille de la guerre."
+   "resume": "Fondateur de L'Humanité et artisan de l'unité socialiste (SFIO, 1905), assassiné à la veille de la guerre.",
+   "moments": [
+    {
+     "debut": 1885,
+     "texte": "Élu député du Tarn"
+    },
+    {
+     "debut": 1892,
+     "texte": "Soutient les mineurs en grève de Carmaux"
+    },
+    {
+     "debut": 1898,
+     "texte": "S'engage pour Dreyfus",
+     "evenement": "affaire-dreyfus"
+    },
+    {
+     "debut": 1904,
+     "texte": "Fonde L'Humanité"
+    },
+    {
+     "debut": 1905,
+     "texte": "Artisan de l'unité des socialistes"
+    },
+    {
+     "debut": 1914,
+     "texte": "Assassiné trois jours avant l'entrée en guerre de la France"
+    }
+   ]
   },
   {
    "id": "leon-blum",
@@ -3997,7 +6257,36 @@
    "influences": [
     "jean-jaures"
    ],
-   "resume": "Chef de la SFIO, président du Conseil du Front populaire (1936)."
+   "resume": "Chef de la SFIO, président du Conseil du Front populaire (1936).",
+   "moments": [
+    {
+     "debut": 1897,
+     "texte": "Rencontre Jaurès pendant l'affaire Dreyfus",
+     "evenement": "affaire-dreyfus"
+    },
+    {
+     "debut": 1920,
+     "texte": "Refuse l'adhésion à l'Internationale communiste"
+    },
+    {
+     "debut": 1936,
+     "texte": "Forme le gouvernement du Front populaire",
+     "evenement": "front-populaire"
+    },
+    {
+     "debut": 1940,
+     "texte": "Vote contre les pleins pouvoirs à Pétain ; arrêté"
+    },
+    {
+     "debut": 1943,
+     "fin": 1945,
+     "texte": "Déporté à Buchenwald"
+    },
+    {
+     "debut": 1946,
+     "texte": "Dirige un dernier gouvernement"
+    }
+   ]
   },
   {
    "id": "clement-attlee",
@@ -4008,7 +6297,35 @@
    "courants": [
     "social-democratie"
    ],
-   "resume": "Premier ministre travailliste de 1945 à 1951 ; crée le National Health Service."
+   "resume": "Premier ministre travailliste de 1945 à 1951 ; crée le National Health Service.",
+   "moments": [
+    {
+     "debut": 1922,
+     "texte": "Élu à la Chambre des communes"
+    },
+    {
+     "debut": 1935,
+     "texte": "Chef du Parti travailliste"
+    },
+    {
+     "debut": 1942,
+     "texte": "Vice-Premier ministre de Churchill"
+    },
+    {
+     "debut": 1945,
+     "fin": 1951,
+     "texte": "Premier ministre"
+    },
+    {
+     "debut": 1947,
+     "texte": "Accepte l'indépendance de l'Inde",
+     "evenement": "independance-inde"
+    },
+    {
+     "debut": 1948,
+     "texte": "Crée le National Health Service"
+    }
+   ]
   },
   {
    "id": "olof-palme",
@@ -4019,7 +6336,29 @@
    "courants": [
     "social-democratie"
    ],
-   "resume": "Premier ministre social-démocrate suédois, assassiné en 1986."
+   "resume": "Premier ministre social-démocrate suédois, assassiné en 1986.",
+   "moments": [
+    {
+     "debut": 1953,
+     "texte": "Secrétaire du Premier ministre Tage Erlander"
+    },
+    {
+     "debut": 1969,
+     "texte": "Premier ministre pour la première fois"
+    },
+    {
+     "debut": 1972,
+     "texte": "Compare les bombardements de Hanoï aux crimes nazis"
+    },
+    {
+     "debut": 1982,
+     "texte": "Revient au pouvoir"
+    },
+    {
+     "debut": 1986,
+     "texte": "Assassiné dans une rue de Stockholm"
+    }
+   ]
   },
   {
    "id": "beatrice-webb",
@@ -4030,7 +6369,29 @@
    "courants": [
     "social-democratie"
    ],
-   "resume": "Sociologue de la Fabian Society, cofondatrice de la London School of Economics."
+   "resume": "Sociologue de la Fabian Society, cofondatrice de la London School of Economics.",
+   "moments": [
+    {
+     "debut": 1887,
+     "texte": "Enquête sur la pauvreté à Londres avec Charles Booth"
+    },
+    {
+     "debut": 1892,
+     "texte": "Épouse Sidney Webb"
+    },
+    {
+     "debut": 1895,
+     "texte": "Participe à la fondation de la London School of Economics"
+    },
+    {
+     "debut": 1909,
+     "texte": "Signe un rapport sur la pauvreté qui annonce l'État-providence"
+    },
+    {
+     "debut": 1913,
+     "texte": "Participe à la fondation de l'hebdomadaire New Statesman"
+    }
+   ]
   },
   {
    "id": "sidney-webb",
@@ -4045,7 +6406,29 @@
     "john-stuart-mill"
    ],
    "resume": "Socialiste fabien, rédacteur du programme travailliste de 1918.",
-   "wiki": "Sidney Webb"
+   "wiki": "Sidney Webb",
+   "moments": [
+    {
+     "debut": 1885,
+     "texte": "Rejoint la Société fabienne"
+    },
+    {
+     "debut": 1892,
+     "texte": "Épouse Beatrice Potter ; élu au conseil du comté de Londres"
+    },
+    {
+     "debut": 1895,
+     "texte": "Participe à la fondation de la London School of Economics"
+    },
+    {
+     "debut": 1922,
+     "texte": "Élu à la Chambre des communes"
+    },
+    {
+     "debut": 1929,
+     "texte": "Ministre des Colonies"
+    }
+   ]
   },
   {
    "id": "joseph-staline",
@@ -4059,7 +6442,43 @@
    "influences": [
     "lenine"
    ],
-   "resume": "Secrétaire général du parti à partir de 1922, maître absolu de l'URSS jusqu'en 1953."
+   "resume": "Secrétaire général du parti à partir de 1922, maître absolu de l'URSS jusqu'en 1953.",
+   "moments": [
+    {
+     "debut": 1899,
+     "texte": "Quitte le séminaire de Tiflis"
+    },
+    {
+     "debut": 1912,
+     "texte": "Entre au Comité central bolchevique"
+    },
+    {
+     "debut": 1913,
+     "fin": 1917,
+     "texte": "Déporté en Sibérie"
+    },
+    {
+     "debut": 1922,
+     "texte": "Secrétaire général du parti"
+    },
+    {
+     "debut": 1929,
+     "texte": "Lance la collectivisation forcée des terres"
+    },
+    {
+     "debut": 1936,
+     "fin": 1938,
+     "texte": "Grande Terreur"
+    },
+    {
+     "debut": 1939,
+     "texte": "Conclut le pacte germano-soviétique"
+    },
+    {
+     "debut": 1945,
+     "texte": "Négocie l'après-guerre à Yalta et à Potsdam"
+    }
+   ]
   },
   {
    "id": "nikolai-boukharine",
@@ -4074,7 +6493,29 @@
     "lenine",
     "rudolf-hilferding"
    ],
-   "resume": "Théoricien bolchevique de la NEP, exécuté à l'issue des procès de Moscou."
+   "resume": "Théoricien bolchevique de la NEP, exécuté à l'issue des procès de Moscou.",
+   "moments": [
+    {
+     "debut": 1906,
+     "texte": "Rejoint les bolcheviks"
+    },
+    {
+     "debut": 1918,
+     "texte": "Dirige la Pravda"
+    },
+    {
+     "debut": 1926,
+     "texte": "Dirige l'Internationale communiste"
+    },
+    {
+     "debut": 1929,
+     "texte": "Écarté par Staline"
+    },
+    {
+     "debut": 1938,
+     "texte": "Exécuté après le troisième procès de Moscou"
+    }
+   ]
   },
   {
    "id": "fidel-castro",
@@ -4089,7 +6530,34 @@
     "karl-marx",
     "lenine"
    ],
-   "resume": "Chef de la révolution cubaine (1959), dirigeant de Cuba jusqu'en 2008."
+   "resume": "Chef de la révolution cubaine (1959), dirigeant de Cuba jusqu'en 2008.",
+   "moments": [
+    {
+     "debut": 1953,
+     "texte": "Attaque la caserne de la Moncada, est emprisonné"
+    },
+    {
+     "debut": 1956,
+     "texte": "Débarque à Cuba et prend le maquis"
+    },
+    {
+     "debut": 1959,
+     "texte": "Prend le pouvoir",
+     "evenement": "revolution-cubaine"
+    },
+    {
+     "debut": 1961,
+     "texte": "Repousse le débarquement de la baie des Cochons"
+    },
+    {
+     "debut": 1962,
+     "texte": "Laisse les Soviétiques installer des missiles : crise de Cuba"
+    },
+    {
+     "debut": 2008,
+     "texte": "Cède la présidence à son frère Raúl"
+    }
+   ]
   },
   {
    "id": "che-guevara",
@@ -4106,7 +6574,34 @@
     "mao-zedong"
    ],
    "resume": "Médecin argentin, compagnon de Castro ; théoricien de la guérilla, tué en Bolivie.",
-   "wiki": "Che Guevara"
+   "wiki": "Che Guevara",
+   "moments": [
+    {
+     "debut": 1952,
+     "texte": "Parcourt l'Amérique du Sud à moto"
+    },
+    {
+     "debut": 1955,
+     "texte": "Rencontre Fidel Castro à Mexico"
+    },
+    {
+     "debut": 1959,
+     "texte": "Entre à La Havane avec les rebelles",
+     "evenement": "revolution-cubaine"
+    },
+    {
+     "debut": 1961,
+     "texte": "Ministre de l'Industrie"
+    },
+    {
+     "debut": 1965,
+     "texte": "Tente d'organiser une guérilla au Congo"
+    },
+    {
+     "debut": 1967,
+     "texte": "Capturé et exécuté en Bolivie"
+    }
+   ]
   },
   {
    "id": "leon-trotski",
@@ -4122,7 +6617,38 @@
     "karl-marx",
     "lenine"
    ],
-   "resume": "Chef de l'Armée rouge, rival de Staline ; exilé puis assassiné au Mexique."
+   "resume": "Chef de l'Armée rouge, rival de Staline ; exilé puis assassiné au Mexique.",
+   "moments": [
+    {
+     "debut": 1905,
+     "texte": "Préside le soviet de Saint-Pétersbourg"
+    },
+    {
+     "debut": 1917,
+     "texte": "Organise la prise du pouvoir à Petrograd",
+     "evenement": "revolution-russe"
+    },
+    {
+     "debut": 1918,
+     "texte": "Crée l'Armée rouge"
+    },
+    {
+     "debut": 1927,
+     "texte": "Exclu du parti, puis expulsé d'URSS en 1929"
+    },
+    {
+     "debut": 1937,
+     "texte": "Accueilli au Mexique"
+    },
+    {
+     "debut": 1938,
+     "texte": "Fonde la IVᵉ Internationale"
+    },
+    {
+     "debut": 1940,
+     "texte": "Assassiné sur ordre de Staline"
+    }
+   ]
   },
   {
    "id": "ernest-mandel",
@@ -4136,7 +6662,21 @@
    "influences": [
     "leon-trotski"
    ],
-   "resume": "Économiste belge, principal dirigeant de la IVᵉ Internationale après 1945."
+   "resume": "Économiste belge, principal dirigeant de la IVᵉ Internationale après 1945.",
+   "moments": [
+    {
+     "debut": 1944,
+     "texte": "Déporté en Allemagne pour faits de résistance"
+    },
+    {
+     "debut": 1946,
+     "texte": "Entre à la direction de la IVᵉ Internationale"
+    },
+    {
+     "debut": 1972,
+     "texte": "Publie Le Troisième Âge du capitalisme"
+    }
+   ]
   },
   {
    "id": "mao-zedong",
@@ -4152,7 +6692,36 @@
     "lenine",
     "joseph-staline"
    ],
-   "resume": "Fondateur de la République populaire de Chine (1949), qu'il dirige jusqu'à sa mort."
+   "resume": "Fondateur de la République populaire de Chine (1949), qu'il dirige jusqu'à sa mort.",
+   "moments": [
+    {
+     "debut": 1921,
+     "texte": "Participe à la fondation du Parti communiste chinois"
+    },
+    {
+     "debut": 1934,
+     "fin": 1935,
+     "texte": "Dirige la Longue Marche"
+    },
+    {
+     "debut": 1949,
+     "texte": "Proclame la République populaire",
+     "evenement": "chine-populaire"
+    },
+    {
+     "debut": 1958,
+     "texte": "Lance le Grand Bond en avant, suivi d'une immense famine"
+    },
+    {
+     "debut": 1966,
+     "texte": "Lance la Révolution culturelle",
+     "evenement": "revolution-culturelle"
+    },
+    {
+     "debut": 1972,
+     "texte": "Reçoit le président américain Nixon"
+    }
+   ]
   },
   {
    "id": "zhou-enlai",
@@ -4167,7 +6736,36 @@
     "karl-marx",
     "mao-zedong"
    ],
-   "resume": "Premier ministre chinois de 1949 à 1976 ; diplomate de Bandung et du rapprochement avec les États-Unis."
+   "resume": "Premier ministre chinois de 1949 à 1976 ; diplomate de Bandung et du rapprochement avec les États-Unis.",
+   "moments": [
+    {
+     "debut": 1920,
+     "fin": 1924,
+     "texte": "Séjour en France, où il s'engage chez les communistes"
+    },
+    {
+     "debut": 1935,
+     "texte": "Se rallie à Mao pendant la Longue Marche"
+    },
+    {
+     "debut": 1936,
+     "texte": "Négocie la libération de Tchang Kaï-chek à Xi'an"
+    },
+    {
+     "debut": 1949,
+     "texte": "Premier ministre",
+     "evenement": "chine-populaire"
+    },
+    {
+     "debut": 1955,
+     "texte": "Représente la Chine à Bandung",
+     "evenement": "conference-bandung"
+    },
+    {
+     "debut": 1972,
+     "texte": "Accueille Nixon à Pékin"
+    }
+   ]
   },
   {
    "id": "georg-lukacs",
@@ -4182,7 +6780,30 @@
     "karl-marx",
     "max-weber"
    ],
-   "resume": "Philosophe hongrois ; théoricien de la réification et de la conscience de classe."
+   "resume": "Philosophe hongrois ; théoricien de la réification et de la conscience de classe.",
+   "moments": [
+    {
+     "debut": 1916,
+     "texte": "Publie La Théorie du roman"
+    },
+    {
+     "debut": 1918,
+     "texte": "Adhère au Parti communiste hongrois"
+    },
+    {
+     "debut": 1919,
+     "texte": "Commissaire du peuple dans la république des Conseils de Hongrie"
+    },
+    {
+     "debut": 1933,
+     "fin": 1945,
+     "texte": "Réfugié à Moscou"
+    },
+    {
+     "debut": 1956,
+     "texte": "Ministre d'Imre Nagy, déporté en Roumanie"
+    }
+   ]
   },
   {
    "id": "antonio-gramsci",
@@ -4198,7 +6819,29 @@
     "lenine",
     "nicolas-machiavel"
    ],
-   "resume": "Cofondateur du Parti communiste italien ; emprisonné par Mussolini, il pense l'hégémonie culturelle."
+   "resume": "Cofondateur du Parti communiste italien ; emprisonné par Mussolini, il pense l'hégémonie culturelle.",
+   "moments": [
+    {
+     "debut": 1911,
+     "texte": "Boursier à l'université de Turin"
+    },
+    {
+     "debut": 1919,
+     "texte": "Lance L'Ordine Nuovo et soutient les conseils d'usine"
+    },
+    {
+     "debut": 1921,
+     "texte": "Participe à la fondation du Parti communiste d'Italie"
+    },
+    {
+     "debut": 1926,
+     "texte": "Arrêté par le régime fasciste"
+    },
+    {
+     "debut": 1929,
+     "texte": "Commence à écrire ses Cahiers en prison"
+    }
+   ]
   },
   {
    "id": "max-horkheimer",
@@ -4213,7 +6856,25 @@
     "karl-marx",
     "georg-lukacs"
    ],
-   "resume": "Directeur de l'Institut de recherche sociale de Francfort à partir de 1930."
+   "resume": "Directeur de l'Institut de recherche sociale de Francfort à partir de 1930.",
+   "moments": [
+    {
+     "debut": 1930,
+     "texte": "Dirige l'Institut de recherche sociale de Francfort"
+    },
+    {
+     "debut": 1933,
+     "texte": "S'exile en Suisse, puis à New York"
+    },
+    {
+     "debut": 1949,
+     "texte": "Rentre à Francfort"
+    },
+    {
+     "debut": 1951,
+     "texte": "Recteur de l'université de Francfort"
+    }
+   ]
   },
   {
    "id": "theodor-adorno",
@@ -4228,7 +6889,33 @@
     "karl-marx",
     "georg-lukacs"
    ],
-   "resume": "Philosophe et musicologue de l'École de Francfort ; critique de l'industrie culturelle."
+   "resume": "Philosophe et musicologue de l'École de Francfort ; critique de l'industrie culturelle.",
+   "moments": [
+    {
+     "debut": 1925,
+     "texte": "Étudie la composition à Vienne avec Alban Berg"
+    },
+    {
+     "debut": 1934,
+     "texte": "S'exile en Angleterre"
+    },
+    {
+     "debut": 1938,
+     "texte": "Rejoint l'Institut de recherche sociale à New York"
+    },
+    {
+     "debut": 1949,
+     "texte": "Rentre à Francfort"
+    },
+    {
+     "debut": 1951,
+     "texte": "Publie Minima Moralia"
+    },
+    {
+     "debut": 1966,
+     "texte": "Publie Dialectique négative"
+    }
+   ]
   },
   {
    "id": "herbert-marcuse",
@@ -4244,7 +6931,29 @@
     "georg-lukacs",
     "martin-heidegger"
    ],
-   "resume": "Philosophe de l'École de Francfort émigré aux États-Unis, inspirateur de la nouvelle gauche."
+   "resume": "Philosophe de l'École de Francfort émigré aux États-Unis, inspirateur de la nouvelle gauche.",
+   "moments": [
+    {
+     "debut": 1928,
+     "texte": "Étudie auprès de Heidegger à Fribourg"
+    },
+    {
+     "debut": 1934,
+     "texte": "Émigre aux États-Unis"
+    },
+    {
+     "debut": 1942,
+     "texte": "Entre dans les services de renseignement américains contre l'Allemagne"
+    },
+    {
+     "debut": 1955,
+     "texte": "Publie Éros et Civilisation"
+    },
+    {
+     "debut": 1965,
+     "texte": "Professeur à San Diego"
+    }
+   ]
   },
   {
    "id": "jurgen-habermas",
@@ -4260,7 +6969,33 @@
     "max-horkheimer",
     "max-weber"
    ],
-   "resume": "Philosophe de la deuxième génération de Francfort ; théoricien de l'espace public et de la discussion démocratique."
+   "resume": "Philosophe de la deuxième génération de Francfort ; théoricien de l'espace public et de la discussion démocratique.",
+   "moments": [
+    {
+     "debut": 1956,
+     "texte": "Assistant d'Adorno à Francfort"
+    },
+    {
+     "debut": 1964,
+     "texte": "Professeur à Francfort"
+    },
+    {
+     "debut": 1968,
+     "texte": "Publie Connaissance et Intérêt"
+    },
+    {
+     "debut": 1971,
+     "texte": "Dirige l'Institut Max-Planck de Starnberg"
+    },
+    {
+     "debut": 1983,
+     "texte": "Revient enseigner à Francfort"
+    },
+    {
+     "debut": 1986,
+     "texte": "Dénonce la banalisation du nazisme dans la « querelle des historiens »"
+    }
+   ]
   },
   {
    "id": "max-stirner",
@@ -4275,6 +7010,21 @@
    "resume": "Philosophe de l'égoïsme radical ; inspire l'anarchisme individualiste.",
    "influences": [
     "hegel"
+   ],
+   "moments": [
+    {
+     "debut": 1826,
+     "texte": "Étudie à Berlin, où il suit les cours de Hegel"
+    },
+    {
+     "debut": 1841,
+     "approx": true,
+     "texte": "Fréquente les « Affranchis », cercle des jeunes hégéliens de Berlin"
+    },
+    {
+     "debut": 1853,
+     "texte": "Emprisonné pour dettes"
+    }
    ]
   },
   {
@@ -4289,7 +7039,34 @@
    "influences": [
     "proudhon"
    ],
-   "resume": "Révolutionnaire russe, adversaire de Marx dans la Première Internationale."
+   "resume": "Révolutionnaire russe, adversaire de Marx dans la Première Internationale.",
+   "moments": [
+    {
+     "debut": 1840,
+     "texte": "Quitte la Russie pour Berlin"
+    },
+    {
+     "debut": 1849,
+     "texte": "Combat sur les barricades de Dresde et y est arrêté"
+    },
+    {
+     "debut": 1851,
+     "texte": "Livré au tsar et emprisonné"
+    },
+    {
+     "debut": 1861,
+     "texte": "S'évade de Sibérie par le Japon et l'Amérique"
+    },
+    {
+     "debut": 1868,
+     "texte": "Adhère à l'Internationale",
+     "evenement": "premiere-internationale"
+    },
+    {
+     "debut": 1872,
+     "texte": "Exclu de l'Internationale au congrès de La Haye"
+    }
+   ]
   },
   {
    "id": "pierre-kropotkine",
@@ -4304,7 +7081,32 @@
     "mikhail-bakounine",
     "proudhon"
    ],
-   "resume": "Prince et géographe russe ; théoricien du communisme libertaire et de l'entraide."
+   "resume": "Prince et géographe russe ; théoricien du communisme libertaire et de l'entraide.",
+   "moments": [
+    {
+     "debut": 1862,
+     "fin": 1867,
+     "texte": "Explore la Sibérie comme officier"
+    },
+    {
+     "debut": 1874,
+     "texte": "Arrêté à Saint-Pétersbourg ; s'évade en 1876"
+    },
+    {
+     "debut": 1883,
+     "fin": 1886,
+     "texte": "Emprisonné à Clairvaux, en France"
+    },
+    {
+     "debut": 1886,
+     "texte": "S'installe en Angleterre"
+    },
+    {
+     "debut": 1917,
+     "texte": "Rentre en Russie",
+     "evenement": "revolution-russe"
+    }
+   ]
   },
   {
    "id": "elisee-reclus",
@@ -4318,7 +7120,31 @@
    "influences": [
     "mikhail-bakounine"
    ],
-   "resume": "Géographe et communard exilé ; associe anarchisme et réflexion sur les rapports entre l'homme et la nature."
+   "resume": "Géographe et communard exilé ; associe anarchisme et réflexion sur les rapports entre l'homme et la nature.",
+   "moments": [
+    {
+     "debut": 1851,
+     "texte": "S'exile après le coup d'État de Louis-Napoléon Bonaparte"
+    },
+    {
+     "debut": 1871,
+     "texte": "Combat pour la Commune, est fait prisonnier puis banni",
+     "evenement": "commune-de-paris"
+    },
+    {
+     "debut": 1872,
+     "texte": "S'installe en Suisse"
+    },
+    {
+     "debut": 1876,
+     "fin": 1894,
+     "texte": "Publie la Nouvelle Géographie universelle, en dix-neuf volumes"
+    },
+    {
+     "debut": 1894,
+     "texte": "Enseigne à Bruxelles, dans l'Université nouvelle"
+    }
+   ]
   },
   {
    "id": "errico-malatesta",
@@ -4332,7 +7158,29 @@
    "influences": [
     "mikhail-bakounine"
    ],
-   "resume": "Militant anarchiste italien, organisateur infatigable du mouvement."
+   "resume": "Militant anarchiste italien, organisateur infatigable du mouvement.",
+   "moments": [
+    {
+     "debut": 1871,
+     "texte": "Rejoint l'Internationale"
+    },
+    {
+     "debut": 1877,
+     "texte": "Tente un soulèvement dans les villages du Matese"
+    },
+    {
+     "debut": 1885,
+     "texte": "Émigre en Argentine"
+    },
+    {
+     "debut": 1914,
+     "texte": "Participe à la « semaine rouge » d'Ancône"
+    },
+    {
+     "debut": 1926,
+     "texte": "Placé sous surveillance permanente par le régime fasciste"
+    }
+   ]
   },
   {
    "id": "emma-goldman",
@@ -4347,7 +7195,34 @@
     "pierre-kropotkine",
     "max-stirner"
    ],
-   "resume": "Militante anarchiste et féministe née en Lituanie, expulsée des États-Unis en 1919."
+   "resume": "Militante anarchiste et féministe née en Lituanie, expulsée des États-Unis en 1919.",
+   "moments": [
+    {
+     "debut": 1885,
+     "texte": "Émigre aux États-Unis"
+    },
+    {
+     "debut": 1893,
+     "texte": "Emprisonnée pour un discours devant des chômeurs à New York"
+    },
+    {
+     "debut": 1906,
+     "texte": "Fonde la revue Mother Earth"
+    },
+    {
+     "debut": 1917,
+     "texte": "Condamnée pour s'être opposée à la conscription"
+    },
+    {
+     "debut": 1919,
+     "texte": "Expulsée vers la Russie, qu'elle quitte deux ans plus tard"
+    },
+    {
+     "debut": 1936,
+     "texte": "Soutient les anarchistes espagnols",
+     "evenement": "guerre-espagne"
+    }
+   ]
   },
   {
    "id": "fernand-pelloutier",
@@ -4358,7 +7233,21 @@
    "courants": [
     "syndicalisme-revolutionnaire"
    ],
-   "resume": "Secrétaire de la Fédération des bourses du travail ; théoricien du syndicalisme révolutionnaire."
+   "resume": "Secrétaire de la Fédération des bourses du travail ; théoricien du syndicalisme révolutionnaire.",
+   "moments": [
+    {
+     "debut": 1895,
+     "texte": "Secrétaire de la Fédération des bourses du travail"
+    },
+    {
+     "debut": 1897,
+     "texte": "Fonde la revue L'Ouvrier des deux mondes"
+    },
+    {
+     "debut": 1901,
+     "texte": "Meurt de la tuberculose à trente-trois ans"
+    }
+   ]
   },
   {
    "id": "emile-pouget",
@@ -4369,7 +7258,26 @@
    "courants": [
     "syndicalisme-revolutionnaire"
    ],
-   "resume": "Secrétaire adjoint de la CGT, l'un des rédacteurs de la charte d'Amiens (1906)."
+   "resume": "Secrétaire adjoint de la CGT, l'un des rédacteurs de la charte d'Amiens (1906).",
+   "moments": [
+    {
+     "debut": 1883,
+     "texte": "Arrêté avec Louise Michel après une manifestation à Paris"
+    },
+    {
+     "debut": 1889,
+     "texte": "Fonde le journal Le Père Peinard"
+    },
+    {
+     "debut": 1901,
+     "texte": "Secrétaire adjoint de la CGT"
+    },
+    {
+     "debut": 1906,
+     "texte": "Participe à la rédaction de la charte d'Amiens",
+     "evenement": "congres-amiens"
+    }
+   ]
   },
   {
    "id": "georges-sorel",
@@ -4384,7 +7292,21 @@
     "karl-marx",
     "proudhon"
    ],
-   "resume": "Ingénieur devenu théoricien ; fait de la grève générale un « mythe » mobilisateur."
+   "resume": "Ingénieur devenu théoricien ; fait de la grève générale un « mythe » mobilisateur.",
+   "moments": [
+    {
+     "debut": 1892,
+     "texte": "Quitte les Ponts et Chaussées pour se consacrer à l'étude"
+    },
+    {
+     "debut": 1898,
+     "texte": "Publie L'Avenir socialiste des syndicats"
+    },
+    {
+     "debut": 1908,
+     "texte": "Publie Les Illusions du progrès"
+    }
+   ]
   },
   {
    "id": "rudolf-rocker",
@@ -4398,7 +7320,30 @@
    "influences": [
     "pierre-kropotkine"
    ],
-   "resume": "Théoricien de l'anarcho-syndicalisme et animateur de l'Association internationale des travailleurs (1922)."
+   "resume": "Théoricien de l'anarcho-syndicalisme et animateur de l'Association internationale des travailleurs (1922).",
+   "moments": [
+    {
+     "debut": 1892,
+     "texte": "Quitte l'Allemagne pour Paris"
+    },
+    {
+     "debut": 1895,
+     "texte": "S'installe à Londres, où il s'engage auprès des ouvriers juifs"
+    },
+    {
+     "debut": 1914,
+     "fin": 1918,
+     "texte": "Interné comme étranger ennemi"
+    },
+    {
+     "debut": 1922,
+     "texte": "Participe à la fondation de l'Association internationale des travailleurs"
+    },
+    {
+     "debut": 1933,
+     "texte": "Fuit l'Allemagne nazie pour les États-Unis"
+    }
+   ]
   },
   {
    "id": "buenaventura-durruti",
@@ -4409,7 +7354,27 @@
    "courants": [
     "syndicalisme-revolutionnaire"
    ],
-   "resume": "Militant de la CNT, chef d'une colonne de miliciens, tué devant Madrid en 1936."
+   "resume": "Militant de la CNT, chef d'une colonne de miliciens, tué devant Madrid en 1936.",
+   "moments": [
+    {
+     "debut": 1917,
+     "texte": "Prend part à la grève générale et doit fuir en France"
+    },
+    {
+     "debut": 1923,
+     "texte": "Participe à l'attentat contre l'archevêque de Saragosse"
+    },
+    {
+     "debut": 1924,
+     "fin": 1926,
+     "texte": "Clandestin en Amérique latine"
+    },
+    {
+     "debut": 1936,
+     "texte": "Mène une colonne sur le front d'Aragon",
+     "evenement": "guerre-espagne"
+    }
+   ]
   },
   {
    "id": "olaudah-equiano",
@@ -4421,7 +7386,25 @@
    "courants": [
     "abolitionnisme"
    ],
-   "resume": "Ancien esclave affranchi installé à Londres ; son autobiographie (1789) nourrit la campagne contre la traite."
+   "resume": "Ancien esclave affranchi installé à Londres ; son autobiographie (1789) nourrit la campagne contre la traite.",
+   "moments": [
+    {
+     "debut": 1766,
+     "texte": "Achète sa liberté"
+    },
+    {
+     "debut": 1773,
+     "texte": "Participe à une expédition vers l'Arctique"
+    },
+    {
+     "debut": 1788,
+     "texte": "Remet à la reine Charlotte une pétition contre la traite"
+    },
+    {
+     "debut": 1792,
+     "texte": "Épouse Susannah Cullen"
+    }
+   ]
   },
   {
    "id": "william-wilberforce",
@@ -4432,7 +7415,25 @@
    "courants": [
     "abolitionnisme"
    ],
-   "resume": "Député évangélique ; porte au Parlement l'abolition de la traite (1807)."
+   "resume": "Député évangélique ; porte au Parlement l'abolition de la traite (1807).",
+   "moments": [
+    {
+     "debut": 1780,
+     "texte": "Élu à la Chambre des communes"
+    },
+    {
+     "debut": 1789,
+     "texte": "Prononce son premier grand discours contre la traite"
+    },
+    {
+     "debut": 1807,
+     "texte": "Le Parlement abolit la traite"
+    },
+    {
+     "debut": 1833,
+     "texte": "Meurt trois jours après le vote qui abolit l'esclavage dans l'empire"
+    }
+   ]
   },
   {
    "id": "toussaint-louverture",
@@ -4444,7 +7445,30 @@
    "courants": [
     "abolitionnisme"
    ],
-   "resume": "Ancien esclave, chef de la révolution de Saint-Domingue ; mort en captivité en France."
+   "resume": "Ancien esclave, chef de la révolution de Saint-Domingue ; mort en captivité en France.",
+   "moments": [
+    {
+     "debut": 1791,
+     "texte": "Rejoint l'insurrection des esclaves",
+     "evenement": "revolution-haitienne"
+    },
+    {
+     "debut": 1794,
+     "texte": "Se rallie à la République française, qui abolit l'esclavage"
+    },
+    {
+     "debut": 1801,
+     "texte": "Promulgue une constitution et devient gouverneur à vie"
+    },
+    {
+     "debut": 1802,
+     "texte": "Arrêté sur ordre de Bonaparte et déporté en France"
+    },
+    {
+     "debut": 1803,
+     "texte": "Meurt au fort de Joux, dans le Jura"
+    }
+   ]
   },
   {
    "id": "victor-schoelcher",
@@ -4455,7 +7479,30 @@
    "courants": [
     "abolitionnisme"
    ],
-   "resume": "Sous-secrétaire d'État aux colonies, artisan du décret d'abolition de l'esclavage de 1848."
+   "resume": "Sous-secrétaire d'État aux colonies, artisan du décret d'abolition de l'esclavage de 1848.",
+   "moments": [
+    {
+     "debut": 1829,
+     "texte": "Voyage au Mexique, à Cuba et aux États-Unis, où il découvre l'esclavage"
+    },
+    {
+     "debut": 1848,
+     "texte": "Prépare le décret d'abolition",
+     "evenement": "abolition-esclavage-1848"
+    },
+    {
+     "debut": 1851,
+     "texte": "S'exile en Angleterre après le coup d'État"
+    },
+    {
+     "debut": 1871,
+     "texte": "Député de la Martinique"
+    },
+    {
+     "debut": 1875,
+     "texte": "Sénateur inamovible"
+    }
+   ]
   },
   {
    "id": "frederick-douglass",
@@ -4471,7 +7518,37 @@
    "influences": [
     "william-lloyd-garrison"
    ],
-   "resume": "Esclave évadé devenu orateur, journaliste et écrivain abolitionniste."
+   "resume": "Esclave évadé devenu orateur, journaliste et écrivain abolitionniste.",
+   "moments": [
+    {
+     "debut": 1838,
+     "texte": "S'évade et gagne New York"
+    },
+    {
+     "debut": 1845,
+     "fin": 1847,
+     "texte": "Tournée en Irlande et en Grande-Bretagne ; ses amis achètent sa liberté"
+    },
+    {
+     "debut": 1847,
+     "texte": "Fonde le journal The North Star"
+    },
+    {
+     "debut": 1848,
+     "texte": "Soutient le vote des femmes",
+     "evenement": "seneca-falls"
+    },
+    {
+     "debut": 1863,
+     "texte": "Recrute des soldats noirs pour l'armée de l'Union",
+     "evenement": "guerre-de-secession"
+    },
+    {
+     "debut": 1889,
+     "fin": 1891,
+     "texte": "Représente les États-Unis en Haïti"
+    }
+   ]
   },
   {
    "id": "william-lloyd-garrison",
@@ -4482,7 +7559,26 @@
    "courants": [
     "abolitionnisme"
    ],
-   "resume": "Journaliste, fondateur de The Liberator (1831) ; réclame l'abolition immédiate."
+   "resume": "Journaliste, fondateur de The Liberator (1831) ; réclame l'abolition immédiate.",
+   "moments": [
+    {
+     "debut": 1833,
+     "texte": "Participe à la fondation de la Société américaine contre l'esclavage"
+    },
+    {
+     "debut": 1835,
+     "texte": "Traîné dans les rues de Boston par une foule hostile"
+    },
+    {
+     "debut": 1854,
+     "texte": "Brûle en public un exemplaire de la Constitution"
+    },
+    {
+     "debut": 1865,
+     "texte": "Arrête The Liberator, l'esclavage aboli",
+     "evenement": "guerre-de-secession"
+    }
+   ]
   },
   {
    "id": "olympe-de-gouges",
@@ -4493,7 +7589,18 @@
    "courants": [
     "feminisme-droits"
    ],
-   "resume": "Femme de lettres ; auteure de la Déclaration des droits de la femme, guillotinée en 1793."
+   "resume": "Femme de lettres ; auteure de la Déclaration des droits de la femme, guillotinée en 1793.",
+   "moments": [
+    {
+     "debut": 1789,
+     "texte": "La Comédie-Française joue sa pièce contre l'esclavage"
+    },
+    {
+     "debut": 1793,
+     "texte": "Meurt guillotinée pour ses affiches contre le pouvoir jacobin",
+     "evenement": "terreur"
+    }
+   ]
   },
   {
    "id": "mary-wollstonecraft",
@@ -4507,7 +7614,30 @@
    "influences": [
     "john-locke"
    ],
-   "resume": "Philosophe ; revendique pour les femmes l'éducation et l'égalité."
+   "resume": "Philosophe ; revendique pour les femmes l'éducation et l'égalité.",
+   "moments": [
+    {
+     "debut": 1784,
+     "texte": "Ouvre une école à Newington Green, près de Londres"
+    },
+    {
+     "debut": 1787,
+     "texte": "Publie Pensées sur l'éducation des filles"
+    },
+    {
+     "debut": 1790,
+     "texte": "Répond à Burke dans sa Défense des droits des hommes"
+    },
+    {
+     "debut": 1792,
+     "texte": "S'installe à Paris",
+     "evenement": "revolution-francaise"
+    },
+    {
+     "debut": 1797,
+     "texte": "Meurt après la naissance de sa fille, la future Mary Shelley"
+    }
+   ]
   },
   {
    "id": "elizabeth-cady-stanton",
@@ -4521,7 +7651,30 @@
    "influences": [
     "mary-wollstonecraft"
    ],
-   "resume": "Organisatrice de la convention de Seneca Falls (1848), pionnière du suffrage féminin."
+   "resume": "Organisatrice de la convention de Seneca Falls (1848), pionnière du suffrage féminin.",
+   "moments": [
+    {
+     "debut": 1840,
+     "texte": "À Londres, assiste à un congrès contre l'esclavage qui écarte les femmes"
+    },
+    {
+     "debut": 1848,
+     "texte": "Organise la première convention pour les droits des femmes",
+     "evenement": "seneca-falls"
+    },
+    {
+     "debut": 1851,
+     "texte": "Rencontre Susan B. Anthony"
+    },
+    {
+     "debut": 1869,
+     "texte": "Fonde avec elle l'Association nationale pour le suffrage des femmes"
+    },
+    {
+     "debut": 1895,
+     "texte": "Publie La Bible de la femme"
+    }
+   ]
   },
   {
    "id": "hubertine-auclert",
@@ -4532,7 +7685,26 @@
    "courants": [
     "feminisme-droits"
    ],
-   "resume": "Suffragiste française, fondatrice du journal La Citoyenne (1881)."
+   "resume": "Suffragiste française, fondatrice du journal La Citoyenne (1881).",
+   "moments": [
+    {
+     "debut": 1876,
+     "texte": "Fonde une société pour le droit des femmes"
+    },
+    {
+     "debut": 1880,
+     "texte": "Refuse de payer l'impôt tant qu'elle ne vote pas"
+    },
+    {
+     "debut": 1888,
+     "fin": 1892,
+     "texte": "Vit en Algérie"
+    },
+    {
+     "debut": 1908,
+     "texte": "Renverse une urne dans un bureau de vote parisien"
+    }
+   ]
   },
   {
    "id": "emmeline-pankhurst",
@@ -4543,7 +7715,26 @@
    "courants": [
     "feminisme-droits"
    ],
-   "resume": "Fondatrice de la Women's Social and Political Union (1903), à la tête des suffragettes."
+   "resume": "Fondatrice de la Women's Social and Political Union (1903), à la tête des suffragettes.",
+   "moments": [
+    {
+     "debut": 1903,
+     "texte": "Fonde la Women's Social and Political Union"
+    },
+    {
+     "debut": 1908,
+     "texte": "Emprisonnée pour la première fois"
+    },
+    {
+     "debut": 1912,
+     "texte": "Condamnée après une campagne de bris de vitrines, fait la grève de la faim"
+    },
+    {
+     "debut": 1914,
+     "texte": "Suspend la lutte pendant la guerre",
+     "evenement": "premiere-guerre-mondiale"
+    }
+   ]
   },
   {
    "id": "simone-de-beauvoir",
@@ -4559,6 +7750,32 @@
    "resume": "Philosophe existentialiste ; Le Deuxième Sexe fonde le féminisme contemporain.",
    "influences": [
     "hegel"
+   ],
+   "moments": [
+    {
+     "debut": 1929,
+     "texte": "Reçue deuxième à l'agrégation ; rencontre Sartre"
+    },
+    {
+     "debut": 1943,
+     "texte": "Publie L'Invitée"
+    },
+    {
+     "debut": 1945,
+     "texte": "Participe à la fondation des Temps modernes"
+    },
+    {
+     "debut": 1954,
+     "texte": "Reçoit le prix Goncourt"
+    },
+    {
+     "debut": 1958,
+     "texte": "Publie Mémoires d'une jeune fille rangée"
+    },
+    {
+     "debut": 1971,
+     "texte": "Rédige le manifeste des 343 pour l'avortement"
+    }
    ]
   },
   {
@@ -4573,7 +7790,21 @@
    "influences": [
     "simone-de-beauvoir"
    ],
-   "resume": "Journaliste, cofondatrice de la National Organization for Women (1966)."
+   "resume": "Journaliste, cofondatrice de la National Organization for Women (1966).",
+   "moments": [
+    {
+     "debut": 1957,
+     "texte": "Interroge ses anciennes camarades d'université : point de départ de son livre"
+    },
+    {
+     "debut": 1966,
+     "texte": "Préside la National Organization for Women"
+    },
+    {
+     "debut": 1970,
+     "texte": "Organise la grève des femmes pour l'égalité"
+    }
+   ]
   },
   {
    "id": "kate-millett",
@@ -4587,7 +7818,26 @@
    "influences": [
     "simone-de-beauvoir"
    ],
-   "resume": "Théoricienne du patriarcat dans La Politique du mâle (1970)."
+   "resume": "Théoricienne du patriarcat dans La Politique du mâle (1970).",
+   "moments": [
+    {
+     "debut": 1961,
+     "fin": 1963,
+     "texte": "Séjour au Japon, comme sculptrice"
+    },
+    {
+     "debut": 1970,
+     "texte": "Docteure à Columbia"
+    },
+    {
+     "debut": 1979,
+     "texte": "Expulsée d'Iran, où elle soutenait les femmes"
+    },
+    {
+     "debut": 1990,
+     "texte": "Publie The Loony-Bin Trip, sur son internement"
+    }
+   ]
   },
   {
    "id": "gisele-halimi",
@@ -4601,7 +7851,29 @@
    "influences": [
     "simone-de-beauvoir"
    ],
-   "resume": "Avocate ; plaide au procès de Bobigny (1972), étape vers la légalisation de l'avortement."
+   "resume": "Avocate ; plaide au procès de Bobigny (1972), étape vers la légalisation de l'avortement.",
+   "moments": [
+    {
+     "debut": 1949,
+     "texte": "Inscrite au barreau de Tunis"
+    },
+    {
+     "debut": 1960,
+     "texte": "Défend Djamila Boupacha, militante du FLN torturée"
+    },
+    {
+     "debut": 1971,
+     "texte": "Fonde Choisir la cause des femmes avec Simone de Beauvoir"
+    },
+    {
+     "debut": 1972,
+     "texte": "Plaide au procès de Bobigny"
+    },
+    {
+     "debut": 1981,
+     "texte": "Élue députée"
+    }
+   ]
   },
   {
    "id": "bell-hooks",
@@ -4612,7 +7884,25 @@
    "courants": [
     "feminismes-contemporains"
    ],
-   "resume": "Essayiste afro-américaine ; lie sexisme, racisme et domination de classe."
+   "resume": "Essayiste afro-américaine ; lie sexisme, racisme et domination de classe.",
+   "moments": [
+    {
+     "debut": 1983,
+     "texte": "Docteure à l'université de Californie à Santa Cruz"
+    },
+    {
+     "debut": 1994,
+     "texte": "Publie Apprendre à transgresser"
+    },
+    {
+     "debut": 2000,
+     "texte": "Publie Tout le monde peut être féministe"
+    },
+    {
+     "debut": 2004,
+     "texte": "Enseigne à Berea College, dans le Kentucky"
+    }
+   ]
   },
   {
    "id": "kimberle-crenshaw",
@@ -4626,7 +7916,25 @@
    "influences": [
     "bell-hooks"
    ],
-   "resume": "Juriste ; forge en 1989 la notion d'intersectionnalité."
+   "resume": "Juriste ; forge en 1989 la notion d'intersectionnalité.",
+   "moments": [
+    {
+     "debut": 1984,
+     "texte": "Diplômée de Harvard en droit"
+    },
+    {
+     "debut": 1991,
+     "texte": "Publie « Mapping the Margins » dans la revue de droit de Stanford"
+    },
+    {
+     "debut": 1996,
+     "texte": "Participe à la fondation de l'African American Policy Forum"
+    },
+    {
+     "debut": 2014,
+     "texte": "Lance la campagne « Say Her Name »"
+    }
+   ]
   },
   {
    "id": "judith-butler",
@@ -4643,7 +7951,25 @@
     "michel-foucault",
     "jacques-derrida"
    ],
-   "resume": "Philosophe ; analyse le genre comme une performance dans Trouble dans le genre (1990)."
+   "resume": "Philosophe ; analyse le genre comme une performance dans Trouble dans le genre (1990).",
+   "moments": [
+    {
+     "debut": 1984,
+     "texte": "Doctorat à Yale"
+    },
+    {
+     "debut": 1993,
+     "texte": "Enseigne à Berkeley ; publie Ces corps qui comptent"
+    },
+    {
+     "debut": 2004,
+     "texte": "Publie Défaire le genre"
+    },
+    {
+     "debut": 2012,
+     "texte": "Prix Adorno"
+    }
+   ]
   },
   {
    "id": "web-du-bois",
@@ -4662,7 +7988,34 @@
     "gustav-von-schmoller",
     "william-james"
    ],
-   "resume": "Sociologue, cofondateur de la NAACP (1909) et grande figure du panafricanisme."
+   "resume": "Sociologue, cofondateur de la NAACP (1909) et grande figure du panafricanisme.",
+   "moments": [
+    {
+     "debut": 1895,
+     "texte": "Docteur à Harvard"
+    },
+    {
+     "debut": 1909,
+     "texte": "Participe à la fondation de la NAACP"
+    },
+    {
+     "debut": 1910,
+     "fin": 1934,
+     "texte": "Dirige la revue The Crisis"
+    },
+    {
+     "debut": 1919,
+     "texte": "Organise à Paris un congrès panafricain"
+    },
+    {
+     "debut": 1945,
+     "texte": "Préside le congrès panafricain de Manchester"
+    },
+    {
+     "debut": 1961,
+     "texte": "S'installe au Ghana, à l'invitation de Nkrumah"
+    }
+   ]
   },
   {
    "id": "gandhi",
@@ -4680,7 +8033,38 @@
     "henry-david-thoreau"
    ],
    "resume": "Avocat, chef du mouvement d'indépendance indien par la non-violence ; assassiné en 1948.",
-   "wiki": "Mohandas Karamchand Gandhi"
+   "wiki": "Mohandas Karamchand Gandhi",
+   "moments": [
+    {
+     "debut": 1888,
+     "texte": "Part étudier le droit à Londres"
+    },
+    {
+     "debut": 1893,
+     "texte": "S'installe en Afrique du Sud et y découvre la ségrégation"
+    },
+    {
+     "debut": 1915,
+     "texte": "Rentre en Inde"
+    },
+    {
+     "debut": 1920,
+     "texte": "Lance le mouvement de non-coopération"
+    },
+    {
+     "debut": 1930,
+     "texte": "Mène la marche du sel",
+     "evenement": "marche-du-sel"
+    },
+    {
+     "debut": 1942,
+     "texte": "Demande aux Britanniques de quitter l'Inde ; emprisonné"
+    },
+    {
+     "debut": 1948,
+     "texte": "Assassiné par un nationaliste hindou à Delhi"
+    }
+   ]
   },
   {
    "id": "jawaharlal-nehru",
@@ -4695,7 +8079,36 @@
     "gandhi",
     "karl-marx"
    ],
-   "resume": "Premier chef du gouvernement de l'Inde indépendante (1947–1964), figure du non-alignement."
+   "resume": "Premier chef du gouvernement de l'Inde indépendante (1947–1964), figure du non-alignement.",
+   "moments": [
+    {
+     "debut": 1912,
+     "texte": "Rentre en Inde après ses études en Angleterre"
+    },
+    {
+     "debut": 1929,
+     "texte": "Préside le Congrès, qui réclame l'indépendance complète"
+    },
+    {
+     "debut": 1942,
+     "fin": 1945,
+     "texte": "Emprisonné, écrit La Découverte de l'Inde"
+    },
+    {
+     "debut": 1947,
+     "texte": "Premier ministre de l'Inde indépendante",
+     "evenement": "independance-inde"
+    },
+    {
+     "debut": 1955,
+     "texte": "Joue un rôle central à Bandung",
+     "evenement": "conference-bandung"
+    },
+    {
+     "debut": 1962,
+     "texte": "Vaincu par la Chine dans une guerre de frontière"
+    }
+   ]
   },
   {
    "id": "ho-chi-minh",
@@ -4710,7 +8123,33 @@
    "influences": [
     "lenine"
    ],
-   "resume": "Fondateur du Parti communiste vietnamien ; proclame l'indépendance du Viêt Nam en 1945."
+   "resume": "Fondateur du Parti communiste vietnamien ; proclame l'indépendance du Viêt Nam en 1945.",
+   "moments": [
+    {
+     "debut": 1911,
+     "texte": "Quitte l'Indochine comme aide-cuisinier"
+    },
+    {
+     "debut": 1920,
+     "texte": "Vote l'adhésion à l'Internationale communiste"
+    },
+    {
+     "debut": 1930,
+     "texte": "Fonde le Parti communiste vietnamien"
+    },
+    {
+     "debut": 1941,
+     "texte": "Rentre au Viêt Nam et crée le Viêt Minh"
+    },
+    {
+     "debut": 1945,
+     "texte": "Proclame l'indépendance à Hanoï"
+    },
+    {
+     "debut": 1954,
+     "texte": "Dirige le Nord-Viêt Nam après Diên Biên Phu"
+    }
+   ]
   },
   {
    "id": "aime-cesaire",
@@ -4722,7 +8161,33 @@
     "anticolonialisme",
     "negritude"
    ],
-   "resume": "Poète et député de la Martinique ; cofondateur du mouvement de la négritude."
+   "resume": "Poète et député de la Martinique ; cofondateur du mouvement de la négritude.",
+   "moments": [
+    {
+     "debut": 1931,
+     "texte": "Arrive à Paris et rencontre Senghor"
+    },
+    {
+     "debut": 1935,
+     "texte": "Fonde le journal L'Étudiant noir"
+    },
+    {
+     "debut": 1941,
+     "texte": "Lance la revue Tropiques et rencontre André Breton"
+    },
+    {
+     "debut": 1945,
+     "texte": "Élu maire de Fort-de-France, puis député"
+    },
+    {
+     "debut": 1956,
+     "texte": "Rompt avec le Parti communiste"
+    },
+    {
+     "debut": 1966,
+     "texte": "Publie Une saison au Congo"
+    }
+   ]
   },
   {
    "id": "leopold-sedar-senghor",
@@ -4738,7 +8203,38 @@
    "influences": [
     "web-du-bois"
    ],
-   "resume": "Poète de la négritude, premier président du Sénégal (1960–1980)."
+   "resume": "Poète de la négritude, premier président du Sénégal (1960–1980).",
+   "moments": [
+    {
+     "debut": 1928,
+     "texte": "Arrive à Paris et y rencontre Aimé Césaire"
+    },
+    {
+     "debut": 1935,
+     "texte": "Premier Africain reçu à l'agrégation de grammaire"
+    },
+    {
+     "debut": 1940,
+     "fin": 1942,
+     "texte": "Prisonnier de guerre"
+    },
+    {
+     "debut": 1945,
+     "texte": "Élu député"
+    },
+    {
+     "debut": 1960,
+     "texte": "Premier président du Sénégal"
+    },
+    {
+     "debut": 1966,
+     "texte": "Ouvre à Dakar le Festival mondial des arts nègres"
+    },
+    {
+     "debut": 1983,
+     "texte": "Élu à l'Académie française"
+    }
+   ]
   },
   {
    "id": "kwame-nkrumah",
@@ -4756,7 +8252,34 @@
     "gandhi",
     "lenine"
    ],
-   "resume": "Mène le Ghana à l'indépendance (1957) ; apôtre de l'unité africaine."
+   "resume": "Mène le Ghana à l'indépendance (1957) ; apôtre de l'unité africaine.",
+   "moments": [
+    {
+     "debut": 1935,
+     "texte": "Part étudier aux États-Unis"
+    },
+    {
+     "debut": 1945,
+     "texte": "Participe au congrès panafricain de Manchester"
+    },
+    {
+     "debut": 1950,
+     "texte": "Emprisonné par les Britanniques"
+    },
+    {
+     "debut": 1957,
+     "texte": "Proclame l'indépendance du Ghana",
+     "evenement": "independance-ghana"
+    },
+    {
+     "debut": 1963,
+     "texte": "Participe à la fondation de l'Organisation de l'unité africaine"
+    },
+    {
+     "debut": 1966,
+     "texte": "Renversé par un coup d'État, s'exile en Guinée"
+    }
+   ]
   },
   {
    "id": "frantz-fanon",
@@ -4772,7 +8295,25 @@
     "aime-cesaire",
     "jean-paul-sartre"
    ],
-   "resume": "Psychiatre engagé aux côtés du FLN algérien ; analyse la violence coloniale."
+   "resume": "Psychiatre engagé aux côtés du FLN algérien ; analyse la violence coloniale.",
+   "moments": [
+    {
+     "debut": 1943,
+     "texte": "Quitte la Martinique pour rejoindre la France libre"
+    },
+    {
+     "debut": 1953,
+     "texte": "Médecin-chef à l'hôpital psychiatrique de Blida, en Algérie"
+    },
+    {
+     "debut": 1956,
+     "texte": "Démissionne et rejoint le FLN à Tunis"
+    },
+    {
+     "debut": 1960,
+     "texte": "Ambassadeur du gouvernement provisoire algérien au Ghana"
+    }
+   ]
   },
   {
    "id": "martin-luther-king",
@@ -4786,7 +8327,35 @@
    "influences": [
     "gandhi"
    ],
-   "resume": "Pasteur baptiste, chef de la lutte non violente pour les droits civiques ; prix Nobel de la paix 1964, assassiné en 1968."
+   "resume": "Pasteur baptiste, chef de la lutte non violente pour les droits civiques ; prix Nobel de la paix 1964, assassiné en 1968.",
+   "moments": [
+    {
+     "debut": 1954,
+     "texte": "Pasteur à Montgomery, en Alabama"
+    },
+    {
+     "debut": 1955,
+     "texte": "Mène le boycott des bus",
+     "evenement": "boycott-montgomery"
+    },
+    {
+     "debut": 1963,
+     "texte": "Prononce « I Have a Dream » à Washington",
+     "evenement": "marche-sur-washington"
+    },
+    {
+     "debut": 1964,
+     "texte": "Prix Nobel de la paix"
+    },
+    {
+     "debut": 1965,
+     "texte": "Mène les marches de Selma à Montgomery"
+    },
+    {
+     "debut": 1968,
+     "texte": "Assassiné à Memphis"
+    }
+   ]
   },
   {
    "id": "rosa-parks",
@@ -4797,7 +8366,26 @@
    "courants": [
     "droits-civiques"
    ],
-   "resume": "Militante ; son refus de céder sa place dans un bus (1955) déclenche le boycott de Montgomery."
+   "resume": "Militante ; son refus de céder sa place dans un bus (1955) déclenche le boycott de Montgomery.",
+   "moments": [
+    {
+     "debut": 1943,
+     "texte": "Rejoint la NAACP"
+    },
+    {
+     "debut": 1955,
+     "texte": "Refuse de céder sa place dans un bus de Montgomery",
+     "evenement": "boycott-montgomery"
+    },
+    {
+     "debut": 1957,
+     "texte": "S'installe à Detroit"
+    },
+    {
+     "debut": 1999,
+     "texte": "Reçoit la médaille d'or du Congrès"
+    }
+   ]
   },
   {
    "id": "malcolm-x",
@@ -4808,7 +8396,26 @@
    "courants": [
     "droits-civiques"
    ],
-   "resume": "Porte-parole de la Nation of Islam puis militant du nationalisme noir, assassiné en 1965."
+   "resume": "Porte-parole de la Nation of Islam puis militant du nationalisme noir, assassiné en 1965.",
+   "moments": [
+    {
+     "debut": 1946,
+     "fin": 1952,
+     "texte": "En prison, découvre la Nation of Islam"
+    },
+    {
+     "debut": 1954,
+     "texte": "Dirige la mosquée de Harlem"
+    },
+    {
+     "debut": 1964,
+     "texte": "Rompt avec la Nation of Islam et fait le pèlerinage à La Mecque"
+    },
+    {
+     "debut": 1965,
+     "texte": "Assassiné à New York"
+    }
+   ]
   },
   {
    "id": "rachel-carson",
@@ -4819,7 +8426,21 @@
    "courants": [
     "ecologie-politique"
    ],
-   "resume": "Biologiste ; Printemps silencieux dénonce les pesticides et éveille l'écologie moderne."
+   "resume": "Biologiste ; Printemps silencieux dénonce les pesticides et éveille l'écologie moderne.",
+   "moments": [
+    {
+     "debut": 1936,
+     "texte": "Biologiste au Bureau américain des pêches"
+    },
+    {
+     "debut": 1951,
+     "texte": "Publie Cette mer qui nous entoure, immense succès"
+    },
+    {
+     "debut": 1963,
+     "texte": "Témoigne devant le Sénat contre l'abus des pesticides"
+    }
+   ]
   },
   {
    "id": "arne-naess",
@@ -4834,7 +8455,22 @@
     "gandhi",
     "rachel-carson"
    ],
-   "resume": "Philosophe ; fondateur de l'« écologie profonde » (1973)."
+   "resume": "Philosophe ; fondateur de l'« écologie profonde » (1973).",
+   "moments": [
+    {
+     "debut": 1939,
+     "fin": 1954,
+     "texte": "Seul professeur de philosophie de Norvège, à Oslo"
+    },
+    {
+     "debut": 1950,
+     "texte": "Dirige la première ascension du Tirich Mir, au Pakistan"
+    },
+    {
+     "debut": 1970,
+     "texte": "S'enchaîne avec d'autres manifestants contre un barrage"
+    }
+   ]
   },
   {
    "id": "ivan-illich",
@@ -4845,7 +8481,29 @@
    "courants": [
     "ecologie-politique"
    ],
-   "resume": "Penseur critique de la société industrielle et de ses institutions (école, médecine, transports)."
+   "resume": "Penseur critique de la société industrielle et de ses institutions (école, médecine, transports).",
+   "moments": [
+    {
+     "debut": 1951,
+     "texte": "Prêtre dans un quartier portoricain de New York"
+    },
+    {
+     "debut": 1961,
+     "texte": "Fonde un centre de rencontres à Cuernavaca, au Mexique"
+    },
+    {
+     "debut": 1969,
+     "texte": "Quitte la prêtrise"
+    },
+    {
+     "debut": 1971,
+     "texte": "Publie Une société sans école"
+    },
+    {
+     "debut": 1975,
+     "texte": "Publie Némésis médicale"
+    }
+   ]
   },
   {
    "id": "andre-gorz",
@@ -4860,7 +8518,29 @@
     "karl-marx",
     "ivan-illich"
    ],
-   "resume": "Journaliste et philosophe ; l'un des fondateurs de l'écologie politique."
+   "resume": "Journaliste et philosophe ; l'un des fondateurs de l'écologie politique.",
+   "moments": [
+    {
+     "debut": 1946,
+     "texte": "Rencontre Sartre à Lausanne"
+    },
+    {
+     "debut": 1949,
+     "texte": "S'installe à Paris"
+    },
+    {
+     "debut": 1964,
+     "texte": "Participe à la fondation du Nouvel Observateur"
+    },
+    {
+     "debut": 1980,
+     "texte": "Publie Adieux au prolétariat"
+    },
+    {
+     "debut": 2007,
+     "texte": "Se donne la mort avec sa femme Dorine"
+    }
+   ]
   },
   {
    "id": "rene-dumont",
@@ -4871,7 +8551,25 @@
    "courants": [
     "ecologie-politique"
    ],
-   "resume": "Agronome tiers-mondiste, premier candidat écologiste à l'élection présidentielle (1974)."
+   "resume": "Agronome tiers-mondiste, premier candidat écologiste à l'élection présidentielle (1974).",
+   "moments": [
+    {
+     "debut": 1929,
+     "texte": "Agronome au Tonkin"
+    },
+    {
+     "debut": 1933,
+     "texte": "Enseigne à l'Institut national agronomique"
+    },
+    {
+     "debut": 1962,
+     "texte": "Publie L'Afrique noire est mal partie"
+    },
+    {
+     "debut": 1974,
+     "texte": "Premier candidat écologiste à la présidentielle, un verre d'eau à la main"
+    }
+   ]
   },
   {
    "id": "murray-bookchin",
@@ -4887,7 +8585,21 @@
     "pierre-kropotkine",
     "karl-marx"
    ],
-   "resume": "Militant libertaire américain ; théoricien de l'écologie sociale et du municipalisme."
+   "resume": "Militant libertaire américain ; théoricien de l'écologie sociale et du municipalisme.",
+   "moments": [
+    {
+     "debut": 1962,
+     "texte": "Publie Notre environnement synthétique"
+    },
+    {
+     "debut": 1971,
+     "texte": "S'installe dans le Vermont"
+    },
+    {
+     "debut": 1974,
+     "texte": "Participe à la fondation de l'Institut d'écologie sociale"
+    }
+   ]
   },
   {
    "id": "hans-jonas",
@@ -4898,7 +8610,29 @@
    "courants": [
     "ecologie-politique"
    ],
-   "resume": "Philosophe ; fonde une éthique de la responsabilité envers les générations futures."
+   "resume": "Philosophe ; fonde une éthique de la responsabilité envers les générations futures.",
+   "moments": [
+    {
+     "debut": 1921,
+     "texte": "Étudie auprès de Husserl et Heidegger à Fribourg"
+    },
+    {
+     "debut": 1933,
+     "texte": "Quitte l'Allemagne"
+    },
+    {
+     "debut": 1940,
+     "texte": "S'engage dans l'armée britannique contre le nazisme"
+    },
+    {
+     "debut": 1955,
+     "texte": "Professeur à la New School de New York"
+    },
+    {
+     "debut": 1966,
+     "texte": "Publie Le Phénomène de la vie"
+    }
+   ]
   },
   {
    "id": "pie-xi",
@@ -4912,7 +8646,29 @@
    "influences": [
     "leon-xiii"
    ],
-   "resume": "Pape de 1922 à 1939 ; son encyclique Quadragesimo anno (1931) précise la doctrine sociale de l'Église et le principe de subsidiarité."
+   "resume": "Pape de 1922 à 1939 ; son encyclique Quadragesimo anno (1931) précise la doctrine sociale de l'Église et le principe de subsidiarité.",
+   "moments": [
+    {
+     "debut": 1918,
+     "texte": "Envoyé du pape en Pologne"
+    },
+    {
+     "debut": 1922,
+     "texte": "Élu pape"
+    },
+    {
+     "debut": 1929,
+     "texte": "Signe les accords du Latran avec Mussolini"
+    },
+    {
+     "debut": 1933,
+     "texte": "Signe un concordat avec l'Allemagne hitlérienne"
+    },
+    {
+     "debut": 1937,
+     "texte": "Condamne le nazisme et le communisme dans deux encycliques"
+    }
+   ]
   },
   {
    "id": "jean-bodin",
@@ -7347,7 +11103,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Paris",
-   "description": "À partir du 24 août 1572, des milliers de protestants sont massacrés à Paris puis en province. Le choc pousse des penseurs protestants à contester le pouvoir absolu des rois."
+   "description": "À partir du 24 août 1572, des milliers de protestants sont massacrés à Paris puis en province. Le choc pousse des penseurs protestants à contester le pouvoir absolu des rois.",
+   "majeur": true
   },
   {
    "id": "revolution-anglaise",
@@ -7356,7 +11113,8 @@
    "fin": 1651,
    "domaine": "politique",
    "lieu": "Angleterre",
-   "description": "Guerres civiles entre Charles Iᵉʳ et le Parlement ; le roi est exécuté en 1649 et une république proclamée, bientôt dominée par Cromwell. Les débats des Niveleurs et le Léviathan de Hobbes en sont issus."
+   "description": "Guerres civiles entre Charles Iᵉʳ et le Parlement ; le roi est exécuté en 1649 et une république proclamée, bientôt dominée par Cromwell. Les débats des Niveleurs et le Léviathan de Hobbes en sont issus.",
+   "majeur": true
   },
   {
    "id": "traites-westphalie",
@@ -7365,7 +11123,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Münster et Osnabrück (Allemagne)",
-   "description": "Les traités qui mettent fin à la guerre de Trente Ans installent un ordre européen d'États souverains, maîtres de leur religion."
+   "description": "Les traités qui mettent fin à la guerre de Trente Ans installent un ordre européen d'États souverains, maîtres de leur religion.",
+   "majeur": true
   },
   {
    "id": "glorieuse-revolution",
@@ -7374,7 +11133,8 @@
    "fin": 1689,
    "domaine": "politique",
    "lieu": "Londres",
-   "description": "Jacques II est renversé au profit de Guillaume d'Orange et de Marie ; la Déclaration des droits (Bill of Rights, 1689) soumet la couronne au Parlement. Locke en devient le théoricien."
+   "description": "Jacques II est renversé au profit de Guillaume d'Orange et de Marie ; la Déclaration des droits (Bill of Rights, 1689) soumet la couronne au Parlement. Locke en devient le théoricien.",
+   "majeur": true
   },
   {
    "id": "convention-philadelphie",
@@ -7392,7 +11152,8 @@
    "fin": 1804,
    "domaine": "politique",
    "lieu": "Saint-Domingue (Haïti)",
-   "description": "Révolte des esclaves de la colonie française de Saint-Domingue, menée par Toussaint Louverture puis Dessalines. Elle impose l'abolition de l'esclavage et aboutit en 1804 à l'indépendance d'Haïti, première république noire."
+   "description": "Révolte des esclaves de la colonie française de Saint-Domingue, menée par Toussaint Louverture puis Dessalines. Elle impose l'abolition de l'esclavage et aboutit en 1804 à l'indépendance d'Haïti, première république noire.",
+   "majeur": true
   },
   {
    "id": "terreur",
@@ -7419,7 +11180,8 @@
    "fin": 1815,
    "domaine": "politique",
    "lieu": "Vienne",
-   "description": "Après la chute de Napoléon, les monarchies victorieuses redessinent la carte de l'Europe et s'entendent pour contenir les révolutions."
+   "description": "Après la chute de Napoléon, les monarchies victorieuses redessinent la carte de l'Europe et s'entendent pour contenir les révolutions.",
+   "majeur": true
   },
   {
    "id": "abolition-esclavage-1848",
@@ -7446,7 +11208,8 @@
    "fin": 1865,
    "domaine": "politique",
    "lieu": "États-Unis",
-   "description": "Guerre civile entre l'Union et les États esclavagistes du Sud ; la victoire du Nord entraîne l'abolition de l'esclavage (13ᵉ amendement, 1865)."
+   "description": "Guerre civile entre l'Union et les États esclavagistes du Sud ; la victoire du Nord entraîne l'abolition de l'esclavage (13ᵉ amendement, 1865).",
+   "majeur": true
   },
   {
    "id": "royaume-italie",
@@ -7455,7 +11218,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Turin",
-   "description": "Aboutissement du Risorgimento mené par Cavour, Garibaldi et Victor-Emmanuel II ; Rome devient la capitale en 1871."
+   "description": "Aboutissement du Risorgimento mené par Cavour, Garibaldi et Victor-Emmanuel II ; Rome devient la capitale en 1871.",
+   "majeur": true
   },
   {
    "id": "congres-de-gotha",
@@ -7482,7 +11246,8 @@
    "fin": 1906,
    "domaine": "politique",
    "lieu": "Paris",
-   "description": "Condamné à tort pour espionnage, le capitaine juif Alfred Dreyfus devient l'enjeu d'un affrontement entre dreyfusards, défenseurs des droits de l'individu, et antidreyfusards nationalistes ; il est réhabilité en 1906."
+   "description": "Condamné à tort pour espionnage, le capitaine juif Alfred Dreyfus devient l'enjeu d'un affrontement entre dreyfusards, défenseurs des droits de l'individu, et antidreyfusards nationalistes ; il est réhabilité en 1906.",
+   "majeur": true
   },
   {
    "id": "separation-eglises-etat",
@@ -7518,7 +11283,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Rome",
-   "description": "Fin octobre 1922, les chemises noires fascistes menacent de marcher sur Rome ; le roi Victor-Emmanuel III appelle Mussolini à la tête du gouvernement."
+   "description": "Fin octobre 1922, les chemises noires fascistes menacent de marcher sur Rome ; le roi Victor-Emmanuel III appelle Mussolini à la tête du gouvernement.",
+   "majeur": true
   },
   {
    "id": "marche-du-sel",
@@ -7527,7 +11293,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Dandi (Inde)",
-   "description": "Gandhi conduit une marche de près de 400 km jusqu'à la mer pour produire du sel en violation du monopole britannique : un sommet de la désobéissance civile non violente."
+   "description": "Gandhi conduit une marche de près de 400 km jusqu'à la mer pour produire du sel en violation du monopole britannique : un sommet de la désobéissance civile non violente.",
+   "majeur": true
   },
   {
    "id": "hitler-chancelier",
@@ -7536,7 +11303,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Berlin",
-   "description": "Nommé chancelier le 30 janvier 1933, Hitler détruit la démocratie de Weimar en quelques mois : pleins pouvoirs, interdiction des partis et des syndicats, premiers camps de concentration."
+   "description": "Nommé chancelier le 30 janvier 1933, Hitler détruit la démocratie de Weimar en quelques mois : pleins pouvoirs, interdiction des partis et des syndicats, premiers camps de concentration.",
+   "majeur": true
   },
   {
    "id": "front-populaire",
@@ -7554,7 +11322,8 @@
    "fin": 1939,
    "domaine": "politique",
    "lieu": "Espagne",
-   "description": "Le soulèvement du général Franco contre la République déclenche une guerre civile ; anarchistes de la CNT et communistes s'affrontent aussi dans le camp républicain, vaincu en 1939."
+   "description": "Le soulèvement du général Franco contre la République déclenche une guerre civile ; anarchistes de la CNT et communistes s'affrontent aussi dans le camp républicain, vaincu en 1939.",
+   "majeur": true
   },
   {
    "id": "appel-18-juin",
@@ -7572,7 +11341,8 @@
    "fin": 1945,
    "domaine": "politique",
    "lieu": "Pologne, Allemagne",
-   "description": "Génocide d'environ six millions de Juifs d'Europe par l'Allemagne nazie et ses complices, par des fusillades de masse puis dans des centres de mise à mort comme Auschwitz-Birkenau. Les Tsiganes sont aussi victimes d'un génocide."
+   "description": "Génocide d'environ six millions de Juifs d'Europe par l'Allemagne nazie et ses complices, par des fusillades de masse puis dans des centres de mise à mort comme Auschwitz-Birkenau. Les Tsiganes sont aussi victimes d'un génocide.",
+   "majeur": true
   },
   {
    "id": "vote-femmes-france",
@@ -7599,7 +11369,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "New Delhi",
-   "description": "La domination britannique prend fin le 15 août 1947 ; la partition entre l'Inde et le Pakistan s'accompagne de violences et de déplacements massifs."
+   "description": "La domination britannique prend fin le 15 août 1947 ; la partition entre l'Inde et le Pakistan s'accompagne de violences et de déplacements massifs.",
+   "majeur": true
   },
   {
    "id": "declaration-universelle",
@@ -7617,7 +11388,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Pékin",
-   "description": "Vainqueur de la guerre civile, Mao Zedong proclame la République populaire le 1ᵉʳ octobre 1949 ; le Parti communiste gouverne depuis sans partage."
+   "description": "Vainqueur de la guerre civile, Mao Zedong proclame la République populaire le 1ᵉʳ octobre 1949 ; le Parti communiste gouverne depuis sans partage.",
+   "majeur": true
   },
   {
    "id": "declaration-schuman",
@@ -7635,7 +11407,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Bandung",
-   "description": "29 pays d'Asie et d'Afrique condamnent le colonialisme et refusent de choisir entre les deux blocs : la naissance politique du tiers-monde."
+   "description": "29 pays d'Asie et d'Afrique condamnent le colonialisme et refusent de choisir entre les deux blocs : la naissance politique du tiers-monde.",
+   "majeur": true
   },
   {
    "id": "boycott-montgomery",
@@ -7680,7 +11453,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "La Havane (Cuba)",
-   "description": "Les guérilleros de Fidel Castro et de Che Guevara renversent la dictature de Batista ; le nouveau régime s'aligne bientôt sur l'URSS."
+   "description": "Les guérilleros de Fidel Castro et de Che Guevara renversent la dictature de Batista ; le nouveau régime s'aligne bientôt sur l'URSS.",
+   "majeur": true
   },
   {
    "id": "independance-algerie",
@@ -7689,7 +11463,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Alger",
-   "description": "Après près de huit ans de guerre, les accords d'Évian et un référendum d'autodétermination conduisent à l'indépendance de l'Algérie, le 5 juillet 1962."
+   "description": "Après près de huit ans de guerre, les accords d'Évian et un référendum d'autodétermination conduisent à l'indépendance de l'Algérie, le 5 juillet 1962.",
+   "majeur": true
   },
   {
    "id": "marche-sur-washington",
@@ -7698,7 +11473,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Washington",
-   "description": "250 000 personnes manifestent pour l'emploi et la liberté ; Martin Luther King y prononce son discours « I Have a Dream ». Le Civil Rights Act (1964) et le Voting Rights Act (1965) suivent."
+   "description": "250 000 personnes manifestent pour l'emploi et la liberté ; Martin Luther King y prononce son discours « I Have a Dream ». Le Civil Rights Act (1964) et le Voting Rights Act (1965) suivent.",
+   "majeur": true
   },
   {
    "id": "revolution-culturelle",
@@ -7707,7 +11483,8 @@
    "fin": 1976,
    "domaine": "politique",
    "lieu": "Pékin",
-   "description": "Mao mobilise la jeunesse, les gardes rouges, contre les cadres du parti accusés de révisionnisme ; persécutions et violences font des centaines de milliers, peut-être des millions, de victimes."
+   "description": "Mao mobilise la jeunesse, les gardes rouges, contre les cadres du parti accusés de révisionnisme ; persécutions et violences font des centaines de milliers, peut-être des millions, de victimes.",
+   "majeur": true
   },
   {
    "id": "mai-68",
@@ -7716,7 +11493,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Paris",
-   "description": "Révolte étudiante puis grève générale de millions de salariés ; elle inspire la nouvelle gauche, le féminisme et l'écologie, mais les gaullistes remportent les élections de juin."
+   "description": "Révolte étudiante puis grève générale de millions de salariés ; elle inspire la nouvelle gauche, le féminisme et l'écologie, mais les gaullistes remportent les élections de juin.",
+   "majeur": true
   },
   {
    "id": "fondation-front-national",

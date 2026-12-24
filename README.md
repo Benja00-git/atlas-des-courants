@@ -13,6 +13,7 @@ L'atlas contient aujourd'hui 393 courants, 1 106 personnes, 1 190 œuvres et 221
 - **Graphe** : voir qui a influencé qui, entre courants ou entre personnes.
 - **Carte** : retrouver les courants à leur lieu de naissance, avec les frontières de l'époque, de 10 000 av. J.-C. à aujourd'hui.
 - **Fiches** : lire l'essentiel sur un courant, une personne, une œuvre ou un événement ; savoir ce qui est débattu à propos d'un courant et où le vérifier, dans quelle civilisation il est né, pourquoi deux courants sont liés, et où voir les œuvres d'art.
+- **Ligne du temps d'une personne** : en choisissant quelqu'un, voir sur un même axe ceux qui l'ont influencé, ses courants, les moments de sa vie, ses œuvres, les événements de son époque et ceux qu'il a influencés. « Voir en grand » l'ouvre en pleine page, et chaque personne y mène à sa propre ligne.
 - **Recherche** : trouver une fiche par son nom, un autre de ses noms (« Poquelin »), son auteur, une date ou un mot de son texte, même avec une faute de frappe.
 - **Parcours** : cocher ce qu'on a lu, vu ou écouté, garder ses notes et sa liste « À approfondir ».
 
@@ -23,6 +24,8 @@ Le suivi de lecture est gardé dans le navigateur de chaque visiteur. Pour le re
 Les fiches ont été rédigées avec Claude, l'assistant d'Anthropic, et n'ont pas été vérifiées une à une. Les dates de début et de fin d'un courant sont des repères, souvent discutés. Mieux vaut vérifier avant de citer.
 
 Chaque courant dit ce qui est débattu à son sujet et donne au moins une source. Les encyclopédies citées ont été consultées en ligne en décembre 2026, parfois dans leur seule partie gratuite. L'existence des livres et des articles a été confirmée par un catalogue, un éditeur, un compte rendu ou une bibliographie, mais ils n'ont pas été relus : leur lien mène souvent à une notice ou à une critique. Ces sources n'ont pas servi à contrôler chaque date des fiches.
+
+Les moments de la vie des personnes ont été écrits avec Claude, puis leurs dates comparées par un script à Wikipédia, Wikidata, Larousse et la Stanford Encyclopedia of Philosophy. Quatre dates sur cinq y ont été retrouvées. Les autres ont été relues une à une, sans qu'une de ces sources les confirme : des erreurs ont pu passer.
 
 ## Ouvrir l'atlas sur son ordinateur
 

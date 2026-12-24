@@ -4519,7 +4519,13 @@
    "resume": "Tenu pour le premier philosophe : il voit dans l’eau le principe de toute chose.",
    "naissanceApprox": true,
    "mortApprox": true,
-   "wiki": "Thalès"
+   "wiki": "Thalès",
+   "moments": [
+    {
+     "debut": -585,
+     "texte": "Annonce une éclipse de Soleil, selon Hérodote"
+    }
+   ]
   },
   {
    "id": "anaximandre",
@@ -4563,7 +4569,14 @@
    "resume": "Dans un poème, il oppose la voie de l’être, un et immobile, à l’opinion des mortels.",
    "naissanceApprox": true,
    "mortApprox": true,
-   "wiki": "Parménide"
+   "wiki": "Parménide",
+   "moments": [
+    {
+     "debut": -450,
+     "approx": true,
+     "texte": "Rencontre à Athènes le jeune Socrate, selon Platon"
+    }
+   ]
   },
   {
    "id": "empedocle",
@@ -4593,7 +4606,14 @@
    ],
    "resume": "Mathématicien et sage de Samos, fondateur d’une communauté à Crotone.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": -530,
+     "approx": true,
+     "texte": "Quitte Samos et fonde sa communauté à Crotone"
+    }
+   ]
   },
   {
    "id": "democrite",
@@ -4619,7 +4639,14 @@
    ],
    "resume": "Le plus célèbre des sophistes : « l’homme est la mesure de toutes choses ».",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": -444,
+     "approx": true,
+     "texte": "Rédige les lois de la colonie de Thourioi"
+    }
+   ]
   },
   {
    "id": "gorgias",
@@ -4632,7 +4659,13 @@
    ],
    "resume": "Maître de rhétorique venu de Sicile, auteur d’un traité du non-être.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "moments": [
+    {
+     "debut": -427,
+     "texte": "Envoyé en ambassade à Athènes, où son éloquence fait sensation"
+    }
+   ]
   },
   {
    "id": "socrate",
@@ -4644,7 +4677,26 @@
     "socratisme"
    ],
    "resume": "Philosophe athénien qui n’a rien écrit ; condamné à boire la ciguë pour impiété et corruption de la jeunesse.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": -432,
+     "texte": "Combat à Potidée, où il sauve Alcibiade"
+    },
+    {
+     "debut": -423,
+     "texte": "Aristophane se moque de lui dans Les Nuées"
+    },
+    {
+     "debut": -406,
+     "texte": "Refuse de juger illégalement les généraux des Arginuses"
+    },
+    {
+     "debut": -399,
+     "texte": "Condamné à mort, boit la ciguë",
+     "evenement": "mort-de-socrate"
+    }
+   ]
   },
   {
    "id": "xenophon",
@@ -4661,6 +4713,16 @@
    "mortApprox": true,
    "influences": [
     "socrate"
+   ],
+   "moments": [
+    {
+     "debut": -401,
+     "texte": "S’engage dans l’expédition des Dix Mille, en Perse"
+    },
+    {
+     "debut": -394,
+     "texte": "Combat aux côtés de Sparte à Coronée, puis est banni d’Athènes"
+    }
    ]
   },
   {
@@ -4681,6 +4743,35 @@
     "pythagore",
     "parmenide",
     "heraclite"
+   ],
+   "moments": [
+    {
+     "debut": -407,
+     "approx": true,
+     "texte": "Rencontre Socrate"
+    },
+    {
+     "debut": -399,
+     "texte": "Son maître est condamné à mort",
+     "evenement": "mort-de-socrate"
+    },
+    {
+     "debut": -388,
+     "texte": "Premier voyage en Sicile, à la cour de Denys"
+    },
+    {
+     "debut": -387,
+     "texte": "Fonde l’Académie",
+     "evenement": "fondation-academie"
+    },
+    {
+     "debut": -367,
+     "texte": "Retourne à Syracuse conseiller Denys le Jeune"
+    },
+    {
+     "debut": -361,
+     "texte": "Troisième et dernier voyage en Sicile"
+    }
    ]
   },
   {
@@ -4697,6 +4788,29 @@
    "resume": "Élève de Platon et précepteur d’Alexandre ; logique, physique, biologie, morale, politique, poétique.",
    "influences": [
     "platon"
+   ],
+   "moments": [
+    {
+     "debut": -367,
+     "texte": "Entre à l’Académie de Platon, à Athènes"
+    },
+    {
+     "debut": -347,
+     "texte": "Quitte Athènes à la mort de Platon"
+    },
+    {
+     "debut": -343,
+     "texte": "Précepteur du jeune Alexandre"
+    },
+    {
+     "debut": -335,
+     "texte": "Fonde le Lycée",
+     "evenement": "fondation-lycee"
+    },
+    {
+     "debut": -323,
+     "texte": "Accusé d’impiété, quitte Athènes"
+    }
    ]
   },
   {
@@ -4713,6 +4827,12 @@
    "mortApprox": true,
    "influences": [
     "aristote"
+   ],
+   "moments": [
+    {
+     "debut": -322,
+     "texte": "Succède à Aristote à la tête du Lycée"
+    }
    ]
   },
   {
@@ -4729,6 +4849,13 @@
    "mortApprox": true,
    "influences": [
     "antisthene"
+   ],
+   "moments": [
+    {
+     "debut": -336,
+     "approx": true,
+     "texte": "Rencontre Alexandre à Corinthe, selon la légende"
+    }
    ]
   },
   {
@@ -4746,6 +4873,13 @@
    "mortApprox": true,
    "influences": [
     "socrate"
+   ],
+   "moments": [
+    {
+     "debut": -399,
+     "approx": true,
+     "texte": "Ouvre son école au Cynosarges après la mort de Socrate"
+    }
    ]
   },
   {
@@ -4760,6 +4894,20 @@
    "resume": "Fondateur du Jardin : la philosophie comme remède aux craintes humaines.",
    "influences": [
     "democrite"
+   ],
+   "moments": [
+    {
+     "debut": -323,
+     "texte": "Vient à Athènes pour son service militaire"
+    },
+    {
+     "debut": -311,
+     "texte": "Ouvre une école à Mytilène, puis à Lampsaque"
+    },
+    {
+     "debut": -306,
+     "texte": "Achète à Athènes un jardin où s’installe son école"
+    }
    ]
   },
   {
@@ -4792,6 +4940,18 @@
    "mortApprox": true,
    "influences": [
     "diogene"
+   ],
+   "moments": [
+    {
+     "debut": -312,
+     "approx": true,
+     "texte": "S’installe à Athènes, après un naufrage selon la tradition"
+    },
+    {
+     "debut": -301,
+     "approx": true,
+     "texte": "Commence à enseigner sous le Portique"
+    }
    ]
   },
   {
@@ -4808,6 +4968,14 @@
    "mortApprox": true,
    "influences": [
     "zenon-de-kition"
+   ],
+   "wiki": "Chrysippe de Soles",
+   "moments": [
+    {
+     "debut": -232,
+     "approx": true,
+     "texte": "Prend la tête de l’école stoïcienne"
+    }
    ]
   },
   {
@@ -4825,7 +4993,29 @@
    "influences": [
     "chrysippe"
    ],
-   "wiki": "Sénèque"
+   "wiki": "Sénèque",
+   "moments": [
+    {
+     "debut": 41,
+     "texte": "Exilé en Corse"
+    },
+    {
+     "debut": 49,
+     "texte": "Rappelé à Rome pour instruire le jeune Néron"
+    },
+    {
+     "debut": 54,
+     "texte": "Conseille Néron, devenu empereur"
+    },
+    {
+     "debut": 62,
+     "texte": "Se retire de la vie publique"
+    },
+    {
+     "debut": 65,
+     "texte": "Néron le contraint au suicide"
+    }
+   ]
   },
   {
    "id": "epictete",
@@ -4841,6 +5031,13 @@
    "mortApprox": true,
    "influences": [
     "seneque"
+   ],
+   "moments": [
+    {
+     "debut": 93,
+     "approx": true,
+     "texte": "Chassé de Rome avec les philosophes, ouvre une école à Nicopolis"
+    }
    ]
   },
   {
@@ -4857,6 +5054,28 @@
    "influences": [
     "epictete",
     "hadrien"
+   ],
+   "moments": [
+    {
+     "debut": 138,
+     "texte": "Adopté par le futur empereur Antonin"
+    },
+    {
+     "debut": 145,
+     "texte": "Épouse Faustine"
+    },
+    {
+     "debut": 161,
+     "texte": "Devient empereur avec Lucius Verus"
+    },
+    {
+     "debut": 168,
+     "texte": "Part combattre les Germains sur le Danube"
+    },
+    {
+     "debut": 176,
+     "texte": "Crée à Athènes des chaires de philosophie"
+    }
    ]
   },
   {
@@ -4875,7 +5094,34 @@
     "platon",
     "chrysippe"
    ],
-   "wiki": "Cicéron"
+   "wiki": "Cicéron",
+   "moments": [
+    {
+     "debut": -79,
+     "fin": -77,
+     "texte": "Étudie la philosophie et la rhétorique en Grèce"
+    },
+    {
+     "debut": -70,
+     "texte": "Fait condamner Verrès, gouverneur corrompu de Sicile"
+    },
+    {
+     "debut": -63,
+     "texte": "Consul, déjoue la conjuration de Catilina"
+    },
+    {
+     "debut": -58,
+     "texte": "Exilé pendant dix-huit mois"
+    },
+    {
+     "debut": -51,
+     "texte": "Gouverneur de Cilicie"
+    },
+    {
+     "debut": -43,
+     "texte": "Assassiné sur ordre de Marc Antoine"
+    }
+   ]
   },
   {
    "id": "pyrrhon",
@@ -4892,7 +5138,15 @@
    "influences": [
     "democrite"
    ],
-   "wiki": "Pyrrhon"
+   "wiki": "Pyrrhon",
+   "moments": [
+    {
+     "debut": -326,
+     "approx": true,
+     "texte": "Suit Alexandre jusqu’en Inde, où il rencontre des sages",
+     "evenement": "conquetes-alexandre"
+    }
+   ]
   },
   {
    "id": "sextus-empiricus",
@@ -4923,6 +5177,25 @@
    "naissanceApprox": true,
    "influences": [
     "platon"
+   ],
+   "moments": [
+    {
+     "debut": 232,
+     "texte": "Devient l’élève d’Ammonios Saccas"
+    },
+    {
+     "debut": 243,
+     "texte": "Suit l’empereur Gordien III dans sa guerre contre les Perses"
+    },
+    {
+     "debut": 245,
+     "approx": true,
+     "texte": "Ouvre une école à Rome"
+    },
+    {
+     "debut": 263,
+     "texte": "Porphyre devient son disciple"
+    }
    ]
   },
   {
@@ -4940,7 +5213,22 @@
    "influences": [
     "plotin"
    ],
-   "wiki": "Porphyre de Tyr"
+   "wiki": "Porphyre de Tyr",
+   "moments": [
+    {
+     "debut": 263,
+     "texte": "Rejoint Plotin à Rome"
+    },
+    {
+     "debut": 268,
+     "texte": "Se retire en Sicile"
+    },
+    {
+     "debut": 301,
+     "approx": true,
+     "texte": "Publie les écrits de Plotin, les Ennéades"
+    }
+   ]
   },
   {
    "id": "hypatie",
@@ -4956,6 +5244,12 @@
    "naissanceApprox": true,
    "influences": [
     "plotin"
+   ],
+   "moments": [
+    {
+     "debut": 415,
+     "texte": "Assassinée par une foule de chrétiens"
+    }
    ]
   },
   {
@@ -4971,6 +5265,17 @@
    "influences": [
     "plotin",
     "porphyre"
+   ],
+   "moments": [
+    {
+     "debut": 430,
+     "approx": true,
+     "texte": "Arrive à Athènes"
+    },
+    {
+     "debut": 437,
+     "texte": "Prend la tête de l’école platonicienne"
+    }
    ]
   },
   {
@@ -4986,7 +5291,14 @@
    "resume": "Prince devenu ascète puis « Éveillé » ; ses dates exactes sont discutées.",
    "naissanceApprox": true,
    "mortApprox": true,
-   "wiki": "Bouddha (fondateur)"
+   "wiki": "Siddhartha Gautama",
+   "moments": [
+    {
+     "debut": -445,
+     "approx": true,
+     "texte": "Atteint l’Éveil, puis prêche pour la première fois"
+    }
+   ]
   },
   {
    "id": "mahavira",
@@ -5131,8 +5443,7 @@
    "mortApprox": true,
    "influences": [
     "ramanuja"
-   ],
-   "wiki": "Madhvacharya"
+   ]
   },
   {
    "id": "gangesha",
@@ -5145,8 +5456,7 @@
    ],
    "resume": "Logicien de Mithila, fondateur du Navya-Nyāya.",
    "naissanceApprox": true,
-   "mortApprox": true,
-   "wiki": "Gangesha"
+   "mortApprox": true
   },
   {
    "id": "ram-mohan-roy",
@@ -5161,6 +5471,20 @@
    "naissanceApprox": true,
    "influences": [
     "shankara"
+   ],
+   "moments": [
+    {
+     "debut": 1828,
+     "texte": "Fonde le Brahmo Samaj"
+    },
+    {
+     "debut": 1829,
+     "texte": "Obtient l’interdiction de brûler les veuves"
+    },
+    {
+     "debut": 1831,
+     "texte": "Voyage en Angleterre"
+    }
    ]
   },
   {
@@ -5177,7 +5501,22 @@
     "shankara",
     "ram-mohan-roy"
    ],
-   "wiki": "Vivekananda"
+   "wiki": "Vivekananda",
+   "moments": [
+    {
+     "debut": 1881,
+     "texte": "Rencontre son maître, Ramakrishna"
+    },
+    {
+     "debut": 1893,
+     "texte": "Se fait connaître à Chicago",
+     "evenement": "parlement-religions-chicago"
+    },
+    {
+     "debut": 1897,
+     "texte": "Fonde la Mission Ramakrishna"
+    }
+   ]
   },
   {
    "id": "sri-aurobindo",
@@ -5191,6 +5530,28 @@
    "resume": "Révolutionnaire nationaliste devenu philosophe et maître spirituel à Pondichéry.",
    "influences": [
     "vivekananda"
+   ],
+   "moments": [
+    {
+     "debut": 1879,
+     "texte": "Envoyé en Angleterre à sept ans"
+    },
+    {
+     "debut": 1893,
+     "texte": "Rentre en Inde"
+    },
+    {
+     "debut": 1908,
+     "texte": "Arrêté par les Britanniques, un an de prison"
+    },
+    {
+     "debut": 1910,
+     "texte": "Se réfugie à Pondichéry"
+    },
+    {
+     "debut": 1926,
+     "texte": "Fonde son ashram"
+    }
    ]
   },
   {
@@ -5206,6 +5567,25 @@
    "influences": [
     "shankara",
     "vivekananda"
+   ],
+   "moments": [
+    {
+     "debut": 1936,
+     "texte": "Professeur à Oxford"
+    },
+    {
+     "debut": 1949,
+     "texte": "Ambassadeur de l’Inde à Moscou"
+    },
+    {
+     "debut": 1952,
+     "texte": "Vice-président de l’Inde"
+    },
+    {
+     "debut": 1962,
+     "fin": 1967,
+     "texte": "Président de l’Inde"
+    }
    ]
   },
   {
@@ -5218,7 +5598,21 @@
     "confucianisme",
     "zhou"
    ],
-   "resume": "Maître Kong, lettré de l’État de Lu, éducateur et conseiller sans grand succès politique de son vivant."
+   "resume": "Maître Kong, lettré de l’État de Lu, éducateur et conseiller sans grand succès politique de son vivant.",
+   "moments": [
+    {
+     "debut": -501,
+     "texte": "Reçoit une charge publique dans l’État de Lu"
+    },
+    {
+     "debut": -497,
+     "texte": "Quitte Lu et cherche pendant treize ans un prince qui l’écoute"
+    },
+    {
+     "debut": -484,
+     "texte": "Rentre à Lu pour enseigner"
+    }
+   ]
   },
   {
    "id": "mencius",
@@ -5235,6 +5629,13 @@
    "mortApprox": true,
    "influences": [
     "confucius"
+   ],
+   "moments": [
+    {
+     "debut": -320,
+     "approx": true,
+     "texte": "Conseille le roi Hui de Wei"
+    }
    ]
   },
   {
@@ -5251,6 +5652,13 @@
    "mortApprox": true,
    "influences": [
     "confucius"
+   ],
+   "moments": [
+    {
+     "debut": -255,
+     "approx": true,
+     "texte": "Magistrat à Lanling, dans l’État de Chu"
+    }
    ]
   },
   {
@@ -5268,6 +5676,13 @@
    "influences": [
     "confucius",
     "mencius"
+   ],
+   "moments": [
+    {
+     "debut": -136,
+     "texte": "Son programme inspire la doctrine de l’État",
+     "evenement": "confucianisme-doctrine-etat"
+    }
    ]
   },
   {
@@ -5281,7 +5696,8 @@
    ],
    "resume": "Penseur taoïste à l’humour paradoxal : le rêve du papillon.",
    "naissanceApprox": true,
-   "mortApprox": true
+   "mortApprox": true,
+   "wiki": "Tchouang-tseu"
   },
   {
    "id": "mozi",
@@ -5307,7 +5723,21 @@
     "zhou"
    ],
    "resume": "Ministre réformateur du royaume de Qin, exécuté à la mort de son protecteur.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": -361,
+     "texte": "Gagne le royaume de Qin"
+    },
+    {
+     "debut": -356,
+     "texte": "Lance ses premières réformes"
+    },
+    {
+     "debut": -338,
+     "texte": "Exécuté à la mort du duc Xiao, son protecteur"
+    }
+   ]
   },
   {
    "id": "han-fei",
@@ -5325,7 +5755,13 @@
     "xunzi",
     "shang-yang"
    ],
-   "wiki": "Han Fei Zi"
+   "wiki": "Han Fei Zi",
+   "moments": [
+    {
+     "debut": -233,
+     "texte": "Envoyé auprès du roi de Qin, est emprisonné et contraint au suicide"
+    }
+   ]
   },
   {
    "id": "wang-bi",
@@ -5336,7 +5772,13 @@
    "courants": [
     "xuanxue"
    ],
-   "resume": "Prodige mort à vingt-trois ans, commentateur du Laozi et du Classique des mutations."
+   "resume": "Prodige mort à vingt-trois ans, commentateur du Laozi et du Classique des mutations.",
+   "moments": [
+    {
+     "debut": 249,
+     "texte": "Meurt à vingt-trois ans d’une maladie contagieuse"
+    }
+   ]
   },
   {
    "id": "guo-xiang",
@@ -5365,6 +5807,16 @@
    "resume": "Fondateur de l’école Tiantai.",
    "influences": [
     "nagarjuna"
+   ],
+   "moments": [
+    {
+     "debut": 560,
+     "texte": "Étudie auprès du maître Huisi"
+    },
+    {
+     "debut": 575,
+     "texte": "Se retire au mont Tiantai"
+    }
    ]
   },
   {
@@ -5381,6 +5833,20 @@
    "resume": "Moine pèlerin qui étudia à Nālandā et rapporta en Chine des centaines de textes.",
    "influences": [
     "vasubandhu"
+   ],
+   "moments": [
+    {
+     "debut": 629,
+     "texte": "Quitte la Chine en secret pour l’Inde"
+    },
+    {
+     "debut": 645,
+     "texte": "Rentre à Chang’an avec plus de six cents textes"
+    },
+    {
+     "debut": 646,
+     "texte": "Achève le récit de son voyage"
+    }
    ]
   },
   {
@@ -5392,7 +5858,13 @@
    "courants": [
     "bouddhisme-chinois"
    ],
-   "resume": "Maître de l’école Huayan, conseiller de l’impératrice Wu Zetian."
+   "resume": "Maître de l’école Huayan, conseiller de l’impératrice Wu Zetian.",
+   "moments": [
+    {
+     "debut": 699,
+     "texte": "Enseigne devant l’impératrice Wu Zetian"
+    }
+   ]
   },
   {
    "id": "huineng",
@@ -5403,7 +5875,18 @@
    "courants": [
     "chan-zen"
    ],
-   "resume": "Sixième patriarche du Chan, illettré selon la légende, maître de l’éveil subit."
+   "resume": "Sixième patriarche du Chan, illettré selon la légende, maître de l’éveil subit.",
+   "moments": [
+    {
+     "debut": 661,
+     "approx": true,
+     "texte": "Reçoit la succession du cinquième patriarche"
+    },
+    {
+     "debut": 676,
+     "texte": "Ordonné moine à Canton"
+    }
+   ]
   },
   {
    "id": "dogen",
@@ -5417,6 +5900,20 @@
    "resume": "Fondateur de l’école zen Sōtō au Japon, après un voyage en Chine.",
    "influences": [
     "huineng"
+   ],
+   "moments": [
+    {
+     "debut": 1223,
+     "texte": "Part étudier en Chine"
+    },
+    {
+     "debut": 1227,
+     "texte": "Rentre au Japon"
+    },
+    {
+     "debut": 1244,
+     "texte": "Fonde le temple Eihei-ji"
+    }
    ]
   },
   {
@@ -5428,7 +5925,22 @@
    "courants": [
     "neo-confucianisme"
    ],
-   "resume": "Précurseur du néo-confucianisme : le diagramme du Faîte suprême."
+   "resume": "Précurseur du néo-confucianisme : le diagramme du Faîte suprême.",
+   "moments": [
+    {
+     "debut": 1040,
+     "texte": "Commence une carrière de fonctionnaire local"
+    },
+    {
+     "debut": 1046,
+     "approx": true,
+     "texte": "Donne des leçons aux jeunes frères Cheng"
+    },
+    {
+     "debut": 1072,
+     "texte": "Quitte son dernier poste et se retire au mont Lu"
+    }
+   ]
   },
   {
    "id": "cheng-yi",
@@ -5442,6 +5954,17 @@
    "resume": "Avec son frère Cheng Hao, il fonde l’école du principe.",
    "influences": [
     "zhou-dunyi"
+   ],
+   "wiki": "Cheng Yi (philosophe)",
+   "moments": [
+    {
+     "debut": 1086,
+     "texte": "Nommé précepteur du jeune empereur"
+    },
+    {
+     "debut": 1097,
+     "texte": "Exilé, ses livres sont interdits"
+    }
    ]
   },
   {
@@ -5459,6 +5982,24 @@
     "cheng-yi",
     "zhou-dunyi",
     "mencius"
+   ],
+   "moments": [
+    {
+     "debut": 1148,
+     "texte": "Reçu aux examens impériaux"
+    },
+    {
+     "debut": 1175,
+     "texte": "Débat avec Lu Jiuyuan au temple du lac de l’Oie"
+    },
+    {
+     "debut": 1179,
+     "texte": "Restaure l’académie de la Grotte du Cerf blanc"
+    },
+    {
+     "debut": 1196,
+     "texte": "Son enseignement est interdit"
+    }
    ]
   },
   {
@@ -5474,6 +6015,24 @@
    "influences": [
     "zhu-xi",
     "mencius"
+   ],
+   "moments": [
+    {
+     "debut": 1499,
+     "texte": "Reçu aux examens impériaux"
+    },
+    {
+     "debut": 1506,
+     "texte": "Battu et exilé pour avoir défié un puissant eunuque"
+    },
+    {
+     "debut": 1508,
+     "texte": "Connaît l’illumination à Longchang : le principe est dans l’esprit"
+    },
+    {
+     "debut": 1519,
+     "texte": "Écrase la révolte du prince de Ning"
+    }
    ]
   },
   {
@@ -5489,7 +6048,17 @@
    "influences": [
     "zhu-xi"
    ],
-   "wiki": "Yi Hwang"
+   "wiki": "Yi Hwang",
+   "moments": [
+    {
+     "debut": 1534,
+     "texte": "Reçu aux examens royaux"
+    },
+    {
+     "debut": 1560,
+     "texte": "Ouvre une école à Dosan"
+    }
+   ]
   },
   {
    "id": "yi-i",
@@ -5505,7 +6074,17 @@
     "zhu-xi",
     "yi-hwang"
    ],
-   "wiki": "Yi I"
+   "wiki": "Yi I",
+   "moments": [
+    {
+     "debut": 1558,
+     "texte": "Rend visite à Yi Hwang"
+    },
+    {
+     "debut": 1564,
+     "texte": "Reçu premier aux examens royaux"
+    }
+   ]
   },
   {
    "id": "ogyu-sorai",
@@ -5519,6 +6098,16 @@
    "resume": "Confucéen japonais qui revient aux classiques anciens contre Zhu Xi.",
    "influences": [
     "zhu-xi"
+   ],
+   "moments": [
+    {
+     "debut": 1696,
+     "texte": "Entre au service d’un conseiller du shogun"
+    },
+    {
+     "debut": 1709,
+     "texte": "Ouvre son école à Edo"
+    }
    ]
   },
   {
@@ -5530,7 +6119,17 @@
    "courants": [
     "kokugaku"
    ],
-   "resume": "Médecin de Matsusaka et grand maître des études nationales."
+   "resume": "Médecin de Matsusaka et grand maître des études nationales.",
+   "moments": [
+    {
+     "debut": 1752,
+     "texte": "Étudie la médecine à Kyoto"
+    },
+    {
+     "debut": 1763,
+     "texte": "Rencontre son maître, Kamo no Mabuchi"
+    }
+   ]
   },
   {
    "id": "nishida-kitaro",
@@ -5544,6 +6143,16 @@
    "resume": "Fondateur de l’école de Kyoto.",
    "influences": [
     "dogen"
+   ],
+   "moments": [
+    {
+     "debut": 1910,
+     "texte": "Enseigne à l’université de Kyoto"
+    },
+    {
+     "debut": 1928,
+     "texte": "Prend sa retraite à Kyoto"
+    }
    ]
   },
   {
@@ -5558,6 +6167,20 @@
    "resume": "Successeur de Nishida, auteur d’une « philosophie de la repentance ».",
    "influences": [
     "nishida-kitaro"
+   ],
+   "moments": [
+    {
+     "debut": 1922,
+     "texte": "Part étudier en Allemagne, où il rencontre Husserl et Heidegger"
+    },
+    {
+     "debut": 1927,
+     "texte": "Professeur à Kyoto"
+    },
+    {
+     "debut": 1946,
+     "texte": "Publie Philosophie comme métanoétique"
+    }
    ]
   },
   {
@@ -5572,6 +6195,21 @@
    "resume": "Penseur du nihilisme et de la vacuité, élève de Nishida et de Heidegger.",
    "influences": [
     "nishida-kitaro"
+   ],
+   "moments": [
+    {
+     "debut": 1937,
+     "fin": 1939,
+     "texte": "Étudie auprès de Heidegger à Fribourg"
+    },
+    {
+     "debut": 1943,
+     "texte": "Professeur à Kyoto"
+    },
+    {
+     "debut": 1947,
+     "texte": "Écarté de l’université pour quelques années"
+    }
    ]
   },
   {
@@ -5586,6 +6224,20 @@
    "resume": "Philosophe de l’éthique comme « entre-deux » des personnes et du milieu.",
    "influences": [
     "nishida-kitaro"
+   ],
+   "moments": [
+    {
+     "debut": 1927,
+     "texte": "Part étudier en Allemagne"
+    },
+    {
+     "debut": 1934,
+     "texte": "Professeur à Tokyo"
+    },
+    {
+     "debut": 1935,
+     "texte": "Publie Fûdo, sur le milieu humain"
+    }
    ]
   },
   {
@@ -5600,6 +6252,20 @@
    "resume": "Penseur et réformateur rural, défenseur de la culture chinoise.",
    "influences": [
     "wang-yangming"
+   ],
+   "moments": [
+    {
+     "debut": 1917,
+     "texte": "Enseigne à l’université de Pékin"
+    },
+    {
+     "debut": 1931,
+     "texte": "Fonde un institut de reconstruction rurale dans le Shandong"
+    },
+    {
+     "debut": 1953,
+     "texte": "Critique en public la politique de Mao envers les paysans"
+    }
    ]
   },
   {
@@ -5614,6 +6280,16 @@
    "resume": "Philosophe de Hong Kong et Taïwan, traducteur et critique de Kant.",
    "influences": [
     "wang-yangming"
+   ],
+   "moments": [
+    {
+     "debut": 1949,
+     "texte": "Quitte la Chine continentale pour Taïwan"
+    },
+    {
+     "debut": 1958,
+     "texte": "Cosigne un manifeste pour la culture chinoise"
+    }
    ]
   },
   {
@@ -5630,6 +6306,22 @@
    "mortApprox": true,
    "influences": [
     "platon"
+   ],
+   "moments": [
+    {
+     "debut": 203,
+     "approx": true,
+     "texte": "Dirige à Alexandrie l’école des catéchumènes"
+    },
+    {
+     "debut": 232,
+     "approx": true,
+     "texte": "S’installe à Césarée, en Palestine"
+    },
+    {
+     "debut": 250,
+     "texte": "Arrêté et torturé pendant la persécution de Dèce"
+    }
    ]
   },
   {
@@ -5648,7 +6340,38 @@
     "ciceron",
     "platon"
    ],
-   "wiki": "Augustin d'Hippone"
+   "wiki": "Augustin d'Hippone",
+   "moments": [
+    {
+     "debut": 371,
+     "texte": "Part étudier à Carthage"
+    },
+    {
+     "debut": 384,
+     "texte": "Professeur de rhétorique à Milan"
+    },
+    {
+     "debut": 386,
+     "texte": "Se convertit au christianisme"
+    },
+    {
+     "debut": 387,
+     "texte": "Baptisé par Ambroise de Milan"
+    },
+    {
+     "debut": 395,
+     "texte": "Évêque d’Hippone"
+    },
+    {
+     "debut": 410,
+     "texte": "Le sac de Rome lui inspire La Cité de Dieu",
+     "evenement": "sac-de-rome-410"
+    },
+    {
+     "debut": 430,
+     "texte": "Meurt dans Hippone assiégée par les Vandales"
+    }
+   ]
   },
   {
    "id": "boece",
@@ -5665,6 +6388,20 @@
     "augustin",
     "aristote",
     "platon"
+   ],
+   "moments": [
+    {
+     "debut": 510,
+     "texte": "Consul"
+    },
+    {
+     "debut": 522,
+     "texte": "Maître des offices du roi Théodoric"
+    },
+    {
+     "debut": 524,
+     "texte": "Exécuté pour trahison"
+    }
    ]
   },
   {
@@ -5682,6 +6419,17 @@
    "mortApprox": true,
    "influences": [
     "augustin"
+   ],
+   "moments": [
+    {
+     "debut": 851,
+     "texte": "Intervient dans la querelle de la prédestination"
+    },
+    {
+     "debut": 860,
+     "approx": true,
+     "texte": "Traduit en latin les écrits du pseudo-Denys"
+    }
    ]
   },
   {
@@ -5699,6 +6447,12 @@
    "influences": [
     "aristote",
     "plotin"
+   ],
+   "moments": [
+    {
+     "debut": 848,
+     "texte": "Tombe en disgrâce ; sa bibliothèque est confisquée un temps"
+    }
    ]
   },
   {
@@ -5716,6 +6470,13 @@
     "aristote",
     "platon",
     "al-kindi"
+   ],
+   "wiki": "Al-Fârâbî",
+   "moments": [
+    {
+     "debut": 942,
+     "texte": "Quitte Bagdad pour la Syrie"
+    }
    ]
   },
   {
@@ -5732,7 +6493,24 @@
     "al-farabi",
     "aristote"
    ],
-   "wiki": "Avicenne"
+   "wiki": "Avicenne",
+   "moments": [
+    {
+     "debut": 997,
+     "approx": true,
+     "texte": "Guérit le sultan de Boukhara, qui lui ouvre sa bibliothèque"
+    },
+    {
+     "debut": 1014,
+     "approx": true,
+     "texte": "Vizir de l’émir de Hamadan"
+    },
+    {
+     "debut": 1023,
+     "approx": true,
+     "texte": "S’installe à Ispahan"
+    }
+   ]
   },
   {
    "id": "al-ghazali",
@@ -5747,6 +6525,21 @@
    "resume": "Théologien qui réfute les philosophes, puis se tourne vers la mystique soufie.",
    "influences": [
     "avicenne"
+   ],
+   "wiki": "Al-Ghazali",
+   "moments": [
+    {
+     "debut": 1091,
+     "texte": "Professeur à la Nizamiyya de Bagdad"
+    },
+    {
+     "debut": 1095,
+     "texte": "Traverse une crise, quitte sa chaire et part en pèlerin"
+    },
+    {
+     "debut": 1106,
+     "texte": "Reprend l’enseignement à Nichapur"
+    }
    ]
   },
   {
@@ -5763,7 +6556,17 @@
    "influences": [
     "avicenne"
    ],
-   "wiki": "Ibn Tufayl"
+   "wiki": "Ibn Tufayl",
+   "moments": [
+    {
+     "debut": 1163,
+     "texte": "Médecin du calife almohade"
+    },
+    {
+     "debut": 1169,
+     "texte": "Présente Averroès au calife"
+    }
+   ]
   },
   {
    "id": "averroes",
@@ -5781,7 +6584,25 @@
     "ibn-tufayl",
     "al-farabi"
    ],
-   "wiki": "Averroès"
+   "wiki": "Averroès",
+   "moments": [
+    {
+     "debut": 1169,
+     "texte": "Présenté au calife ; nommé juge à Séville"
+    },
+    {
+     "debut": 1171,
+     "texte": "Juge à Cordoue"
+    },
+    {
+     "debut": 1182,
+     "texte": "Médecin du calife à Marrakech"
+    },
+    {
+     "debut": 1195,
+     "texte": "Exilé, ses livres sont brûlés"
+    }
+   ]
   },
   {
    "id": "al-ashari",
@@ -5793,7 +6614,14 @@
     "kalam"
    ],
    "resume": "Ancien mutazilite, fondateur de la théologie sunnite ash’arite.",
-   "wiki": "Abu al-Hasan al-Ash'ari"
+   "wiki": "Abou Hassan al-Achari",
+   "moments": [
+    {
+     "debut": 912,
+     "approx": true,
+     "texte": "Rompt en public avec les mutazilites"
+    }
+   ]
   },
   {
    "id": "sohrawardi",
@@ -5809,7 +6637,17 @@
     "avicenne",
     "platon"
    ],
-   "wiki": "Sohrawardi"
+   "wiki": "Sohrawardi",
+   "moments": [
+    {
+     "debut": 1183,
+     "texte": "S’installe à Alep"
+    },
+    {
+     "debut": 1191,
+     "texte": "Exécuté sur ordre de Saladin"
+    }
+   ]
   },
   {
    "id": "ibn-arabi",
@@ -5821,7 +6659,26 @@
     "ishraq"
    ],
    "resume": "Mystique andalou, maître de la doctrine de l’unicité de l’être.",
-   "wiki": "Ibn Arabi"
+   "wiki": "Ibn Arabi",
+   "moments": [
+    {
+     "debut": 1180,
+     "approx": true,
+     "texte": "Rencontre Averroès, encore adolescent"
+    },
+    {
+     "debut": 1200,
+     "texte": "Quitte l’Andalousie pour l’Orient"
+    },
+    {
+     "debut": 1202,
+     "texte": "Commence à La Mecque Les Illuminations mecquoises"
+    },
+    {
+     "debut": 1223,
+     "texte": "S’installe à Damas"
+    }
+   ]
   },
   {
    "id": "mulla-sadra",
@@ -5839,7 +6696,24 @@
     "sohrawardi",
     "ibn-arabi"
    ],
-   "wiki": "Mulla Sadra"
+   "wiki": "Molla Sadra Chirazi",
+   "moments": [
+    {
+     "debut": 1591,
+     "approx": true,
+     "texte": "Part étudier à Qazvin, puis à Ispahan"
+    },
+    {
+     "debut": 1601,
+     "approx": true,
+     "texte": "Rentre à Chiraz, où son enseignement est mal reçu"
+    },
+    {
+     "debut": 1630,
+     "approx": true,
+     "texte": "Revient enseigner à Chiraz, à la demande du gouverneur"
+    }
+   ]
   },
   {
    "id": "saadia-gaon",
@@ -5853,6 +6727,20 @@
    "resume": "Chef de l’académie talmudique de Soura, en Irak, et premier philosophe juif médiéval.",
    "influences": [
     "al-kindi"
+   ],
+   "moments": [
+    {
+     "debut": 922,
+     "texte": "S’impose dans une querelle sur le calendrier juif"
+    },
+    {
+     "debut": 928,
+     "texte": "Prend la tête de l’académie de Soura"
+    },
+    {
+     "debut": 930,
+     "texte": "Destitué après un conflit avec l’exilarque"
+    }
    ]
   },
   {
@@ -5867,7 +6755,13 @@
    "resume": "Poète et philosophe néoplatonicien de Malaga, connu des Latins sous le nom d’Avicebron.",
    "naissanceApprox": true,
    "mortApprox": true,
-   "wiki": "Salomon ibn Gabirol"
+   "wiki": "Salomon ibn Gabirol",
+   "moments": [
+    {
+     "debut": 1045,
+     "texte": "Quitte Saragosse"
+    }
+   ]
   },
   {
    "id": "juda-halevi",
@@ -5879,7 +6773,13 @@
     "philosophie-juive-medievale"
    ],
    "resume": "Poète andalou, auteur du Kuzari.",
-   "naissanceApprox": true
+   "naissanceApprox": true,
+   "moments": [
+    {
+     "debut": 1140,
+     "texte": "Quitte l’Espagne pour l’Égypte et la Terre sainte"
+    }
+   ]
   },
   {
    "id": "maimonide",
@@ -5895,6 +6795,29 @@
     "aristote",
     "al-farabi",
     "avicenne"
+   ],
+   "moments": [
+    {
+     "debut": 1148,
+     "texte": "Fuit Cordoue, prise par les Almohades"
+    },
+    {
+     "debut": 1160,
+     "approx": true,
+     "texte": "S’installe à Fès"
+    },
+    {
+     "debut": 1165,
+     "texte": "Gagne la Palestine, puis l’Égypte"
+    },
+    {
+     "debut": 1180,
+     "texte": "Achève le Mishné Torah, code de la loi juive"
+    },
+    {
+     "debut": 1185,
+     "texte": "Médecin du vizir de Saladin"
+    }
    ]
   },
   {
@@ -5924,6 +6847,24 @@
    "resume": "Moine du Bec puis archevêque de Cantorbéry, auteur de l’argument ontologique.",
    "influences": [
     "augustin"
+   ],
+   "moments": [
+    {
+     "debut": 1060,
+     "texte": "Entre au monastère du Bec, en Normandie"
+    },
+    {
+     "debut": 1078,
+     "texte": "Abbé du Bec"
+    },
+    {
+     "debut": 1093,
+     "texte": "Archevêque de Cantorbéry"
+    },
+    {
+     "debut": 1097,
+     "texte": "Premier exil, après un conflit avec le roi"
+    }
    ]
   },
   {
@@ -5939,7 +6880,30 @@
    "influences": [
     "boece"
    ],
-   "wiki": "Pierre Abélard"
+   "wiki": "Pierre Abélard",
+   "moments": [
+    {
+     "debut": 1115,
+     "approx": true,
+     "texte": "Tombe amoureux d’Héloïse, son élève"
+    },
+    {
+     "debut": 1117,
+     "texte": "Mutilé sur ordre de l’oncle d’Héloïse, entre à Saint-Denis"
+    },
+    {
+     "debut": 1121,
+     "texte": "Un concile fait brûler son livre à Soissons"
+    },
+    {
+     "debut": 1122,
+     "texte": "Fonde le Paraclet"
+    },
+    {
+     "debut": 1140,
+     "texte": "Condamné à Sens à la demande de Bernard de Clairvaux"
+    }
+   ]
   },
   {
    "id": "pierre-lombard",
@@ -5955,6 +6919,17 @@
    "influences": [
     "augustin",
     "pierre-abelard"
+   ],
+   "moments": [
+    {
+     "debut": 1145,
+     "approx": true,
+     "texte": "Enseigne à l’école de Notre-Dame de Paris"
+    },
+    {
+     "debut": 1159,
+     "texte": "Évêque de Paris"
+    }
    ]
   },
   {
@@ -5971,6 +6946,24 @@
    "influences": [
     "aristote",
     "avicenne"
+   ],
+   "moments": [
+    {
+     "debut": 1223,
+     "texte": "Entre chez les dominicains, à Padoue"
+    },
+    {
+     "debut": 1245,
+     "texte": "Maître à Paris, où Thomas d’Aquin suit ses cours"
+    },
+    {
+     "debut": 1248,
+     "texte": "Fonde l’école dominicaine de Cologne"
+    },
+    {
+     "debut": 1260,
+     "texte": "Évêque de Ratisbonne"
+    }
    ]
   },
   {
@@ -5987,7 +6980,25 @@
    "influences": [
     "augustin"
    ],
-   "wiki": "Bonaventure de Bagnorea"
+   "wiki": "Bonaventure de Bagnorea",
+   "moments": [
+    {
+     "debut": 1243,
+     "texte": "Entre chez les franciscains"
+    },
+    {
+     "debut": 1257,
+     "texte": "Ministre général de son ordre"
+    },
+    {
+     "debut": 1273,
+     "texte": "Cardinal"
+    },
+    {
+     "debut": 1274,
+     "texte": "Meurt pendant le concile de Lyon"
+    }
+   ]
   },
   {
    "id": "thomas-d-aquin",
@@ -6009,6 +7020,32 @@
     "averroes",
     "maimonide",
     "avicenne"
+   ],
+   "moments": [
+    {
+     "debut": 1244,
+     "texte": "Entre chez les dominicains ; sa famille le retient un an"
+    },
+    {
+     "debut": 1248,
+     "texte": "Suit Albert le Grand à Cologne"
+    },
+    {
+     "debut": 1256,
+     "texte": "Maître en théologie à Paris"
+    },
+    {
+     "debut": 1269,
+     "texte": "Second enseignement à Paris, contre les averroïstes"
+    },
+    {
+     "debut": 1273,
+     "texte": "Cesse d’écrire après une expérience mystique"
+    },
+    {
+     "debut": 1274,
+     "texte": "Meurt en route vers le concile de Lyon"
+    }
    ]
   },
   {
@@ -6026,6 +7063,17 @@
    "influences": [
     "averroes",
     "aristote"
+   ],
+   "moments": [
+    {
+     "debut": 1270,
+     "texte": "L’évêque de Paris condamne treize thèses proches des siennes"
+    },
+    {
+     "debut": 1277,
+     "texte": "La grande condamnation vise son enseignement",
+     "evenement": "condamnation-1277"
+    }
    ]
   },
   {
@@ -6042,6 +7090,24 @@
    "influences": [
     "avicenne",
     "thomas-d-aquin"
+   ],
+   "moments": [
+    {
+     "debut": 1291,
+     "texte": "Ordonné prêtre"
+    },
+    {
+     "debut": 1302,
+     "texte": "Enseigne à Paris"
+    },
+    {
+     "debut": 1303,
+     "texte": "Expulsé pour avoir soutenu le pape contre Philippe le Bel"
+    },
+    {
+     "debut": 1307,
+     "texte": "Envoyé à Cologne, où il meurt l’année suivante"
+    }
    ]
   },
   {
@@ -6058,6 +7124,16 @@
    "mortApprox": true,
    "influences": [
     "duns-scot"
+   ],
+   "moments": [
+    {
+     "debut": 1324,
+     "texte": "Convoqué à Avignon, soupçonné d’hérésie"
+    },
+    {
+     "debut": 1328,
+     "texte": "S’enfuit d’Avignon et rejoint l’empereur Louis de Bavière"
+    }
    ]
   },
   {
@@ -6074,6 +7150,12 @@
    "mortApprox": true,
    "influences": [
     "guillaume-d-ockham"
+   ],
+   "moments": [
+    {
+     "debut": 1328,
+     "texte": "Recteur de l’université de Paris"
+    }
    ]
   },
   {
@@ -6091,6 +7173,24 @@
    "influences": [
     "albert-le-grand",
     "thomas-d-aquin"
+   ],
+   "moments": [
+    {
+     "debut": 1302,
+     "texte": "Maître en théologie à Paris"
+    },
+    {
+     "debut": 1303,
+     "texte": "Dirige la province dominicaine de Saxe"
+    },
+    {
+     "debut": 1313,
+     "texte": "S’installe à Strasbourg"
+    },
+    {
+     "debut": 1326,
+     "texte": "Accusé d’hérésie à Cologne, se défend jusque devant le pape"
+    }
    ]
   },
   {
@@ -6105,6 +7205,24 @@
    "resume": "Cardinal et penseur de la « docte ignorance » et de l’infini.",
    "influences": [
     "maitre-eckhart"
+   ],
+   "moments": [
+    {
+     "debut": 1432,
+     "texte": "Prend part au concile de Bâle"
+    },
+    {
+     "debut": 1437,
+     "texte": "Envoyé à Constantinople pour rapprocher les Églises"
+    },
+    {
+     "debut": 1448,
+     "texte": "Cardinal"
+    },
+    {
+     "debut": 1450,
+     "texte": "Évêque de Brixen"
+    }
    ]
   },
   {
@@ -6120,6 +7238,28 @@
    "influences": [
     "michel-de-montaigne",
     "augustin"
+   ],
+   "moments": [
+    {
+     "debut": 1642,
+     "texte": "Commence à construire une machine à calculer"
+    },
+    {
+     "debut": 1648,
+     "texte": "Fait mesurer la pression de l’air au sommet du puy de Dôme"
+    },
+    {
+     "debut": 1654,
+     "texte": "Vit une « nuit de feu » qui le convertit"
+    },
+    {
+     "debut": 1656,
+     "texte": "Défend les jansénistes contre les jésuites"
+    },
+    {
+     "debut": 1662,
+     "texte": "Lance à Paris les premiers transports en commun"
+    }
    ]
   },
   {
@@ -6134,6 +7274,25 @@
    "resume": "Le « grand Arnauld », théologien janséniste et logicien.",
    "influences": [
     "augustin"
+   ],
+   "wiki": "Antoine Arnauld (1612-1694)",
+   "moments": [
+    {
+     "debut": 1641,
+     "texte": "Ordonné prêtre ; discute les Méditations de Descartes"
+    },
+    {
+     "debut": 1643,
+     "texte": "Publie De la fréquente communion"
+    },
+    {
+     "debut": 1656,
+     "texte": "Exclu de la Sorbonne"
+    },
+    {
+     "debut": 1679,
+     "texte": "S’exile aux Pays-Bas"
+    }
    ]
   },
   {
@@ -6148,6 +7307,20 @@
    "resume": "Moraliste de Port-Royal, coauteur de la Logique.",
    "influences": [
     "antoine-arnauld"
+   ],
+   "moments": [
+    {
+     "debut": 1658,
+     "texte": "Traduit Les Provinciales en latin"
+    },
+    {
+     "debut": 1671,
+     "texte": "Commence à publier ses Essais de morale"
+    },
+    {
+     "debut": 1679,
+     "texte": "Quitte la France quelques années"
+    }
    ]
   },
   {
@@ -6159,7 +7332,30 @@
    "courants": [
     "reformisme-musulman"
    ],
-   "resume": "Agitateur et penseur panislamiste, actif de Kaboul à Istanbul en passant par Le Caire et Paris."
+   "resume": "Agitateur et penseur panislamiste, actif de Kaboul à Istanbul en passant par Le Caire et Paris.",
+   "moments": [
+    {
+     "debut": 1871,
+     "fin": 1879,
+     "texte": "Enseigne au Caire"
+    },
+    {
+     "debut": 1883,
+     "texte": "Débat avec Ernest Renan sur l’islam et la science"
+    },
+    {
+     "debut": 1884,
+     "texte": "Publie à Paris une revue avec Muhammad Abduh"
+    },
+    {
+     "debut": 1891,
+     "texte": "Expulsé d’Iran"
+    },
+    {
+     "debut": 1892,
+     "texte": "S’installe à Istanbul"
+    }
+   ]
   },
   {
    "id": "muhammad-abduh",
@@ -6174,7 +7370,26 @@
    "influences": [
     "jamal-al-din-al-afghani"
    ],
-   "wiki": "Mohamed Abduh"
+   "wiki": "Mohamed Abduh",
+   "moments": [
+    {
+     "debut": 1872,
+     "approx": true,
+     "texte": "Rencontre al-Afghani au Caire"
+    },
+    {
+     "debut": 1882,
+     "texte": "Exilé après la révolte d’Urabi"
+    },
+    {
+     "debut": 1884,
+     "texte": "Publie à Paris une revue avec al-Afghani"
+    },
+    {
+     "debut": 1899,
+     "texte": "Grand mufti d’Égypte"
+    }
+   ]
   },
   {
    "id": "muhammad-iqbal",
@@ -6190,6 +7405,24 @@
     "muhammad-abduh",
     "friedrich-nietzsche",
     "henri-bergson"
+   ],
+   "moments": [
+    {
+     "debut": 1905,
+     "texte": "Part étudier à Cambridge, puis à Munich"
+    },
+    {
+     "debut": 1915,
+     "texte": "Publie Les Secrets du moi"
+    },
+    {
+     "debut": 1922,
+     "texte": "Anobli par le roi George V"
+    },
+    {
+     "debut": 1930,
+     "texte": "Réclame à Allahabad un État pour les musulmans d’Inde"
+    }
    ]
   },
   {
@@ -6205,6 +7438,29 @@
    "influences": [
     "thomas-d-aquin",
     "henri-bergson"
+   ],
+   "moments": [
+    {
+     "debut": 1904,
+     "texte": "Épouse Raïssa Oumansoff"
+    },
+    {
+     "debut": 1906,
+     "texte": "Se convertit au catholicisme"
+    },
+    {
+     "debut": 1914,
+     "texte": "Enseigne à l’Institut catholique de Paris"
+    },
+    {
+     "debut": 1940,
+     "texte": "S’exile à New York"
+    },
+    {
+     "debut": 1945,
+     "fin": 1948,
+     "texte": "Ambassadeur de France au Vatican"
+    }
    ]
   },
   {
@@ -6219,6 +7475,29 @@
    "resume": "Historien de la philosophie médiévale.",
    "influences": [
     "thomas-d-aquin"
+   ],
+   "moments": [
+    {
+     "debut": 1916,
+     "texte": "Fait prisonnier à Verdun",
+     "evenement": "premiere-guerre-mondiale"
+    },
+    {
+     "debut": 1921,
+     "texte": "Professeur à la Sorbonne"
+    },
+    {
+     "debut": 1929,
+     "texte": "Fonde un institut d’études médiévales à Toronto"
+    },
+    {
+     "debut": 1932,
+     "texte": "Professeur au Collège de France"
+    },
+    {
+     "debut": 1946,
+     "texte": "Élu à l’Académie française"
+    }
    ]
   },
   {
@@ -6233,6 +7512,30 @@
    "resume": "Poète et essayiste socialiste puis catholique, tué au début de la Grande Guerre.",
    "influences": [
     "henri-bergson"
+   ],
+   "moments": [
+    {
+     "debut": 1894,
+     "texte": "Entre à l’École normale supérieure"
+    },
+    {
+     "debut": 1898,
+     "texte": "S’engage pour Dreyfus",
+     "evenement": "affaire-dreyfus"
+    },
+    {
+     "debut": 1900,
+     "texte": "Fonde les Cahiers de la quinzaine"
+    },
+    {
+     "debut": 1910,
+     "texte": "Publie Le Mystère de la charité de Jeanne d’Arc"
+    },
+    {
+     "debut": 1914,
+     "texte": "Tué au front",
+     "evenement": "premiere-guerre-mondiale"
+    }
    ]
   },
   {
@@ -6248,6 +7551,20 @@
    "influences": [
     "platon",
     "plotin"
+   ],
+   "moments": [
+    {
+     "debut": 1462,
+     "texte": "Cosme de Médicis lui offre une maison à Careggi pour traduire Platon"
+    },
+    {
+     "debut": 1473,
+     "texte": "Ordonné prêtre"
+    },
+    {
+     "debut": 1484,
+     "texte": "Publie la première traduction latine complète de Platon"
+    }
    ]
   },
   {
@@ -6263,7 +7580,21 @@
    "influences": [
     "marsile-ficin"
    ],
-   "wiki": "Jean Pic de la Mirandole"
+   "wiki": "Jean Pic de la Mirandole",
+   "moments": [
+    {
+     "debut": 1486,
+     "texte": "Propose de débattre à Rome de neuf cents thèses"
+    },
+    {
+     "debut": 1487,
+     "texte": "Condamné par le pape"
+    },
+    {
+     "debut": 1488,
+     "texte": "Arrêté en France, puis accueilli à Florence par Laurent de Médicis"
+    }
+   ]
   },
   {
    "id": "giordano-bruno",
@@ -6278,6 +7609,30 @@
    "influences": [
     "nicolas-de-cues",
     "marsile-ficin"
+   ],
+   "moments": [
+    {
+     "debut": 1565,
+     "texte": "Entre chez les dominicains, à Naples"
+    },
+    {
+     "debut": 1576,
+     "texte": "Accusé d’hérésie, quitte l’habit et s’enfuit"
+    },
+    {
+     "debut": 1583,
+     "fin": 1585,
+     "texte": "Séjour en Angleterre"
+    },
+    {
+     "debut": 1592,
+     "texte": "Livré à l’Inquisition à Venise"
+    },
+    {
+     "debut": 1600,
+     "texte": "Brûlé vif à Rome",
+     "evenement": "bucher-giordano-bruno"
+    }
    ]
   },
   {
@@ -6292,6 +7647,24 @@
    "resume": "Dominicain qui passa vingt-sept ans en prison, auteur de La Cité du soleil.",
    "influences": [
     "giordano-bruno"
+   ],
+   "moments": [
+    {
+     "debut": 1599,
+     "texte": "Arrêté pour complot contre l’Espagne en Calabre"
+    },
+    {
+     "debut": 1616,
+     "texte": "Écrit en prison une défense de Galilée"
+    },
+    {
+     "debut": 1626,
+     "texte": "Libéré à Naples après vingt-sept ans de prison"
+    },
+    {
+     "debut": 1634,
+     "texte": "Se réfugie en France, protégé par Richelieu"
+    }
    ]
   },
   {
@@ -6304,7 +7677,25 @@
     "empirisme"
    ],
    "resume": "Chancelier d’Angleterre et théoricien de la science expérimentale.",
-   "wiki": "Francis Bacon (philosophe)"
+   "wiki": "Francis Bacon (philosophe)",
+   "moments": [
+    {
+     "debut": 1581,
+     "texte": "Élu à la Chambre des communes"
+    },
+    {
+     "debut": 1597,
+     "texte": "Publie ses Essais"
+    },
+    {
+     "debut": 1618,
+     "texte": "Chancelier d’Angleterre"
+    },
+    {
+     "debut": 1621,
+     "texte": "Condamné pour corruption"
+    }
+   ]
   },
   {
    "id": "rene-descartes",
@@ -6318,6 +7709,36 @@
    "resume": "Mathématicien et philosophe, inventeur de la géométrie analytique, qui vécut surtout en Hollande.",
    "influences": [
     "michel-de-montaigne"
+   ],
+   "moments": [
+    {
+     "debut": 1607,
+     "texte": "Entre au collège des jésuites de La Flèche"
+    },
+    {
+     "debut": 1618,
+     "texte": "S’engage dans l’armée de Maurice de Nassau"
+    },
+    {
+     "debut": 1619,
+     "texte": "Trois songes lui révèlent sa vocation"
+    },
+    {
+     "debut": 1629,
+     "texte": "S’installe en Hollande"
+    },
+    {
+     "debut": 1633,
+     "texte": "Renonce à publier Le Monde après la condamnation de Galilée"
+    },
+    {
+     "debut": 1643,
+     "texte": "Commence à correspondre avec Élisabeth de Bohême"
+    },
+    {
+     "debut": 1649,
+     "texte": "Part à Stockholm auprès de la reine Christine"
+    }
    ]
   },
   {
@@ -6334,6 +7755,32 @@
     "rene-descartes",
     "maimonide",
     "thomas-hobbes"
+   ],
+   "moments": [
+    {
+     "debut": 1656,
+     "texte": "Exclu de la communauté juive d’Amsterdam"
+    },
+    {
+     "debut": 1661,
+     "texte": "S’installe à Rijnsburg"
+    },
+    {
+     "debut": 1663,
+     "texte": "Publie un livre sur Descartes, le seul signé de son nom"
+    },
+    {
+     "debut": 1670,
+     "texte": "S’installe à La Haye"
+    },
+    {
+     "debut": 1673,
+     "texte": "Refuse une chaire à Heidelberg pour garder sa liberté"
+    },
+    {
+     "debut": 1676,
+     "texte": "Reçoit la visite de Leibniz"
+    }
    ]
   },
   {
@@ -6349,6 +7796,24 @@
    "influences": [
     "rene-descartes",
     "augustin"
+   ],
+   "moments": [
+    {
+     "debut": 1660,
+     "texte": "Entre à l’Oratoire"
+    },
+    {
+     "debut": 1664,
+     "texte": "Ordonné prêtre ; découvre Descartes"
+    },
+    {
+     "debut": 1683,
+     "texte": "Affronte Arnauld dans une longue polémique"
+    },
+    {
+     "debut": 1699,
+     "texte": "Élu à l’Académie des sciences"
+    }
    ]
   },
   {
@@ -6365,6 +7830,29 @@
     "rene-descartes",
     "baruch-spinoza",
     "aristote"
+   ],
+   "moments": [
+    {
+     "debut": 1672,
+     "fin": 1676,
+     "texte": "Séjour à Paris"
+    },
+    {
+     "debut": 1673,
+     "texte": "Présente à Londres une machine à calculer"
+    },
+    {
+     "debut": 1676,
+     "texte": "Bibliothécaire et conseiller à Hanovre"
+    },
+    {
+     "debut": 1684,
+     "texte": "Publie son calcul différentiel"
+    },
+    {
+     "debut": 1700,
+     "texte": "Préside la nouvelle académie de Berlin"
+    }
    ]
   },
   {
@@ -6380,6 +7868,25 @@
    "resume": "Professeur à Halle, il systématise la philosophie de Leibniz en allemand.",
    "influences": [
     "gottfried-wilhelm-leibniz"
+   ],
+   "wiki": "Christian Wolff (philosophe)",
+   "moments": [
+    {
+     "debut": 1706,
+     "texte": "Professeur à Halle"
+    },
+    {
+     "debut": 1721,
+     "texte": "Fait l’éloge de la morale des Chinois dans un discours"
+    },
+    {
+     "debut": 1723,
+     "texte": "Chassé de Prusse, enseigne à Marbourg"
+    },
+    {
+     "debut": 1740,
+     "texte": "Rappelé à Halle par Frédéric II"
+    }
    ]
   },
   {
@@ -6395,6 +7902,21 @@
    "influences": [
     "john-locke",
     "nicolas-malebranche"
+   ],
+   "moments": [
+    {
+     "debut": 1709,
+     "texte": "Publie l’Essai pour une nouvelle théorie de la vision"
+    },
+    {
+     "debut": 1728,
+     "fin": 1731,
+     "texte": "Séjour en Amérique, à Newport"
+    },
+    {
+     "debut": 1734,
+     "texte": "Évêque de Cloyne, en Irlande"
+    }
    ]
   },
   {
@@ -6409,6 +7931,17 @@
    "resume": "Professeur à Glasgow, théoricien du sens moral, maître d’Adam Smith.",
    "influences": [
     "john-locke"
+   ],
+   "wiki": "Francis Hutcheson (philosophe)",
+   "moments": [
+    {
+     "debut": 1719,
+     "texte": "Ouvre une académie à Dublin"
+    },
+    {
+     "debut": 1730,
+     "texte": "Professeur à Glasgow"
+    }
    ]
   },
   {
@@ -6423,6 +7956,20 @@
    "resume": "Fondateur de la philosophie écossaise du sens commun, contre Hume.",
    "influences": [
     "george-berkeley"
+   ],
+   "moments": [
+    {
+     "debut": 1737,
+     "texte": "Pasteur près d’Aberdeen"
+    },
+    {
+     "debut": 1752,
+     "texte": "Professeur à Aberdeen"
+    },
+    {
+     "debut": 1764,
+     "texte": "Succède à Adam Smith à Glasgow"
+    }
    ]
   },
   {
@@ -6437,6 +7984,20 @@
    "resume": "Historien de la société civile.",
    "influences": [
     "montesquieu"
+   ],
+   "moments": [
+    {
+     "debut": 1745,
+     "texte": "Aumônier d’un régiment écossais"
+    },
+    {
+     "debut": 1759,
+     "texte": "Professeur à Édimbourg"
+    },
+    {
+     "debut": 1778,
+     "texte": "Participe à une mission de paix en Amérique"
+    }
    ]
   },
   {
@@ -6452,7 +8013,22 @@
    "influences": [
     "john-locke"
    ],
-   "wiki": "Étienne Bonnot de Condillac"
+   "wiki": "Étienne Bonnot de Condillac",
+   "moments": [
+    {
+     "debut": 1746,
+     "texte": "Publie l’Essai sur l’origine des connaissances humaines"
+    },
+    {
+     "debut": 1758,
+     "fin": 1767,
+     "texte": "Précepteur du prince de Parme"
+    },
+    {
+     "debut": 1768,
+     "texte": "Élu à l’Académie française"
+    }
+   ]
   },
   {
    "id": "la-mettrie",
@@ -6466,6 +8042,20 @@
    "resume": "Médecin matérialiste, réfugié à la cour de Frédéric II.",
    "influences": [
     "rene-descartes"
+   ],
+   "moments": [
+    {
+     "debut": 1733,
+     "texte": "Étudie à Leyde auprès du médecin Boerhaave"
+    },
+    {
+     "debut": 1746,
+     "texte": "Ses écrits sont brûlés, il quitte la France"
+    },
+    {
+     "debut": 1748,
+     "texte": "Accueilli à Berlin par Frédéric II"
+    }
    ]
   },
   {
@@ -6482,7 +8072,25 @@
     "john-locke",
     "condillac"
    ],
-   "wiki": "Claude-Adrien Helvétius"
+   "wiki": "Claude-Adrien Helvétius",
+   "moments": [
+    {
+     "debut": 1738,
+     "texte": "Fermier général"
+    },
+    {
+     "debut": 1751,
+     "texte": "Quitte sa charge et épouse Anne-Catherine de Ligniville"
+    },
+    {
+     "debut": 1759,
+     "texte": "De l’esprit est condamné et brûlé"
+    },
+    {
+     "debut": 1764,
+     "texte": "Voyage en Angleterre"
+    }
+   ]
   },
   {
    "id": "d-holbach",
@@ -6497,7 +8105,22 @@
    "influences": [
     "denis-diderot"
    ],
-   "wiki": "Paul Thiry d'Holbach"
+   "wiki": "Paul Thiry d'Holbach",
+   "moments": [
+    {
+     "debut": 1749,
+     "texte": "Devient français"
+    },
+    {
+     "debut": 1750,
+     "approx": true,
+     "texte": "Ouvre son salon rue Royale, à Paris"
+    },
+    {
+     "debut": 1766,
+     "texte": "Publie sans nom Le Christianisme dévoilé"
+    }
+   ]
   },
   {
    "id": "condorcet",
@@ -6512,7 +8135,35 @@
    "influences": [
     "voltaire"
    ],
-   "wiki": "Nicolas de Condorcet"
+   "wiki": "Nicolas de Condorcet",
+   "moments": [
+    {
+     "debut": 1769,
+     "texte": "Entre à l’Académie des sciences"
+    },
+    {
+     "debut": 1782,
+     "texte": "Élu à l’Académie française"
+    },
+    {
+     "debut": 1786,
+     "texte": "Épouse Sophie de Grouchy"
+    },
+    {
+     "debut": 1792,
+     "texte": "Présente un plan d’instruction publique",
+     "evenement": "revolution-francaise"
+    },
+    {
+     "debut": 1793,
+     "texte": "Se cache pour échapper à l’arrestation"
+    },
+    {
+     "debut": 1794,
+     "texte": "Meurt en prison",
+     "evenement": "terreur"
+    }
+   ]
   },
   {
    "id": "moses-mendelssohn",
@@ -6527,6 +8178,28 @@
    "influences": [
     "gottfried-wilhelm-leibniz",
     "christian-wolff"
+   ],
+   "moments": [
+    {
+     "debut": 1743,
+     "texte": "Arrive à Berlin à quatorze ans"
+    },
+    {
+     "debut": 1754,
+     "texte": "Rencontre Lessing"
+    },
+    {
+     "debut": 1763,
+     "texte": "Remporte le prix de l’Académie de Berlin devant Kant"
+    },
+    {
+     "debut": 1769,
+     "texte": "Sommé par Lavater de se convertir, il s’y refuse"
+    },
+    {
+     "debut": 1783,
+     "texte": "Publie Jérusalem"
+    }
    ]
   },
   {
@@ -6543,7 +8216,29 @@
     "baruch-spinoza",
     "gottfried-wilhelm-leibniz"
    ],
-   "wiki": "Gotthold Ephraim Lessing"
+   "wiki": "Gotthold Ephraim Lessing",
+   "moments": [
+    {
+     "debut": 1748,
+     "texte": "S’installe à Berlin"
+    },
+    {
+     "debut": 1766,
+     "texte": "Publie Laocoon"
+    },
+    {
+     "debut": 1767,
+     "texte": "Conseiller du théâtre national de Hambourg"
+    },
+    {
+     "debut": 1770,
+     "texte": "Bibliothécaire à Wolfenbüttel"
+    },
+    {
+     "debut": 1779,
+     "texte": "Publie Nathan le Sage"
+    }
+   ]
   },
   {
    "id": "emmanuel-kant",
@@ -6561,6 +8256,32 @@
     "jean-jacques-rousseau",
     "gottfried-wilhelm-leibniz",
     "christian-wolff"
+   ],
+   "moments": [
+    {
+     "debut": 1740,
+     "texte": "Entre à l’université de Königsberg"
+    },
+    {
+     "debut": 1755,
+     "texte": "Commence à enseigner"
+    },
+    {
+     "debut": 1770,
+     "texte": "Professeur de logique et de métaphysique"
+    },
+    {
+     "debut": 1786,
+     "texte": "Recteur de l’université"
+    },
+    {
+     "debut": 1794,
+     "texte": "Le roi de Prusse lui interdit d’écrire sur la religion"
+    },
+    {
+     "debut": 1797,
+     "texte": "Cesse d’enseigner"
+    }
    ]
   },
   {
@@ -6580,7 +8301,34 @@
     "baruch-spinoza",
     "aristote"
    ],
-   "wiki": "Georg Wilhelm Friedrich Hegel"
+   "wiki": "Georg Wilhelm Friedrich Hegel",
+   "moments": [
+    {
+     "debut": 1788,
+     "texte": "Étudie à Tübingen avec Hölderlin et Schelling"
+    },
+    {
+     "debut": 1801,
+     "texte": "Enseigne à Iéna"
+    },
+    {
+     "debut": 1806,
+     "texte": "Voit passer Napoléon à Iéna"
+    },
+    {
+     "debut": 1808,
+     "texte": "Dirige un lycée à Nuremberg"
+    },
+    {
+     "debut": 1818,
+     "texte": "Professeur à Berlin"
+    },
+    {
+     "debut": 1831,
+     "texte": "Meurt du choléra",
+     "evenement": "mort-hegel"
+    }
+   ]
   },
   {
    "id": "friedrich-schelling",
@@ -6597,7 +8345,29 @@
     "baruch-spinoza",
     "emmanuel-kant"
    ],
-   "wiki": "Friedrich Wilhelm Joseph von Schelling"
+   "wiki": "Friedrich Wilhelm Joseph von Schelling",
+   "moments": [
+    {
+     "debut": 1790,
+     "texte": "Étudie à Tübingen avec Hegel et Hölderlin"
+    },
+    {
+     "debut": 1798,
+     "texte": "Professeur à Iéna, à vingt-trois ans"
+    },
+    {
+     "debut": 1803,
+     "texte": "Épouse Caroline Schlegel"
+    },
+    {
+     "debut": 1806,
+     "texte": "S’installe à Munich"
+    },
+    {
+     "debut": 1841,
+     "texte": "Appelé à Berlin pour combattre l’influence de Hegel"
+    }
+   ]
   },
   {
    "id": "ludwig-feuerbach",
@@ -6611,6 +8381,25 @@
    "resume": "Auteur de L’Essence du christianisme : l’homme a fait Dieu à son image.",
    "influences": [
     "hegel"
+   ],
+   "moments": [
+    {
+     "debut": 1824,
+     "texte": "Suit les cours de Hegel à Berlin"
+    },
+    {
+     "debut": 1830,
+     "texte": "Un livre sur la mort lui ferme l’université"
+    },
+    {
+     "debut": 1837,
+     "texte": "S’installe à Bruckberg"
+    },
+    {
+     "debut": 1848,
+     "texte": "Donne à Heidelberg des leçons sur la religion",
+     "evenement": "printemps-des-peuples"
+    }
    ]
   },
   {
@@ -6626,7 +8415,26 @@
    "influences": [
     "hegel"
    ],
-   "wiki": "David Friedrich Strauss"
+   "wiki": "David Friedrich Strauss",
+   "moments": [
+    {
+     "debut": 1831,
+     "texte": "Arrive à Berlin peu avant la mort de Hegel",
+     "evenement": "mort-hegel"
+    },
+    {
+     "debut": 1835,
+     "texte": "Perd son poste à Tübingen"
+    },
+    {
+     "debut": 1839,
+     "texte": "Nommé à Zurich, il est écarté avant d’enseigner"
+    },
+    {
+     "debut": 1872,
+     "texte": "Publie L’Ancienne et la Nouvelle Foi"
+    }
+   ]
   },
   {
    "id": "arthur-schopenhauer",
@@ -6641,6 +8449,24 @@
    "influences": [
     "emmanuel-kant",
     "platon"
+   ],
+   "moments": [
+    {
+     "debut": 1813,
+     "texte": "Docteur à Iéna ; rencontre Goethe"
+    },
+    {
+     "debut": 1820,
+     "texte": "Enseigne à Berlin aux mêmes heures que Hegel, sans public"
+    },
+    {
+     "debut": 1833,
+     "texte": "S’installe définitivement à Francfort"
+    },
+    {
+     "debut": 1851,
+     "texte": "Connaît enfin le succès avec Parerga et Paralipomena"
+    }
    ]
   },
   {
@@ -6657,7 +8483,29 @@
     "hegel",
     "socrate"
    ],
-   "wiki": "Søren Kierkegaard"
+   "wiki": "Søren Kierkegaard",
+   "moments": [
+    {
+     "debut": 1841,
+     "texte": "Rompt ses fiançailles avec Régine Olsen"
+    },
+    {
+     "debut": 1841,
+     "texte": "Suit à Berlin les cours de Schelling"
+    },
+    {
+     "debut": 1846,
+     "texte": "Moqué dans le journal satirique Le Corsaire"
+    },
+    {
+     "debut": 1849,
+     "texte": "Publie La Maladie à la mort"
+    },
+    {
+     "debut": 1855,
+     "texte": "Attaque l’Église danoise dans L’Instant"
+    }
+   ]
   },
   {
    "id": "friedrich-nietzsche",
@@ -6672,6 +8520,32 @@
    "influences": [
     "arthur-schopenhauer",
     "heraclite"
+   ],
+   "moments": [
+    {
+     "debut": 1868,
+     "texte": "Rencontre Wagner"
+    },
+    {
+     "debut": 1869,
+     "texte": "Professeur à Bâle à vingt-quatre ans"
+    },
+    {
+     "debut": 1872,
+     "texte": "Publie La Naissance de la tragédie"
+    },
+    {
+     "debut": 1879,
+     "texte": "Quitte sa chaire, malade"
+    },
+    {
+     "debut": 1882,
+     "texte": "Rencontre Lou Andreas-Salomé"
+    },
+    {
+     "debut": 1889,
+     "texte": "S’effondre à Turin"
+    }
    ]
   },
   {
@@ -6688,6 +8562,24 @@
    "influences": [
     "emmanuel-kant",
     "hegel"
+   ],
+   "moments": [
+    {
+     "debut": 1867,
+     "texte": "Professeur à Bâle"
+    },
+    {
+     "debut": 1882,
+     "texte": "Professeur à Berlin"
+    },
+    {
+     "debut": 1883,
+     "texte": "Publie l’Introduction aux sciences de l’esprit"
+    },
+    {
+     "debut": 1910,
+     "texte": "Publie L’Édification du monde historique"
+    }
    ]
   },
   {
@@ -6703,6 +8595,24 @@
    "influences": [
     "emmanuel-kant",
     "friedrich-nietzsche"
+   ],
+   "moments": [
+    {
+     "debut": 1885,
+     "texte": "Commence à enseigner à Berlin"
+    },
+    {
+     "debut": 1900,
+     "texte": "Publie Philosophie de l’argent"
+    },
+    {
+     "debut": 1909,
+     "texte": "Participe à la fondation de la Société allemande de sociologie"
+    },
+    {
+     "debut": 1914,
+     "texte": "Professeur à Strasbourg"
+    }
    ]
   },
   {
@@ -6718,6 +8628,32 @@
    "influences": [
     "saint-simon",
     "condorcet"
+   ],
+   "moments": [
+    {
+     "debut": 1814,
+     "texte": "Entre à l’École polytechnique"
+    },
+    {
+     "debut": 1817,
+     "texte": "Secrétaire de Saint-Simon"
+    },
+    {
+     "debut": 1824,
+     "texte": "Rompt avec Saint-Simon"
+    },
+    {
+     "debut": 1826,
+     "texte": "Une crise nerveuse interrompt son cours"
+    },
+    {
+     "debut": 1844,
+     "texte": "Rencontre Clotilde de Vaux"
+    },
+    {
+     "debut": 1847,
+     "texte": "Annonce la Religion de l’humanité"
+    }
    ]
   },
   {
@@ -6732,6 +8668,28 @@
    "resume": "Penseur de l’évolution, auteur de la formule « la survie du plus apte ».",
    "influences": [
     "auguste-comte"
+   ],
+   "moments": [
+    {
+     "debut": 1848,
+     "texte": "Entre au journal The Economist"
+    },
+    {
+     "debut": 1851,
+     "texte": "Publie Statique sociale"
+    },
+    {
+     "debut": 1862,
+     "texte": "Publie les Premiers Principes"
+    },
+    {
+     "debut": 1864,
+     "texte": "Emploie l’expression « survie du plus apte »"
+    },
+    {
+     "debut": 1882,
+     "texte": "Voyage triomphal aux États-Unis"
+    }
    ]
   },
   {
@@ -6746,6 +8704,20 @@
    "resume": "Député et philosophe de l’effort et de la vie intérieure.",
    "influences": [
     "condillac"
+   ],
+   "moments": [
+    {
+     "debut": 1802,
+     "texte": "Publie Influence de l’habitude sur la faculté de penser"
+    },
+    {
+     "debut": 1806,
+     "texte": "Sous-préfet de Bergerac"
+    },
+    {
+     "debut": 1813,
+     "texte": "Réclame la paix à Napoléon"
+    }
    ]
   },
   {
@@ -6762,6 +8734,24 @@
     "maine-de-biran",
     "aristote",
     "friedrich-schelling"
+   ],
+   "moments": [
+    {
+     "debut": 1837,
+     "texte": "Publie l’Essai sur la Métaphysique d’Aristote"
+    },
+    {
+     "debut": 1838,
+     "texte": "Soutient sa thèse, De l’habitude"
+    },
+    {
+     "debut": 1867,
+     "texte": "Publie un rapport sur la philosophie en France"
+    },
+    {
+     "debut": 1870,
+     "texte": "Conservateur des antiques au Louvre"
+    }
    ]
   },
   {
@@ -6778,6 +8768,32 @@
     "felix-ravaisson",
     "herbert-spencer",
     "plotin"
+   ],
+   "moments": [
+    {
+     "debut": 1896,
+     "texte": "Publie Matière et Mémoire"
+    },
+    {
+     "debut": 1900,
+     "texte": "Professeur au Collège de France"
+    },
+    {
+     "debut": 1914,
+     "texte": "Élu à l’Académie française"
+    },
+    {
+     "debut": 1917,
+     "texte": "Envoyé en mission auprès du président Wilson"
+    },
+    {
+     "debut": 1922,
+     "texte": "Débat avec Einstein sur le temps"
+    },
+    {
+     "debut": 1927,
+     "texte": "Prix Nobel de littérature"
+    }
    ]
   },
   {
@@ -6792,6 +8808,21 @@
    "resume": "Fondateur de l’école de Marbourg et penseur du judaïsme.",
    "influences": [
     "emmanuel-kant"
+   ],
+   "wiki": "Hermann Cohen (philosophe)",
+   "moments": [
+    {
+     "debut": 1871,
+     "texte": "Publie La Théorie kantienne de l’expérience"
+    },
+    {
+     "debut": 1876,
+     "texte": "Professeur à Marbourg"
+    },
+    {
+     "debut": 1912,
+     "texte": "S’installe à Berlin"
+    }
    ]
   },
   {
@@ -6807,6 +8838,34 @@
    "influences": [
     "hermann-cohen",
     "emmanuel-kant"
+   ],
+   "moments": [
+    {
+     "debut": 1919,
+     "texte": "Professeur à Hambourg"
+    },
+    {
+     "debut": 1929,
+     "texte": "Débat avec Heidegger",
+     "evenement": "davos-1929"
+    },
+    {
+     "debut": 1933,
+     "texte": "Quitte l’Allemagne",
+     "evenement": "hitler-chancelier"
+    },
+    {
+     "debut": 1935,
+     "texte": "Professeur à Göteborg"
+    },
+    {
+     "debut": 1941,
+     "texte": "S’installe aux États-Unis"
+    },
+    {
+     "debut": 1944,
+     "texte": "Publie Essai sur l’homme"
+    }
    ]
   },
   {
@@ -6823,6 +8882,28 @@
     "rene-descartes",
     "emmanuel-kant",
     "franz-brentano"
+   ],
+   "moments": [
+    {
+     "debut": 1884,
+     "texte": "Suit à Vienne les cours de Brentano"
+    },
+    {
+     "debut": 1901,
+     "texte": "Professeur à Göttingen"
+    },
+    {
+     "debut": 1916,
+     "texte": "Professeur à Fribourg"
+    },
+    {
+     "debut": 1929,
+     "texte": "Donne à la Sorbonne les futures Méditations cartésiennes"
+    },
+    {
+     "debut": 1933,
+     "texte": "Exclu de l’université par les lois nazies"
+    }
    ]
   },
   {
@@ -6838,6 +8919,28 @@
    "influences": [
     "aristote",
     "thomas-d-aquin"
+   ],
+   "moments": [
+    {
+     "debut": 1864,
+     "texte": "Ordonné prêtre"
+    },
+    {
+     "debut": 1873,
+     "texte": "Renonce à la prêtrise"
+    },
+    {
+     "debut": 1874,
+     "texte": "Professeur à Vienne ; publie Psychologie du point de vue empirique"
+    },
+    {
+     "debut": 1880,
+     "texte": "Se marie et perd sa chaire"
+    },
+    {
+     "debut": 1896,
+     "texte": "S’installe à Florence"
+    }
    ]
   },
   {
@@ -6853,6 +8956,25 @@
    "influences": [
     "edmund-husserl",
     "friedrich-nietzsche"
+   ],
+   "moments": [
+    {
+     "debut": 1902,
+     "approx": true,
+     "texte": "Rencontre Husserl"
+    },
+    {
+     "debut": 1913,
+     "texte": "Publie Le Formalisme en éthique"
+    },
+    {
+     "debut": 1919,
+     "texte": "Professeur à Cologne"
+    },
+    {
+     "debut": 1928,
+     "texte": "Publie La Situation de l’homme dans le monde"
+    }
    ]
   },
   {
@@ -6868,6 +8990,29 @@
    "influences": [
     "edmund-husserl",
     "thomas-d-aquin"
+   ],
+   "moments": [
+    {
+     "debut": 1916,
+     "texte": "Docteure, assistante de Husserl à Fribourg"
+    },
+    {
+     "debut": 1922,
+     "texte": "Baptisée dans l’Église catholique"
+    },
+    {
+     "debut": 1933,
+     "texte": "Entre au Carmel de Cologne"
+    },
+    {
+     "debut": 1938,
+     "texte": "Se réfugie aux Pays-Bas"
+    },
+    {
+     "debut": 1942,
+     "texte": "Arrêtée et assassinée à Auschwitz",
+     "evenement": "shoah"
+    }
    ]
   },
   {
@@ -6886,6 +9031,33 @@
     "aristote",
     "soren-kierkegaard",
     "friedrich-nietzsche"
+   ],
+   "moments": [
+    {
+     "debut": 1919,
+     "texte": "Assistant de Husserl à Fribourg"
+    },
+    {
+     "debut": 1923,
+     "texte": "Professeur à Marbourg"
+    },
+    {
+     "debut": 1928,
+     "texte": "Succède à Husserl à Fribourg"
+    },
+    {
+     "debut": 1929,
+     "texte": "Débat avec Cassirer",
+     "evenement": "davos-1929"
+    },
+    {
+     "debut": 1933,
+     "texte": "Recteur de Fribourg, adhère au parti nazi"
+    },
+    {
+     "debut": 1946,
+     "texte": "Interdit d’enseignement, jusqu’en 1951"
+    }
    ]
   },
   {
@@ -6902,6 +9074,28 @@
     "soren-kierkegaard",
     "friedrich-nietzsche",
     "max-weber"
+   ],
+   "moments": [
+    {
+     "debut": 1913,
+     "texte": "Publie Psychopathologie générale"
+    },
+    {
+     "debut": 1922,
+     "texte": "Professeur de philosophie à Heidelberg"
+    },
+    {
+     "debut": 1937,
+     "texte": "Mis à la retraite par les nazis, sa femme étant juive"
+    },
+    {
+     "debut": 1946,
+     "texte": "Publie La Culpabilité allemande"
+    },
+    {
+     "debut": 1948,
+     "texte": "S’installe à Bâle"
+    }
    ]
   },
   {
@@ -6918,6 +9112,29 @@
    "influences": [
     "edmund-husserl",
     "martin-heidegger"
+   ],
+   "moments": [
+    {
+     "debut": 1926,
+     "texte": "Entre à l’École normale supérieure"
+    },
+    {
+     "debut": 1942,
+     "texte": "Publie La Structure du comportement"
+    },
+    {
+     "debut": 1945,
+     "texte": "Participe à la fondation des Temps modernes",
+     "evenement": "temps-modernes"
+    },
+    {
+     "debut": 1952,
+     "texte": "Professeur au Collège de France"
+    },
+    {
+     "debut": 1953,
+     "texte": "Rompt avec Sartre"
+    }
    ]
   },
   {
@@ -6935,6 +9152,34 @@
     "edmund-husserl",
     "martin-heidegger",
     "franz-rosenzweig"
+   ],
+   "moments": [
+    {
+     "debut": 1923,
+     "texte": "Part étudier à Strasbourg"
+    },
+    {
+     "debut": 1928,
+     "texte": "Suit les cours de Husserl et de Heidegger à Fribourg"
+    },
+    {
+     "debut": 1930,
+     "texte": "Publie sa thèse, qui fait connaître la phénoménologie en France"
+    },
+    {
+     "debut": 1940,
+     "fin": 1945,
+     "texte": "Prisonnier de guerre ; sa famille lituanienne est assassinée",
+     "evenement": "shoah"
+    },
+    {
+     "debut": 1947,
+     "texte": "Dirige l’École normale israélite orientale"
+    },
+    {
+     "debut": 1974,
+     "texte": "Publie Autrement qu’être"
+    }
    ]
   },
   {
@@ -6951,6 +9196,28 @@
     "hegel",
     "friedrich-schelling",
     "hermann-cohen"
+   ],
+   "moments": [
+    {
+     "debut": 1913,
+     "texte": "Renonce à se convertir au christianisme et revient au judaïsme"
+    },
+    {
+     "debut": 1918,
+     "texte": "Écrit L’Étoile de la rédemption sur des cartes postales, au front"
+    },
+    {
+     "debut": 1920,
+     "texte": "Fonde à Francfort une maison d’étude juive"
+    },
+    {
+     "debut": 1922,
+     "texte": "Atteint d’une paralysie progressive"
+    },
+    {
+     "debut": 1925,
+     "texte": "Commence à traduire la Bible avec Martin Buber"
+    }
    ]
   },
   {
@@ -6966,6 +9233,24 @@
    "influences": [
     "soren-kierkegaard",
     "friedrich-nietzsche"
+   ],
+   "moments": [
+    {
+     "debut": 1916,
+     "texte": "Fonde la revue Der Jude"
+    },
+    {
+     "debut": 1925,
+     "texte": "Commence à traduire la Bible en allemand avec Rosenzweig"
+    },
+    {
+     "debut": 1933,
+     "texte": "Quitte son poste de professeur à Francfort"
+    },
+    {
+     "debut": 1938,
+     "texte": "Émigre à Jérusalem"
+    }
    ]
   },
   {
@@ -6982,6 +9267,24 @@
     "martin-heidegger",
     "wilhelm-dilthey",
     "platon"
+   ],
+   "moments": [
+    {
+     "debut": 1923,
+     "texte": "Suit les cours de Heidegger"
+    },
+    {
+     "debut": 1939,
+     "texte": "Professeur à Leipzig"
+    },
+    {
+     "debut": 1946,
+     "texte": "Recteur de l’université de Leipzig"
+    },
+    {
+     "debut": 1949,
+     "texte": "Professeur à Heidelberg"
+    }
    ]
   },
   {
@@ -7000,7 +9303,34 @@
     "hans-georg-gadamer",
     "karl-jaspers"
    ],
-   "wiki": "Paul Ricœur"
+   "wiki": "Paul Ricœur",
+   "moments": [
+    {
+     "debut": 1940,
+     "fin": 1945,
+     "texte": "Prisonnier en Poméranie, traduit Husserl"
+    },
+    {
+     "debut": 1956,
+     "texte": "Professeur à la Sorbonne"
+    },
+    {
+     "debut": 1965,
+     "texte": "Publie De l’interprétation, sur Freud"
+    },
+    {
+     "debut": 1969,
+     "texte": "Doyen à Nanterre, démissionne l’année suivante"
+    },
+    {
+     "debut": 1970,
+     "texte": "Enseigne à Chicago"
+    },
+    {
+     "debut": 1983,
+     "texte": "Commence à publier Temps et Récit"
+    }
+   ]
   },
   {
    "id": "gaston-bachelard",
@@ -7014,6 +9344,28 @@
    "resume": "Ancien postier, philosophe des sciences et de l’imaginaire poétique.",
    "influences": [
     "henri-bergson"
+   ],
+   "moments": [
+    {
+     "debut": 1903,
+     "texte": "Employé des Postes"
+    },
+    {
+     "debut": 1927,
+     "texte": "Soutient ses thèses de doctorat"
+    },
+    {
+     "debut": 1930,
+     "texte": "Professeur à Dijon"
+    },
+    {
+     "debut": 1940,
+     "texte": "Professeur à la Sorbonne"
+    },
+    {
+     "debut": 1957,
+     "texte": "Publie La Poétique de l’espace"
+    }
    ]
   },
   {
@@ -7029,6 +9381,29 @@
    "influences": [
     "edmund-husserl",
     "baruch-spinoza"
+   ],
+   "moments": [
+    {
+     "debut": 1923,
+     "texte": "Reçu premier à l’École normale supérieure"
+    },
+    {
+     "debut": 1929,
+     "texte": "Assiste au débat entre Cassirer et Heidegger",
+     "evenement": "davos-1929"
+    },
+    {
+     "debut": 1938,
+     "texte": "Soutient sa thèse sur les fondements des mathématiques"
+    },
+    {
+     "debut": 1941,
+     "texte": "Participe à la fondation du mouvement Libération"
+    },
+    {
+     "debut": 1943,
+     "texte": "Arrêté par les Allemands"
+    }
    ]
   },
   {
@@ -7043,6 +9418,25 @@
    "resume": "Historien de la révolution scientifique, né en Russie.",
    "influences": [
     "edmund-husserl"
+   ],
+   "moments": [
+    {
+     "debut": 1908,
+     "texte": "Étudie à Göttingen auprès de Husserl"
+    },
+    {
+     "debut": 1914,
+     "texte": "S’engage dans l’armée française",
+     "evenement": "premiere-guerre-mondiale"
+    },
+    {
+     "debut": 1939,
+     "texte": "Publie les Études galiléennes"
+    },
+    {
+     "debut": 1941,
+     "texte": "Enseigne à New York pendant la guerre"
+    }
    ]
   },
   {
@@ -7058,6 +9452,24 @@
    "influences": [
     "gaston-bachelard",
     "jean-cavailles"
+   ],
+   "moments": [
+    {
+     "debut": 1924,
+     "texte": "Entre à l’École normale supérieure avec Sartre et Aron"
+    },
+    {
+     "debut": 1940,
+     "texte": "Quitte l’enseignement pour ne pas servir Vichy"
+    },
+    {
+     "debut": 1944,
+     "texte": "Médecin dans les maquis d’Auvergne"
+    },
+    {
+     "debut": 1955,
+     "texte": "Succède à Bachelard à la Sorbonne"
+    }
    ]
   },
   {
@@ -7072,6 +9484,32 @@
    "resume": "Ethnologue du Brésil et fondateur de l’anthropologie structurale.",
    "influences": [
     "jean-jacques-rousseau"
+   ],
+   "moments": [
+    {
+     "debut": 1935,
+     "texte": "Enseigne à São Paulo et découvre les peuples d’Amazonie"
+    },
+    {
+     "debut": 1941,
+     "texte": "S’exile à New York, où il rencontre Jakobson"
+    },
+    {
+     "debut": 1949,
+     "texte": "Publie Les Structures élémentaires de la parenté"
+    },
+    {
+     "debut": 1955,
+     "texte": "Publie Tristes Tropiques"
+    },
+    {
+     "debut": 1959,
+     "texte": "Professeur au Collège de France"
+    },
+    {
+     "debut": 1973,
+     "texte": "Élu à l’Académie française"
+    }
    ]
   },
   {
@@ -7087,6 +9525,28 @@
    "influences": [
     "hegel",
     "claude-levi-strauss"
+   ],
+   "moments": [
+    {
+     "debut": 1932,
+     "texte": "Soutient sa thèse sur la psychose paranoïaque"
+    },
+    {
+     "debut": 1936,
+     "texte": "Présente le « stade du miroir » à Marienbad"
+    },
+    {
+     "debut": 1953,
+     "texte": "Commence son séminaire"
+    },
+    {
+     "debut": 1964,
+     "texte": "Fonde l’École freudienne de Paris"
+    },
+    {
+     "debut": 1980,
+     "texte": "Dissout son école"
+    }
    ]
   },
   {
@@ -7103,6 +9563,28 @@
    "influences": [
     "jean-paul-sartre",
     "claude-levi-strauss"
+   ],
+   "moments": [
+    {
+     "debut": 1934,
+     "texte": "Atteint de tuberculose"
+    },
+    {
+     "debut": 1953,
+     "texte": "Publie Le Degré zéro de l’écriture"
+    },
+    {
+     "debut": 1970,
+     "texte": "Publie S/Z"
+    },
+    {
+     "debut": 1977,
+     "texte": "Professeur au Collège de France ; publie Fragments d’un discours amoureux"
+    },
+    {
+     "debut": 1980,
+     "texte": "Renversé par une camionnette, meurt un mois plus tard"
+    }
    ]
   },
   {
@@ -7119,6 +9601,25 @@
     "karl-marx",
     "baruch-spinoza",
     "gaston-bachelard"
+   ],
+   "moments": [
+    {
+     "debut": 1940,
+     "fin": 1945,
+     "texte": "Prisonnier de guerre"
+    },
+    {
+     "debut": 1948,
+     "texte": "Enseigne à l’École normale supérieure ; adhère au Parti communiste"
+    },
+    {
+     "debut": 1965,
+     "texte": "Publie Lire le Capital avec ses élèves"
+    },
+    {
+     "debut": 1980,
+     "texte": "Tue sa femme Hélène lors d’une crise, est interné"
+    }
    ]
   },
   {
@@ -7136,6 +9637,28 @@
     "friedrich-nietzsche",
     "georges-canguilhem",
     "martin-heidegger"
+   ],
+   "moments": [
+    {
+     "debut": 1946,
+     "texte": "Entre à l’École normale supérieure"
+    },
+    {
+     "debut": 1955,
+     "texte": "Enseigne à Uppsala, en Suède"
+    },
+    {
+     "debut": 1970,
+     "texte": "Professeur au Collège de France"
+    },
+    {
+     "debut": 1971,
+     "texte": "Fonde le Groupe d’information sur les prisons"
+    },
+    {
+     "debut": 1976,
+     "texte": "Publie le premier tome de l’Histoire de la sexualité"
+    }
    ]
   },
   {
@@ -7153,6 +9676,33 @@
     "edmund-husserl",
     "emmanuel-levinas",
     "friedrich-nietzsche"
+   ],
+   "moments": [
+    {
+     "debut": 1942,
+     "texte": "Exclu du lycée par les lois antisémites de Vichy"
+    },
+    {
+     "debut": 1952,
+     "texte": "Entre à l’École normale supérieure"
+    },
+    {
+     "debut": 1966,
+     "texte": "Se fait connaître aux États-Unis",
+     "evenement": "colloque-johns-hopkins"
+    },
+    {
+     "debut": 1981,
+     "texte": "Arrêté à Prague après un séminaire clandestin"
+    },
+    {
+     "debut": 1983,
+     "texte": "Participe à la fondation du Collège international de philosophie"
+    },
+    {
+     "debut": 1993,
+     "texte": "Publie Spectres de Marx"
+    }
    ]
   },
   {
@@ -7170,6 +9720,28 @@
     "friedrich-nietzsche",
     "henri-bergson",
     "david-hume"
+   ],
+   "moments": [
+    {
+     "debut": 1953,
+     "texte": "Publie Empirisme et Subjectivité, sur Hume"
+    },
+    {
+     "debut": 1962,
+     "texte": "Publie Nietzsche et la philosophie"
+    },
+    {
+     "debut": 1969,
+     "texte": "Rencontre Félix Guattari ; enseigne à Vincennes"
+    },
+    {
+     "debut": 1980,
+     "texte": "Publie Mille Plateaux avec Guattari"
+    },
+    {
+     "debut": 1995,
+     "texte": "Gravement malade, se donne la mort"
+    }
    ]
   },
   {
@@ -7185,6 +9757,28 @@
    "influences": [
     "emmanuel-kant",
     "friedrich-nietzsche"
+   ],
+   "moments": [
+    {
+     "debut": 1950,
+     "texte": "Enseigne à Constantine, en Algérie"
+    },
+    {
+     "debut": 1954,
+     "texte": "Rejoint le groupe Socialisme ou barbarie"
+    },
+    {
+     "debut": 1971,
+     "texte": "Publie Discours, figure"
+    },
+    {
+     "debut": 1983,
+     "texte": "Publie Le Différend"
+    },
+    {
+     "debut": 1985,
+     "texte": "Organise au Centre Pompidou l’exposition Les Immatériaux"
+    }
    ]
   },
   {
@@ -7200,6 +9794,28 @@
    "influences": [
     "roland-barthes",
     "jacques-lacan"
+   ],
+   "moments": [
+    {
+     "debut": 1965,
+     "texte": "Quitte la Bulgarie pour Paris"
+    },
+    {
+     "debut": 1967,
+     "texte": "Épouse l’écrivain Philippe Sollers"
+    },
+    {
+     "debut": 1974,
+     "texte": "Publie La Révolution du langage poétique"
+    },
+    {
+     "debut": 1979,
+     "texte": "Devient psychanalyste"
+    },
+    {
+     "debut": 2004,
+     "texte": "Prix Holberg"
+    }
    ]
   },
   {
@@ -7215,6 +9831,20 @@
    "influences": [
     "jacques-lacan",
     "jacques-derrida"
+   ],
+   "moments": [
+    {
+     "debut": 1974,
+     "texte": "Écartée de l’université de Vincennes après la parution de sa thèse"
+    },
+    {
+     "debut": 1977,
+     "texte": "Publie Ce sexe qui n’en est pas un"
+    },
+    {
+     "debut": 1984,
+     "texte": "Publie Éthique de la différence sexuelle"
+    }
    ]
   },
   {
@@ -7230,6 +9860,24 @@
    "influences": [
     "david-hume",
     "helvetius"
+   ],
+   "moments": [
+    {
+     "debut": 1776,
+     "texte": "Publie le Fragment sur le gouvernement"
+    },
+    {
+     "debut": 1785,
+     "texte": "Voyage en Russie, où il imagine le Panoptique"
+    },
+    {
+     "debut": 1792,
+     "texte": "Reçoit la citoyenneté française"
+    },
+    {
+     "debut": 1823,
+     "texte": "Participe à la fondation de la Westminster Review"
+    }
    ]
   },
   {
@@ -7245,6 +9893,24 @@
    "influences": [
     "john-stuart-mill",
     "emmanuel-kant"
+   ],
+   "moments": [
+    {
+     "debut": 1869,
+     "texte": "Renonce à son poste pour ne pas mentir sur sa foi"
+    },
+    {
+     "debut": 1871,
+     "texte": "Aide à fonder Newnham College, pour les femmes"
+    },
+    {
+     "debut": 1882,
+     "texte": "Premier président de la Société de recherche psychique"
+    },
+    {
+     "debut": 1883,
+     "texte": "Professeur à Cambridge"
+    }
    ]
   },
   {
@@ -7260,6 +9926,24 @@
    "resume": "Penseur de la libération animale et de l’altruisme efficace.",
    "influences": [
     "henry-sidgwick"
+   ],
+   "moments": [
+    {
+     "debut": 1971,
+     "texte": "Étudie et enseigne à Oxford"
+    },
+    {
+     "debut": 1972,
+     "texte": "Publie « Famine, richesse et moralité »"
+    },
+    {
+     "debut": 1977,
+     "texte": "Professeur à l’université Monash, à Melbourne"
+    },
+    {
+     "debut": 1999,
+     "texte": "Professeur à Princeton"
+    }
    ]
   },
   {
@@ -7275,6 +9959,26 @@
    "influences": [
     "emmanuel-kant",
     "duns-scot"
+   ],
+   "moments": [
+    {
+     "debut": 1861,
+     "texte": "Entre au service géodésique des États-Unis"
+    },
+    {
+     "debut": 1872,
+     "texte": "Anime le Club métaphysique",
+     "evenement": "club-metaphysique"
+    },
+    {
+     "debut": 1879,
+     "fin": 1884,
+     "texte": "Enseigne à l’université Johns-Hopkins"
+    },
+    {
+     "debut": 1887,
+     "texte": "Se retire à Milford, en Pennsylvanie"
+    }
    ]
   },
   {
@@ -7289,6 +9993,21 @@
    "resume": "Psychologue et philosophe à Harvard, frère du romancier Henry James.",
    "influences": [
     "charles-sanders-peirce"
+   ],
+   "moments": [
+    {
+     "debut": 1872,
+     "texte": "Membre du Club métaphysique ; commence à enseigner à Harvard",
+     "evenement": "club-metaphysique"
+    },
+    {
+     "debut": 1890,
+     "texte": "Publie les Principes de psychologie"
+    },
+    {
+     "debut": 1902,
+     "texte": "Publie Les Formes multiples de l’expérience religieuse"
+    }
    ]
   },
   {
@@ -7304,6 +10023,33 @@
    "influences": [
     "hegel",
     "william-james"
+   ],
+   "moments": [
+    {
+     "debut": 1884,
+     "texte": "Docteur à l’université Johns-Hopkins"
+    },
+    {
+     "debut": 1894,
+     "texte": "Professeur à Chicago"
+    },
+    {
+     "debut": 1896,
+     "texte": "Ouvre une école expérimentale"
+    },
+    {
+     "debut": 1904,
+     "texte": "Professeur à Columbia"
+    },
+    {
+     "debut": 1919,
+     "fin": 1921,
+     "texte": "Séjour en Chine"
+    },
+    {
+     "debut": 1937,
+     "texte": "Préside la commission qui innocente Trotski"
+    }
    ]
   },
   {
@@ -7319,6 +10065,16 @@
    "influences": [
     "william-james",
     "john-dewey"
+   ],
+   "moments": [
+    {
+     "debut": 1891,
+     "texte": "Rencontre Dewey à l’université du Michigan"
+    },
+    {
+     "debut": 1894,
+     "texte": "Suit Dewey à l’université de Chicago"
+    }
    ]
   },
   {
@@ -7336,6 +10092,28 @@
     "john-dewey",
     "ludwig-wittgenstein",
     "martin-heidegger"
+   ],
+   "moments": [
+    {
+     "debut": 1956,
+     "texte": "Docteur à Yale"
+    },
+    {
+     "debut": 1961,
+     "texte": "Enseigne à Princeton"
+    },
+    {
+     "debut": 1967,
+     "texte": "Publie l’anthologie The Linguistic Turn"
+    },
+    {
+     "debut": 1982,
+     "texte": "Quitte la philosophie pour enseigner les humanités en Virginie"
+    },
+    {
+     "debut": 1989,
+     "texte": "Publie Contingence, ironie et solidarité"
+    }
    ]
   },
   {
@@ -7350,6 +10128,20 @@
    "resume": "Mathématicien d’Iéna, inventeur de la logique moderne.",
    "influences": [
     "emmanuel-kant"
+   ],
+   "moments": [
+    {
+     "debut": 1874,
+     "texte": "Commence à enseigner à Iéna"
+    },
+    {
+     "debut": 1884,
+     "texte": "Publie Les Fondements de l’arithmétique"
+    },
+    {
+     "debut": 1902,
+     "texte": "Une lettre de Russell révèle une contradiction dans son système"
+    }
    ]
   },
   {
@@ -7365,6 +10157,37 @@
    "influences": [
     "gottlob-frege",
     "john-stuart-mill"
+   ],
+   "moments": [
+    {
+     "debut": 1890,
+     "texte": "Entre à Cambridge"
+    },
+    {
+     "debut": 1901,
+     "texte": "Découvre le paradoxe qui porte son nom"
+    },
+    {
+     "debut": 1911,
+     "texte": "Rencontre Wittgenstein"
+    },
+    {
+     "debut": 1918,
+     "texte": "Emprisonné pour pacifisme",
+     "evenement": "premiere-guerre-mondiale"
+    },
+    {
+     "debut": 1950,
+     "texte": "Prix Nobel de littérature"
+    },
+    {
+     "debut": 1955,
+     "texte": "Lance avec Einstein un appel contre l’arme nucléaire"
+    },
+    {
+     "debut": 1966,
+     "texte": "Organise un tribunal sur la guerre du Viêt Nam"
+    }
    ]
   },
   {
@@ -7380,7 +10203,21 @@
    "influences": [
     "henry-sidgwick"
    ],
-   "wiki": "George Edward Moore"
+   "wiki": "George Edward Moore",
+   "moments": [
+    {
+     "debut": 1903,
+     "texte": "Publie « Réfutation de l’idéalisme »"
+    },
+    {
+     "debut": 1921,
+     "texte": "Dirige la revue Mind"
+    },
+    {
+     "debut": 1925,
+     "texte": "Professeur à Cambridge ; publie « Défense du sens commun »"
+    }
+   ]
   },
   {
    "id": "ludwig-wittgenstein",
@@ -7397,6 +10234,35 @@
     "gottlob-frege",
     "bertrand-russell",
     "arthur-schopenhauer"
+   ],
+   "moments": [
+    {
+     "debut": 1908,
+     "texte": "Étudie l’aéronautique à Manchester"
+    },
+    {
+     "debut": 1911,
+     "texte": "Rencontre Bertrand Russell à Cambridge"
+    },
+    {
+     "debut": 1914,
+     "fin": 1918,
+     "texte": "Soldat dans l’armée autrichienne",
+     "evenement": "premiere-guerre-mondiale"
+    },
+    {
+     "debut": 1920,
+     "fin": 1926,
+     "texte": "Instituteur dans des villages d’Autriche"
+    },
+    {
+     "debut": 1929,
+     "texte": "Retourne à Cambridge"
+    },
+    {
+     "debut": 1939,
+     "texte": "Professeur à Cambridge"
+    }
    ]
   },
   {
@@ -7411,6 +10277,26 @@
    "resume": "Fondateur du Cercle de Vienne, assassiné par un ancien étudiant.",
    "influences": [
     "ludwig-wittgenstein"
+   ],
+   "moments": [
+    {
+     "debut": 1904,
+     "texte": "Docteur en physique, élève de Max Planck"
+    },
+    {
+     "debut": 1922,
+     "texte": "Professeur à Vienne"
+    },
+    {
+     "debut": 1929,
+     "texte": "Le Cercle lui dédie son manifeste",
+     "evenement": "manifeste-cercle-vienne-ev"
+    },
+    {
+     "debut": 1936,
+     "texte": "Assassiné sur les marches de l’université",
+     "evenement": "assassinat-schlick"
+    }
    ]
   },
   {
@@ -7426,6 +10312,29 @@
    "influences": [
     "gottlob-frege",
     "bertrand-russell"
+   ],
+   "moments": [
+    {
+     "debut": 1926,
+     "texte": "S’installe à Vienne, à l’invitation de Schlick"
+    },
+    {
+     "debut": 1929,
+     "texte": "Corédige le manifeste du Cercle",
+     "evenement": "manifeste-cercle-vienne-ev"
+    },
+    {
+     "debut": 1931,
+     "texte": "Professeur à Prague"
+    },
+    {
+     "debut": 1935,
+     "texte": "Émigre aux États-Unis"
+    },
+    {
+     "debut": 1954,
+     "texte": "Professeur à Los Angeles"
+    }
    ]
   },
   {
@@ -7440,6 +10349,29 @@
    "resume": "Économiste et sociologue, inventeur d’un langage d’images statistiques.",
    "influences": [
     "auguste-comte"
+   ],
+   "moments": [
+    {
+     "debut": 1919,
+     "texte": "Emprisonné après l’échec de la république des Conseils de Bavière"
+    },
+    {
+     "debut": 1925,
+     "texte": "Fonde à Vienne un musée de la société et de l’économie"
+    },
+    {
+     "debut": 1929,
+     "texte": "Corédige le manifeste du Cercle",
+     "evenement": "manifeste-cercle-vienne-ev"
+    },
+    {
+     "debut": 1934,
+     "texte": "S’exile à La Haye"
+    },
+    {
+     "debut": 1940,
+     "texte": "Fuit en Angleterre"
+    }
    ]
   },
   {
@@ -7456,7 +10388,25 @@
     "moritz-schlick",
     "david-hume"
    ],
-   "wiki": "Alfred Jules Ayer"
+   "wiki": "Alfred Jules Ayer",
+   "moments": [
+    {
+     "debut": 1932,
+     "texte": "Suit à Vienne les réunions du Cercle"
+    },
+    {
+     "debut": 1946,
+     "texte": "Professeur à Londres"
+    },
+    {
+     "debut": 1959,
+     "texte": "Professeur à Oxford"
+    },
+    {
+     "debut": 1970,
+     "texte": "Anobli"
+    }
+   ]
   },
   {
    "id": "gilbert-ryle",
@@ -7470,6 +10420,21 @@
    "resume": "Critique du « fantôme dans la machine » cartésien.",
    "influences": [
     "ludwig-wittgenstein"
+   ],
+   "moments": [
+    {
+     "debut": 1932,
+     "texte": "Publie « Expressions systématiquement trompeuses »"
+    },
+    {
+     "debut": 1945,
+     "texte": "Professeur à Oxford"
+    },
+    {
+     "debut": 1947,
+     "fin": 1971,
+     "texte": "Dirige la revue Mind"
+    }
    ]
   },
   {
@@ -7485,7 +10450,22 @@
    "influences": [
     "g-e-moore"
    ],
-   "wiki": "John Langshaw Austin"
+   "wiki": "John Langshaw Austin",
+   "moments": [
+    {
+     "debut": 1940,
+     "fin": 1945,
+     "texte": "Sert dans le renseignement militaire"
+    },
+    {
+     "debut": 1952,
+     "texte": "Professeur à Oxford"
+    },
+    {
+     "debut": 1955,
+     "texte": "Donne à Harvard ses leçons sur les actes de langage"
+    }
+   ]
   },
   {
    "id": "peter-strawson",
@@ -7501,7 +10481,25 @@
     "emmanuel-kant",
     "ludwig-wittgenstein"
    ],
-   "wiki": "Peter Frederick Strawson"
+   "wiki": "Peter Frederick Strawson",
+   "moments": [
+    {
+     "debut": 1950,
+     "texte": "Publie « De l’acte de référence », contre Russell"
+    },
+    {
+     "debut": 1959,
+     "texte": "Publie Les Individus"
+    },
+    {
+     "debut": 1968,
+     "texte": "Professeur à Oxford"
+    },
+    {
+     "debut": 1977,
+     "texte": "Anobli"
+    }
+   ]
   },
   {
    "id": "karl-popper",
@@ -7516,6 +10514,24 @@
    "influences": [
     "emmanuel-kant",
     "bertrand-russell"
+   ],
+   "moments": [
+    {
+     "debut": 1928,
+     "texte": "Docteur à Vienne"
+    },
+    {
+     "debut": 1937,
+     "texte": "Émigre en Nouvelle-Zélande"
+    },
+    {
+     "debut": 1946,
+     "texte": "S’installe à Londres"
+    },
+    {
+     "debut": 1965,
+     "texte": "Anobli"
+    }
    ]
   },
   {
@@ -7531,6 +10547,28 @@
    "influences": [
     "alexandre-koyre",
     "ludwig-wittgenstein"
+   ],
+   "moments": [
+    {
+     "debut": 1949,
+     "texte": "Docteur en physique à Harvard"
+    },
+    {
+     "debut": 1956,
+     "texte": "S’installe à Berkeley"
+    },
+    {
+     "debut": 1957,
+     "texte": "Publie La Révolution copernicienne"
+    },
+    {
+     "debut": 1964,
+     "texte": "Professeur à Princeton"
+    },
+    {
+     "debut": 1979,
+     "texte": "Professeur au MIT"
+    }
    ]
   },
   {
@@ -7546,6 +10584,20 @@
    "influences": [
     "karl-popper",
     "ludwig-wittgenstein"
+   ],
+   "moments": [
+    {
+     "debut": 1945,
+     "texte": "Gravement blessé sur le front de l’Est"
+    },
+    {
+     "debut": 1952,
+     "texte": "Étudie auprès de Popper à Londres"
+    },
+    {
+     "debut": 1958,
+     "texte": "Professeur à Berkeley"
+    }
    ]
   },
   {
@@ -7562,7 +10614,22 @@
     "rudolf-carnap",
     "bertrand-russell"
    ],
-   "wiki": "Willard Van Orman Quine"
+   "wiki": "Willard Van Orman Quine",
+   "moments": [
+    {
+     "debut": 1932,
+     "texte": "Docteur à Harvard ; part en Europe, où il rencontre Carnap"
+    },
+    {
+     "debut": 1942,
+     "fin": 1945,
+     "texte": "Sert dans la marine américaine"
+    },
+    {
+     "debut": 1956,
+     "texte": "Professeur titulaire à Harvard"
+    }
+   ]
   },
   {
    "id": "donald-davidson",
@@ -7576,6 +10643,20 @@
    "resume": "Philosophe de l’action et de l’interprétation.",
    "influences": [
     "w-v-o-quine"
+   ],
+   "moments": [
+    {
+     "debut": 1949,
+     "texte": "Docteur à Harvard"
+    },
+    {
+     "debut": 1963,
+     "texte": "Publie « Actions, raisons et causes »"
+    },
+    {
+     "debut": 1981,
+     "texte": "Professeur à Berkeley"
+    }
    ]
   },
   {
@@ -7591,6 +10672,20 @@
    "influences": [
     "w-v-o-quine",
     "rudolf-carnap"
+   ],
+   "moments": [
+    {
+     "debut": 1951,
+     "texte": "Docteur à Los Angeles"
+    },
+    {
+     "debut": 1965,
+     "texte": "Professeur à Harvard"
+    },
+    {
+     "debut": 1981,
+     "texte": "Publie Raison, vérité et histoire"
+    }
    ]
   },
   {
@@ -7606,6 +10701,24 @@
    "influences": [
     "ludwig-wittgenstein",
     "w-v-o-quine"
+   ],
+   "moments": [
+    {
+     "debut": 1959,
+     "texte": "Publie, encore adolescent, un théorème sur la logique modale"
+    },
+    {
+     "debut": 1970,
+     "texte": "Donne à Princeton les leçons qui deviendront son livre"
+    },
+    {
+     "debut": 1982,
+     "texte": "Publie Règles et langage privé, sur Wittgenstein"
+    },
+    {
+     "debut": 2001,
+     "texte": "Prix Schock"
+    }
    ]
   },
   {
@@ -7621,6 +10734,20 @@
    "resume": "Élève d’Austin, auteur de l’argument de la chambre chinoise.",
    "influences": [
     "john-austin"
+   ],
+   "moments": [
+    {
+     "debut": 1959,
+     "texte": "Docteur à Oxford ; enseigne à Berkeley"
+    },
+    {
+     "debut": 1969,
+     "texte": "Publie Les Actes de langage"
+    },
+    {
+     "debut": 1995,
+     "texte": "Publie La Construction de la réalité sociale"
+    }
    ]
   },
   {
@@ -7636,6 +10763,24 @@
    "resume": "Auteur de « Quel effet cela fait-il d’être une chauve-souris ? ».",
    "influences": [
     "john-rawls"
+   ],
+   "moments": [
+    {
+     "debut": 1963,
+     "texte": "Docteur à Harvard"
+    },
+    {
+     "debut": 1980,
+     "texte": "Professeur à l’université de New York"
+    },
+    {
+     "debut": 1986,
+     "texte": "Publie Le Point de vue de nulle part"
+    },
+    {
+     "debut": 2008,
+     "texte": "Prix Balzan"
+    }
    ]
   },
   {
@@ -7651,6 +10796,24 @@
    "influences": [
     "gilbert-ryle",
     "w-v-o-quine"
+   ],
+   "moments": [
+    {
+     "debut": 1965,
+     "texte": "Docteur à Oxford, élève de Gilbert Ryle"
+    },
+    {
+     "debut": 1971,
+     "texte": "Professeur à l’université Tufts"
+    },
+    {
+     "debut": 1995,
+     "texte": "Publie Darwin est-il dangereux ?"
+    },
+    {
+     "debut": 2012,
+     "texte": "Prix Érasme"
+    }
    ]
   },
   {
@@ -7665,6 +10828,24 @@
    "resume": "Il nomme le « problème difficile » de la conscience.",
    "influences": [
     "thomas-nagel"
+   ],
+   "moments": [
+    {
+     "debut": 1993,
+     "texte": "Docteur à l’université de l’Indiana"
+    },
+    {
+     "debut": 1994,
+     "texte": "Énonce le « problème difficile » de la conscience lors d’un colloque à Tucson"
+    },
+    {
+     "debut": 2004,
+     "texte": "Professeur à l’Université nationale australienne"
+    },
+    {
+     "debut": 2014,
+     "texte": "Professeur à l’université de New York"
+    }
    ]
   },
   {
@@ -7683,7 +10864,25 @@
     "aristote",
     "thomas-d-aquin"
    ],
-   "wiki": "Elizabeth Anscombe"
+   "wiki": "Elizabeth Anscombe",
+   "moments": [
+    {
+     "debut": 1942,
+     "texte": "Suit les cours de Wittgenstein à Cambridge"
+    },
+    {
+     "debut": 1956,
+     "texte": "S’oppose à un titre honorifique pour le président Truman"
+    },
+    {
+     "debut": 1957,
+     "texte": "Publie L’Intention"
+    },
+    {
+     "debut": 1970,
+     "texte": "Professeure à Cambridge"
+    }
+   ]
   },
   {
    "id": "philippa-foot",
@@ -7698,6 +10897,20 @@
    "influences": [
     "elizabeth-anscombe",
     "aristote"
+   ],
+   "moments": [
+    {
+     "debut": 1949,
+     "texte": "Enseigne à Somerville College, à Oxford"
+    },
+    {
+     "debut": 1976,
+     "texte": "Professeure à Los Angeles"
+    },
+    {
+     "debut": 2001,
+     "texte": "Publie Le Bien naturel"
+    }
    ]
   },
   {
@@ -7713,6 +10926,28 @@
    "influences": [
     "platon",
     "simone-weil"
+   ],
+   "moments": [
+    {
+     "debut": 1944,
+     "texte": "Travaille auprès des réfugiés pour les Nations unies"
+    },
+    {
+     "debut": 1948,
+     "texte": "Enseigne à Oxford"
+    },
+    {
+     "debut": 1954,
+     "texte": "Publie son premier roman, Sous le filet"
+    },
+    {
+     "debut": 1970,
+     "texte": "Publie La Souveraineté du bien"
+    },
+    {
+     "debut": 1978,
+     "texte": "Reçoit le Booker Prize"
+    }
    ]
   },
   {
@@ -7727,6 +10962,25 @@
    "resume": "Critique de l’utilitarisme et du kantisme.",
    "influences": [
     "friedrich-nietzsche"
+   ],
+   "moments": [
+    {
+     "debut": 1967,
+     "texte": "Professeur à Cambridge"
+    },
+    {
+     "debut": 1977,
+     "fin": 1979,
+     "texte": "Préside une commission sur l’obscénité et la censure"
+    },
+    {
+     "debut": 1988,
+     "texte": "Professeur à Berkeley"
+    },
+    {
+     "debut": 1999,
+     "texte": "Anobli"
+    }
    ]
   },
   {
@@ -7742,6 +10996,20 @@
    "influences": [
     "aristote",
     "thomas-d-aquin"
+   ],
+   "moments": [
+    {
+     "debut": 1951,
+     "texte": "Enseigne à Manchester"
+    },
+    {
+     "debut": 1969,
+     "texte": "S’installe aux États-Unis"
+    },
+    {
+     "debut": 1988,
+     "texte": "Publie Quelle justice ? Quelle rationalité ?"
+    }
    ]
   },
   {
@@ -7756,6 +11024,20 @@
    "resume": "Philosophe de l’identité personnelle et des générations futures.",
    "influences": [
     "henry-sidgwick"
+   ],
+   "moments": [
+    {
+     "debut": 1971,
+     "texte": "Publie « L’identité personnelle »"
+    },
+    {
+     "debut": 2011,
+     "texte": "Publie On What Matters"
+    },
+    {
+     "debut": 2014,
+     "texte": "Prix Schock"
+    }
    ]
   },
   {
@@ -7767,7 +11049,17 @@
    "courants": [
     "ethique-contemporaine"
    ],
-   "resume": "Psychologue, à l’origine de l’éthique du care."
+   "resume": "Psychologue, à l’origine de l’éthique du care.",
+   "moments": [
+    {
+     "debut": 1964,
+     "texte": "Docteure à Harvard"
+    },
+    {
+     "debut": 2002,
+     "texte": "Professeure à l’université de New York"
+    }
+   ]
   },
   {
    "id": "simone-weil",
@@ -7781,6 +11073,29 @@
    "resume": "Philosophe, ouvrière d’usine, combattante en Espagne, mystique ; morte à Londres.",
    "influences": [
     "platon"
+   ],
+   "moments": [
+    {
+     "debut": 1931,
+     "texte": "Reçue à l’agrégation ; enseigne au Puy"
+    },
+    {
+     "debut": 1934,
+     "texte": "Travaille en usine pendant près d’un an"
+    },
+    {
+     "debut": 1936,
+     "texte": "Rejoint les combattants républicains",
+     "evenement": "guerre-espagne"
+    },
+    {
+     "debut": 1938,
+     "texte": "Vit une expérience mystique à Solesmes"
+    },
+    {
+     "debut": 1942,
+     "texte": "Rejoint la France libre à Londres"
+    }
    ]
   },
   {
@@ -7794,7 +11109,21 @@
     "azteques"
    ],
    "resume": "Roi-poète de Texcoco, bâtisseur et législateur.",
-   "wiki": "Nezahualcóyotl"
+   "wiki": "Nezahualcóyotl",
+   "moments": [
+    {
+     "debut": 1418,
+     "texte": "Voit son père assassiné et s’enfuit"
+    },
+    {
+     "debut": 1428,
+     "texte": "S’allie à Tenochtitlan et bat Azcapotzalco"
+    },
+    {
+     "debut": 1431,
+     "texte": "Couronné roi de Texcoco"
+    }
+   ]
   },
   {
    "id": "zera-yacob",
@@ -7805,7 +11134,14 @@
    "courants": [
     "philosophie-ethiopienne"
    ],
-   "resume": "Penseur éthiopien, connu par un traité à l’authenticité contestée ; il y raconte avoir vécu deux ans caché dans une grotte."
+   "resume": "Penseur éthiopien, connu par un traité à l’authenticité contestée ; il y raconte avoir vécu deux ans caché dans une grotte.",
+   "moments": [
+    {
+     "debut": 1630,
+     "approx": true,
+     "texte": "Se cache dans une grotte pour fuir les persécutions, selon son récit"
+    }
+   ]
   },
   {
    "id": "ralph-waldo-emerson",
@@ -7820,6 +11156,24 @@
    "influences": [
     "platon",
     "emmanuel-kant"
+   ],
+   "moments": [
+    {
+     "debut": 1829,
+     "texte": "Pasteur à Boston"
+    },
+    {
+     "debut": 1832,
+     "texte": "Quitte l’Église et part pour l’Europe"
+    },
+    {
+     "debut": 1837,
+     "texte": "Prononce Le Savant américain"
+    },
+    {
+     "debut": 1838,
+     "texte": "Son discours à Harvard fait scandale"
+    }
    ]
   },
   {
@@ -7834,6 +11188,25 @@
    "resume": "Il vécut deux ans dans une cabane au bord de l’étang de Walden.",
    "influences": [
     "ralph-waldo-emerson"
+   ],
+   "moments": [
+    {
+     "debut": 1837,
+     "texte": "Se lie avec Emerson, à Concord"
+    },
+    {
+     "debut": 1845,
+     "fin": 1847,
+     "texte": "Vit dans une cabane près de l’étang de Walden"
+    },
+    {
+     "debut": 1846,
+     "texte": "Passe une nuit en prison pour avoir refusé l’impôt"
+    },
+    {
+     "debut": 1859,
+     "texte": "Défend l’abolitionniste John Brown"
+    }
    ]
   },
   {
@@ -7848,6 +11221,33 @@
    "resume": "Journaliste et féministe, rédactrice de la revue The Dial.",
    "influences": [
     "ralph-waldo-emerson"
+   ],
+   "moments": [
+    {
+     "debut": 1839,
+     "texte": "Réunit à Boston des femmes pour des « conversations »"
+    },
+    {
+     "debut": 1840,
+     "texte": "Dirige la revue The Dial"
+    },
+    {
+     "debut": 1844,
+     "texte": "Critique au New-York Tribune"
+    },
+    {
+     "debut": 1846,
+     "texte": "Correspondante en Europe"
+    },
+    {
+     "debut": 1849,
+     "texte": "Soutient la République romaine",
+     "evenement": "printemps-des-peuples"
+    },
+    {
+     "debut": 1850,
+     "texte": "Meurt dans un naufrage au large de New York"
+    }
    ]
   },
   {
@@ -7862,6 +11262,20 @@
    "resume": "Professeur à Howard, « doyen » de la Harlem Renaissance.",
    "influences": [
     "william-james"
+   ],
+   "moments": [
+    {
+     "debut": 1907,
+     "texte": "Premier Noir américain à recevoir la bourse Rhodes pour Oxford"
+    },
+    {
+     "debut": 1912,
+     "texte": "Enseigne à l’université Howard"
+    },
+    {
+     "debut": 1918,
+     "texte": "Docteur à Harvard"
+    }
    ]
   },
   {
@@ -7877,6 +11291,32 @@
    "influences": [
     "herbert-marcuse",
     "karl-marx"
+   ],
+   "moments": [
+    {
+     "debut": 1965,
+     "texte": "Étudie à Francfort"
+    },
+    {
+     "debut": 1969,
+     "texte": "Renvoyée de l’université de Los Angeles pour son adhésion au Parti communiste"
+    },
+    {
+     "debut": 1970,
+     "texte": "Arrêtée, accusée de complicité de meurtre"
+    },
+    {
+     "debut": 1972,
+     "texte": "Acquittée après une campagne internationale"
+    },
+    {
+     "debut": 1980,
+     "texte": "Candidate communiste à la vice-présidence des États-Unis"
+    },
+    {
+     "debut": 1991,
+     "texte": "Professeure à Santa Cruz"
+    }
    ]
   },
   {
@@ -7892,6 +11332,28 @@
    "influences": [
     "john-dewey",
     "richard-rorty"
+   ],
+   "moments": [
+    {
+     "debut": 1980,
+     "texte": "Docteur à Princeton"
+    },
+    {
+     "debut": 1989,
+     "texte": "Publie The American Evasion of Philosophy"
+    },
+    {
+     "debut": 1993,
+     "texte": "Publie Race Matters"
+    },
+    {
+     "debut": 2002,
+     "texte": "Professeur à Princeton"
+    },
+    {
+     "debut": 2024,
+     "texte": "Candidat indépendant à la présidence des États-Unis"
+    }
    ]
   },
   {
@@ -7906,6 +11368,16 @@
    "resume": "Auteur du Contrat racial.",
    "influences": [
     "john-rawls"
+   ],
+   "moments": [
+    {
+     "debut": 1985,
+     "texte": "Docteur à Toronto"
+    },
+    {
+     "debut": 2016,
+     "texte": "Professeur à l’université de la Ville de New York"
+    }
    ]
   },
   {
@@ -7917,7 +11389,25 @@
    "courants": [
     "philosophie-africaine"
    ],
-   "resume": "Missionnaire franciscain au Congo belge."
+   "resume": "Missionnaire franciscain au Congo belge.",
+   "moments": [
+    {
+     "debut": 1933,
+     "texte": "Arrive au Congo belge"
+    },
+    {
+     "debut": 1946,
+     "texte": "Rappelé en Belgique après des tensions avec les autorités"
+    },
+    {
+     "debut": 1953,
+     "texte": "Anime le mouvement chrétien Jamaa"
+    },
+    {
+     "debut": 1962,
+     "texte": "Rentre définitivement en Belgique"
+    }
+   ]
   },
   {
    "id": "paulin-hountondji",
@@ -7932,6 +11422,17 @@
    "influences": [
     "edmund-husserl",
     "louis-althusser"
+   ],
+   "moments": [
+    {
+     "debut": 1970,
+     "texte": "Docteur à Paris"
+    },
+    {
+     "debut": 1991,
+     "fin": 1993,
+     "texte": "Ministre au Bénin"
+    }
    ]
   },
   {
@@ -7947,6 +11448,20 @@
    "influences": [
     "john-dewey",
     "gilbert-ryle"
+   ],
+   "moments": [
+    {
+     "debut": 1961,
+     "texte": "Enseigne à l’université du Ghana"
+    },
+    {
+     "debut": 1987,
+     "texte": "Professeur à l’université de Floride du Sud"
+    },
+    {
+     "debut": 1996,
+     "texte": "Publie Cultural Universals and Particulars"
+    }
    ]
   },
   {
@@ -7974,7 +11489,21 @@
    "influences": [
     "michel-foucault"
    ],
-   "wiki": "Valentin-Yves Mudimbe"
+   "wiki": "Valentin-Yves Mudimbe",
+   "moments": [
+    {
+     "debut": 1970,
+     "texte": "Docteur à Louvain"
+    },
+    {
+     "debut": 1973,
+     "texte": "Publie son premier roman, Entre les eaux"
+    },
+    {
+     "debut": 1980,
+     "texte": "S’exile aux États-Unis"
+    }
+   ]
   },
   {
    "id": "souleymane-bachir-diagne",
@@ -7989,6 +11518,29 @@
    "influences": [
     "muhammad-iqbal",
     "henri-bergson"
+   ],
+   "moments": [
+    {
+     "debut": 1977,
+     "texte": "Entre à l’École normale supérieure, à Paris"
+    },
+    {
+     "debut": 1988,
+     "texte": "Soutient sa thèse sur George Boole"
+    },
+    {
+     "debut": 1993,
+     "fin": 1999,
+     "texte": "Conseiller du président du Sénégal, Abdou Diouf"
+    },
+    {
+     "debut": 2008,
+     "texte": "Professeur à Columbia"
+    },
+    {
+     "debut": 2011,
+     "texte": "Prix Édouard-Glissant"
+    }
    ]
   },
   {
@@ -8004,6 +11556,24 @@
    "resume": "Historien et penseur de la postcolonie et de la nécropolitique.",
    "influences": [
     "michel-foucault"
+   ],
+   "moments": [
+    {
+     "debut": 1989,
+     "texte": "Docteur en histoire à la Sorbonne"
+    },
+    {
+     "debut": 2001,
+     "texte": "S’installe à Johannesburg"
+    },
+    {
+     "debut": 2013,
+     "texte": "Publie Critique de la raison nègre"
+    },
+    {
+     "debut": 2024,
+     "texte": "Prix Holberg"
+    }
    ]
   },
   {
@@ -8019,6 +11589,16 @@
    "influences": [
     "emmanuel-levinas",
     "karl-marx"
+   ],
+   "moments": [
+    {
+     "debut": 1973,
+     "texte": "Sa maison est visée par un attentat à la bombe"
+    },
+    {
+     "debut": 1975,
+     "texte": "S’exile au Mexique"
+    }
    ]
   },
   {
@@ -8035,7 +11615,26 @@
     "karl-marx",
     "thomas-d-aquin"
    ],
-   "wiki": "Gustavo Gutiérrez"
+   "wiki": "Gustavo Gutiérrez",
+   "moments": [
+    {
+     "debut": 1959,
+     "texte": "Ordonné prêtre"
+    },
+    {
+     "debut": 1968,
+     "texte": "Conseiller théologique à la conférence de Medellín",
+     "evenement": "medellin-1968"
+    },
+    {
+     "debut": 1974,
+     "texte": "Fonde à Lima l’institut Bartolomé-de-las-Casas"
+    },
+    {
+     "debut": 2003,
+     "texte": "Prix Prince des Asturies"
+    }
+   ]
   },
   {
    "id": "paulo-freire",
@@ -8050,6 +11649,28 @@
    "influences": [
     "emmanuel-mounier",
     "karl-marx"
+   ],
+   "moments": [
+    {
+     "debut": 1963,
+     "texte": "Apprend à lire à trois cents ouvriers agricoles en quarante-cinq jours"
+    },
+    {
+     "debut": 1964,
+     "texte": "Emprisonné puis exilé par la dictature militaire"
+    },
+    {
+     "debut": 1970,
+     "texte": "S’installe à Genève"
+    },
+    {
+     "debut": 1980,
+     "texte": "Rentre au Brésil"
+    },
+    {
+     "debut": 1989,
+     "texte": "Dirige l’éducation de la ville de São Paulo"
+    }
    ]
   },
   {
@@ -8065,6 +11686,25 @@
    "influences": [
     "michel-foucault",
     "antonio-gramsci"
+   ],
+   "moments": [
+    {
+     "debut": 1963,
+     "texte": "Enseigne à Columbia"
+    },
+    {
+     "debut": 1977,
+     "fin": 1991,
+     "texte": "Membre du Conseil national palestinien"
+    },
+    {
+     "debut": 1993,
+     "texte": "Publie Culture et Impérialisme"
+    },
+    {
+     "debut": 1999,
+     "texte": "Fonde un orchestre israélo-arabe avec Daniel Barenboim"
+    }
    ]
   },
   {
@@ -8081,7 +11721,25 @@
     "jacques-derrida",
     "karl-marx"
    ],
-   "wiki": "Gayatri Chakravorty Spivak"
+   "wiki": "Gayatri Chakravorty Spivak",
+   "moments": [
+    {
+     "debut": 1961,
+     "texte": "Part étudier aux États-Unis"
+    },
+    {
+     "debut": 1976,
+     "texte": "Traduit De la grammatologie de Derrida"
+    },
+    {
+     "debut": 1991,
+     "texte": "Professeure à Columbia"
+    },
+    {
+     "debut": 2012,
+     "texte": "Prix de Kyoto"
+    }
+   ]
   },
   {
    "id": "homi-bhabha",
@@ -8097,7 +11755,21 @@
     "jacques-derrida",
     "jacques-lacan"
    ],
-   "wiki": "Homi K. Bhabha"
+   "wiki": "Homi K. Bhabha",
+   "moments": [
+    {
+     "debut": 1978,
+     "texte": "Enseigne à l’université du Sussex"
+    },
+    {
+     "debut": 2001,
+     "texte": "Professeur à Harvard"
+    },
+    {
+     "debut": 2012,
+     "texte": "Reçoit la Padma Bhushan"
+    }
+   ]
   },
   {
    "id": "anibal-quijano",

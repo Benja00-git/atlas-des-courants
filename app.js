@@ -300,7 +300,7 @@ let returnFocus = null;
 const el = {};
 for (const id of ['sub', 'q', 'results', 'addBtn', 'addMenu', 'dataBtn', 'doms', 'views', 'gbar', 'fams', 'presets', 'moreSum', 'from', 'to', 'region', 'links', 'ctx', 'pchip', 'frise', 'axis', 'ticks', 'handle', 'hy', 'state', 'lanes', 'over', 'grid', 'svg', 'curwrap', 'cur', 'coupe', 'coupeT', 'cy', 'csum', 'year', 'cut', 'ypre', 'cdom', 'ctous', 'cnote', 'cC', 'cW', 'cWt', 'cE', 'cP', 'cPt', 'lst', 'lcount', 'tbody', 'panel', 'tip', 'toast', 'dlg',
   'carte', 'mplay', 'mpi', 'mpl', 'myr', 'mfr', 'mbox', 'mg', 'mland', 'mhov', 'mov', 'myl', 'mly', 'mnote', 'mzin', 'mzout', 'mmsg', 'mhint', 'mnone',
-  'rdf', 'rdfw', 'parcours', 'prT', 'prSum', 'prBody']) el[id] = document.getElementById(id);
+  'rdf', 'rdfw', 'parcours', 'prT', 'prSum', 'prBody', 'vdlg']) el[id] = document.getElementById(id);
 
 /* ================= Préférences locales ================= */
 const PREF = 'atlas-courants:prefs';
@@ -681,7 +681,7 @@ function flush() {
   if (n.has('frise') || n.has('cursor') || n.has('map')) renderMap();
   if (n.has('coupe')) renderCoupe();
   if (n.has('table')) renderTable();
-  if (n.has('panel')) renderPanel(false);
+  if (n.has('panel')) { renderPanel(false); if (el.vdlg.open) vieBigDraw(); }
   if (n.has('sub')) renderSub();
   if (n.has('parcours')) renderParcours();
   keepCut();
@@ -697,7 +697,7 @@ function validateUi() {
 }
 function focusKey(a) {
   if (!a || a === document.body || !a.dataset) return null;
-  for (const k of ['open', 'act', 'dom', 'fam', 'p', 'y', 'unref', 'gk', 'cut', 'more']) if (a.dataset[k] != null) return `[data-${k}="${CSS.escape(a.dataset[k])}"]`;
+  for (const k of ['open', 'act', 'dom', 'fam', 'p', 'y', 'unref', 'gk', 'cut', 'more', 'vg']) if (a.dataset[k] != null) return `[data-${k}="${CSS.escape(a.dataset[k])}"]`;
   return a.id ? `#${CSS.escape(a.id)}` : null;
 }
 function keepFocus(box, fn) {
@@ -2444,6 +2444,364 @@ function lifeList(ps, a, b, col) {
   const bw = Math.max(1.5, P(b) - P(a));
   return `<div class="lifeax" aria-hidden="true"><span>${esc(fy(lo))}</span><span>${esc(fy(hi))}</span></div><ul class="life" style="--c:${col}">${ok.map((p) => `<li><button type="button" data-open="personnes:${esc(p.id)}"><span class="nm">${esc(nameOf(p))}${rdI('personnes', p.id)}</span><span class="ll" aria-hidden="true"><span class="bd" style="left:${P(a).toFixed(2)}%;width:${bw.toFixed(2)}%"></span><span class="ln" style="left:${P(p.naissance).toFixed(2)}%;width:${Math.max(1, P(num(p.mort, NOW)) - P(p.naissance)).toFixed(2)}%"></span></span><small>${esc(life(p))}${p.pays ? ` · ${esc(p.pays)}` : ''}</small></button></li>`).join('')}</ul>`;
 }
+/* ---------- Ligne du temps d'une personne ---------- */
+// En haut, sur un même axe : ses influences, ses courants, sa vie, les événements de son temps, puis les personnes qu'elle
+// a influencées. En dessous, le fil daté de sa vie. « Voir en grand » réunit les deux dans une fenêtre.
+// moments : [{ debut, fin, approx, texte, evenement }] ; « evenement » est l'identifiant d'un événement de l'atlas.
+const momentsOf = (p) => arr(p.moments).filter((m) => m && Number.isFinite(m.debut) && typeof m.texte === 'string' && m.texte.trim()).sort((a, b) => a.debut - b.debut || num(a.fin, a.debut) - num(b.fin, b.debut));
+const vie = { id: null, evs: false, kids: false };
+const VKIDS = 5; // personnes influencées montrées d'emblée
+const VEVS = 6; // événements de son temps montrés d'emblée
+// Pays d'un lieu, sous un même nom d'une époque à l'autre.
+const PAYS_DE = { angleterre: 'royaume-uni', ecosse: 'royaume-uni', 'pays de galles': 'royaume-uni', prusse: 'allemagne', urss: 'russie', boheme: 'tcheque', 'republique tcheque': 'tcheque', tchequie: 'tcheque', 'autriche-hongrie': 'autriche', coree: 'coree', 'coree du sud': 'coree', 'viet nam': 'vietnam' };
+function countriesOfText(s) {
+  const out = new Set();
+  for (const part of String(s || '').split(/[,()]|\s+et\s+/)) {
+    const t = norm(part);
+    const c = COUNTRY[t] ? t : norm(CITY[t]);
+    if (c) out.add(PAYS_DE[c] || c);
+  }
+  return out;
+}
+// Événements survenus de son vivant, sans ceux que ses moments citent déjà. « top » : les majeurs et ceux de ses domaines,
+// à condition qu'ils touchent son pays, sa région ou le monde entier ; s'il y en a moins de trois, les autres de son pays.
+function eraEvents(p) {
+  if (!Number.isFinite(p.naissance)) return { all: [], top: new Set() };
+  const end = num(p.mort, NOW);
+  const cited = new Set(momentsOf(p).map((m) => m.evenement));
+  const all = [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && e.debut >= p.naissance && e.debut <= end && !cited.has(e.id)).sort((a, b) => a.debut - b.debut || cmpFr(nameOf(a), nameOf(b)));
+  const land = countriesOfText(p.pays);
+  const region = regionOf(p.pays);
+  const doms = new Set(personDoms(p));
+  const score = (e) => {
+    if (e.debut === end) return 0; // l'année de sa mort, on ignore s'il l'a vu
+    const rs = D.evRegions.get(e.id) || new Set();
+    const near = [...countriesOfText(e.lieu)].some((x) => land.has(x)) ? 3 : !rs.size ? 2 : region && rs.has(region) ? 1 : 0;
+    if (!near) return 0;
+    return near + (e.majeur ? 3 : 0) + (doms.has(e.domaine) ? 2 : 0) - (e.debut - p.naissance < 10 ? 2 : 0);
+  };
+  const rank = all.map((e) => [e, score(e)]).sort((a, b) => b[1] - a[1] || a[0].debut - b[0].debut);
+  const top = rank.filter((x, i) => x[1] >= (i < 3 ? 3 : 4)).slice(0, VEVS).map((x) => x[0].id);
+  return { all, top: new Set(top) };
+}
+// Tout ce que montre la ligne du temps d'une personne.
+function vieData(p) {
+  const others = (l) => l.filter((x) => x && x.id !== p.id).sort((a, b) => num(a.naissance, NOW) - num(b.naissance, NOW));
+  const src = others(arr(p.influences).map((x) => data.personnes.get(x)));
+  const kids = others(D.pkids.get(p.id) || []);
+  // Repliée, la liste garde celles qui ont elles-mêmes le plus compté, dans l'ordre du temps.
+  const rank = new Map([...kids].sort((a, b) => (D.pkids.get(b.id) || []).length - (D.pkids.get(a.id) || []).length || a.naissance - b.naissance).map((k, i) => [k.id, i]));
+  const ev = eraEvents(p);
+  return { src, kids, few: kids.length > VKIDS + 1 ? kids.filter((k) => rank.get(k.id) < VKIDS) : kids, cs: coursOfP(p).filter((c) => Number.isFinite(c.debut)).sort((a, b) => a.debut - b.debut), ms: momentsOf(p), ws: D.worksBy.get(p.id) || [], evs: ev.all, top: ev.all.filter((e) => ev.top.has(e.id)) };
+}
+// Période montrée : sa vie, élargie aux influences et aux héritiers proches, sans jamais la réduire à moins de 40 % de la largeur.
+function vieSpan(p, v, kids) {
+  const b = p.naissance;
+  const d = num(p.mort, NOW);
+  const L = Math.max(d - b, 24);
+  const m = Math.max(3, Math.round(L * 0.1));
+  const late = v.ws.map((w) => num(w.annee, d)).filter((y) => y > d && y <= d + 60);
+  let left = Math.max(m, ...v.src.filter((s) => Number.isFinite(s.naissance) && num(s.mort, NOW) > b - 60).map((s) => b - s.naissance + 2));
+  let right = Math.max(m, ...late.map((y) => y - d + 2), ...kids.filter((k) => k.naissance < d + 40).map((k) => num(k.mort, NOW) - d + 2));
+  right = Math.min(right, Math.max(NOW - d, 0) + 2);
+  const room = L * 1.5;
+  if (left + right > room) {
+    const l = Math.max(m, Math.min(left, room / 2, 90));
+    const r = Math.max(Math.min(m, right), Math.min(right, room - l));
+    left = Math.max(m, Math.min(left, room - r));
+    right = r;
+  }
+  // Un trait encore ouvert se termine par une flèche : il lui faut un peu de place après l'année en cours.
+  if (d + right >= NOW) right = Math.max(right, NOW - d + Math.ceil((left + NOW - b) * 0.025));
+  return [b - left, d + right];
+}
+const spanLbl = (a, b, since) => (Number.isFinite(b) ? (a === b ? fy(a) : spanTxt(a, b)) : since ? `depuis ${fy(a)}` : `${fy(a)}–`);
+const mfont = (font, t) => {
+  const k = `${font}|${t}`;
+  let w = mcache.get(k);
+  if (w == null) { mctx.font = `${font} "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif`; w = Math.ceil(mctx.measureText(t).width); mcache.set(k, w); }
+  return w;
+};
+// Barres d'un couloir : le nom et les dates au-dessus du trait, comme dans la frise. Ce qui se passe tout entier hors de la
+// période montrée devient une étiquette, avec une flèche du côté où il se trouve.
+function vieBars(items, sc) {
+  const { from, to, W, px, pc } = sc;
+  const out = (it) => (!Number.isFinite(it.a) ? 'nodate' : it.b <= from || px(it.b) < 8 ? 'past' : it.a >= to || px(it.a) > W - 8 ? 'next' : '');
+  const rows = [];
+  let html = '';
+  for (const it of items) {
+    if (out(it)) continue;
+    const dw = mfont('400 12px', it.when) + 14;
+    let name = it.name;
+    if (mfont('500 13px', name) + dw > W) { // un nom plus long que l'écran d'un téléphone : il est coupé, ses dates restent lisibles
+      do name = name.slice(0, -1).trimEnd(); while (name.length > 4 && mfont('500 13px', `${name}…`) + dw > W);
+      name += '…';
+    }
+    const lw = mfont('500 13px', name) + dw;
+    const x0 = px(Math.max(it.a, from));
+    const x1 = Math.max(px(Math.min(it.b, to)), x0 + 6);
+    const right = x0 + lw > W;
+    let lx0 = right ? x1 - lw : x0;
+    const shift = right && lx0 < 0;
+    if (shift) lx0 = Math.max(0, W - lw);
+    const open = it.open && it.b <= to;
+    // Quand la vue défile de côté, le nom reste à l'écran tant que sa barre s'y voit : il peut dépasser le bout de la barre.
+    const more = sc.slide && !right ? Math.max(0, Math.round(lw - 24)) : 0;
+    const row = place(rows, Math.min(x0, lx0), Math.max(x1 + Math.max(open ? 9 : 0, more), lx0 + lw));
+    const cls = ['bar', 'vb'];
+    if (it.a < from) cls.push('cl');
+    if (it.b > to) cls.push('cr'); else if (open) cls.push('open');
+    if (right && !shift) cls.push('r');
+    const fl = it.fa && it.a >= from;
+    const fr = it.fb && it.b <= to;
+    const m = fl || fr ? `;--m:linear-gradient(90deg,${fl ? 'transparent,var(--c) min(26px,40%)' : 'var(--c)'},${fr ? 'var(--c) calc(100% - min(26px,40%)),transparent' : 'var(--c)'})` : '';
+    html += `<button type="button" class="${cls.join(' ')}" data-open="${esc(it.key)}"${name === it.name ? '' : ` aria-label="${esc(`${it.name} ${it.when}`)}"`} style="--c:${it.col};left:${pc(x0)}%;width:${pc(x1 - x0)}%;top:${2 + row * ROW}px${m}"><span class="lbl"${shift ? ` style="left:${Math.round(lx0 - x0)}px"` : more ? ` style="margin-right:${-more}px"` : ''}>${esc(name)} <small>${esc(it.when)}</small></span><span class="mk"></span></button>`;
+  }
+  const far = (k) => { const l = items.filter((it) => out(it) === k); return l.length ? `<div class="vfar ${k}">${l.map((it) => `<button type="button" data-open="${esc(it.key)}" style="--c:${it.col}"><span>${esc(it.name)} <small>${esc(it.when)}</small></span></button>`).join('')}</div>` : ''; };
+  return { html, h: rows.length ? rows.length * ROW + 4 : 0, before: far('past'), after: far('next') + far('nodate') };
+}
+const vieP = (x) => ({ key: `personnes:${x.id}`, name: nameOf(x), when: Number.isFinite(x.naissance) ? spanLbl(x.naissance, x.mort) : 'dates inconnues', a: x.naissance, b: num(x.mort, NOW), fa: x.naissanceApprox, fb: x.mortApprox, open: !Number.isFinite(x.mort), col: colP(x) });
+const vieC = (x) => ({ key: `courants:${x.id}`, name: nameOf(x), when: spanLbl(x.debut, x.fin, true), a: x.debut, b: endC(x), fa: x.debutApprox, fb: x.finApprox, open: !Number.isFinite(x.fin), col: colC(x) });
+// Un moment qui raconte sa mort prend la place de la ligne « Mort ».
+const FIN_VIE = /(^|[\s;,’'])(meurt|suicide|assassinée?|tuée?|exécutée?|fusillée?|pendue?|noie|empoisonne|guillotinée?|brûlée? (vif|vive)|donne la mort|boit la ciguë|tire une balle)(?=$|[\s,;.])/i;
+// Repères posés sur sa vie : naissance, moments, œuvres, mort ; « k » relie un repère à sa ligne dans le fil.
+function vieMarks(p, v) {
+  const d = num(p.mort, NOW);
+  const out = [{ k: 'b', y: p.naissance, o: 0, t: 'Naissance', approx: p.naissanceApprox }];
+  const fin = Number.isFinite(p.mort) ? v.ms.findIndex((m) => m.debut === p.mort && !(m.fin > m.debut) && FIN_VIE.test(m.texte)) : -1;
+  v.ms.forEach((m, i) => i === fin || out.push({ k: `m${i}`, y: m.debut, y2: num(m.fin, m.debut), o: 1, t: m.texte.trim(), approx: m.approx, m }));
+  v.ws.forEach((w) => { if (Number.isFinite(w.annee)) out.push({ k: `w-${w.id}`, y: w.annee, o: 2, t: nameOf(w), approx: w.anneeApprox, w }); });
+  if (Number.isFinite(p.mort)) out.push(fin < 0 ? { k: 'd', y: d, o: 9, t: 'Mort', approx: p.mortApprox } : { k: 'd', y: d, o: 9, t: v.ms[fin].texte.trim(), approx: p.mortApprox || v.ms[fin].approx, m: v.ms[fin] });
+  return out.sort((a, b) => a.y - b.y || a.o - b.o);
+}
+// Sa vie en années, à un an près puisque seules les années sont connues. Rien quand sa naissance est approximative.
+const ageAt = (p, y) => (p.naissanceApprox || !Number.isFinite(p.naissance) || y <= p.naissance || y > num(p.mort, NOW) ? '' : `vers ${plural(y - p.naissance, 'an', 'ans')}`);
+// w : largeur de la période montrée, quand il faut garder de la place à droite pour les textes de la grande vue.
+function vieScale(p, v, kids, W, w = W) {
+  const [from, to] = vieSpan(p, v, kids);
+  return { from, to, W, px: (y) => ((y - from) / (to - from)) * w, yr: (x) => from + (x / w) * (to - from), pc: (x) => ((x / W) * 100).toFixed(3) };
+}
+function vieGrid(p, sc) {
+  const { from, to, W, px, pc } = sc;
+  const x0 = px(p.naissance);
+  const x1 = px(num(p.mort, NOW));
+  const step = tickStep(to - from, px(to), Math.max(W < 520 ? 50 : 68, mfont('400 12px', fyt(Math.round(from))) * 1.5 + 8));
+  let ax = '';
+  let gl = `<i class="lb" style="left:${pc(x0)}%;width:${pc(Math.max(2, x1 - x0))}%"></i>`;
+  for (let y = Math.ceil(from / step) * step; y <= to; y += step) {
+    const x = px(y || 1); // l'an 0 n'existe pas
+    ax += `<span class="tick${x < 18 ? ' first' : x > W - 18 ? ' last' : ''}" style="left:${pc(x)}%">${esc(fyt(y || 1))}</span>`;
+    gl += `<i class="gl" style="left:${pc(x)}%"></i>`;
+  }
+  return { ax, gl };
+}
+const vieLane = (title, b, more = '') => (b.html || b.before || b.after ? `<div class="vl"><p class="vlt">${esc(title)}</p><div class="vlb">${b.before}${b.h ? `<div class="vtr" style="height:${b.h}px">${b.html}</div>` : ''}${b.after}${more}</div></div>` : '');
+// Repères côte à côte, empilés quand ils se toucheraient : une période dense se voit d'un coup d'œil.
+function vieStack(xs, gap) {
+  const rows = [];
+  return xs.map((x) => { let i = rows.findIndex((r) => x - r >= gap); if (i < 0) i = rows.push(x) - 1; else rows[i] = x; return i; });
+}
+// Couloir de sa vie, dans la fiche : le trait, ses repères, puis les événements de son temps. Les repères répondent au pointeur ;
+// le clavier et les lecteurs d'écran passent par le fil, qui dit la même chose.
+function vieLife(p, v, sc, evs) {
+  const { px, pc, W } = sc;
+  const x0 = px(p.naissance);
+  const x1 = Math.max(x0 + 6, px(num(p.mort, NOW)));
+  const when = spanLbl(p.naissance, p.mort);
+  const lw = mfont('700 14px', nameOf(p)) + mfont('400 12px', when) + 12;
+  const lx = clamp(x0, 0, Math.max(0, W - lw));
+  const ms = vieMarks(p, v).map((m) => ({ ...m, x: px(m.y) })).filter((m) => m.x >= 0 && m.x <= W + 1);
+  const st = vieStack(ms.map((m) => m.x), 11);
+  const es = evs.map((e) => ({ e, x: px(e.debut) }));
+  const et = vieStack(es.map((m) => m.x), 11);
+  const L = 26 + Math.max(0, ...st) * 11; // hauteur du trait
+  const at = (x, top) => `left:${pc(x)}%;top:${top}px`;
+  const seg = (x, y2, cls, top) => (num(y2, -Infinity) > sc.yr(x) ? `<span class="vsg${cls}" style="${at(x, top)};width:${pc(Math.max(2, Math.min(W, px(y2)) - x))}%"></span>` : '');
+  let h = `<span class="vnm" style="left:${pc(lx)}%"><b>${esc(nameOf(p))}</b> <small>${esc(when)}</small></span><span class="vln${Number.isFinite(p.mort) ? '' : ' open'}" style="${at(x0, L)};width:${pc(x1 - x0)}%"></span>`;
+  h += ms.map((m) => (m.y2 > m.y ? seg(m.x, m.y2, '', L) : '')).join('') + es.map(({ e, x }, i) => (num(e.fin, e.debut) > e.debut ? seg(x, e.fin, ' e', L + 23 + et[i] * 11) : '')).join('');
+  h += ms.map((m, i) => `<i class="vpt${m.w ? ' o' : ''}" data-k="${esc(m.k)}" style="${at(m.x, L - 3 - st[i] * 11)}${m.w ? `;--c:${colP(p)}` : ''}"></i>`).join('');
+  h += es.map(({ e, x }, i) => `<i class="vpt e" data-k="${esc(`e-${e.id}`)}" style="${at(x, L + 20 + et[i] * 11)}"></i>`).join('');
+  return `<div class="vl vlife" aria-hidden="true"><div class="vtr" style="height:${L + (es.length ? 36 + Math.max(...et) * 11 : 12)}px">${h}</div></div>`;
+}
+// Le fil : naissance, moments, œuvres, événements choisis, mort. Une année n'est écrite qu'une fois.
+function vieFil(p, v, evs) {
+  const items = [...vieMarks(p, v), ...evs.map((e) => ({ k: `e-${e.id}`, y: e.debut, o: 3, t: nameOf(e), approx: e.debutApprox, e }))].sort((a, b) => a.y - b.y || a.o - b.o);
+  let last = null;
+  return `<ol class="vf">${items.map((x) => {
+    const y = `<span class="y">${x.y === last ? `<span class="vh">${esc(fyt(x.y))}</span>` : `${esc(fyt(x.y))}`}</span>`;
+    last = x.y;
+    const age = x.o === 0 || x.approx ? '' : x.o === 9 ? ageAt(p, x.y).replace('vers', 'à environ') : ageAt(p, x.y);
+    const to = (r) => (Number.isFinite(r.fin) && r.fin > r.debut ? `jusqu’en ${fy(r.fin)}` : '');
+    const with_ = x.w ? arr(x.w.auteurs).filter((a) => a !== p.id).map((a) => nameOf(data.personnes.get(a))).filter(Boolean) : [];
+    const bits = x.m ? [to(x.m), age] : x.w ? [x.w.type ? wtypeLabel(x.w.type) : 'Œuvre', with_.length ? `avec ${with_.join(', ')}` : '', x.y > num(p.mort, NOW) ? 'posthume' : age] : x.e ? [x.e.lieu || '', to(x.e)] : [age];
+    if (x.approx) bits.push('date approximative');
+    const small = bits.filter(Boolean).join(' · ');
+    const ev = x.m && x.m.evenement ? data.evenements.get(x.m.evenement) : null;
+    const body = `${y}<i class="vpt${x.w ? ' o' : x.e ? ' e' : ''}"${x.w ? ` style="--c:${colP(p)}"` : ''}></i><span class="t">${escFr(x.t)}${x.w ? rdI('oeuvres', x.w.id) + esc(rdVh('oeuvres', x.w.id)) : x.e ? rdI('evenements', x.e.id) + esc(rdVh('evenements', x.e.id)) : ''}</span>${small ? `<small>${esc(small)}</small>` : ''}`;
+    const key = x.w ? `oeuvres:${x.w.id}` : x.e ? `evenements:${x.e.id}` : ev ? `evenements:${ev.id}` : '';
+    return `<li class="${x.e ? 'e' : x.w ? 'w' : 'm'}" data-k="${esc(x.k)}">${key ? `<button type="button" data-open="${esc(key)}">${body}</button>` : `<div>${body}</div>`}</li>`;
+  }).join('')}</ol>`;
+}
+const vieEvBtn = (v) => {
+  const n = v.evs.length - v.top.length;
+  if (n < 1) return '';
+  const t = vie.evs ? (v.top.length ? 'Ne garder que les principaux événements' : 'Masquer les événements de son temps') : v.top.length ? (n > 1 ? `Voir les ${n} autres événements de son temps` : 'Voir l’autre événement de son temps') : `Voir ${n > 1 ? `les ${n} événements` : 'l’événement'} de son temps, ailleurs dans le monde`;
+  return `<button type="button" class="add" data-act="vieevs" aria-expanded="${vie.evs}">${t}</button>`;
+};
+const vieKidBtn = (v) => {
+  const n = v.kids.length - v.few.length;
+  return n > 0 ? `<button type="button" class="add" data-act="viekids" aria-expanded="${vie.kids}">${vie.kids ? 'Montrer moins de personnes' : `Voir les ${n} autres personnes`}</button>` : '';
+};
+function vieBlock(p) {
+  if (!Number.isFinite(p.naissance)) return '';
+  if (vie.id !== p.id) { vie.id = p.id; vie.evs = false; vie.kids = false; }
+  const v = vieData(p);
+  const kids = vie.kids ? v.kids : v.few;
+  const evs = vie.evs ? v.evs : v.top;
+  const W = Math.max(240, vieW());
+  const sc = vieScale(p, v, kids, W);
+  const g = vieGrid(p, sc);
+  const undated = v.ws.filter((w) => !Number.isFinite(w.annee));
+  const pg = isPGraph();
+  const gbtn = pg || !(v.src.length || v.kids.length) ? '' : `<button type="button" class="add" data-act="graph" data-kind="personnes">${isGraph() ? 'Voir dans le graphe des personnes' : 'Voir dans le graphe des influences'}</button>`;
+  return `<section class="vie" aria-labelledby="vieT"><div class="vieh"><h3 id="vieT">Ligne du temps</h3><button type="button" class="btn ghost sm" id="vieBig" data-act="viebig" aria-haspopup="dialog">Voir en grand</button></div>
+<div class="vt"><div class="vax" aria-hidden="true">${g.ax}</div><div class="vov" aria-hidden="true">${g.gl}</div>${vieLane('Influences reçues', vieBars(v.src.map(vieP), sc))}${vieLane(v.cs.length > 1 ? 'Courants' : 'Courant', vieBars(v.cs.map(vieC), sc))}${vieLife(p, v, sc, evs)}${vieLane('A influencé', vieBars(kids.map(vieP), sc), vieKidBtn(v))}</div>
+<p class="vlg" aria-hidden="true"><span><i class="vpt"></i>moment de sa vie</span>${v.ws.length ? `<span><i class="vpt o" style="--c:${colP(p)}"></i>œuvre</span>` : ''}${evs.length ? '<span><i class="vpt e"></i>événement de son temps</span>' : ''}</p>
+${gbtn}
+${vieFil(p, v, evs)}
+${vieEvBtn(v)}
+${undated.length ? `<h4>Œuvres sans date</h4>${worksList(undated)}` : ''}
+<button type="button" class="add" data-act="new" data-coll="oeuvres" data-edit>+ Ajouter une œuvre</button></section>`;
+}
+// Sans année de naissance (une fiche importée, par exemple), il n'y a pas d'axe où la placer : ses œuvres et ses influences en listes.
+function vieFlat(p) {
+  const ws = D.worksBy.get(p.id) || [];
+  const src = arr(p.influences).map((x) => data.personnes.get(x)).filter((x) => x && x.id !== p.id);
+  return `<h3>Œuvres (${ws.length})</h3>${worksList(ws)}
+<button type="button" class="add" data-act="new" data-coll="oeuvres" data-edit>+ Ajouter une œuvre</button>
+<h3>Influences</h3><dl class="fil">${filRow('Influences reçues', src, tagP, 'aucune renseignée')}${filRow('A influencé', D.pkids.get(p.id) || [], tagP, 'aucune personne renseignée')}</dl>`;
+}
+// ----- Grande vue : la même ligne du temps, avec le texte de chaque moment à sa place. -----
+// Une personne de ses influences ou de ses héritiers y ouvre sa propre ligne du temps ; tout le reste ouvre sa fiche.
+const vieB = { depth: 0 };
+// Coupe un texte en lignes d'au plus « max » pixels ; « first » est la place déjà prise par la date sur la première ligne.
+function wrapTxt(t, font, max, first) {
+  const out = [];
+  let cur = '';
+  for (const w of t.replace(/ (?=[»?!;:])/g, '\u00a0').replace(/« /g, '«\u00a0').split(' ')) {
+    const next = cur ? `${cur} ${w}` : w;
+    if (cur && mfont(font, next) + (out.length ? 0 : first) > max) { out.push(cur); cur = w; } else cur = next;
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+// Date et texte de chaque repère, avec leur largeur.
+function vieLabels(xs, max) {
+  return xs.map((x) => {
+    const when = `${x.approx ? 'v. ' : ''}${x.y2 > x.y ? spanTxt(x.y, x.y2) : fy(x.y)}`;
+    const dw = mfont('700 13px', when) + 5;
+    const lines = wrapTxt(x.t, '400 13px', max, dw);
+    return { ...x, when, lines, lw: Math.max(...lines.map((l, i) => mfont('400 13px', l) + (i ? 0 : dw))) + 12 };
+  });
+}
+// Chaque texte commence à sa date et se pose juste derrière ceux qui suivent, à distance « b » du trait de sa vie : aucun fil ne
+// coupe un texte, et l'ensemble descend en escalier vers le trait.
+function vieStairs(items, sc) {
+  const list = items.map((it) => ({ ...it, x: sc.px(it.y), h: it.lines.length * 17 + 5, b: 0 }));
+  for (let i = list.length - 1; i >= 0; i--) {
+    const a = list[i];
+    for (let j = i + 1; j < list.length && list[j].x < a.x + a.lw + 14; j++) a.b = Math.max(a.b, list[j].b + list[j].h);
+  }
+  return { list, h: Math.max(0, ...list.map((a) => a.b + a.h)) };
+}
+// Sa vie en grand : ses moments et ses œuvres au-dessus du trait, les événements de son temps en dessous.
+function vieWide(p, v, evs, kids, W, max, small) {
+  const [from, to] = vieSpan(p, v, kids);
+  const all = vieMarks(p, v).filter((m) => m.k !== 'b');
+  const marks = vieLabels(all.filter((m) => m.y <= to), max);
+  const late = all.filter((m) => m.y > to);
+  const ev = vieLabels(evs.map((e) => ({ k: `e-${e.id}`, y: e.debut, y2: num(e.fin, e.debut), t: nameOf(e), approx: e.debutApprox, e })), max);
+  // L'échelle se resserre juste assez pour que les derniers textes tiennent à droite.
+  const w = Math.min(W, ...[...marks, ...ev].map((m) => (W - m.lw) / Math.max((m.y - from) / (to - from), 0.01)));
+  const sc = vieScale(p, v, kids, W, w);
+  const { px, pc } = sc;
+  const up = vieStairs(marks, sc);
+  const dn = vieStairs(ev, sc);
+  const when = spanLbl(p.naissance, p.mort);
+  const x0 = px(p.naissance);
+  const x1 = Math.max(x0 + 6, px(num(p.mort, NOW)));
+  const nw = mfont('700 16px', nameOf(p)) + mfont('400 13px', when) + 18;
+  // Son nom se place à gauche du trait quand il y a la place, sinon au-dessus de tous les textes.
+  const left = !small && x0 >= nw;
+  const L = up.h + (left ? 6 : 28);
+  const col = colP(p);
+  const one = (m, dir) => {
+    const top = dir > 0 ? L - m.b - m.h : L + 12 + m.b;
+    const key = m.w ? `oeuvres:${m.w.id}` : m.e ? `evenements:${m.e.id}` : m.m && data.evenements.has(m.m.evenement) ? `evenements:${m.m.evenement}` : '';
+    const lead = dir > 0 ? `top:${top + 9}px;height:${L - top - 9}px` : `top:${L + 4}px;height:${top - L + 4}px`;
+    const seg = m.m && m.y2 > m.y ? `<span class="vsg" style="left:${pc(m.x)}%;top:${L}px;width:${pc(Math.max(2, Math.min(px(m.y2), W) - m.x))}%"></span>` : '';
+    const body = `<i class="vpt${m.w ? ' o' : m.e ? ' e' : ''}"${m.w ? ` style="--c:${col}"` : ''}></i>${m.lines.map((l, i) => `<span class="ln">${i ? '' : `<b>${esc(m.when)}</b> `}${esc(l)}</span>`).join('')}`;
+    const at = `style="left:${pc(m.x)}%;top:${top}px"`;
+    return `<span class="vld" style="left:${pc(m.x)}%;${lead}"></span>${seg}${key ? `<button type="button" class="vt1" data-open="${esc(key)}" ${at}>${body}</button>` : `<span class="vt1" ${at}>${body}</span>`}`;
+  };
+  const far = late.length ? `<div class="vfar next">${late.map((m) => `<button type="button" data-open="${esc(`oeuvres:${m.w.id}`)}" style="--c:${col}"><span>${escFr(m.t)} <small>${esc(fy(m.y))}</small></span></button>`).join('')}</div>` : '';
+  const life = `<div class="vl vwide"><div class="vtr" style="height:${L + (dn.h ? dn.h + 16 : 14)}px"><span class="vnm" style="left:${pc(left ? x0 - nw : clamp(x0, 0, Math.max(0, W - nw)))}%;top:${left ? L - 8 : 0}px"><b>${esc(nameOf(p))}</b> <small>${esc(when)}</small></span><span class="vln${Number.isFinite(p.mort) ? '' : ' open'}" style="left:${pc(x0)}%;top:${L}px;width:${pc(x1 - x0)}%"></span>${up.list.map((m) => one(m, 1)).join('')}${dn.list.map((m) => one(m, -1)).join('')}</div>${far}</div>`;
+  return { sc, life };
+}
+function vieBigDraw(focus) {
+  const p = vieB.id && data.personnes.get(vieB.id);
+  if (!p || !Number.isFinite(p.naissance)) { el.vdlg.close(); return; }
+  if (vie.id !== p.id) { vie.id = p.id; vie.evs = false; vie.kids = false; }
+  if (!$('.vgs', el.vdlg)) el.vdlg.innerHTML = '<div class="vgh"></div><div class="vgs" tabindex="0" role="group" aria-label="Ligne du temps, à faire défiler"></div><div class="vgf"></div>';
+  const box = $('.vgs', el.vdlg);
+  const v = vieData(p);
+  const evs = vie.evs ? v.evs : v.top;
+  const kids = vie.kids ? v.kids : v.few;
+  const free = Math.max(240, box.clientWidth - 40);
+  const W = Math.max(free, 860);
+  const { sc, life } = vieWide(p, v, evs, kids, W, free < 860 ? 236 : 280, free < 860);
+  sc.slide = W > free;
+  const g = vieGrid(p, sc);
+  const html = [
+    `<div class="phl">${vieB.depth ? '<button type="button" class="btn ghost sm" data-vg="back">← Retour</button>' : ''}<div><span class="kind" id="vdlgK">Ligne du temps</span><h2 id="vdlgT" tabindex="-1">${esc(nameOf(p))}</h2></div></div><button type="button" class="x" data-vg="close" aria-label="Fermer">×</button>`,
+    `<div class="vt" style="width:${W}px;--vw:${free}px"><div class="vax" aria-hidden="true">${g.ax}</div><div class="vov" aria-hidden="true">${g.gl}</div>${vieLane('Influences reçues', vieBars(v.src.map(vieP), sc))}${vieLane(v.cs.length > 1 ? 'Courants' : 'Courant', vieBars(v.cs.map(vieC), sc))}${life}${vieLane('A influencé', vieBars(kids.map(vieP), sc))}</div>`,
+    `<p class="vlg"><span><i class="vpt"></i>moment de sa vie</span>${v.ws.length ? `<span><i class="vpt o" style="--c:${colP(p)}"></i>œuvre</span>` : ''}${evs.length ? '<span><i class="vpt e"></i>événement de son temps</span>' : ''}</p><div class="vgb">${vieEvBtn(v)}${vieKidBtn(v)}</div>`,
+  ];
+  if (focus || html.join('') !== vieB.html) {
+    keepFocus(el.vdlg, () => ['.vgh', '.vgs', '.vgf'].forEach((s, i) => { $(s, el.vdlg).innerHTML = html[i]; }));
+    vieB.html = html.join('');
+  }
+  if (!focus) return;
+  box.scrollTop = 0;
+  box.scrollLeft = W > free ? Math.max(0, sc.px(p.naissance) - 24) : 0;
+  $('#vdlgT', el.vdlg).focus({ preventScroll: true });
+}
+function vieBigOpen(id) {
+  vieB.id = id;
+  vieB.depth = 0;
+  vieB.html = '';
+  if (!el.vdlg.open) el.vdlg.showModal();
+  vieBigDraw(true);
+}
+async function vieBigGo(coll, id) {
+  if (coll !== 'personnes') { vieB.next = true; el.vdlg.close(); openFiche(coll, id); return; }
+  await openFiche(coll, id);
+  vieB.id = id;
+  vieB.depth++;
+  vieBigDraw(true);
+}
+function vieBigBack() {
+  if (!vieB.depth) return;
+  vieB.depth--;
+  goBack();
+  vieB.id = ui.open && ui.open.coll === 'personnes' ? ui.open.id : vieB.id;
+  vieBigDraw(true);
+}
+// Largeur utile de la fiche.
+function vieW() {
+  const s = getComputedStyle(el.panel);
+  return el.panel.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight);
+}
 const MAP_BTN = '<button type="button" class="btn ghost sm" data-act="map">Voir sur la carte</button>';
 function actions(y, extra = '') {
   return `<div class="acts">${Number.isFinite(y) ? `<button type="button" class="btn sm" data-act="goto" data-y="${y}">Aller en ${esc(fy(y))}</button>` : ''}${extra}<button type="button" class="btn ghost sm" data-act="edit" data-edit>Modifier</button></div>`;
@@ -2552,28 +2910,17 @@ ${ficheEnd('courants', c, c.wiki || nameOf(c))}`;
 function fichePersonne(p) {
   const cs = arr(p.courants).map((x) => data.courants.get(x)).filter(Boolean);
   const ws = D.worksBy.get(p.id) || [];
-  const end = num(p.mort, NOW);
   // Seules les années sont connues : l'âge est à un an près, d'où « environ ».
-  const age = Number.isFinite(p.naissance) ? end - p.naissance : null;
-  const evs = Number.isFinite(p.naissance) ? [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && e.debut >= p.naissance && e.debut <= end).sort((a, b) => a.debut - b.debut) : [];
+  const age = Number.isFinite(p.naissance) ? num(p.mort, NOW) - p.naissance : null;
   const gy = ws.length && Number.isFinite(ws[0].annee) ? ws[0].annee : Number.isFinite(p.naissance) ? Math.min(NOW, p.naissance + 35) : null;
   const on = ui.person === p.id;
   const filterBtn = `<button type="button" class="btn ghost sm" data-act="person" aria-pressed="${on}">${on ? 'Retirer le filtre' : 'Filtrer la frise'}</button>`;
-  // Influences : celles qu'elle a reçues (saisies dans sa fiche), celles qu'elle a transmises (déduites des autres fiches).
-  const srcs = arr(p.influences).map((x) => data.personnes.get(x)).filter((x) => x && x.id !== p.id);
-  const heirs = D.pkids.get(p.id) || [];
-  const pg = isPGraph();
-  const gbtn = pg || !(srcs.length || heirs.length) ? '' : `<button type="button" class="add" data-act="graph" data-kind="personnes">${isGraph() ? 'Voir dans le graphe des personnes' : 'Voir dans le graphe des influences'}</button>`;
   return `<div class="tags">${cs.length ? cs.map(tagC).join('') : '<span class="hint">Aucun courant renseigné</span>'}</div>
 <h2 id="ph2" tabindex="-1">${esc(nameOf(p))}</h2>
 <p class="meta">${esc(life(p))}${age != null ? ` · environ ${plural(age, 'an', 'ans')}` : ''}${p.pays ? ` · ${esc(p.pays)}` : ''}</p>
 ${p.resume ? `<p class="lead">${escFr(p.resume)}</p>` : ''}
-${actions(gy, (pg ? lineageBtn() : '') + filterBtn)}
-<h3>Œuvres (${ws.length})</h3>${worksList(ws)}
-<button type="button" class="add" data-act="new" data-coll="oeuvres" data-edit>+ Ajouter une œuvre</button>
-<h3>Influences</h3><dl class="fil">${filRow('Influences reçues', srcs, tagP, 'aucune renseignée')}${filRow('A influencé', heirs, tagP, 'aucune personne renseignée')}</dl>
-${gbtn}
-${evs.length ? `<h3>De son vivant</h3><ul class="items">${evs.map(evItem).join('')}</ul>` : ''}
+${actions(gy, (isPGraph() ? lineageBtn() : '') + filterBtn)}
+${vieBlock(p) || vieFlat(p)}
 ${ficheEnd('personnes', p, p.wiki || nameOf(p))}`;
 }
 
@@ -2756,6 +3103,7 @@ const SCHEMA = {
     { k: 'courants', t: 'refs', l: 'Courants', coll: 'courants' },
     { k: 'influences', t: 'refs', l: 'Influences reçues', coll: 'personnes', hint: 'Les personnes qui ont marqué sa pensée ou son action. « A influencé » se remplit tout seul.' },
     { k: 'resume', t: 'area', l: 'Résumé' },
+    { k: 'moments', t: 'moments', l: 'Moments de sa vie', hint: 'Un par ligne : « 1726-1728 : Exil en Angleterre ». Écrire « vers 1726 » pour une date approximative, « -399 » pour 399 av. J.-C. Pour relier un événement de l’atlas, mettre son titre entre crochets à la fin de la ligne.' },
     { k: 'wiki', t: 'text', l: 'Article Wikipédia', hint: WIKI_HINT },
   ],
   oeuvres: [
@@ -2774,6 +3122,7 @@ const SCHEMA = {
     { k: 'titre', t: 'text', l: 'Titre', req: 1 },
     { row: [{ k: 'debut', t: 'year', l: 'Début', req: 1 }, { k: 'fin', t: 'year', l: 'Fin', hint: 'Vide pour un événement ponctuel.' }] },
     { row: [{ k: 'debutApprox', t: 'check', l: 'Début approximatif' }, { k: 'finApprox', t: 'check', l: 'Fin approximative' }] },
+    { k: 'majeur', t: 'check', l: 'Événement majeur, montré en priorité dans la ligne du temps des personnes' },
     { k: 'domaine', t: 'select', l: 'Domaine', opts: domOpts },
     { k: 'lieu', t: 'text', l: 'Lieu' },
     { k: 'description', t: 'area', l: 'Description' },
@@ -2829,6 +3178,7 @@ function fieldHtml(f, v) {
     case 'lieux': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="3"${ad}>${esc(arr(v).map((l) => l && [l.ville, l.pays].filter(Boolean).join(', ')).filter(Boolean).join('\n'))}</textarea>${hint}</div>`;
     case 'raisons': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="5"${ad}>${esc(Object.entries(v && typeof v === 'object' ? v : {}).map(([x, t]) => `${nameOf(data.courants.get(x)) || x} : ${t}`).join('\n'))}</textarea>${hint}</div>`;
     case 'sources': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="4"${ad}>${esc(arr(v).filter((x) => x && x.texte).map((x) => [x.texte, x.url].filter(Boolean).join(' ')).join('\n'))}</textarea>${hint}</div>`;
+    case 'moments': return `<div class="f">${lab}<textarea id="${id}" name="${f.k}" rows="9"${ad}>${esc(momentsOf({ moments: v }).map(momentLine).join('\n'))}</textarea>${hint}</div>`;
     case 'refs': return `<div class="f">${lab}<div class="refs"><span class="rc">${refChips(f.k, f.coll)}</span><input type="text" id="${id}" list="dl-${f.coll}${f.civ ? '-civ' : ''}" data-ref="${f.k}" data-coll="${f.coll}"${f.civ ? ' data-civ' : ''} placeholder="Taper un nom…" autocomplete="off"${ad}></div>${hint}<span class="hint" data-msg aria-live="polite"></span></div>`;
     case 'slot': return `<fieldset class="f"><legend>${esc(f.l)}</legend><div class="slots">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 0].map((s) => `<label class="sw" style="--c:var(--s${s})"><input type="radio" name="slot" value="${s}"${s === v ? ' checked' : ''} aria-label="${SLOTS[s]}"><i></i></label>`).join('')}</div>${hint}</fieldset>`;
     default: return '';
@@ -2919,6 +3269,40 @@ function parseSources(text) {
   }
   return { list, bad };
 }
+// Un moment par ligne : « 1726-1728 : Exil en Angleterre [Titre d'un événement] ».
+const momentLine = (m) => {
+  const fin = Number.isFinite(m.fin) && m.fin > m.debut ? (m.debut < 0 ? ` à ${m.fin}` : `-${m.fin}`) : '';
+  const e = m.evenement ? data.evenements.get(m.evenement) : null;
+  return `${m.approx ? 'vers ' : ''}${m.debut}${fin} : ${m.texte.trim()}${e ? ` [${nameOf(e)}]` : m.evenement ? ` [${m.evenement}]` : ''}`;
+};
+function parseMoments(text, rec) {
+  const list = [];
+  const errs = [];
+  const cut = (s) => (s.length > 60 ? `${s.slice(0, 60)}…` : s);
+  for (const line of text.split('\n').map((x) => x.replace(/\s+/g, ' ').replace(/\u2212/g, '-').trim()).filter(Boolean)) {
+    const m = line.match(/^(vers |v\. ?|env\. ?|~ ?)?(-?\d+)(?:(?: ?[-–—] ?| à )(-?\d+))?( av\. ?J\.? ?-?C\.?)? ?: ?(.+)$/i);
+    if (!m) { errs.push(`« ${cut(line)} » doit commencer par une année, suivie de deux-points.`); continue; }
+    const sign = m[4] ? -1 : 1;
+    const x = { debut: sign * Number(m[2]) };
+    if (m[3] != null) x.fin = sign * Number(m[3]);
+    if (m[1]) x.approx = true;
+    let t = m[5].trim();
+    const l = t.match(/^(.*\S) ?\[([^[\]]+)\]$/);
+    if (l) {
+      const k = norm(l[2]);
+      const e = [...data.evenements.values()].find((r) => r.id === l[2] || norm(nameOf(r)) === k);
+      if (!e) { errs.push(`aucun événement ne s’appelle « ${cut(l[2])} ».`); continue; }
+      x.evenement = e.id;
+      t = l[1];
+    }
+    x.texte = t;
+    const last = num(x.fin, x.debut);
+    if (last < x.debut) errs.push(`« ${cut(line)} » finit avant d’avoir commencé.`);
+    else if ((Number.isFinite(rec.naissance) && x.debut < rec.naissance) || last > num(rec.mort, NOW)) errs.push(`« ${cut(line)} » tombe hors de sa vie.`);
+    else list.push(last === x.debut ? { ...Object.fromEntries(Object.entries(x).filter(([k]) => k !== 'fin')) } : x);
+  }
+  return { list: momentsOf({ moments: list }), errs };
+}
 function uniqueId(coll, base) { let id = base; let i = 2; while (data[coll].has(id)) id = `${base}-${i++}`; return id; }
 
 async function submitForm(form) {
@@ -2966,6 +3350,12 @@ async function submitForm(form) {
         rec[f.k] = list;
         break;
       }
+      case 'moments': {
+        const r = parseMoments(inp.value, rec);
+        if (r.errs.length) errs.push([f.k, `${f.l} : ${r.errs[0]}${r.errs.length > 1 ? ` (et ${plural(r.errs.length - 1, 'autre ligne', 'autres lignes')} à corriger)` : ''}`]);
+        rec[f.k] = r.list;
+        break;
+      }
       case 'slot': { const c = form.querySelector('input[name="slot"]:checked'); rec[f.k] = c ? Number(c.value) : 0; break; }
       default: break;
     }
@@ -3004,7 +3394,9 @@ async function submitForm(form) {
     // Une liste vide n'est pas écrite : la fiche reste comparable à celle d'avant.
     rec.influences = arr(rec.influences).filter((x) => x !== newId);
     if (!rec.influences.length) delete rec.influences;
+    if (!rec.moments.length) delete rec.moments;
   }
+  if (coll === 'evenements' && !rec.majeur) delete rec.majeur;
   const prev = id ? data[coll].get(id) : null;
   if (prev && stable(rec) === stable(strip(prev))) { fs = null; afterSave(coll, newId); return; }
   fs.saving = true;
@@ -3773,6 +4165,9 @@ function act(name, a) {
     case 'mlgo': { const h = $('#mlT', el.panel); if (h) { h.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' }); h.focus({ preventScroll: true }); } break; }
     case 'prmore': prLim[a.dataset.k] = (prLim[a.dataset.k] || 0) + 40; req('parcours'); break;
     case 'frise': setView('frise'); break;
+    case 'vieevs': vie.evs = !vie.evs; req('panel'); break;
+    case 'viekids': vie.kids = !vie.kids; req('panel'); break;
+    case 'viebig': if (cur && cur.coll === 'personnes') vieBigOpen(cur.id); break;
     default: break;
   }
 }
@@ -3824,12 +4219,12 @@ function bind() {
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      if (el.dlg.open) return;
+      if (el.dlg.open || el.vdlg.open) return;
       if (!el.results.hidden) { hideResults(); el.q.focus(); return; }
       if (!el.addMenu.hidden) { toggleMenu(false); el.addBtn.focus(); return; }
       if (!el.panel.hidden) { e.preventDefault(); closePanel(); }
       else if (isGraph() && gsel()) { e.preventDefault(); clearSel(); }
-    } else if (e.key === '/' && !e.ctrlKey && !e.metaKey && !el.dlg.open) {
+    } else if (e.key === '/' && !e.ctrlKey && !e.metaKey && !el.dlg.open && !el.vdlg.open) {
       const tag = document.activeElement && document.activeElement.tagName;
       if (!/^(INPUT|TEXTAREA|SELECT)$/.test(tag || '')) { e.preventDefault(); el.q.focus(); }
     }
@@ -4151,6 +4546,72 @@ function bind() {
   });
   el.panel.addEventListener('submit', (e) => { e.preventDefault(); submitForm(e.target); });
 
+  // Ligne du temps : un repère et sa ligne dans le fil s'éclairent ensemble. Un clic sur un repère mène à sa ligne.
+  const vieNear = (e) => {
+    const box = e.target.closest('.vlife');
+    if (!box) return null;
+    let best = null;
+    for (const m of box.querySelectorAll('.vpt')) {
+      const r = m.getBoundingClientRect();
+      const q = Math.hypot(e.clientX - r.left - r.width / 2, e.clientY - r.top - r.height / 2);
+      if (q <= 16 && (!best || q < best[0])) best = [q, m];
+    }
+    return best && best[1];
+  };
+  let vieK = null;
+  const vieHot = (k) => {
+    if (k === vieK) return;
+    for (const n of el.panel.querySelectorAll('.vie .hot')) n.classList.remove('hot');
+    vieK = k;
+    if (k) for (const n of el.panel.querySelectorAll(`.vie [data-k="${CSS.escape(k)}"]`)) n.classList.add('hot');
+  };
+  const vieOff = () => { if (vieK) { vieHot(null); el.tip.hidden = true; } };
+  el.panel.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    const m = vieNear(e);
+    const li = !m && e.target.closest('.vf li');
+    if (!m && !li) { vieOff(); return; }
+    const k = (m || li).dataset.k;
+    if (m && k !== vieK) {
+      const row = el.panel.querySelector(`.vf li[data-k="${CSS.escape(k)}"]`);
+      const t = (s) => { const n = row && row.querySelector(s); return n ? n.textContent : ''; };
+      el.tip.innerHTML = `<b>${esc(t('.t'))}</b><span>${esc([t('.y'), t('small')].filter(Boolean).join(' · '))}</span>`;
+    }
+    vieHot(k);
+    el.tip.hidden = !m;
+    if (m) tipAt(e.clientX, e.clientY);
+  });
+  el.panel.addEventListener('pointerleave', vieOff);
+  // Après un clic sur un repère, sa ligne reste éclairée pendant que la fiche défile jusqu'à elle.
+  el.panel.addEventListener('scroll', () => { if (!el.tip.hidden) vieOff(); }, { passive: true });
+  el.panel.addEventListener('click', (e) => {
+    const m = vieNear(e);
+    const row = m && el.panel.querySelector(`.vf li[data-k="${CSS.escape(m.dataset.k)}"]`);
+    if (!row) return;
+    el.tip.hidden = true;
+    row.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'center' });
+    vieHot(m.dataset.k);
+  });
+  // Grande vue. Ses clics ne remontent pas à la page, qui ouvrirait la fiche derrière.
+  el.vdlg.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (e.target === el.vdlg) { el.vdlg.close(); return; }
+    const o = e.target.closest('[data-open]');
+    if (o) { const i = o.dataset.open.indexOf(':'); vieBigGo(o.dataset.open.slice(0, i), o.dataset.open.slice(i + 1)); return; }
+    const g = e.target.closest('[data-vg]');
+    if (g) { if (g.dataset.vg === 'back') vieBigBack(); else el.vdlg.close(); return; }
+    const b = e.target.closest('[data-act]');
+    if (b) act(b.dataset.act, b);
+  });
+  el.vdlg.addEventListener('close', () => {
+    el.vdlg.innerHTML = '';
+    vieB.html = '';
+    vieB.id = null;
+    if (vieB.next) { vieB.next = false; return; }
+    const n = $('#vieBig', el.panel);
+    if (n) n.focus({ preventScroll: true });
+  });
+
   // Fenêtre « Données ».
   el.dlg.addEventListener('click', (e) => {
     const l = e.target.closest('[data-ld]');
@@ -4179,6 +4640,11 @@ function bind() {
 
   let lastW = 0;
   new ResizeObserver(() => { const w = el.axis.clientWidth; if (w !== lastW) { lastW = w; req('frise'); } }).observe(el.frise);
+  // La ligne du temps d'une personne est dessinée à la largeur de la fiche, et de la fenêtre pour la grande vue.
+  let lastP = '';
+  const onW = () => { const w = `${el.panel.clientWidth}/${innerWidth}`; if (w === lastP) return; lastP = w; if (ui.open && ui.open.coll === 'personnes') req('panel'); };
+  new ResizeObserver(onW).observe(el.panel);
+  addEventListener('resize', onW);
 
   // Sur grand écran, les filtres secondaires restent ouverts ; sur téléphone, ils se replient.
   const more = document.getElementById('more');
@@ -4255,7 +4721,7 @@ function start(prev) {
   derive();
   bind();
   req('data');
-  if (document.fonts && document.fonts.load) document.fonts.load('500 13px "Instrument Sans"').then(() => { mcache.clear(); req('frise'); }).catch(() => {});
+  if (document.fonts && document.fonts.load) document.fonts.load('500 13px "Instrument Sans"').then(() => { mcache.clear(); req('frise', 'panel'); }).catch(() => {});
   if (window.claude && window.claude.hot && window.claude.hot.snapshot) window.claude.hot.snapshot(() => ({ prefs: prefsObj() }));
   connect();
 }

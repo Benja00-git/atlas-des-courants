@@ -2405,7 +2405,21 @@
    "courants": [
     "scolastique-salamanque"
    ],
-   "resume": "Dominicain, fondateur de l'école ; penseur du droit des gens."
+   "resume": "Dominicain, fondateur de l'école ; penseur du droit des gens.",
+   "moments": [
+    {
+     "debut": 1522,
+     "texte": "Docteur en théologie à Paris, où il a étudié et enseigné"
+    },
+    {
+     "debut": 1526,
+     "texte": "Obtient la première chaire de théologie de Salamanque"
+    },
+    {
+     "debut": 1539,
+     "texte": "Donne ses leçons sur les Indiens d'Amérique et le droit de la guerre"
+    }
+   ]
   },
   {
    "id": "martin-de-azpilcueta",
@@ -2419,7 +2433,17 @@
    "influences": [
     "francisco-de-vitoria"
    ],
-   "resume": "Dit « le docteur Navarrus » ; relie la hausse des prix à l'afflux d'or américain."
+   "resume": "Dit « le docteur Navarrus » ; relie la hausse des prix à l'afflux d'or américain.",
+   "moments": [
+    {
+     "debut": 1538,
+     "texte": "Part enseigner à Coimbra, au Portugal"
+    },
+    {
+     "debut": 1567,
+     "texte": "Gagne Rome pour défendre l'archevêque Carranza, accusé d'hérésie"
+    }
+   ]
   },
   {
    "id": "luis-de-molina",
@@ -2434,7 +2458,22 @@
     "francisco-de-vitoria",
     "martin-de-azpilcueta"
    ],
-   "resume": "Jésuite ; analyse le juste prix comme prix de marché et étudie le change des monnaies."
+   "resume": "Jésuite ; analyse le juste prix comme prix de marché et étudie le change des monnaies.",
+   "moments": [
+    {
+     "debut": 1553,
+     "texte": "Entre chez les jésuites"
+    },
+    {
+     "debut": 1568,
+     "fin": 1583,
+     "texte": "Enseigne la théologie à Évora"
+    },
+    {
+     "debut": 1588,
+     "texte": "Publie la Concordia, qui ouvre la querelle sur la grâce"
+    }
+   ]
   },
   {
    "id": "juan-de-mariana",
@@ -2448,7 +2487,30 @@
    "influences": [
     "martin-de-azpilcueta"
    ],
-   "resume": "Jésuite ; dénonce l'altération de la monnaie comme un impôt caché, ce qui lui vaut la prison."
+   "resume": "Jésuite ; dénonce l'altération de la monnaie comme un impôt caché, ce qui lui vaut la prison.",
+   "moments": [
+    {
+     "debut": 1554,
+     "texte": "Entre chez les jésuites"
+    },
+    {
+     "debut": 1569,
+     "fin": 1574,
+     "texte": "Enseigne la théologie à Paris"
+    },
+    {
+     "debut": 1592,
+     "texte": "Publie son histoire d'Espagne en latin"
+    },
+    {
+     "debut": 1609,
+     "texte": "Arrêté pour son traité sur la monnaie"
+    },
+    {
+     "debut": 1610,
+     "texte": "Son livre Du roi est brûlé à Paris après l'assassinat d'Henri IV"
+    }
+   ]
   },
   {
    "id": "jean-bodin",
@@ -2459,7 +2521,25 @@
    "courants": [
     "mercantilisme"
    ],
-   "resume": "Juriste ; explique la hausse des prix par l'abondance des métaux précieux (1568)."
+   "resume": "Juriste ; explique la hausse des prix par l'abondance des métaux précieux (1568).",
+   "moments": [
+    {
+     "debut": 1571,
+     "texte": "Entre au service du duc d'Alençon, frère du roi"
+    },
+    {
+     "debut": 1576,
+     "texte": "Député du tiers état à Blois, y défend la paix religieuse"
+    },
+    {
+     "debut": 1581,
+     "texte": "Accompagne le duc d'Alençon en Angleterre"
+    },
+    {
+     "debut": 1596,
+     "texte": "Meurt de la peste à Laon"
+    }
+   ]
   },
   {
    "id": "antoine-de-montchrestien",
@@ -2474,7 +2554,21 @@
    "influences": [
     "jean-bodin"
    ],
-   "resume": "Dramaturge ; invente l'expression « économie politique » (1615)."
+   "resume": "Dramaturge ; invente l'expression « économie politique » (1615).",
+   "moments": [
+    {
+     "debut": 1601,
+     "texte": "Réunit ses tragédies, dont L'Écossaise"
+    },
+    {
+     "debut": 1604,
+     "texte": "Tue un adversaire en duel, puis s'enfuit en Angleterre"
+    },
+    {
+     "debut": 1621,
+     "texte": "Meurt dans le soulèvement huguenot en Normandie"
+    }
+   ]
   },
   {
    "id": "thomas-mun",
@@ -2485,7 +2579,22 @@
    "courants": [
     "mercantilisme"
    ],
-   "resume": "Directeur de la Compagnie des Indes orientales ; théoricien de la balance commerciale."
+   "resume": "Directeur de la Compagnie des Indes orientales ; théoricien de la balance commerciale.",
+   "moments": [
+    {
+     "debut": 1615,
+     "texte": "Élu directeur de la Compagnie des Indes orientales"
+    },
+    {
+     "debut": 1621,
+     "texte": "Publie un Discours sur le commerce pour défendre la Compagnie"
+    },
+    {
+     "debut": 1630,
+     "approx": true,
+     "texte": "Écrit son Trésor de l'Angleterre, qui paraîtra après sa mort"
+    }
+   ]
   },
   {
    "id": "jean-baptiste-colbert",
@@ -2496,7 +2605,33 @@
    "courants": [
     "mercantilisme"
    ],
-   "resume": "Ministre de Louis XIV ; manufactures royales et tarifs protecteurs (le « colbertisme »)."
+   "resume": "Ministre de Louis XIV ; manufactures royales et tarifs protecteurs (le « colbertisme »).",
+   "moments": [
+    {
+     "debut": 1651,
+     "texte": "Entre au service de Mazarin"
+    },
+    {
+     "debut": 1661,
+     "texte": "Contribue à la chute de Fouquet et prend en main les finances"
+    },
+    {
+     "debut": 1664,
+     "texte": "Crée la Compagnie française des Indes orientales"
+    },
+    {
+     "debut": 1665,
+     "texte": "Contrôleur général des finances"
+    },
+    {
+     "debut": 1666,
+     "texte": "Fonde l'Académie des sciences"
+    },
+    {
+     "debut": 1669,
+     "texte": "Secrétaire d'État à la Marine"
+    }
+   ]
   },
   {
    "id": "johann-von-justi",
@@ -2507,7 +2642,25 @@
    "courants": [
     "cameralisme"
    ],
-   "resume": "Systématise les sciences camérales, qu'il enseigne à Vienne puis à Göttingen."
+   "resume": "Systématise les sciences camérales, qu'il enseigne à Vienne puis à Göttingen.",
+   "moments": [
+    {
+     "debut": 1751,
+     "texte": "Enseigne au Theresianum de Vienne"
+    },
+    {
+     "debut": 1755,
+     "texte": "Directeur de la police à Göttingen"
+    },
+    {
+     "debut": 1765,
+     "texte": "Administrateur des mines de Prusse"
+    },
+    {
+     "debut": 1768,
+     "texte": "Accusé de détournement de fonds et emprisonné"
+    }
+   ]
   },
   {
    "id": "joseph-von-sonnenfels",
@@ -2521,7 +2674,21 @@
    "influences": [
     "johann-von-justi"
    ],
-   "resume": "Professeur à Vienne, conseiller de Marie-Thérèse ; obtient l'abolition de la torture (1776)."
+   "resume": "Professeur à Vienne, conseiller de Marie-Thérèse ; obtient l'abolition de la torture (1776).",
+   "moments": [
+    {
+     "debut": 1763,
+     "texte": "Première chaire de sciences camérales à l'université de Vienne"
+    },
+    {
+     "debut": 1765,
+     "texte": "Fonde un hebdomadaire des Lumières, L'Homme sans préjugés"
+    },
+    {
+     "debut": 1776,
+     "texte": "L'Autriche abolit la torture, qu'il combattait"
+    }
+   ]
   },
   {
    "id": "francois-quesnay",
@@ -2532,7 +2699,26 @@
    "courants": [
     "physiocratie"
    ],
-   "resume": "Médecin de Mme de Pompadour et de Louis XV ; auteur du Tableau économique."
+   "resume": "Médecin de Mme de Pompadour et de Louis XV ; auteur du Tableau économique.",
+   "moments": [
+    {
+     "debut": 1744,
+     "texte": "Docteur en médecine"
+    },
+    {
+     "debut": 1749,
+     "texte": "Médecin de Mme de Pompadour, s'installe à Versailles"
+    },
+    {
+     "debut": 1756,
+     "fin": 1757,
+     "texte": "Écrit les articles « Fermiers » et « Grains » de l'Encyclopédie"
+    },
+    {
+     "debut": 1757,
+     "texte": "Rencontre le marquis de Mirabeau, son premier disciple"
+    }
+   ]
   },
   {
    "id": "marquis-de-mirabeau",
@@ -2547,7 +2733,21 @@
     "francois-quesnay"
    ],
    "resume": "Le « marquis de Mirabeau », père du révolutionnaire ; premier disciple de Quesnay.",
-   "wiki": "Victor Riquetti de Mirabeau"
+   "wiki": "Victor Riquetti de Mirabeau",
+   "moments": [
+    {
+     "debut": 1756,
+     "texte": "Publie L'Ami des hommes, qui le rend célèbre"
+    },
+    {
+     "debut": 1757,
+     "texte": "Rencontre Quesnay, qui le gagne à ses idées"
+    },
+    {
+     "debut": 1760,
+     "texte": "Emprisonné à Vincennes pour sa Théorie de l'impôt"
+    }
+   ]
   },
   {
    "id": "turgot",
@@ -2561,7 +2761,26 @@
    "influences": [
     "francois-quesnay"
    ],
-   "resume": "Intendant du Limousin puis contrôleur général des finances (1774–1776) ; tente de libérer le commerce des grains."
+   "resume": "Intendant du Limousin puis contrôleur général des finances (1774–1776) ; tente de libérer le commerce des grains.",
+   "moments": [
+    {
+     "debut": 1761,
+     "fin": 1774,
+     "texte": "Intendant de Limoges"
+    },
+    {
+     "debut": 1774,
+     "texte": "Contrôleur général des finances, libère le commerce des grains"
+    },
+    {
+     "debut": 1775,
+     "texte": "Affronte la « guerre des farines », émeutes contre la cherté du pain"
+    },
+    {
+     "debut": 1776,
+     "texte": "Supprime la corvée et les corporations, puis est renvoyé"
+    }
+   ]
   },
   {
    "id": "du-pont-de-nemours",
@@ -2576,7 +2795,31 @@
     "francois-quesnay",
     "turgot"
    ],
-   "resume": "Donne son nom à l'école avec le recueil Physiocratie ; émigre ensuite aux États-Unis."
+   "resume": "Donne son nom à l'école avec le recueil Physiocratie ; émigre ensuite aux États-Unis.",
+   "moments": [
+    {
+     "debut": 1763,
+     "texte": "Rencontre Quesnay et les physiocrates"
+    },
+    {
+     "debut": 1774,
+     "texte": "Collabore avec Turgot au gouvernement"
+    },
+    {
+     "debut": 1789,
+     "texte": "Élu du tiers état aux états généraux",
+     "evenement": "revolution-francaise"
+    },
+    {
+     "debut": 1794,
+     "texte": "Emprisonné, échappe à la guillotine par la chute de Robespierre",
+     "evenement": "terreur"
+    },
+    {
+     "debut": 1799,
+     "texte": "Émigre aux États-Unis avec ses fils"
+    }
+   ]
   },
   {
    "id": "david-hume",
@@ -2592,7 +2835,35 @@
    "influences": [
     "john-locke"
    ],
-   "resume": "Philosophe ; montre que l'or circule entre pays jusqu'à rééquilibrer les échanges (1752)."
+   "resume": "Philosophe ; montre que l'or circule entre pays jusqu'à rééquilibrer les échanges (1752).",
+   "moments": [
+    {
+     "debut": 1734,
+     "fin": 1737,
+     "texte": "Écrit son Traité en France, à Reims puis à La Flèche"
+    },
+    {
+     "debut": 1745,
+     "texte": "N'obtient pas la chaire d'Édimbourg, soupçonné d'athéisme"
+    },
+    {
+     "debut": 1752,
+     "texte": "Bibliothécaire des avocats d'Édimbourg"
+    },
+    {
+     "debut": 1754,
+     "texte": "Commence à publier son Histoire d'Angleterre"
+    },
+    {
+     "debut": 1763,
+     "fin": 1766,
+     "texte": "Secrétaire d'ambassade à Paris, fêté dans les salons"
+    },
+    {
+     "debut": 1766,
+     "texte": "Accueille Rousseau en Angleterre, puis se brouille avec lui"
+    }
+   ]
   },
   {
    "id": "adam-smith",
@@ -2610,7 +2881,35 @@
     "hugo-grotius",
     "montesquieu"
    ],
-   "resume": "Professeur de philosophie morale à Glasgow ; auteur de la Richesse des nations (1776)."
+   "resume": "Professeur de philosophie morale à Glasgow ; auteur de la Richesse des nations (1776).",
+   "moments": [
+    {
+     "debut": 1737,
+     "texte": "Entre à l'université de Glasgow, élève de Hutcheson"
+    },
+    {
+     "debut": 1740,
+     "fin": 1746,
+     "texte": "Études à Oxford"
+    },
+    {
+     "debut": 1751,
+     "texte": "Professeur à Glasgow"
+    },
+    {
+     "debut": 1764,
+     "fin": 1766,
+     "texte": "Voyage en France, où il rencontre Quesnay et Turgot"
+    },
+    {
+     "debut": 1778,
+     "texte": "Commissaire des douanes à Édimbourg"
+    },
+    {
+     "debut": 1787,
+     "texte": "Recteur de l'université de Glasgow"
+    }
+   ]
   },
   {
    "id": "thomas-malthus",
@@ -2624,7 +2923,25 @@
    "influences": [
     "adam-smith"
    ],
-   "resume": "Pasteur, l'un des premiers professeurs d'économie politique (1805) ; théoricien de la population."
+   "resume": "Pasteur, l'un des premiers professeurs d'économie politique (1805) ; théoricien de la population.",
+   "moments": [
+    {
+     "debut": 1788,
+     "texte": "Diplômé de Cambridge"
+    },
+    {
+     "debut": 1805,
+     "texte": "Professeur au collège de la Compagnie des Indes orientales"
+    },
+    {
+     "debut": 1811,
+     "texte": "Se lie avec Ricardo, son ami et contradicteur"
+    },
+    {
+     "debut": 1820,
+     "texte": "Publie ses Principes d'économie politique"
+    }
+   ]
   },
   {
    "id": "david-ricardo",
@@ -2639,7 +2956,25 @@
     "adam-smith",
     "thomas-malthus"
    ],
-   "resume": "Agent de change fortuné ; théoricien de la rente, de la valeur et de l'avantage comparatif."
+   "resume": "Agent de change fortuné ; théoricien de la rente, de la valeur et de l'avantage comparatif.",
+   "moments": [
+    {
+     "debut": 1799,
+     "texte": "Découvre La Richesse des nations"
+    },
+    {
+     "debut": 1810,
+     "texte": "Publie Le Haut Prix du lingot"
+    },
+    {
+     "debut": 1815,
+     "texte": "S'enrichit sur les emprunts d'État à la veille de Waterloo"
+    },
+    {
+     "debut": 1819,
+     "texte": "Élu à la Chambre des communes"
+    }
+   ]
   },
   {
    "id": "jean-baptiste-say",
@@ -2654,7 +2989,30 @@
    "influences": [
     "adam-smith"
    ],
-   "resume": "Diffuse Smith en France ; formule la loi des débouchés et la figure de l'entrepreneur."
+   "resume": "Diffuse Smith en France ; formule la loi des débouchés et la figure de l'entrepreneur.",
+   "moments": [
+    {
+     "debut": 1794,
+     "texte": "Dirige la revue La Décade philosophique"
+    },
+    {
+     "debut": 1799,
+     "texte": "Membre du Tribunat"
+    },
+    {
+     "debut": 1804,
+     "texte": "Écarté du Tribunat après avoir refusé de récrire son Traité"
+    },
+    {
+     "debut": 1805,
+     "approx": true,
+     "texte": "Fonde une filature de coton dans le Pas-de-Calais"
+    },
+    {
+     "debut": 1830,
+     "texte": "Professeur au Collège de France"
+    }
+   ]
   },
   {
    "id": "john-stuart-mill",
@@ -2671,7 +3029,34 @@
     "alexis-de-tocqueville",
     "saint-simon"
    ],
-   "resume": "Philosophe utilitariste ; synthèse de l'économie classique (1848) et défense de l'égalité des femmes."
+   "resume": "Philosophe utilitariste ; synthèse de l'économie classique (1848) et défense de l'égalité des femmes.",
+   "moments": [
+    {
+     "debut": 1823,
+     "texte": "Entre à la Compagnie des Indes orientales"
+    },
+    {
+     "debut": 1826,
+     "texte": "Traverse la crise intérieure que racontera son Autobiographie"
+    },
+    {
+     "debut": 1830,
+     "texte": "Rencontre Harriet Taylor, qu'il épousera en 1851"
+    },
+    {
+     "debut": 1843,
+     "texte": "Publie son Système de logique"
+    },
+    {
+     "debut": 1865,
+     "fin": 1868,
+     "texte": "Député de Westminster"
+    },
+    {
+     "debut": 1866,
+     "texte": "Présente aux Communes la première grande pétition pour le vote des femmes"
+    }
+   ]
   },
   {
    "id": "frederic-bastiat",
@@ -2686,7 +3071,30 @@
     "jean-baptiste-say",
     "adam-smith"
    ],
-   "resume": "Pamphlétaire landais, champion du libre-échange et adversaire de Proudhon."
+   "resume": "Pamphlétaire landais, champion du libre-échange et adversaire de Proudhon.",
+   "moments": [
+    {
+     "debut": 1844,
+     "texte": "Publie son premier article, contre les droits de douane"
+    },
+    {
+     "debut": 1846,
+     "texte": "Fonde l'Association pour la liberté des échanges"
+    },
+    {
+     "debut": 1848,
+     "texte": "Élu à l'Assemblée constituante",
+     "evenement": "printemps-des-peuples"
+    },
+    {
+     "debut": 1849,
+     "texte": "Débat avec Proudhon sur l'intérêt du capital"
+    },
+    {
+     "debut": 1850,
+     "texte": "Publie La Loi et meurt à Rome"
+    }
+   ]
   },
   {
    "id": "gustave-de-molinari",
@@ -2701,7 +3109,22 @@
     "frederic-bastiat",
     "jean-baptiste-say"
    ],
-   "resume": "Imagine une production privée de la sécurité (1849), qui inspirera le libertarianisme."
+   "resume": "Imagine une production privée de la sécurité (1849), qui inspirera le libertarianisme.",
+   "moments": [
+    {
+     "debut": 1846,
+     "texte": "Participe à l'Association pour la liberté des échanges"
+    },
+    {
+     "debut": 1851,
+     "texte": "Quitte Paris après le coup d'État et enseigne à Bruxelles"
+    },
+    {
+     "debut": 1881,
+     "fin": 1909,
+     "texte": "Dirige le Journal des économistes"
+    }
+   ]
   },
   {
    "id": "saint-simon",
@@ -2716,7 +3139,31 @@
     "jean-baptiste-say"
    ],
    "resume": "Prophète d'une société industrielle gouvernée par les producteurs.",
-   "wiki": "Henri de Saint-Simon"
+   "wiki": "Henri de Saint-Simon",
+   "moments": [
+    {
+     "debut": 1779,
+     "fin": 1783,
+     "texte": "Combat dans la guerre d'indépendance américaine"
+    },
+    {
+     "debut": 1793,
+     "texte": "Emprisonné, après avoir spéculé sur les biens nationaux",
+     "evenement": "terreur"
+    },
+    {
+     "debut": 1814,
+     "texte": "Prend pour secrétaire Augustin Thierry, puis Auguste Comte"
+    },
+    {
+     "debut": 1819,
+     "texte": "Sa « Parabole » lui vaut un procès"
+    },
+    {
+     "debut": 1825,
+     "texte": "Publie Le Nouveau Christianisme"
+    }
+   ]
   },
   {
    "id": "robert-owen",
@@ -2727,7 +3174,29 @@
    "courants": [
     "premiers-socialismes"
    ],
-   "resume": "Industriel ; fait de sa filature de New Lanark un modèle social, puis fonde New Harmony (1825)."
+   "resume": "Industriel ; fait de sa filature de New Lanark un modèle social, puis fonde New Harmony (1825).",
+   "moments": [
+    {
+     "debut": 1800,
+     "texte": "Prend la direction de la filature de New Lanark, en Écosse"
+    },
+    {
+     "debut": 1816,
+     "texte": "Ouvre à New Lanark une école pour les enfants des ouvriers"
+    },
+    {
+     "debut": 1825,
+     "texte": "Fonde la communauté de New Harmony, aux États-Unis"
+    },
+    {
+     "debut": 1832,
+     "texte": "Ouvre à Londres une bourse d'échange du travail"
+    },
+    {
+     "debut": 1834,
+     "texte": "Dirige un grand syndicat national, vite dissous"
+    }
+   ]
   },
   {
    "id": "charles-fourier",
@@ -2738,7 +3207,25 @@
    "courants": [
     "premiers-socialismes"
    ],
-   "resume": "Imagine le phalanstère, communauté où le travail devient attrayant."
+   "resume": "Imagine le phalanstère, communauté où le travail devient attrayant.",
+   "moments": [
+    {
+     "debut": 1793,
+     "texte": "Ruiné pendant le siège de Lyon"
+    },
+    {
+     "debut": 1822,
+     "texte": "Publie le Traité de l'association domestique-agricole"
+    },
+    {
+     "debut": 1829,
+     "texte": "Publie Le Nouveau Monde industriel"
+    },
+    {
+     "debut": 1832,
+     "texte": "Lance la revue Le Phalanstère ; un essai échoue à Condé-sur-Vesgre"
+    }
+   ]
   },
   {
    "id": "proudhon",
@@ -2752,7 +3239,32 @@
    "influences": [
     "charles-fourier"
    ],
-   "resume": "Typographe autodidacte ; père du mutuellisme et de l'anarchisme."
+   "resume": "Typographe autodidacte ; père du mutuellisme et de l'anarchisme.",
+   "moments": [
+    {
+     "debut": 1838,
+     "texte": "Obtient une bourse de l'académie de Besançon"
+    },
+    {
+     "debut": 1846,
+     "texte": "Publie Philosophie de la misère, à laquelle réplique Marx"
+    },
+    {
+     "debut": 1848,
+     "texte": "Élu à l'Assemblée nationale",
+     "evenement": "printemps-des-peuples"
+    },
+    {
+     "debut": 1849,
+     "fin": 1852,
+     "texte": "Emprisonné pour ses attaques contre Louis-Napoléon Bonaparte"
+    },
+    {
+     "debut": 1858,
+     "fin": 1862,
+     "texte": "Exil en Belgique"
+    }
+   ]
   },
   {
    "id": "karl-marx",
@@ -2772,7 +3284,45 @@
     "hegel",
     "ludwig-feuerbach"
    ],
-   "resume": "Philosophe et économiste exilé à Londres ; auteur du Capital."
+   "resume": "Philosophe et économiste exilé à Londres ; auteur du Capital.",
+   "moments": [
+    {
+     "debut": 1841,
+     "texte": "Docteur en philosophie à Iéna"
+    },
+    {
+     "debut": 1842,
+     "fin": 1843,
+     "texte": "Dirige la Gazette rhénane, à Cologne, jusqu'à son interdiction"
+    },
+    {
+     "debut": 1843,
+     "texte": "Épouse Jenny von Westphalen et s'installe à Paris"
+    },
+    {
+     "debut": 1844,
+     "texte": "Se lie avec Friedrich Engels à Paris"
+    },
+    {
+     "debut": 1849,
+     "texte": "S'exile à Londres, où il vivra jusqu'à sa mort"
+    },
+    {
+     "debut": 1864,
+     "texte": "Rédige l'adresse inaugurale de la Première Internationale",
+     "evenement": "premiere-internationale"
+    },
+    {
+     "debut": 1871,
+     "texte": "Défend la Commune dans La Guerre civile en France",
+     "evenement": "commune-de-paris"
+    },
+    {
+     "debut": 1875,
+     "texte": "Critique le programme de Gotha des socialistes allemands",
+     "evenement": "congres-de-gotha"
+    }
+   ]
   },
   {
    "id": "friedrich-engels",
@@ -2790,7 +3340,34 @@
     "charles-fourier",
     "hegel"
    ],
-   "resume": "Industriel à Manchester ; coauteur du Manifeste, éditeur des livres II et III du Capital."
+   "resume": "Industriel à Manchester ; coauteur du Manifeste, éditeur des livres II et III du Capital.",
+   "moments": [
+    {
+     "debut": 1842,
+     "texte": "Envoyé à Manchester dans la filature familiale"
+    },
+    {
+     "debut": 1845,
+     "texte": "Publie La Situation de la classe ouvrière en Angleterre"
+    },
+    {
+     "debut": 1849,
+     "texte": "Prend les armes dans l'insurrection de Bade"
+    },
+    {
+     "debut": 1850,
+     "fin": 1870,
+     "texte": "Travaille à Manchester et fait vivre la famille Marx"
+    },
+    {
+     "debut": 1878,
+     "texte": "Publie l'Anti-Dühring"
+    },
+    {
+     "debut": 1885,
+     "texte": "Édite le livre II du Capital, puis le livre III en 1894"
+    }
+   ]
   },
   {
    "id": "lenine",
@@ -2809,7 +3386,35 @@
     "rudolf-hilferding"
    ],
    "resume": "Dirigeant bolchevique ; voit dans l'impérialisme le « stade suprême » du capitalisme.",
-   "wiki": "Lénine"
+   "wiki": "Lénine",
+   "moments": [
+    {
+     "debut": 1887,
+     "texte": "Son frère aîné est pendu pour complot contre le tsar"
+    },
+    {
+     "debut": 1897,
+     "fin": 1900,
+     "texte": "Déporté en Sibérie"
+    },
+    {
+     "debut": 1903,
+     "texte": "Prend la tête des bolcheviks lors de la scission du parti"
+    },
+    {
+     "debut": 1917,
+     "texte": "Rentre d'exil et prend le pouvoir en octobre",
+     "evenement": "revolution-russe"
+    },
+    {
+     "debut": 1921,
+     "texte": "Lance la Nouvelle politique économique (NEP)"
+    },
+    {
+     "debut": 1923,
+     "texte": "Une attaque le prive de la parole"
+    }
+   ]
   },
   {
    "id": "rosa-luxemburg",
@@ -2823,7 +3428,39 @@
    "influences": [
     "karl-marx"
    ],
-   "resume": "Théoricienne de l'accumulation et de l'impérialisme ; assassinée à Berlin."
+   "resume": "Théoricienne de l'accumulation et de l'impérialisme ; assassinée à Berlin.",
+   "moments": [
+    {
+     "debut": 1889,
+     "texte": "S'enfuit en Suisse et étudie à Zurich"
+    },
+    {
+     "debut": 1893,
+     "texte": "Cofonde le parti social-démocrate de Pologne"
+    },
+    {
+     "debut": 1898,
+     "texte": "S'installe à Berlin"
+    },
+    {
+     "debut": 1914,
+     "texte": "S'oppose à la guerre, votée par son parti",
+     "evenement": "premiere-guerre-mondiale"
+    },
+    {
+     "debut": 1916,
+     "fin": 1918,
+     "texte": "Emprisonnée"
+    },
+    {
+     "debut": 1918,
+     "texte": "Participe à la fondation du parti communiste allemand"
+    },
+    {
+     "debut": 1919,
+     "texte": "Meurt assassinée à Berlin après la révolte spartakiste"
+    }
+   ]
   },
   {
    "id": "rudolf-hilferding",
@@ -2837,7 +3474,35 @@
    "influences": [
     "karl-marx"
    ],
-   "resume": "Analyse le « capital financier » (1910) ; ministre des Finances de la république de Weimar."
+   "resume": "Analyse le « capital financier » (1910) ; ministre des Finances de la république de Weimar.",
+   "moments": [
+    {
+     "debut": 1901,
+     "texte": "Docteur en médecine à Vienne"
+    },
+    {
+     "debut": 1907,
+     "texte": "Rédacteur du journal socialiste Vorwärts, à Berlin"
+    },
+    {
+     "debut": 1923,
+     "texte": "Ministre des Finances en pleine hyperinflation",
+     "evenement": "hyperinflation-allemande"
+    },
+    {
+     "debut": 1928,
+     "fin": 1929,
+     "texte": "De nouveau ministre des Finances"
+    },
+    {
+     "debut": 1933,
+     "texte": "S'exile, en Suisse puis en France"
+    },
+    {
+     "debut": 1941,
+     "texte": "Livré aux Allemands par Vichy, meurt à Paris aux mains de la Gestapo"
+    }
+   ]
   },
   {
    "id": "friedrich-list",
@@ -2851,7 +3516,25 @@
    "influences": [
     "alexander-hamilton"
    ],
-   "resume": "Précurseur ; défend l'union douanière allemande et la protection des industries naissantes."
+   "resume": "Précurseur ; défend l'union douanière allemande et la protection des industries naissantes.",
+   "moments": [
+    {
+     "debut": 1819,
+     "texte": "Fonde une union de commerçants contre les douanes entre États allemands"
+    },
+    {
+     "debut": 1822,
+     "texte": "Condamné à la prison pour ses critiques de l'administration"
+    },
+    {
+     "debut": 1825,
+     "texte": "Émigre aux États-Unis"
+    },
+    {
+     "debut": 1833,
+     "texte": "Rentre et milite pour un réseau ferré allemand"
+    }
+   ]
   },
   {
    "id": "wilhelm-roscher",
@@ -2862,7 +3545,21 @@
    "courants": [
     "ecole-historique-allemande"
    ],
-   "resume": "Professeur à Göttingen puis à Leipzig ; son Grundriss (1843) fonde l'école."
+   "resume": "Professeur à Göttingen puis à Leipzig ; son Grundriss (1843) fonde l'école.",
+   "moments": [
+    {
+     "debut": 1844,
+     "texte": "Professeur à Göttingen"
+    },
+    {
+     "debut": 1848,
+     "texte": "Professeur à Leipzig, où il reste jusqu'à sa mort"
+    },
+    {
+     "debut": 1854,
+     "texte": "Commence à publier son Système d'économie politique"
+    }
+   ]
   },
   {
    "id": "gustav-von-schmoller",
@@ -2876,7 +3573,26 @@
    "influences": [
     "wilhelm-roscher"
    ],
-   "resume": "Chef de la « jeune école historique » à Berlin ; adversaire de Menger dans la querelle des méthodes."
+   "resume": "Chef de la « jeune école historique » à Berlin ; adversaire de Menger dans la querelle des méthodes.",
+   "moments": [
+    {
+     "debut": 1864,
+     "texte": "Professeur à Halle"
+    },
+    {
+     "debut": 1872,
+     "texte": "Réunit à Eisenach les fondateurs de l'Association pour la politique sociale"
+    },
+    {
+     "debut": 1882,
+     "texte": "Professeur à Berlin"
+    },
+    {
+     "debut": 1883,
+     "texte": "Affronte Carl Menger sur la méthode de l'économie",
+     "evenement": "querelle-des-methodes"
+    }
+   ]
   },
   {
    "id": "werner-sombart",
@@ -2891,7 +3607,25 @@
     "gustav-von-schmoller",
     "karl-marx"
    ],
-   "resume": "Historien du capitalisme moderne (1902)."
+   "resume": "Historien du capitalisme moderne (1902).",
+   "moments": [
+    {
+     "debut": 1890,
+     "texte": "Professeur à Breslau"
+    },
+    {
+     "debut": 1904,
+     "texte": "Codirige avec Max Weber une grande revue de sciences sociales"
+    },
+    {
+     "debut": 1917,
+     "texte": "Professeur à Berlin"
+    },
+    {
+     "debut": 1934,
+     "texte": "Publie Le Socialisme allemand, favorable au nouveau régime"
+    }
+   ]
   },
   {
    "id": "max-weber",
@@ -2908,7 +3642,37 @@
     "carl-menger",
     "werner-sombart"
    ],
-   "resume": "Sociologue et économiste ; relie l'éthique protestante à l'essor du capitalisme."
+   "resume": "Sociologue et économiste ; relie l'éthique protestante à l'essor du capitalisme.",
+   "moments": [
+    {
+     "debut": 1894,
+     "texte": "Professeur d'économie à Fribourg, puis à Heidelberg"
+    },
+    {
+     "debut": 1897,
+     "texte": "Une dépression l'éloigne pour des années de l'enseignement"
+    },
+    {
+     "debut": 1904,
+     "texte": "Voyage aux États-Unis"
+    },
+    {
+     "debut": 1909,
+     "texte": "Participe à la fondation de la Société allemande de sociologie"
+    },
+    {
+     "debut": 1917,
+     "texte": "Prononce à Munich « La science comme vocation »"
+    },
+    {
+     "debut": 1919,
+     "texte": "Prononce « La politique comme vocation »"
+    },
+    {
+     "debut": 1920,
+     "texte": "Meurt d'une pneumonie à Munich"
+    }
+   ]
   },
   {
    "id": "cournot",
@@ -2919,7 +3683,30 @@
    "courants": [
     "marginalisme"
    ],
-   "resume": "Précurseur : premier à mettre en équations l'offre, la demande et le duopole (1838)."
+   "resume": "Précurseur : premier à mettre en équations l'offre, la demande et le duopole (1838).",
+   "moments": [
+    {
+     "debut": 1821,
+     "texte": "Entre à l'École normale"
+    },
+    {
+     "debut": 1834,
+     "texte": "Professeur d'analyse à Lyon"
+    },
+    {
+     "debut": 1835,
+     "texte": "Recteur de l'académie de Grenoble"
+    },
+    {
+     "debut": 1843,
+     "texte": "Publie l'Exposition de la théorie des chances"
+    },
+    {
+     "debut": 1854,
+     "fin": 1862,
+     "texte": "Recteur à Dijon"
+    }
+   ]
   },
   {
    "id": "gossen",
@@ -2930,7 +3717,17 @@
    "courants": [
     "marginalisme"
    ],
-   "resume": "Précurseur oublié : énonce dès 1854 les lois de l'utilité marginale."
+   "resume": "Précurseur oublié : énonce dès 1854 les lois de l'utilité marginale.",
+   "moments": [
+    {
+     "debut": 1847,
+     "texte": "Quitte l'administration prussienne"
+    },
+    {
+     "debut": 1858,
+     "texte": "Meurt inconnu, après avoir retiré son livre de la vente"
+    }
+   ]
   },
   {
    "id": "jevons",
@@ -2941,7 +3738,30 @@
    "courants": [
     "marginalisme"
    ],
-   "resume": "Logicien et économiste ; fonde la valeur sur l'utilité finale (1871)."
+   "resume": "Logicien et économiste ; fonde la valeur sur l'utilité finale (1871).",
+   "moments": [
+    {
+     "debut": 1854,
+     "fin": 1859,
+     "texte": "Essayeur à l'hôtel des Monnaies de Sydney"
+    },
+    {
+     "debut": 1865,
+     "texte": "Publie La Question du charbon"
+    },
+    {
+     "debut": 1866,
+     "texte": "Professeur à Manchester"
+    },
+    {
+     "debut": 1876,
+     "texte": "Professeur à University College, à Londres"
+    },
+    {
+     "debut": 1882,
+     "texte": "Meurt noyé près de Hastings"
+    }
+   ]
   },
   {
    "id": "carl-menger",
@@ -2956,7 +3776,31 @@
    "influences": [
     "wilhelm-roscher"
    ],
-   "resume": "Fondateur de l'école autrichienne ; journaliste, puis professeur à Vienne et précepteur du prince héritier Rodolphe."
+   "resume": "Fondateur de l'école autrichienne ; journaliste, puis professeur à Vienne et précepteur du prince héritier Rodolphe.",
+   "moments": [
+    {
+     "debut": 1873,
+     "texte": "Professeur à Vienne"
+    },
+    {
+     "debut": 1876,
+     "fin": 1878,
+     "texte": "Précepteur du prince héritier Rodolphe"
+    },
+    {
+     "debut": 1883,
+     "texte": "Attaque l'école historique allemande",
+     "evenement": "querelle-des-methodes"
+    },
+    {
+     "debut": 1892,
+     "texte": "Siège à la commission qui prépare l'étalon-or"
+    },
+    {
+     "debut": 1903,
+     "texte": "Quitte sa chaire pour se consacrer à ses recherches"
+    }
+   ]
   },
   {
    "id": "leon-walras",
@@ -2971,7 +3815,21 @@
    "influences": [
     "cournot"
    ],
-   "resume": "Fondateur de la théorie de l'équilibre général, à Lausanne."
+   "resume": "Fondateur de la théorie de l'équilibre général, à Lausanne.",
+   "moments": [
+    {
+     "debut": 1858,
+     "texte": "Promet à son père de faire de l'économie une science"
+    },
+    {
+     "debut": 1870,
+     "texte": "Obtient la chaire d'économie politique de Lausanne"
+    },
+    {
+     "debut": 1892,
+     "texte": "Quitte sa chaire, qui passe à Vilfredo Pareto"
+    }
+   ]
   },
   {
    "id": "vilfredo-pareto",
@@ -2985,7 +3843,29 @@
    "influences": [
     "leon-walras"
    ],
-   "resume": "Ingénieur devenu économiste et sociologue ; successeur de Walras."
+   "resume": "Ingénieur devenu économiste et sociologue ; successeur de Walras.",
+   "moments": [
+    {
+     "debut": 1870,
+     "texte": "Ingénieur des chemins de fer"
+    },
+    {
+     "debut": 1893,
+     "texte": "Succède à Walras à Lausanne"
+    },
+    {
+     "debut": 1896,
+     "texte": "Publie son Cours, où figure la loi de répartition des revenus"
+    },
+    {
+     "debut": 1916,
+     "texte": "Publie le Traité de sociologie générale"
+    },
+    {
+     "debut": 1923,
+     "texte": "Nommé sénateur du royaume d'Italie"
+    }
+   ]
   },
   {
    "id": "enrico-barone",
@@ -3001,7 +3881,21 @@
     "vilfredo-pareto",
     "leon-walras"
    ],
-   "resume": "Disciple de Pareto ; montre en 1908 qu'un ministère socialiste devrait résoudre les mêmes équations que le marché."
+   "resume": "Disciple de Pareto ; montre en 1908 qu'un ministère socialiste devrait résoudre les mêmes équations que le marché.",
+   "moments": [
+    {
+     "debut": 1894,
+     "texte": "Officier, enseigne l'histoire militaire à Turin"
+    },
+    {
+     "debut": 1906,
+     "texte": "Quitte l'armée"
+    },
+    {
+     "debut": 1910,
+     "texte": "Professeur d'économie à Rome"
+    }
+   ]
   },
   {
    "id": "alfred-marshall",
@@ -3017,7 +3911,21 @@
     "david-ricardo",
     "cournot"
    ],
-   "resume": "Professeur à Cambridge ; ses Principes (1890) forment des générations d'économistes."
+   "resume": "Professeur à Cambridge ; ses Principes (1890) forment des générations d'économistes.",
+   "moments": [
+    {
+     "debut": 1877,
+     "texte": "Épouse l'économiste Mary Paley et part enseigner à Bristol"
+    },
+    {
+     "debut": 1885,
+     "texte": "Professeur d'économie politique à Cambridge"
+    },
+    {
+     "debut": 1903,
+     "texte": "Crée à Cambridge un cursus complet d'économie"
+    }
+   ]
   },
   {
    "id": "francis-edgeworth",
@@ -3032,7 +3940,17 @@
     "jevons",
     "alfred-marshall"
    ],
-   "resume": "Professeur à Oxford ; introduit les courbes d'indifférence (1881)."
+   "resume": "Professeur à Oxford ; introduit les courbes d'indifférence (1881).",
+   "moments": [
+    {
+     "debut": 1891,
+     "texte": "Professeur à Oxford et premier directeur de l'Economic Journal"
+    },
+    {
+     "debut": 1912,
+     "texte": "Préside la Société royale de statistique"
+    }
+   ]
   },
   {
    "id": "arthur-cecil-pigou",
@@ -3046,7 +3964,23 @@
    "influences": [
     "alfred-marshall"
    ],
-   "resume": "Successeur de Marshall ; fondateur de l'économie du bien-être."
+   "resume": "Successeur de Marshall ; fondateur de l'économie du bien-être.",
+   "moments": [
+    {
+     "debut": 1908,
+     "texte": "Succède à Marshall à Cambridge"
+    },
+    {
+     "debut": 1914,
+     "fin": 1918,
+     "texte": "Ambulancier volontaire pendant la guerre",
+     "evenement": "premiere-guerre-mondiale"
+    },
+    {
+     "debut": 1936,
+     "texte": "Critique la Théorie générale de Keynes"
+    }
+   ]
   },
   {
    "id": "robert-lucas",
@@ -3062,7 +3996,21 @@
     "paul-samuelson"
    ],
    "resume": "Professeur à Chicago ; anticipations rationnelles (Nobel 1995).",
-   "wiki": "Robert Lucas (économiste)"
+   "wiki": "Robert E. Lucas",
+   "moments": [
+    {
+     "debut": 1964,
+     "texte": "Docteur à Chicago"
+    },
+    {
+     "debut": 1975,
+     "texte": "Professeur à Chicago"
+    },
+    {
+     "debut": 1995,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "thomas-sargent",
@@ -3076,7 +4024,25 @@
    "influences": [
     "robert-lucas"
    ],
-   "resume": "Économètre des anticipations rationnelles (Nobel 2011)."
+   "resume": "Économètre des anticipations rationnelles (Nobel 2011).",
+   "moments": [
+    {
+     "debut": 1968,
+     "texte": "Docteur à Harvard"
+    },
+    {
+     "debut": 1971,
+     "texte": "Professeur à l'université du Minnesota"
+    },
+    {
+     "debut": 2002,
+     "texte": "Professeur à l'université de New York"
+    },
+    {
+     "debut": 2011,
+     "texte": "Prix Nobel d'économie, avec Christopher Sims"
+    }
+   ]
   },
   {
    "id": "edward-prescott",
@@ -3090,7 +4056,21 @@
    "influences": [
     "robert-lucas"
    ],
-   "resume": "Coauteur avec Kydland de la théorie des cycles réels (Nobel 2004)."
+   "resume": "Coauteur avec Kydland de la théorie des cycles réels (Nobel 2004).",
+   "moments": [
+    {
+     "debut": 1967,
+     "texte": "Docteur à Carnegie"
+    },
+    {
+     "debut": 1977,
+     "texte": "Montre avec Finn Kydland l'incohérence temporelle des politiques économiques"
+    },
+    {
+     "debut": 2004,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "finn-kydland",
@@ -3104,7 +4084,21 @@
    "influences": [
     "edward-prescott"
    ],
-   "resume": "Cycles réels et incohérence temporelle des politiques (Nobel 2004)."
+   "resume": "Cycles réels et incohérence temporelle des politiques (Nobel 2004).",
+   "moments": [
+    {
+     "debut": 1973,
+     "texte": "Docteur à Carnegie-Mellon"
+    },
+    {
+     "debut": 1977,
+     "texte": "Montre avec Edward Prescott l'incohérence temporelle des politiques économiques"
+    },
+    {
+     "debut": 2004,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "herbert-simon",
@@ -3115,7 +4109,29 @@
    "courants": [
     "economie-comportementale"
    ],
-   "resume": "Précurseur : la « rationalité limitée » (Nobel 1978)."
+   "resume": "Précurseur : la « rationalité limitée » (Nobel 1978).",
+   "moments": [
+    {
+     "debut": 1947,
+     "texte": "Publie Administrative Behavior"
+    },
+    {
+     "debut": 1949,
+     "texte": "Professeur à Pittsburgh, au futur Carnegie Mellon"
+    },
+    {
+     "debut": 1956,
+     "texte": "Crée avec Allen Newell un programme pionnier de l'intelligence artificielle"
+    },
+    {
+     "debut": 1975,
+     "texte": "Prix Turing"
+    },
+    {
+     "debut": 1978,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "daniel-kahneman",
@@ -3129,7 +4145,30 @@
    "influences": [
     "herbert-simon"
    ],
-   "resume": "Psychologue ; théorie des perspectives avec Tversky (Nobel 2002)."
+   "resume": "Psychologue ; théorie des perspectives avec Tversky (Nobel 2002).",
+   "moments": [
+    {
+     "debut": 1940,
+     "fin": 1944,
+     "texte": "Enfant juif dans la France occupée"
+    },
+    {
+     "debut": 1961,
+     "texte": "Docteur en psychologie à Berkeley"
+    },
+    {
+     "debut": 1969,
+     "texte": "Commence à travailler avec Amos Tversky"
+    },
+    {
+     "debut": 2002,
+     "texte": "Prix Nobel d'économie"
+    },
+    {
+     "debut": 2011,
+     "texte": "Publie Système 1 / Système 2"
+    }
+   ]
   },
   {
    "id": "amos-tversky",
@@ -3140,7 +4179,25 @@
    "courants": [
     "economie-comportementale"
    ],
-   "resume": "Psychologue ; coauteur des travaux fondateurs sur les biais cognitifs."
+   "resume": "Psychologue ; coauteur des travaux fondateurs sur les biais cognitifs.",
+   "moments": [
+    {
+     "debut": 1956,
+     "texte": "Décoré pour avoir sauvé la vie d'un soldat de l'armée israélienne"
+    },
+    {
+     "debut": 1965,
+     "texte": "Docteur à l'université du Michigan"
+    },
+    {
+     "debut": 1969,
+     "texte": "Commence à travailler avec Daniel Kahneman"
+    },
+    {
+     "debut": 1978,
+     "texte": "Professeur à Stanford"
+    }
+   ]
   },
   {
    "id": "richard-thaler",
@@ -3155,7 +4212,25 @@
     "daniel-kahneman",
     "amos-tversky"
    ],
-   "resume": "Professeur à Chicago ; théoricien des « nudges » (Nobel 2017)."
+   "resume": "Professeur à Chicago ; théoricien des « nudges » (Nobel 2017).",
+   "moments": [
+    {
+     "debut": 1974,
+     "texte": "Docteur à Rochester"
+    },
+    {
+     "debut": 1977,
+     "texte": "Rencontre Daniel Kahneman et Amos Tversky à Stanford"
+    },
+    {
+     "debut": 1995,
+     "texte": "Professeur à Chicago"
+    },
+    {
+     "debut": 2017,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "eugen-von-bohm-bawerk",
@@ -3169,7 +4244,25 @@
    "influences": [
     "carl-menger"
    ],
-   "resume": "Théoricien du capital et de l'intérêt, trois fois ministre des Finances ; critique de Marx (1896)."
+   "resume": "Théoricien du capital et de l'intérêt, trois fois ministre des Finances ; critique de Marx (1896).",
+   "moments": [
+    {
+     "debut": 1881,
+     "texte": "Professeur à Innsbruck"
+    },
+    {
+     "debut": 1889,
+     "texte": "Entre au ministère des Finances"
+    },
+    {
+     "debut": 1895,
+     "texte": "Ministre des Finances pour la première fois"
+    },
+    {
+     "debut": 1904,
+     "texte": "Quitte le ministère et ouvre à Vienne un séminaire célèbre"
+    }
+   ]
   },
   {
    "id": "friedrich-von-wieser",
@@ -3183,7 +4276,25 @@
    "influences": [
     "carl-menger"
    ],
-   "resume": "Invente le terme « utilité marginale » (Grenznutzen) et formule le coût d'opportunité."
+   "resume": "Invente le terme « utilité marginale » (Grenznutzen) et formule le coût d'opportunité.",
+   "moments": [
+    {
+     "debut": 1884,
+     "texte": "Professeur à Prague"
+    },
+    {
+     "debut": 1889,
+     "texte": "Publie La Valeur naturelle"
+    },
+    {
+     "debut": 1903,
+     "texte": "Succède à Menger à Vienne"
+    },
+    {
+     "debut": 1917,
+     "texte": "Ministre du Commerce"
+    }
+   ]
   },
   {
    "id": "joseph-schumpeter",
@@ -3200,7 +4311,33 @@
     "leon-walras",
     "karl-marx"
    ],
-   "resume": "Élève de Böhm-Bawerk devenu indépendant ; l'entrepreneur innovateur et la « destruction créatrice »."
+   "resume": "Élève de Böhm-Bawerk devenu indépendant ; l'entrepreneur innovateur et la « destruction créatrice ».",
+   "moments": [
+    {
+     "debut": 1909,
+     "texte": "Professeur à Czernowitz"
+    },
+    {
+     "debut": 1919,
+     "texte": "Ministre des Finances d'Autriche pendant quelques mois"
+    },
+    {
+     "debut": 1924,
+     "texte": "Ruiné par la faillite de la banque qu'il préside"
+    },
+    {
+     "debut": 1925,
+     "texte": "Professeur à Bonn"
+    },
+    {
+     "debut": 1932,
+     "texte": "Professeur à Harvard"
+    },
+    {
+     "debut": 1939,
+     "texte": "Publie Business Cycles"
+    }
+   ]
   },
   {
    "id": "ludwig-von-mises",
@@ -3216,7 +4353,34 @@
     "carl-menger",
     "eugen-von-bohm-bawerk"
    ],
-   "resume": "Théoricien de la monnaie et du calcul économique ; exilé à Genève (1934) puis à New York (1940)."
+   "resume": "Théoricien de la monnaie et du calcul économique ; exilé à Genève (1934) puis à New York (1940).",
+   "moments": [
+    {
+     "debut": 1920,
+     "texte": "Ouvre à Vienne son séminaire privé"
+    },
+    {
+     "debut": 1927,
+     "texte": "Fonde avec Hayek un institut de recherche sur les cycles"
+    },
+    {
+     "debut": 1934,
+     "texte": "Enseigne à Genève"
+    },
+    {
+     "debut": 1938,
+     "texte": "Les nazis saisissent ses papiers à Vienne"
+    },
+    {
+     "debut": 1940,
+     "texte": "Émigre à New York"
+    },
+    {
+     "debut": 1947,
+     "texte": "Participe à la première réunion du Mont-Pèlerin",
+     "evenement": "mont-pelerin"
+    }
+   ]
   },
   {
    "id": "friedrich-hayek",
@@ -3234,7 +4398,34 @@
     "carl-menger",
     "david-hume"
    ],
-   "resume": "Adversaire de Keynes, théoricien de l'ordre spontané (Nobel 1974)."
+   "resume": "Adversaire de Keynes, théoricien de l'ordre spontané (Nobel 1974).",
+   "moments": [
+    {
+     "debut": 1927,
+     "texte": "Dirige à Vienne l'institut de recherche sur les cycles"
+    },
+    {
+     "debut": 1931,
+     "texte": "Professeur à la London School of Economics, affronte Keynes"
+    },
+    {
+     "debut": 1938,
+     "texte": "Devient citoyen britannique"
+    },
+    {
+     "debut": 1947,
+     "texte": "Fonde la Société du Mont-Pèlerin",
+     "evenement": "mont-pelerin"
+    },
+    {
+     "debut": 1950,
+     "texte": "Professeur à l'université de Chicago"
+    },
+    {
+     "debut": 1974,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "murray-rothbard",
@@ -3249,7 +4440,25 @@
     "ludwig-von-mises",
     "gustave-de-molinari"
    ],
-   "resume": "Élève de Mises ; figure de l'anarcho-capitalisme."
+   "resume": "Élève de Mises ; figure de l'anarcho-capitalisme.",
+   "moments": [
+    {
+     "debut": 1949,
+     "texte": "Suit le séminaire de Mises à New York"
+    },
+    {
+     "debut": 1956,
+     "texte": "Docteur à Columbia"
+    },
+    {
+     "debut": 1977,
+     "texte": "Participe à la fondation du Cato Institute"
+    },
+    {
+     "debut": 1982,
+     "texte": "Participe à la fondation du Mises Institute"
+    }
+   ]
   },
   {
    "id": "israel-kirzner",
@@ -3264,7 +4473,13 @@
     "ludwig-von-mises",
     "friedrich-hayek"
    ],
-   "resume": "Élève de Mises ; théoricien de l'entrepreneur « vigilant »."
+   "resume": "Élève de Mises ; théoricien de l'entrepreneur « vigilant ».",
+   "moments": [
+    {
+     "debut": 1957,
+     "texte": "Docteur à New York, sous la direction de Mises"
+    }
+   ]
   },
   {
    "id": "john-maynard-keynes",
@@ -3279,7 +4494,35 @@
     "alfred-marshall",
     "thomas-malthus"
    ],
-   "resume": "Économiste de Cambridge, négociateur à Bretton Woods ; auteur de la Théorie générale."
+   "resume": "Économiste de Cambridge, négociateur à Bretton Woods ; auteur de la Théorie générale.",
+   "moments": [
+    {
+     "debut": 1911,
+     "texte": "Dirige l'Economic Journal"
+    },
+    {
+     "debut": 1919,
+     "texte": "Quitte la conférence de la paix, hostile aux réparations",
+     "evenement": "traite-de-versailles"
+    },
+    {
+     "debut": 1925,
+     "texte": "Épouse la danseuse Lydia Lopokova"
+    },
+    {
+     "debut": 1930,
+     "texte": "Publie le Traité de la monnaie"
+    },
+    {
+     "debut": 1942,
+     "texte": "Entre à la Chambre des lords"
+    },
+    {
+     "debut": 1944,
+     "texte": "Dirige la délégation britannique à Bretton Woods",
+     "evenement": "bretton-woods"
+    }
+   ]
   },
   {
    "id": "richard-kahn",
@@ -3293,7 +4536,22 @@
    "influences": [
     "john-maynard-keynes"
    ],
-   "resume": "Élève de Keynes ; formule le multiplicateur (1931)."
+   "resume": "Élève de Keynes ; formule le multiplicateur (1931).",
+   "moments": [
+    {
+     "debut": 1930,
+     "texte": "Fellow du King's College de Cambridge"
+    },
+    {
+     "debut": 1946,
+     "texte": "Exécuteur testamentaire de Keynes"
+    },
+    {
+     "debut": 1951,
+     "fin": 1972,
+     "texte": "Professeur à Cambridge"
+    }
+   ]
   },
   {
    "id": "joan-robinson",
@@ -3310,7 +4568,21 @@
     "piero-sraffa",
     "michal-kalecki"
    ],
-   "resume": "Théoricienne de la concurrence imparfaite (1933), puis figure des post-keynésiens de Cambridge."
+   "resume": "Théoricienne de la concurrence imparfaite (1933), puis figure des post-keynésiens de Cambridge.",
+   "moments": [
+    {
+     "debut": 1926,
+     "texte": "Épouse l'économiste Austin Robinson et part pour l'Inde"
+    },
+    {
+     "debut": 1933,
+     "texte": "Publie L'Économie de la concurrence imparfaite"
+    },
+    {
+     "debut": 1965,
+     "texte": "Professeure titulaire à Cambridge"
+    }
+   ]
   },
   {
    "id": "abba-lerner",
@@ -3325,7 +4597,21 @@
    "influences": [
     "john-maynard-keynes"
    ],
-   "resume": "Socialiste de marché et keynésien ; théoricien de la « finance fonctionnelle » (1943)."
+   "resume": "Socialiste de marché et keynésien ; théoricien de la « finance fonctionnelle » (1943).",
+   "moments": [
+    {
+     "debut": 1929,
+     "texte": "Entre à la London School of Economics"
+    },
+    {
+     "debut": 1937,
+     "texte": "Émigre aux États-Unis"
+    },
+    {
+     "debut": 1944,
+     "texte": "Publie The Economics of Control"
+    }
+   ]
   },
   {
    "id": "john-hicks",
@@ -3341,7 +4627,29 @@
     "leon-walras",
     "vilfredo-pareto"
    ],
-   "resume": "Invente le modèle IS-LM (1937) (Nobel 1972)."
+   "resume": "Invente le modèle IS-LM (1937) (Nobel 1972).",
+   "moments": [
+    {
+     "debut": 1926,
+     "texte": "Enseigne à la London School of Economics"
+    },
+    {
+     "debut": 1939,
+     "texte": "Publie Valeur et Capital"
+    },
+    {
+     "debut": 1952,
+     "texte": "Professeur à Oxford"
+    },
+    {
+     "debut": 1964,
+     "texte": "Anobli"
+    },
+    {
+     "debut": 1972,
+     "texte": "Prix Nobel d'économie, avec Kenneth Arrow"
+    }
+   ]
   },
   {
    "id": "paul-samuelson",
@@ -3357,7 +4665,21 @@
     "joseph-schumpeter",
     "john-hicks"
    ],
-   "resume": "Professeur au MIT ; son manuel Economics (1948) forme des millions d'étudiants (Nobel 1970)."
+   "resume": "Professeur au MIT ; son manuel Economics (1948) forme des millions d'étudiants (Nobel 1970).",
+   "moments": [
+    {
+     "debut": 1940,
+     "texte": "Entre au MIT"
+    },
+    {
+     "debut": 1947,
+     "texte": "Première médaille John-Bates-Clark"
+    },
+    {
+     "debut": 1970,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "robert-solow",
@@ -3372,7 +4694,26 @@
     "paul-samuelson",
     "john-maynard-keynes"
    ],
-   "resume": "Modèle de croissance (1956) (Nobel 1987)."
+   "resume": "Modèle de croissance (1956) (Nobel 1987).",
+   "moments": [
+    {
+     "debut": 1942,
+     "fin": 1945,
+     "texte": "Sert dans l'armée américaine pendant la guerre"
+    },
+    {
+     "debut": 1949,
+     "texte": "Entre au MIT"
+    },
+    {
+     "debut": 1961,
+     "texte": "Médaille John-Bates-Clark"
+    },
+    {
+     "debut": 1987,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "franco-modigliani",
@@ -3387,7 +4728,25 @@
     "john-maynard-keynes",
     "john-hicks"
    ],
-   "resume": "Théorie du cycle de vie de l'épargne (Nobel 1985)."
+   "resume": "Théorie du cycle de vie de l'épargne (Nobel 1985).",
+   "moments": [
+    {
+     "debut": 1939,
+     "texte": "Fuit les lois raciales italiennes pour New York"
+    },
+    {
+     "debut": 1958,
+     "texte": "Énonce avec Merton Miller leur théorème sur la dette des entreprises"
+    },
+    {
+     "debut": 1962,
+     "texte": "Professeur au MIT"
+    },
+    {
+     "debut": 1985,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "james-tobin",
@@ -3401,7 +4760,30 @@
    "influences": [
     "john-maynard-keynes"
    ],
-   "resume": "Choix de portefeuille ; propose une taxe sur les opérations de change (Nobel 1981)."
+   "resume": "Choix de portefeuille ; propose une taxe sur les opérations de change (Nobel 1981).",
+   "moments": [
+    {
+     "debut": 1950,
+     "texte": "Professeur à Yale"
+    },
+    {
+     "debut": 1955,
+     "texte": "Médaille John-Bates-Clark"
+    },
+    {
+     "debut": 1961,
+     "fin": 1962,
+     "texte": "Conseiller économique du président Kennedy"
+    },
+    {
+     "debut": 1972,
+     "texte": "Propose une taxe sur les opérations de change"
+    },
+    {
+     "debut": 1981,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "alban-phillips",
@@ -3416,7 +4798,26 @@
     "john-maynard-keynes"
    ],
    "resume": "Ingénieur devenu économiste à la LSE ; courbe de Phillips (1958).",
-   "wiki": "Alban William Phillips"
+   "wiki": "Alban William Phillips",
+   "moments": [
+    {
+     "debut": 1942,
+     "fin": 1945,
+     "texte": "Prisonnier des Japonais à Java"
+    },
+    {
+     "debut": 1949,
+     "texte": "Construit une machine hydraulique qui simule l'économie"
+    },
+    {
+     "debut": 1958,
+     "texte": "Professeur à la London School of Economics"
+    },
+    {
+     "debut": 1967,
+     "texte": "Part enseigner en Australie"
+    }
+   ]
   },
   {
    "id": "nicholas-kaldor",
@@ -3431,7 +4832,25 @@
     "john-maynard-keynes",
     "michal-kalecki"
    ],
-   "resume": "Faits stylisés de la croissance ; conseiller des gouvernements travaillistes."
+   "resume": "Faits stylisés de la croissance ; conseiller des gouvernements travaillistes.",
+   "moments": [
+    {
+     "debut": 1927,
+     "texte": "Entre à la London School of Economics"
+    },
+    {
+     "debut": 1949,
+     "texte": "Fellow du King's College de Cambridge"
+    },
+    {
+     "debut": 1964,
+     "texte": "Conseiller du gouvernement travailliste"
+    },
+    {
+     "debut": 1974,
+     "texte": "Entre à la Chambre des lords"
+    }
+   ]
   },
   {
    "id": "michal-kalecki",
@@ -3446,7 +4865,34 @@
     "karl-marx",
     "rosa-luxemburg"
    ],
-   "resume": "Découvre la demande effective en même temps que Keynes (1933)."
+   "resume": "Découvre la demande effective en même temps que Keynes (1933).",
+   "moments": [
+    {
+     "debut": 1936,
+     "texte": "Quitte la Pologne pour la Suède puis l'Angleterre"
+    },
+    {
+     "debut": 1940,
+     "fin": 1945,
+     "texte": "Chercheur à Oxford"
+    },
+    {
+     "debut": 1943,
+     "texte": "Publie « Aspects politiques du plein emploi »"
+    },
+    {
+     "debut": 1946,
+     "texte": "Économiste aux Nations unies, à New York"
+    },
+    {
+     "debut": 1955,
+     "texte": "Rentre en Pologne"
+    },
+    {
+     "debut": 1968,
+     "texte": "Se retire pour protester contre la campagne antisémite"
+    }
+   ]
   },
   {
    "id": "piero-sraffa",
@@ -3461,7 +4907,21 @@
     "david-ricardo",
     "karl-marx"
    ],
-   "resume": "Ami de Gramsci et de Wittgenstein ; relance la tradition ricardienne (1960)."
+   "resume": "Ami de Gramsci et de Wittgenstein ; relance la tradition ricardienne (1960).",
+   "moments": [
+    {
+     "debut": 1926,
+     "texte": "Critique la théorie de Marshall dans l'Economic Journal"
+    },
+    {
+     "debut": 1927,
+     "texte": "S'installe à Cambridge, à l'invitation de Keynes"
+    },
+    {
+     "debut": 1951,
+     "texte": "Commence à publier les œuvres complètes de Ricardo"
+    }
+   ]
   },
   {
    "id": "hyman-minsky",
@@ -3477,7 +4937,21 @@
     "joseph-schumpeter",
     "michal-kalecki"
    ],
-   "resume": "Théoricien de l'instabilité financière, redécouvert en 2008."
+   "resume": "Théoricien de l'instabilité financière, redécouvert en 2008.",
+   "moments": [
+    {
+     "debut": 1954,
+     "texte": "Docteur à Harvard"
+    },
+    {
+     "debut": 1965,
+     "texte": "Professeur à Saint-Louis, à l'université Washington"
+    },
+    {
+     "debut": 1975,
+     "texte": "Publie John Maynard Keynes"
+    }
+   ]
   },
   {
    "id": "george-akerlof",
@@ -3491,7 +4965,25 @@
    "influences": [
     "robert-solow"
    ],
-   "resume": "Asymétries d'information : le « marché des tacots » (Nobel 2001)."
+   "resume": "Asymétries d'information : le « marché des tacots » (Nobel 2001).",
+   "moments": [
+    {
+     "debut": 1966,
+     "texte": "Docteur au MIT, enseigne à Berkeley"
+    },
+    {
+     "debut": 1978,
+     "texte": "Épouse l'économiste Janet Yellen"
+    },
+    {
+     "debut": 2001,
+     "texte": "Prix Nobel d'économie"
+    },
+    {
+     "debut": 2009,
+     "texte": "Publie Les Esprits animaux, avec Robert Shiller"
+    }
+   ]
   },
   {
    "id": "joseph-stiglitz",
@@ -3506,7 +4998,40 @@
     "paul-samuelson",
     "robert-solow"
    ],
-   "resume": "Économie de l'information (Nobel 2001) ; critique de la mondialisation financière."
+   "resume": "Économie de l'information (Nobel 2001) ; critique de la mondialisation financière.",
+   "moments": [
+    {
+     "debut": 1967,
+     "texte": "Docteur au MIT"
+    },
+    {
+     "debut": 1979,
+     "texte": "Médaille John-Bates-Clark"
+    },
+    {
+     "debut": 1995,
+     "fin": 1997,
+     "texte": "Préside le Conseil économique du président Clinton"
+    },
+    {
+     "debut": 1997,
+     "fin": 2000,
+     "texte": "Économiste en chef de la Banque mondiale"
+    },
+    {
+     "debut": 2001,
+     "texte": "Prix Nobel d'économie"
+    },
+    {
+     "debut": 2002,
+     "texte": "Publie La Grande Désillusion"
+    },
+    {
+     "debut": 2008,
+     "fin": 2009,
+     "texte": "Préside en France une commission sur la mesure de la richesse"
+    }
+   ]
   },
   {
    "id": "olivier-blanchard",
@@ -3520,7 +5045,23 @@
    "influences": [
     "john-maynard-keynes"
    ],
-   "resume": "Professeur au MIT, puis économiste en chef du FMI (2008–2015)."
+   "resume": "Professeur au MIT, puis économiste en chef du FMI (2008–2015).",
+   "moments": [
+    {
+     "debut": 1977,
+     "texte": "Docteur au MIT"
+    },
+    {
+     "debut": 1983,
+     "texte": "Professeur au MIT"
+    },
+    {
+     "debut": 2008,
+     "fin": 2015,
+     "texte": "Économiste en chef du FMI, en pleine crise",
+     "evenement": "crise-2008"
+    }
+   ]
   },
   {
    "id": "gregory-mankiw",
@@ -3535,7 +5076,22 @@
     "john-maynard-keynes"
    ],
    "resume": "Coûts de catalogue (1985) ; auteur d'un manuel de référence.",
-   "wiki": "Gregory Mankiw"
+   "wiki": "Gregory Mankiw",
+   "moments": [
+    {
+     "debut": 1984,
+     "texte": "Docteur au MIT"
+    },
+    {
+     "debut": 1987,
+     "texte": "Professeur à Harvard"
+    },
+    {
+     "debut": 2003,
+     "fin": 2005,
+     "texte": "Préside le Conseil économique du président George W. Bush"
+    }
+   ]
   },
   {
    "id": "walter-eucken",
@@ -3549,7 +5105,25 @@
    "influences": [
     "eugen-von-bohm-bawerk"
    ],
-   "resume": "Chef de file de l'école de Fribourg."
+   "resume": "Chef de file de l'école de Fribourg.",
+   "moments": [
+    {
+     "debut": 1927,
+     "texte": "Professeur à Fribourg"
+    },
+    {
+     "debut": 1938,
+     "texte": "Rejoint un cercle d'universitaires opposés au nazisme"
+    },
+    {
+     "debut": 1948,
+     "texte": "Fonde la revue Ordo"
+    },
+    {
+     "debut": 1950,
+     "texte": "Meurt à Londres, où il donnait des conférences"
+    }
+   ]
   },
   {
    "id": "franz-bohm",
@@ -3563,7 +5137,22 @@
    "influences": [
     "walter-eucken"
    ],
-   "resume": "Juriste ; artisan du droit allemand de la concurrence (1957)."
+   "resume": "Juriste ; artisan du droit allemand de la concurrence (1957).",
+   "moments": [
+    {
+     "debut": 1938,
+     "texte": "Interdit d'enseignement pour avoir critiqué la persécution des Juifs"
+    },
+    {
+     "debut": 1952,
+     "texte": "Dirige la délégation allemande qui négocie les réparations avec Israël"
+    },
+    {
+     "debut": 1953,
+     "fin": 1965,
+     "texte": "Député au Bundestag"
+    }
+   ]
   },
   {
    "id": "wilhelm-ropke",
@@ -3577,7 +5166,21 @@
    "influences": [
     "ludwig-von-mises"
    ],
-   "resume": "Exilé à Genève ; inspire l'économie sociale de marché."
+   "resume": "Exilé à Genève ; inspire l'économie sociale de marché.",
+   "moments": [
+    {
+     "debut": 1933,
+     "texte": "Fuit l'Allemagne nazie pour Istanbul"
+    },
+    {
+     "debut": 1937,
+     "texte": "Professeur à Genève"
+    },
+    {
+     "debut": 1942,
+     "texte": "Publie La Crise de notre temps"
+    }
+   ]
   },
   {
    "id": "alfred-muller-armack",
@@ -3592,7 +5195,27 @@
     "max-weber",
     "walter-eucken"
    ],
-   "resume": "Invente l'expression « économie sociale de marché » (1947)."
+   "resume": "Invente l'expression « économie sociale de marché » (1947).",
+   "moments": [
+    {
+     "debut": 1950,
+     "texte": "Professeur à Cologne"
+    },
+    {
+     "debut": 1952,
+     "texte": "Entre au ministère de l'Économie d'Erhard"
+    },
+    {
+     "debut": 1957,
+     "texte": "Négocie les traités de Rome",
+     "evenement": "traite-de-rome"
+    },
+    {
+     "debut": 1958,
+     "fin": 1963,
+     "texte": "Secrétaire d'État aux Affaires européennes"
+    }
+   ]
   },
   {
    "id": "ludwig-erhard",
@@ -3608,7 +5231,27 @@
     "wilhelm-ropke",
     "alfred-muller-armack"
    ],
-   "resume": "Ministre de l'Économie (1949–1963) puis chancelier ; père du « miracle économique »."
+   "resume": "Ministre de l'Économie (1949–1963) puis chancelier ; père du « miracle économique ».",
+   "moments": [
+    {
+     "debut": 1948,
+     "texte": "Libère les prix lors de la réforme monétaire",
+     "evenement": "reforme-monetaire-1948"
+    },
+    {
+     "debut": 1949,
+     "texte": "Ministre de l'Économie d'Adenauer"
+    },
+    {
+     "debut": 1957,
+     "texte": "Publie La Prospérité pour tous"
+    },
+    {
+     "debut": 1963,
+     "fin": 1966,
+     "texte": "Chancelier de l'Allemagne de l'Ouest"
+    }
+   ]
   },
   {
    "id": "frank-knight",
@@ -3622,7 +5265,26 @@
    "influences": [
     "max-weber"
    ],
-   "resume": "Distingue le risque de l'incertitude (1921) ; maître de la première école de Chicago."
+   "resume": "Distingue le risque de l'incertitude (1921) ; maître de la première école de Chicago.",
+   "moments": [
+    {
+     "debut": 1916,
+     "texte": "Docteur à Cornell"
+    },
+    {
+     "debut": 1927,
+     "texte": "Professeur à Chicago"
+    },
+    {
+     "debut": 1947,
+     "texte": "Participe à la première réunion du Mont-Pèlerin",
+     "evenement": "mont-pelerin"
+    },
+    {
+     "debut": 1950,
+     "texte": "Préside l'American Economic Association"
+    }
+   ]
   },
   {
    "id": "milton-friedman",
@@ -3640,7 +5302,35 @@
     "wesley-mitchell",
     "friedrich-hayek"
    ],
-   "resume": "Chef de file du monétarisme et grand polémiste libéral (Nobel 1976)."
+   "resume": "Chef de file du monétarisme et grand polémiste libéral (Nobel 1976).",
+   "moments": [
+    {
+     "debut": 1946,
+     "fin": 1976,
+     "texte": "Professeur à Chicago"
+    },
+    {
+     "debut": 1947,
+     "texte": "Participe à la première réunion du Mont-Pèlerin",
+     "evenement": "mont-pelerin"
+    },
+    {
+     "debut": 1964,
+     "texte": "Conseille le candidat républicain Barry Goldwater"
+    },
+    {
+     "debut": 1975,
+     "texte": "Se rend au Chili de Pinochet, ce qui lui sera reproché"
+    },
+    {
+     "debut": 1976,
+     "texte": "Prix Nobel d'économie"
+    },
+    {
+     "debut": 1980,
+     "texte": "Présente la série télévisée Free to Choose"
+    }
+   ]
   },
   {
    "id": "anna-schwartz",
@@ -3654,7 +5344,21 @@
    "influences": [
     "wesley-mitchell"
    ],
-   "resume": "Historienne de la monnaie, coautrice avec Friedman (1963)."
+   "resume": "Historienne de la monnaie, coautrice avec Friedman (1963).",
+   "moments": [
+    {
+     "debut": 1941,
+     "texte": "Entre au National Bureau of Economic Research"
+    },
+    {
+     "debut": 1964,
+     "texte": "Docteure à Columbia"
+    },
+    {
+     "debut": 1981,
+     "texte": "Dirige les travaux de la commission américaine sur l'or"
+    }
+   ]
   },
   {
    "id": "george-stigler",
@@ -3668,7 +5372,26 @@
    "influences": [
     "frank-knight"
    ],
-   "resume": "Théorie de la réglementation et de l'information (Nobel 1982)."
+   "resume": "Théorie de la réglementation et de l'information (Nobel 1982).",
+   "moments": [
+    {
+     "debut": 1938,
+     "texte": "Docteur à Chicago"
+    },
+    {
+     "debut": 1947,
+     "texte": "Participe à la première réunion du Mont-Pèlerin",
+     "evenement": "mont-pelerin"
+    },
+    {
+     "debut": 1958,
+     "texte": "Professeur à Chicago"
+    },
+    {
+     "debut": 1982,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "gary-becker",
@@ -3682,7 +5405,29 @@
    "influences": [
     "milton-friedman"
    ],
-   "resume": "Étend l'analyse économique à la famille, au crime et au capital humain (Nobel 1992)."
+   "resume": "Étend l'analyse économique à la famille, au crime et au capital humain (Nobel 1992).",
+   "moments": [
+    {
+     "debut": 1955,
+     "texte": "Docteur à Chicago"
+    },
+    {
+     "debut": 1957,
+     "texte": "Publie L'Économie de la discrimination"
+    },
+    {
+     "debut": 1967,
+     "texte": "Médaille John-Bates-Clark"
+    },
+    {
+     "debut": 1981,
+     "texte": "Publie A Treatise on the Family"
+    },
+    {
+     "debut": 1992,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "ronald-coase",
@@ -3697,7 +5442,25 @@
    "influences": [
     "frank-knight"
    ],
-   "resume": "Coûts de transaction et coût social (Nobel 1991)."
+   "resume": "Coûts de transaction et coût social (Nobel 1991).",
+   "moments": [
+    {
+     "debut": 1931,
+     "texte": "Visite les usines américaines grâce à une bourse"
+    },
+    {
+     "debut": 1951,
+     "texte": "S'installe aux États-Unis"
+    },
+    {
+     "debut": 1964,
+     "texte": "Professeur à Chicago, dirige le Journal of Law and Economics"
+    },
+    {
+     "debut": 1991,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "james-buchanan",
@@ -3712,7 +5475,25 @@
     "frank-knight"
    ],
    "resume": "Fondateur de l'école de Virginie (Nobel 1986).",
-   "wiki": "James M. Buchanan"
+   "wiki": "James M. Buchanan",
+   "moments": [
+    {
+     "debut": 1948,
+     "texte": "Docteur à Chicago"
+    },
+    {
+     "debut": 1957,
+     "texte": "Fonde à l'université de Virginie un centre d'économie politique"
+    },
+    {
+     "debut": 1969,
+     "texte": "Fonde avec Gordon Tullock le Centre d'étude des choix publics"
+    },
+    {
+     "debut": 1986,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "gordon-tullock",
@@ -3723,7 +5504,21 @@
    "courants": [
     "choix-public"
    ],
-   "resume": "Juriste et diplomate devenu économiste ; théorie de la recherche de rente."
+   "resume": "Juriste et diplomate devenu économiste ; théorie de la recherche de rente.",
+   "moments": [
+    {
+     "debut": 1947,
+     "texte": "Entre au service diplomatique américain et part pour la Chine"
+    },
+    {
+     "debut": 1966,
+     "texte": "Fonde la revue qui deviendra Public Choice"
+    },
+    {
+     "debut": 1967,
+     "texte": "Décrit le coût social de la recherche de rente"
+    }
+   ]
   },
   {
    "id": "mancur-olson",
@@ -3734,7 +5529,21 @@
    "courants": [
     "choix-public"
    ],
-   "resume": "La Logique de l'action collective (1965)."
+   "resume": "La Logique de l'action collective (1965).",
+   "moments": [
+    {
+     "debut": 1963,
+     "texte": "Docteur à Harvard"
+    },
+    {
+     "debut": 1969,
+     "texte": "Professeur à l'université du Maryland"
+    },
+    {
+     "debut": 1982,
+     "texte": "Publie Grandeur et décadence des nations"
+    }
+   ]
   },
   {
    "id": "thorstein-veblen",
@@ -3745,7 +5554,29 @@
    "courants": [
     "institutionnalisme"
    ],
-   "resume": "Fils d'immigrés norvégiens ; critique de la classe de loisir et de l'économie « néoclassique », mot qu'il invente."
+   "resume": "Fils d'immigrés norvégiens ; critique de la classe de loisir et de l'économie « néoclassique », mot qu'il invente.",
+   "moments": [
+    {
+     "debut": 1884,
+     "texte": "Docteur en philosophie à Yale, reste des années sans poste"
+    },
+    {
+     "debut": 1892,
+     "texte": "Enseigne à l'université de Chicago"
+    },
+    {
+     "debut": 1906,
+     "texte": "Professeur à Stanford"
+    },
+    {
+     "debut": 1919,
+     "texte": "Enseigne à la New School, à New York"
+    },
+    {
+     "debut": 1921,
+     "texte": "Publie Les Ingénieurs et le Capitalisme"
+    }
+   ]
   },
   {
    "id": "john-r-commons",
@@ -3756,7 +5587,25 @@
    "courants": [
     "institutionnalisme"
    ],
-   "resume": "Professeur à Madison ; inspire l'assurance chômage et le droit du travail américains."
+   "resume": "Professeur à Madison ; inspire l'assurance chômage et le droit du travail américains.",
+   "moments": [
+    {
+     "debut": 1899,
+     "texte": "Perd sa chaire à Syracuse, jugé trop radical"
+    },
+    {
+     "debut": 1904,
+     "texte": "Professeur à l'université du Wisconsin"
+    },
+    {
+     "debut": 1911,
+     "texte": "Rédige la loi du Wisconsin sur les accidents du travail"
+    },
+    {
+     "debut": 1932,
+     "texte": "Le Wisconsin vote la première assurance chômage du pays, issue de ses travaux"
+    }
+   ]
   },
   {
    "id": "wesley-mitchell",
@@ -3770,7 +5619,22 @@
    "influences": [
     "thorstein-veblen"
    ],
-   "resume": "Cofondateur du National Bureau of Economic Research (1920)."
+   "resume": "Cofondateur du National Bureau of Economic Research (1920).",
+   "moments": [
+    {
+     "debut": 1899,
+     "texte": "Docteur à Chicago, élève de Veblen"
+    },
+    {
+     "debut": 1913,
+     "texte": "Professeur à Columbia"
+    },
+    {
+     "debut": 1920,
+     "fin": 1945,
+     "texte": "Dirige les recherches du National Bureau of Economic Research"
+    }
+   ]
   },
   {
    "id": "john-kenneth-galbraith",
@@ -3785,7 +5649,31 @@
     "thorstein-veblen",
     "john-maynard-keynes"
    ],
-   "resume": "Conseiller de Kennedy ; critique de la société d'abondance et des grandes firmes."
+   "resume": "Conseiller de Kennedy ; critique de la société d'abondance et des grandes firmes.",
+   "moments": [
+    {
+     "debut": 1937,
+     "texte": "Devient citoyen américain"
+    },
+    {
+     "debut": 1941,
+     "fin": 1943,
+     "texte": "Contrôle les prix américains pendant la guerre"
+    },
+    {
+     "debut": 1949,
+     "texte": "Professeur à Harvard"
+    },
+    {
+     "debut": 1961,
+     "fin": 1963,
+     "texte": "Ambassadeur des États-Unis en Inde"
+    },
+    {
+     "debut": 1967,
+     "texte": "Publie Le Nouvel État industriel"
+    }
+   ]
   },
   {
    "id": "oliver-williamson",
@@ -3801,7 +5689,25 @@
     "herbert-simon",
     "john-r-commons"
    ],
-   "resume": "Théorie des coûts de transaction (Nobel 2009)."
+   "resume": "Théorie des coûts de transaction (Nobel 2009).",
+   "moments": [
+    {
+     "debut": 1963,
+     "texte": "Docteur à Carnegie, élève d'Herbert Simon"
+    },
+    {
+     "debut": 1985,
+     "texte": "Publie Les Institutions de l'économie"
+    },
+    {
+     "debut": 1988,
+     "texte": "Professeur à Berkeley"
+    },
+    {
+     "debut": 2009,
+     "texte": "Prix Nobel d'économie, avec Elinor Ostrom"
+    }
+   ]
   },
   {
    "id": "douglass-north",
@@ -3816,7 +5722,25 @@
     "ronald-coase",
     "karl-marx"
    ],
-   "resume": "Historien économiste des institutions (Nobel 1993)."
+   "resume": "Historien économiste des institutions (Nobel 1993).",
+   "moments": [
+    {
+     "debut": 1952,
+     "texte": "Docteur à Berkeley"
+    },
+    {
+     "debut": 1973,
+     "texte": "Publie L'Essor du monde occidental"
+    },
+    {
+     "debut": 1983,
+     "texte": "Professeur à Saint-Louis, à l'université Washington"
+    },
+    {
+     "debut": 1993,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "elinor-ostrom",
@@ -3830,7 +5754,21 @@
    "influences": [
     "herbert-simon"
    ],
-   "resume": "Politiste ; gouvernance des communs, première femme lauréate du Nobel d'économie (2009)."
+   "resume": "Politiste ; gouvernance des communs, première femme lauréate du Nobel d'économie (2009).",
+   "moments": [
+    {
+     "debut": 1965,
+     "texte": "Docteure à l'université de Californie à Los Angeles"
+    },
+    {
+     "debut": 1973,
+     "texte": "Fonde avec Vincent Ostrom un atelier de recherche à l'université de l'Indiana"
+    },
+    {
+     "debut": 2009,
+     "texte": "Prix Nobel d'économie, avec Oliver Williamson"
+    }
+   ]
   },
   {
    "id": "michel-aglietta",
@@ -3845,7 +5783,17 @@
     "karl-marx",
     "antonio-gramsci"
    ],
-   "resume": "Fonde l'approche avec sa thèse sur le capitalisme américain (1976)."
+   "resume": "Fonde l'approche avec sa thèse sur le capitalisme américain (1976).",
+   "moments": [
+    {
+     "debut": 1974,
+     "texte": "Soutient sa thèse sur l'accumulation du capital aux États-Unis"
+    },
+    {
+     "debut": 1982,
+     "texte": "Publie La Violence de la monnaie, avec André Orléan"
+    }
+   ]
   },
   {
    "id": "robert-boyer",
@@ -3861,7 +5809,12 @@
     "john-maynard-keynes"
    ],
    "resume": "Principal théoricien de l'école.",
-   "wiki": "Robert Boyer (économiste)"
+   "moments": [
+    {
+     "debut": 1978,
+     "texte": "Publie Accumulation, inflation, crises, avec Jacques Mistral"
+    }
+   ]
   },
   {
    "id": "raul-prebisch",
@@ -3875,7 +5828,24 @@
    "influences": [
     "john-maynard-keynes"
    ],
-   "resume": "Secrétaire exécutif de la CEPAL, puis premier secrétaire général de la CNUCED."
+   "resume": "Secrétaire exécutif de la CEPAL, puis premier secrétaire général de la CNUCED.",
+   "moments": [
+    {
+     "debut": 1935,
+     "fin": 1943,
+     "texte": "Dirige la Banque centrale d'Argentine"
+    },
+    {
+     "debut": 1950,
+     "fin": 1963,
+     "texte": "Dirige la CEPAL, à Santiago du Chili"
+    },
+    {
+     "debut": 1964,
+     "texte": "Premier secrétaire général de la CNUCED",
+     "evenement": "creation-cnuced"
+    }
+   ]
   },
   {
    "id": "celso-furtado",
@@ -3890,7 +5860,34 @@
     "raul-prebisch",
     "john-maynard-keynes"
    ],
-   "resume": "Historien de l'économie brésilienne et ministre de la Planification."
+   "resume": "Historien de l'économie brésilienne et ministre de la Planification.",
+   "moments": [
+    {
+     "debut": 1948,
+     "texte": "Docteur en économie à Paris"
+    },
+    {
+     "debut": 1949,
+     "texte": "Entre à la CEPAL, à Santiago du Chili"
+    },
+    {
+     "debut": 1959,
+     "texte": "Dirige l'agence de développement du Nordeste, la SUDENE"
+    },
+    {
+     "debut": 1962,
+     "texte": "Ministre de la Planification"
+    },
+    {
+     "debut": 1964,
+     "texte": "Contraint à l'exil par le coup d'État militaire, enseigne à Paris"
+    },
+    {
+     "debut": 1986,
+     "fin": 1988,
+     "texte": "Ministre de la Culture"
+    }
+   ]
   },
   {
    "id": "kenneth-boulding",
@@ -3901,7 +5898,21 @@
    "courants": [
     "economie-ecologique"
    ],
-   "resume": "Oppose l'« économie du cow-boy » à celle du « vaisseau spatial Terre » (1966)."
+   "resume": "Oppose l'« économie du cow-boy » à celle du « vaisseau spatial Terre » (1966).",
+   "moments": [
+    {
+     "debut": 1937,
+     "texte": "S'installe aux États-Unis"
+    },
+    {
+     "debut": 1949,
+     "texte": "Médaille John-Bates-Clark"
+    },
+    {
+     "debut": 1967,
+     "texte": "Professeur à l'université du Colorado"
+    }
+   ]
   },
   {
    "id": "georgescu-roegen",
@@ -3915,7 +5926,26 @@
    "influences": [
     "joseph-schumpeter"
    ],
-   "resume": "Mathématicien ; applique la loi d'entropie à l'économie (1971)."
+   "resume": "Mathématicien ; applique la loi d'entropie à l'économie (1971).",
+   "moments": [
+    {
+     "debut": 1930,
+     "texte": "Docteur en statistique à Paris"
+    },
+    {
+     "debut": 1934,
+     "fin": 1936,
+     "texte": "Séjour à Harvard, auprès de Schumpeter"
+    },
+    {
+     "debut": 1948,
+     "texte": "Fuit la Roumanie communiste, caché dans un cargo"
+    },
+    {
+     "debut": 1949,
+     "texte": "Professeur à l'université Vanderbilt"
+    }
+   ]
   },
   {
    "id": "herman-daly",
@@ -3931,7 +5961,26 @@
     "kenneth-boulding",
     "john-stuart-mill"
    ],
-   "resume": "Théoricien de l'économie stationnaire ; économiste à la Banque mondiale."
+   "resume": "Théoricien de l'économie stationnaire ; économiste à la Banque mondiale.",
+   "moments": [
+    {
+     "debut": 1967,
+     "texte": "Docteur à Vanderbilt, élève de Georgescu-Roegen"
+    },
+    {
+     "debut": 1988,
+     "fin": 1994,
+     "texte": "Économiste à la Banque mondiale"
+    },
+    {
+     "debut": 1989,
+     "texte": "Participe à la fondation de la Société internationale d'économie écologique"
+    },
+    {
+     "debut": 1994,
+     "texte": "Professeur à l'université du Maryland"
+    }
+   ]
   },
   {
    "id": "donella-meadows",
@@ -3942,7 +5991,21 @@
    "courants": [
     "economie-ecologique"
    ],
-   "resume": "Coautrice du rapport Les Limites à la croissance (1972)."
+   "resume": "Coautrice du rapport Les Limites à la croissance (1972).",
+   "moments": [
+    {
+     "debut": 1968,
+     "texte": "Docteure en biophysique à Harvard"
+    },
+    {
+     "debut": 1972,
+     "texte": "Enseigne à Dartmouth College"
+    },
+    {
+     "debut": 1994,
+     "texte": "Lauréate d'une bourse MacArthur"
+    }
+   ]
   },
   {
    "id": "oskar-lange",
@@ -3958,7 +6021,21 @@
     "leon-walras",
     "karl-marx"
    ],
-   "resume": "Modélise un socialisme de marché (1936), puis rentre dans la Pologne communiste."
+   "resume": "Modélise un socialisme de marché (1936), puis rentre dans la Pologne communiste.",
+   "moments": [
+    {
+     "debut": 1938,
+     "texte": "Professeur à Chicago"
+    },
+    {
+     "debut": 1945,
+     "texte": "Ambassadeur de Pologne aux États-Unis"
+    },
+    {
+     "debut": 1957,
+     "texte": "Préside le Conseil économique polonais"
+    }
+   ]
   },
   {
    "id": "andre-gunder-frank",
@@ -3973,7 +6050,25 @@
     "raul-prebisch",
     "karl-marx"
    ],
-   "resume": "Formé à Chicago, il devient le théoricien du « développement du sous-développement »."
+   "resume": "Formé à Chicago, il devient le théoricien du « développement du sous-développement ».",
+   "moments": [
+    {
+     "debut": 1933,
+     "texte": "Sa famille fuit l'Allemagne nazie"
+    },
+    {
+     "debut": 1957,
+     "texte": "Docteur à Chicago, sous la direction de Milton Friedman"
+    },
+    {
+     "debut": 1973,
+     "texte": "Fuit le Chili après le coup d'État de Pinochet"
+    },
+    {
+     "debut": 1998,
+     "texte": "Publie ReOrient, histoire du monde centrée sur l'Asie"
+    }
+   ]
   },
   {
    "id": "samir-amin",
@@ -3988,7 +6083,27 @@
     "karl-marx",
     "mao-zedong"
    ],
-   "resume": "Économiste franco-égyptien installé à Dakar ; théoricien de la déconnexion."
+   "resume": "Économiste franco-égyptien installé à Dakar ; théoricien de la déconnexion.",
+   "moments": [
+    {
+     "debut": 1957,
+     "texte": "Docteur en économie à Paris"
+    },
+    {
+     "debut": 1960,
+     "fin": 1963,
+     "texte": "Conseiller du gouvernement du Mali"
+    },
+    {
+     "debut": 1970,
+     "fin": 1980,
+     "texte": "Dirige l'Institut africain de développement économique, à Dakar"
+    },
+    {
+     "debut": 1986,
+     "texte": "Publie La Déconnexion"
+    }
+   ]
   },
   {
    "id": "fernando-henrique-cardoso",
@@ -4003,7 +6118,30 @@
     "raul-prebisch",
     "karl-marx"
    ],
-   "resume": "Sociologue de la dépendance, puis président du Brésil (1995–2002)."
+   "resume": "Sociologue de la dépendance, puis président du Brésil (1995–2002).",
+   "moments": [
+    {
+     "debut": 1964,
+     "texte": "S'exile au Chili après le coup d'État militaire"
+    },
+    {
+     "debut": 1969,
+     "texte": "Chassé de l'université, fonde un centre de recherche à São Paulo"
+    },
+    {
+     "debut": 1983,
+     "texte": "Sénateur"
+    },
+    {
+     "debut": 1993,
+     "texte": "Ministre des Finances, prépare le plan Real"
+    },
+    {
+     "debut": 1995,
+     "fin": 2002,
+     "texte": "Président du Brésil"
+    }
+   ]
   },
   {
    "id": "immanuel-wallerstein",
@@ -4019,7 +6157,26 @@
     "andre-gunder-frank",
     "frantz-fanon"
    ],
-   "resume": "Sociologue ; analyse des systèmes-monde."
+   "resume": "Sociologue ; analyse des systèmes-monde.",
+   "moments": [
+    {
+     "debut": 1959,
+     "texte": "Docteur à Columbia"
+    },
+    {
+     "debut": 1971,
+     "texte": "Professeur à McGill, à Montréal"
+    },
+    {
+     "debut": 1976,
+     "texte": "Fonde le Centre Fernand-Braudel à Binghamton"
+    },
+    {
+     "debut": 1994,
+     "fin": 1998,
+     "texte": "Préside l'Association internationale de sociologie"
+    }
+   ]
   },
   {
    "id": "kautilya",
@@ -4033,7 +6190,15 @@
     "arthashastra",
     "empire-maurya"
    ],
-   "resume": "Brahmane, conseiller de Chandragupta Maurya selon la tradition ; l'attribution de l'Arthashastra à sa seule main est discutée."
+   "resume": "Brahmane, conseiller de Chandragupta Maurya selon la tradition ; l'attribution de l'Arthashastra à sa seule main est discutée.",
+   "wiki": "Vishnugupta Chânakya",
+   "moments": [
+    {
+     "debut": -321,
+     "approx": true,
+     "texte": "Aide Chandragupta à renverser la dynastie Nanda, selon la tradition"
+    }
+   ]
   },
   {
    "id": "guan-zhong",
@@ -4045,7 +6210,18 @@
    "courants": [
     "pensee-economique-chinoise"
    ],
-   "resume": "Ministre du duc Huan de Qi ; la tradition lui prête le Guanzi, compilé bien après sa mort."
+   "resume": "Ministre du duc Huan de Qi ; la tradition lui prête le Guanzi, compilé bien après sa mort.",
+   "moments": [
+    {
+     "debut": -685,
+     "approx": true,
+     "texte": "Devient ministre du duc Huan de Qi, qu'il avait d'abord combattu"
+    },
+    {
+     "debut": -651,
+     "texte": "L'assemblée de Kuiqiu consacre la suprématie de Qi sur les principautés chinoises"
+    }
+   ]
   },
   {
    "id": "sang-hongyang",
@@ -4060,6 +6236,21 @@
    "resume": "Fils de marchand devenu grand argentier de l'empereur Wu ; crée les monopoles du sel et du fer et l'achat public des grains ; exécuté en 80 av. J.-C.",
    "influences": [
     "shang-yang"
+   ],
+   "moments": [
+    {
+     "debut": -110,
+     "texte": "Prend la tête des finances et généralise l'achat public des grains"
+    },
+    {
+     "debut": -81,
+     "texte": "Défend les monopoles d'État dans le débat sur le sel et le fer",
+     "evenement": "debat-sel-fer"
+    },
+    {
+     "debut": -80,
+     "texte": "Meurt exécuté, accusé de complot contre le régent Huo Guang"
+    }
    ]
   },
   {
@@ -4072,7 +6263,26 @@
     "pensee-economique-chinoise",
     "song"
    ],
-   "resume": "Chancelier des Song et poète ; ses « nouvelles lois » (1069-1085) prêtent aux paysans, remplacent la corvée par un impôt et font intervenir l'État sur les marchés."
+   "resume": "Chancelier des Song et poète ; ses « nouvelles lois » (1069-1085) prêtent aux paysans, remplacent la corvée par un impôt et font intervenir l'État sur les marchés.",
+   "moments": [
+    {
+     "debut": 1042,
+     "texte": "Reçu aux examens impériaux"
+    },
+    {
+     "debut": 1058,
+     "texte": "Adresse à l'empereur Renzong son « mémoire en dix mille mots » sur les réformes"
+    },
+    {
+     "debut": 1069,
+     "texte": "Appelé au gouvernement par l'empereur Shenzong, lance les « nouvelles lois »",
+     "evenement": "reformes-wang-anshi"
+    },
+    {
+     "debut": 1076,
+     "texte": "Quitte le pouvoir et se retire à Nankin"
+    }
+   ]
   },
   {
    "id": "abou-youssouf",
@@ -4084,7 +6294,14 @@
     "pensee-economique-islamique",
     "abbassides"
    ],
-   "resume": "Disciple d'Abou Hanifa, grand cadi de Bagdad sous Haroun al-Rachid ; son Livre de l'impôt foncier fonde la fiscalité islamique."
+   "resume": "Disciple d'Abou Hanifa, grand cadi de Bagdad sous Haroun al-Rachid ; son Livre de l'impôt foncier fonde la fiscalité islamique.",
+   "moments": [
+    {
+     "debut": 786,
+     "approx": true,
+     "texte": "Devient le premier grand cadi de l'islam, sous Haroun al-Rachid"
+    }
+   ]
   },
   {
    "id": "ibn-taymiyya",
@@ -4096,7 +6313,25 @@
     "pensee-economique-islamique",
     "mamelouks"
    ],
-   "resume": "Théologien hanbalite de Damas ; dans son traité sur l'inspection des marchés (hisba), il laisse les prix suivre l'offre et la demande et ne permet de les fixer qu'en cas d'abus."
+   "resume": "Théologien hanbalite de Damas ; dans son traité sur l'inspection des marchés (hisba), il laisse les prix suivre l'offre et la demande et ne permet de les fixer qu'en cas d'abus.",
+   "moments": [
+    {
+     "debut": 1269,
+     "texte": "Fuit Harran devant les Mongols et grandit à Damas"
+    },
+    {
+     "debut": 1303,
+     "texte": "Prend part à la bataille contre les Mongols près de Damas"
+    },
+    {
+     "debut": 1306,
+     "texte": "Emprisonné au Caire pour ses positions sur les attributs de Dieu"
+    },
+    {
+     "debut": 1326,
+     "texte": "Enfermé à la citadelle de Damas, où il mourra"
+    }
+   ]
   },
   {
    "id": "ibn-khaldoun",
@@ -4108,7 +6343,36 @@
     "pensee-economique-islamique",
     "mamelouks"
    ],
-   "resume": "Historien et juriste né à Tunis, mort cadi au Caire ; la Muqaddima, introduction à son histoire universelle, étudie l'essor et le déclin des dynasties, le travail, les prix et l'impôt."
+   "resume": "Historien et juriste né à Tunis, mort cadi au Caire ; la Muqaddima, introduction à son histoire universelle, étudie l'essor et le déclin des dynasties, le travail, les prix et l'impôt.",
+   "moments": [
+    {
+     "debut": 1348,
+     "texte": "Perd ses parents, emportés par la peste noire à Tunis",
+     "evenement": "peste-noire"
+    },
+    {
+     "debut": 1357,
+     "fin": 1358,
+     "texte": "Emprisonné à Fès pour complot"
+    },
+    {
+     "debut": 1364,
+     "texte": "Ambassadeur du sultan de Grenade auprès du roi de Castille"
+    },
+    {
+     "debut": 1375,
+     "fin": 1379,
+     "texte": "Se retire dans une forteresse près de Frenda et y écrit la Muqaddima"
+    },
+    {
+     "debut": 1382,
+     "texte": "Quitte Tunis pour l'Égypte, où il deviendra grand cadi"
+    },
+    {
+     "debut": 1401,
+     "texte": "Rencontre Tamerlan pendant le siège de Damas"
+    }
+   ]
   },
   {
    "id": "al-maqrizi",
@@ -4123,6 +6387,18 @@
    "resume": "Historien du Caire mamelouk, élève d'Ibn Khaldoun ; il impute la crise de 1403-1406 à la mauvaise administration et à l'excès de monnaie de cuivre.",
    "influences": [
     "ibn-khaldoun"
+   ],
+   "moments": [
+    {
+     "debut": 1399,
+     "approx": true,
+     "texte": "Inspecteur des marchés du Caire"
+    },
+    {
+     "debut": 1408,
+     "approx": true,
+     "texte": "S'installe à Damas pour y enseigner"
+    }
    ]
   },
   {
@@ -4137,6 +6413,25 @@
    "resume": "Franciscain languedocien ; son Traité des contrats analyse la valeur, le prix et le capital marchand avec une finesse rare pour son temps.",
    "influences": [
     "thomas-d-aquin"
+   ],
+   "moments": [
+    {
+     "debut": 1260,
+     "approx": true,
+     "texte": "Entre chez les franciscains à Béziers"
+    },
+    {
+     "debut": 1283,
+     "texte": "Ses écrits sont censurés par une commission de son ordre"
+    },
+    {
+     "debut": 1287,
+     "texte": "Enseigne au couvent Santa Croce de Florence"
+    },
+    {
+     "debut": 1298,
+     "texte": "Meurt à Narbonne, bientôt vénéré par les « spirituels »"
+    }
    ]
   },
   {
@@ -4153,6 +6448,21 @@
    "influences": [
     "jean-buridan",
     "aristote"
+   ],
+   "moments": [
+    {
+     "debut": 1356,
+     "texte": "Grand maître du collège de Navarre, à Paris"
+    },
+    {
+     "debut": 1370,
+     "fin": 1377,
+     "texte": "Traduit et commente Aristote pour Charles V"
+    },
+    {
+     "debut": 1377,
+     "texte": "Nommé évêque de Lisieux"
+    }
    ]
   },
   {
@@ -4167,6 +6477,28 @@
    "resume": "Prédicateur franciscain ; ses sermons sur les contrats et l'usure reprennent, sans le citer, l'analyse d'Olivi.",
    "influences": [
     "pierre-de-jean-olivi"
+   ],
+   "moments": [
+    {
+     "debut": 1400,
+     "texte": "Soigne les malades de la peste à Sienne"
+    },
+    {
+     "debut": 1402,
+     "texte": "Entre chez les franciscains"
+    },
+    {
+     "debut": 1417,
+     "texte": "Commence à Milan ses grandes tournées de prédication"
+    },
+    {
+     "debut": 1427,
+     "texte": "Prêche quarante-cinq jours de suite sur la grande place de Sienne"
+    },
+    {
+     "debut": 1438,
+     "texte": "Vicaire général des franciscains de l'Observance"
+    }
    ]
   },
   {
@@ -4178,7 +6510,21 @@
    "courants": [
     "pionniers-developpement"
    ],
-   "resume": "Économiste formé à Vienne ; son article de 1943 sur l'industrialisation de l'Europe de l'Est fonde la théorie de la grande poussée ; il conseille ensuite la Banque mondiale."
+   "resume": "Économiste formé à Vienne ; son article de 1943 sur l'industrialisation de l'Europe de l'Est fonde la théorie de la grande poussée ; il conseille ensuite la Banque mondiale.",
+   "moments": [
+    {
+     "debut": 1930,
+     "texte": "S'installe à Londres"
+    },
+    {
+     "debut": 1947,
+     "texte": "Entre à la Banque mondiale"
+    },
+    {
+     "debut": 1953,
+     "texte": "Professeur au MIT"
+    }
+   ]
   },
   {
    "id": "ragnar-nurkse",
@@ -4189,7 +6535,18 @@
    "courants": [
     "pionniers-developpement"
    ],
-   "resume": "Économiste estonien de la Société des Nations puis de l'université Columbia ; décrit le cercle vicieux de la pauvreté."
+   "resume": "Économiste estonien de la Société des Nations puis de l'université Columbia ; décrit le cercle vicieux de la pauvreté.",
+   "moments": [
+    {
+     "debut": 1934,
+     "fin": 1945,
+     "texte": "Économiste à la Société des Nations"
+    },
+    {
+     "debut": 1945,
+     "texte": "Professeur à Columbia"
+    }
+   ]
   },
   {
    "id": "arthur-lewis",
@@ -4200,7 +6557,35 @@
    "courants": [
     "pionniers-developpement"
    ],
-   "resume": "Né à Sainte-Lucie, premier Noir titulaire d'une chaire dans une université britannique ; prix Nobel d'économie 1979 avec Theodore Schultz."
+   "resume": "Né à Sainte-Lucie, premier Noir titulaire d'une chaire dans une université britannique ; prix Nobel d'économie 1979 avec Theodore Schultz.",
+   "wiki": "Arthur Lewis (économiste)",
+   "moments": [
+    {
+     "debut": 1938,
+     "texte": "Enseigne à la London School of Economics"
+    },
+    {
+     "debut": 1948,
+     "texte": "Professeur à Manchester"
+    },
+    {
+     "debut": 1957,
+     "texte": "Conseille le Ghana de Nkrumah",
+     "evenement": "independance-ghana"
+    },
+    {
+     "debut": 1963,
+     "texte": "Anobli ; professeur à Princeton"
+    },
+    {
+     "debut": 1970,
+     "texte": "Premier président de la Banque de développement des Caraïbes"
+    },
+    {
+     "debut": 1979,
+     "texte": "Prix Nobel d'économie"
+    }
+   ]
   },
   {
    "id": "albert-hirschman",
@@ -4214,6 +6599,34 @@
    "resume": "Né à Berlin, il fuit le nazisme, aide des réfugiés à quitter Marseille, puis conseille la Colombie ; théoricien du développement « déséquilibré » et de l'alternative entre défection et prise de parole.",
    "influences": [
     "paul-rosenstein-rodan"
+   ],
+   "moments": [
+    {
+     "debut": 1933,
+     "texte": "Quitte Berlin pour Paris"
+    },
+    {
+     "debut": 1936,
+     "texte": "Combat quelques mois aux côtés des républicains espagnols",
+     "evenement": "guerre-espagne"
+    },
+    {
+     "debut": 1940,
+     "texte": "Aide Varian Fry à faire sortir de Marseille artistes et intellectuels"
+    },
+    {
+     "debut": 1941,
+     "texte": "Émigre aux États-Unis"
+    },
+    {
+     "debut": 1952,
+     "fin": 1956,
+     "texte": "Conseiller économique en Colombie"
+    },
+    {
+     "debut": 1970,
+     "texte": "Publie Défection et prise de parole"
+    }
    ]
   },
   {
@@ -4228,6 +6641,24 @@
    "resume": "Expert-comptable formé à Londres et à New York, rallié à Gandhi en 1929 ; organise les industries de village et défend une économie fondée sur l'agriculture et l'artisanat.",
    "influences": [
     "gandhi"
+   ],
+   "moments": [
+    {
+     "debut": 1929,
+     "texte": "Rencontre Gandhi"
+    },
+    {
+     "debut": 1931,
+     "texte": "Emprisonné pour ses articles dans Young India"
+    },
+    {
+     "debut": 1934,
+     "texte": "Dirige l'Association des industries de village, fondée par Gandhi"
+    },
+    {
+     "debut": 1942,
+     "texte": "Emprisonné pendant le mouvement « Quit India »"
+    }
    ]
   },
   {
@@ -4245,6 +6676,24 @@
     "jc-kumarappa",
     "gandhi",
     "john-maynard-keynes"
+   ],
+   "moments": [
+    {
+     "debut": 1930,
+     "texte": "Boursier à Oxford"
+    },
+    {
+     "debut": 1937,
+     "texte": "S'installe en Angleterre"
+    },
+    {
+     "debut": 1955,
+     "texte": "Mission en Birmanie, d'où naît son « économie bouddhiste »"
+    },
+    {
+     "debut": 1966,
+     "texte": "Fonde un groupe pour les technologies intermédiaires"
+    }
    ]
   },
   {
@@ -4259,6 +6708,21 @@
    "resume": "Économiste de Nagoya puis de l'université Hitotsubashi ; formule en 1935 le modèle du « vol d'oies sauvages ».",
    "influences": [
     "friedrich-list"
+   ],
+   "moments": [
+    {
+     "debut": 1924,
+     "fin": 1926,
+     "texte": "Études en Allemagne et à Harvard"
+    },
+    {
+     "debut": 1939,
+     "texte": "Professeur à Tokyo, dans la future université Hitotsubashi"
+    },
+    {
+     "debut": 1962,
+     "texte": "Expose son modèle en anglais"
+    }
    ]
   },
   {
@@ -4270,7 +6734,21 @@
    "courants": [
     "etat-developpeur"
    ],
-   "resume": "Politologue américain spécialiste du Japon ; son livre sur le MITI (1982) définit l'« État développeur »."
+   "resume": "Politologue américain spécialiste du Japon ; son livre sur le MITI (1982) définit l'« État développeur ».",
+   "moments": [
+    {
+     "debut": 1953,
+     "texte": "Officier de marine, découvre le Japon pendant la guerre de Corée"
+    },
+    {
+     "debut": 1962,
+     "texte": "Enseigne à Berkeley"
+    },
+    {
+     "debut": 2000,
+     "texte": "Publie Blowback, critique de la politique étrangère américaine"
+    }
+   ]
   },
   {
    "id": "alice-amsden",
@@ -4284,6 +6762,20 @@
    "resume": "Économiste du MIT ; montre comment la Corée du Sud s'est industrialisée en « faussant les prix » à dessein.",
    "influences": [
     "chalmers-johnson"
+   ],
+   "moments": [
+    {
+     "debut": 1971,
+     "texte": "Docteure à la London School of Economics"
+    },
+    {
+     "debut": 1994,
+     "texte": "Professeure au MIT"
+    },
+    {
+     "debut": 2001,
+     "texte": "Publie The Rise of “The Rest”"
+    }
    ]
   },
   {
@@ -4299,6 +6791,24 @@
    "influences": [
     "friedrich-list",
     "alice-amsden"
+   ],
+   "moments": [
+    {
+     "debut": 1990,
+     "texte": "Enseigne à Cambridge"
+    },
+    {
+     "debut": 2005,
+     "texte": "Prix Wassily-Leontief"
+    },
+    {
+     "debut": 2010,
+     "texte": "Publie 2 ou 3 choses que l'on ne vous dit jamais sur le capitalisme"
+    },
+    {
+     "debut": 2022,
+     "texte": "Professeur à la SOAS, à Londres"
+    }
    ]
   },
   {
@@ -4314,6 +6824,38 @@
    "resume": "Instituteur, surnommé Mwalimu (« le maître ») ; dirige le Tanganyika indépendant dès 1961, puis la Tanzanie jusqu'en 1985 ; père de l'ujamaa.",
    "influences": [
     "gandhi"
+   ],
+   "moments": [
+    {
+     "debut": 1949,
+     "fin": 1952,
+     "texte": "Étudie à Édimbourg"
+    },
+    {
+     "debut": 1954,
+     "texte": "Fonde la TANU, parti de l'indépendance"
+    },
+    {
+     "debut": 1961,
+     "texte": "Premier ministre du Tanganyika indépendant"
+    },
+    {
+     "debut": 1964,
+     "texte": "Unit le Tanganyika et Zanzibar : naissance de la Tanzanie"
+    },
+    {
+     "debut": 1973,
+     "texte": "Regroupe les paysans dans des villages, souvent de force",
+     "evenement": "villagisation-tanzanie"
+    },
+    {
+     "debut": 1979,
+     "texte": "Ses troupes renversent Idi Amin Dada en Ouganda"
+    },
+    {
+     "debut": 1985,
+     "texte": "Quitte de lui-même la présidence"
+    }
    ]
   },
   {
@@ -4328,6 +6870,29 @@
    "resume": "Économiste pakistanais, ministre des Finances, puis conseiller au PNUD ; crée en 1990 le Rapport mondial sur le développement humain et l'IDH.",
    "influences": [
     "amartya-sen"
+   ],
+   "moments": [
+    {
+     "debut": 1957,
+     "texte": "Docteur à Yale"
+    },
+    {
+     "debut": 1968,
+     "texte": "Dénonce les vingt-deux familles qui dominent l'économie du Pakistan"
+    },
+    {
+     "debut": 1970,
+     "fin": 1982,
+     "texte": "Économiste à la Banque mondiale"
+    },
+    {
+     "debut": 1985,
+     "texte": "Ministre des Finances du Pakistan"
+    },
+    {
+     "debut": 1989,
+     "texte": "Conseiller du Programme des Nations unies pour le développement"
+    }
    ]
   },
   {
@@ -4339,7 +6904,30 @@
    "courants": [
     "microcredit"
    ],
-   "resume": "Économiste formé aux États-Unis ; fonde la Grameen Bank, prix Nobel de la paix 2006 avec elle ; prend en 2024 la tête du gouvernement intérimaire du Bangladesh."
+   "resume": "Économiste formé aux États-Unis ; fonde la Grameen Bank, prix Nobel de la paix 2006 avec elle ; prend en 2024 la tête du gouvernement intérimaire du Bangladesh.",
+   "moments": [
+    {
+     "debut": 1976,
+     "texte": "Commence à prêter de petites sommes aux habitantes d'un village"
+    },
+    {
+     "debut": 1983,
+     "texte": "Transforme son projet en banque",
+     "evenement": "fondation-grameen"
+    },
+    {
+     "debut": 2006,
+     "texte": "Prix Nobel de la paix, avec la Grameen Bank"
+    },
+    {
+     "debut": 2011,
+     "texte": "Contraint de quitter la direction de la banque"
+    },
+    {
+     "debut": 2024,
+     "texte": "Prend la tête du gouvernement intérimaire du Bangladesh"
+    }
+   ]
   }
  ],
  "oeuvres": [
@@ -6046,7 +8634,8 @@
    "finApprox": true,
    "domaine": "technique",
    "lieu": "Royaume-Uni",
-   "description": "Machine à vapeur, filatures mécaniques, puis chemin de fer : la production change d'échelle et de nature."
+   "description": "Machine à vapeur, filatures mécaniques, puis chemin de fer : la production change d'échelle et de nature.",
+   "majeur": true
   },
   {
    "id": "independance-americaine",
@@ -6055,7 +8644,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Philadelphie",
-   "description": "Les treize colonies rompent avec la Couronne britannique, l'année même de la Richesse des nations."
+   "description": "Les treize colonies rompent avec la Couronne britannique, l'année même de la Richesse des nations.",
+   "majeur": true
   },
   {
    "id": "revolution-francaise",
@@ -6064,7 +8654,8 @@
    "fin": 1799,
    "domaine": "politique",
    "lieu": "Paris",
-   "description": "Fin des privilèges et des corporations (loi Le Chapelier, 1791), vente des biens nationaux, inflation des assignats."
+   "description": "Fin des privilèges et des corporations (loi Le Chapelier, 1791), vente des biens nationaux, inflation des assignats.",
+   "majeur": true
   },
   {
    "id": "abrogation-corn-laws",
@@ -6082,7 +8673,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Europe",
-   "description": "Vague de révolutions en Europe ; en France, la IIᵉ République ouvre puis ferme les Ateliers nationaux."
+   "description": "Vague de révolutions en Europe ; en France, la IIᵉ République ouvre puis ferme les Ateliers nationaux.",
+   "majeur": true
   },
   {
    "id": "traite-libre-echange-1860",
@@ -6109,7 +8701,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Paris",
-   "description": "Insurrection parisienne de mars à mai 1871, écrasée lors de la « semaine sanglante »."
+   "description": "Insurrection parisienne de mars à mai 1871, écrasée lors de la « semaine sanglante ».",
+   "majeur": true
   },
   {
    "id": "empire-allemand",
@@ -6118,7 +8711,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Versailles",
-   "description": "L'unité allemande se fait autour de la Prusse, dans la galerie des Glaces."
+   "description": "L'unité allemande se fait autour de la Prusse, dans la galerie des Glaces.",
+   "majeur": true
   },
   {
    "id": "grande-depression-1873",
@@ -6154,7 +8748,8 @@
    "fin": 1918,
    "domaine": "politique",
    "lieu": "Europe",
-   "description": "Économies de guerre, inflation et dettes : l'étalon-or ne s'en remettra pas."
+   "description": "Économies de guerre, inflation et dettes : l'étalon-or ne s'en remettra pas.",
+   "majeur": true
   },
   {
    "id": "revolution-russe",
@@ -6163,7 +8758,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Petrograd",
-   "description": "Les bolcheviks prennent le pouvoir ; la question du calcul économique socialiste devient concrète."
+   "description": "Les bolcheviks prennent le pouvoir ; la question du calcul économique socialiste devient concrète.",
+   "majeur": true
   },
   {
    "id": "hyperinflation-allemande",
@@ -6190,7 +8786,8 @@
    "fin": 1939,
    "domaine": "economie",
    "lieu": "New York",
-   "description": "Effondrement de Wall Street en octobre 1929, puis chômage de masse dans le monde entier."
+   "description": "Effondrement de Wall Street en octobre 1929, puis chômage de masse dans le monde entier.",
+   "majeur": true
   },
   {
    "id": "new-deal",
@@ -6217,7 +8814,8 @@
    "fin": 1945,
    "domaine": "politique",
    "lieu": "Monde",
-   "description": "Mobilisation totale des économies ; la planification de guerre marque toute une génération d'économistes."
+   "description": "Mobilisation totale des économies ; la planification de guerre marque toute une génération d'économistes.",
+   "majeur": true
   },
   {
    "id": "bretton-woods",
@@ -6280,7 +8878,8 @@
    "fin": null,
    "domaine": "economie",
    "lieu": "Monde",
-   "description": "Le prix du pétrole quadruple ; inflation et chômage montent ensemble : c'est la stagflation."
+   "description": "Le prix du pétrole quadruple ; inflation et chômage montent ensemble : c'est la stagflation.",
+   "majeur": true
   },
   {
    "id": "choc-volcker",
@@ -6307,7 +8906,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Berlin",
-   "description": "Fin de la division de l'Europe ; les économies planifiées de l'Est s'effondrent."
+   "description": "Fin de la division de l'Europe ; les économies planifiées de l'Est s'effondrent.",
+   "majeur": true
   },
   {
    "id": "dissolution-urss",
@@ -6316,7 +8916,8 @@
    "fin": null,
    "domaine": "politique",
    "lieu": "Moscou",
-   "description": "Fin de l'économie planifiée soviétique et transition brutale vers le marché."
+   "description": "Fin de l'économie planifiée soviétique et transition brutale vers le marché.",
+   "majeur": true
   },
   {
    "id": "naissance-euro",
@@ -6334,7 +8935,8 @@
    "fin": 2009,
    "domaine": "economie",
    "lieu": "New York",
-   "description": "Crise des subprimes puis faillite de Lehman Brothers (septembre 2008) ; Keynes et Minsky reviennent en grâce."
+   "description": "Crise des subprimes puis faillite de Lehman Brothers (septembre 2008) ; Keynes et Minsky reviennent en grâce.",
+   "majeur": true
   },
   {
    "id": "covid-19",
@@ -6343,7 +8945,8 @@
    "fin": 2022,
    "domaine": "societe",
    "lieu": "Monde",
-   "description": "Confinements, plans de soutien massifs, puis retour de l'inflation en 2021–2022."
+   "description": "Confinements, plans de soutien massifs, puis retour de l'inflation en 2021–2022.",
+   "majeur": true
   },
   {
    "id": "debat-sel-fer",
