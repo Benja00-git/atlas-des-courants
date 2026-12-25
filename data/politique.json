@@ -9,10 +9,18 @@
    "description": "Gouverner avant l'État moderne : Sparte, la science grecque des régimes, le Principat et le droit de Rome, mandat du Ciel et légisme chinois, art de régner indien, royauté bouddhique, charte du Mandé, confédération iroquoise."
   },
   {
+   "id": "pol-medieval",
+   "nom": "Moyen Âge latin",
+   "domaine": "politique",
+   "ordre": 1,
+   "slot": 11,
+   "description": "Qui commande en ce monde : le pape, l'empereur, le roi, la commune, le peuple ? De saint Augustin à la guerre des Paysans : royauté sacrée, féodalité, théocratie, droit savant, Grande Charte, retour d'Aristote, conciles et révoltes."
+  },
+  {
    "id": "pol-etat",
    "nom": "État moderne et souveraineté",
    "domaine": "politique",
-   "ordre": 1,
+   "ordre": 2,
    "slot": 5,
    "description": "Comment fonder le pouvoir de l'État moderne : réalisme de Machiavel, droit de résistance, souveraineté absolue, droit naturel et contrat social (XVIᵉ–XVIIIᵉ siècle), puis réformes ottomanes et chinoises du XIXᵉ siècle."
   },
@@ -20,7 +28,7 @@
    "id": "pol-liberalismes",
    "nom": "Libéralismes",
    "domaine": "politique",
-   "ordre": 2,
+   "ordre": 3,
    "slot": 4,
    "description": "Protéger les libertés individuelles en limitant le pouvoir : de Locke et Montesquieu au libéralisme social, au néolibéralisme, à Rawls et aux libertariens, avec les libéraux arabes et les Lumières japonaises de Meiji."
   },
@@ -28,15 +36,15 @@
    "id": "pol-republicanismes",
    "nom": "Républicanismes et démocraties",
    "domaine": "politique",
-   "ordre": 3,
+   "ordre": 4,
    "slot": 3,
-   "description": "Le gouvernement des citoyens par eux-mêmes : démocratie d'Athènes et République romaine, vertu civique, souveraineté du peuple, révolutions d'Europe et des Amériques, République laïque, liberté comme non-domination, constitutions d'Iran, de Chine, de Turquie et d'Indonésie."
+   "description": "Le gouvernement des citoyens par eux-mêmes : démocratie d'Athènes et République romaine, communes d'Italie et de Flandre, Florence des humanistes, vertu civique, souveraineté du peuple, révolutions d'Europe et des Amériques, République laïque, liberté comme non-domination, constitutions d'Iran, de Chine, de Turquie et d'Indonésie."
   },
   {
    "id": "pol-nationalismes",
    "nom": "Nationalismes et fascismes",
    "domaine": "politique",
-   "ordre": 4,
+   "ordre": 5,
    "slot": 2,
    "description": "La nation comme principe politique, du principe des nationalités du XIXᵉ siècle aux nationalismes autoritaires, aux fascismes et au national-populisme ; nationalismes turc, arabe, juif, palestinien, hindou, pakistanais et japonais, populismes d'Amérique latine."
   },
@@ -44,7 +52,7 @@
    "id": "pol-conservatismes",
    "nom": "Conservatismes et droites",
    "domaine": "politique",
-   "ordre": 5,
+   "ordre": 6,
    "slot": 1,
    "description": "Défendre l'ordre, la tradition et l'autorité face aux révolutions : Burke, contre-révolution, bonapartisme, démocratie chrétienne, gaullisme, néoconservatisme, « valeurs asiatiques », sécurité nationale."
   },
@@ -52,7 +60,7 @@
    "id": "pol-socialismes",
    "nom": "Socialismes et communismes",
    "domaine": "politique",
-   "ordre": 6,
+   "ordre": 7,
    "slot": 8,
    "description": "Réformer ou abolir le capitalisme au nom de l'égalité : premiers socialistes, marxisme et ses héritiers, social-démocratie, communismes du XXᵉ siècle, marxismes d'Asie, d'Afrique et d'Amérique latine."
   },
@@ -60,7 +68,7 @@
    "id": "pol-anarchismes",
    "nom": "Anarchismes",
    "domaine": "politique",
-   "ordre": 7,
+   "ordre": 8,
    "slot": 7,
    "description": "Une société sans État ni domination, fondée sur la libre association : de Proudhon et Bakounine au syndicalisme révolutionnaire, aux anarchistes d'Asie et aux zapatistes du Mexique."
   },
@@ -68,7 +76,7 @@
    "id": "pol-emancipations",
    "nom": "Émancipations et écologie",
    "domaine": "politique",
-   "ordre": 8,
+   "ordre": 9,
    "slot": 6,
    "description": "Les combats pour l'égalité des droits et la liberté des peuples : abolition de l'esclavage, féminismes, décolonisation, droits civiques, luttes contre l'apartheid et les castes, peuples autochtones, écologie politique."
   },
@@ -76,7 +84,7 @@
    "id": "pol-islams",
    "nom": "Pensées politiques de l'islam",
    "domaine": "politique",
-   "ordre": 9,
+   "ordre": 10,
    "slot": 10,
    "description": "Qui doit guider les croyants, et au nom de quoi ? Califat, imamat chiite et conseils aux princes, puis les mouvements modernes : wahhabisme, réformisme, islamisme, islam démocratique."
   }
@@ -114,7 +122,9 @@
    ],
    "debat": "Machiavel est-il un maître du mal, un républicain masqué ou le premier savant de la politique ? La querelle dure depuis le XVIᵉ siècle ; la dernière lecture a perdu du terrain. Faire de Thucydide le père du « réalisme » moderne est aussi discuté.",
    "influences": [
-    "theorie-des-regimes"
+    "theorie-des-regimes",
+    "miroirs-latins",
+    "humanisme-civique"
    ],
    "oppositions": [],
    "wiki": "Machiavélisme",
@@ -123,7 +133,9 @@
    ],
    "raisons": {
     "etats-unis": "Morgenthau, réfugié d'Allemagne, fait du réalisme une théorie des relations internationales, à Chicago (1948).",
-    "theorie-des-regimes": "Machiavel reprend à Polybe le cycle des régimes (Discours sur la première décade de Tite-Live, I, 2)."
+    "theorie-des-regimes": "Machiavel reprend à Polybe le cycle des régimes (Discours sur la première décade de Tite-Live, I, 2).",
+    "miroirs-latins": "Le Prince (1513) prend la forme d'un miroir des princes pour en retourner les leçons.",
+    "humanisme-civique": "Machiavel a servi la république de Florence comme secrétaire, de 1498 à 1512."
    },
    "sources": [
     {
@@ -175,7 +187,9 @@
    ],
    "debat": "Le nom leur vient d'un adversaire, William Barclay, qui le forge en 1600 pour les accuser de vouloir détruire la monarchie. Or ils visaient le tyran, non le roi : faut-il voir en eux des précurseurs de la démocratie ou des défenseurs des ordres anciens ?",
    "influences": [
-    "francs-merovingiens"
+    "francs-merovingiens",
+    "conciliarisme",
+    "constitutionnalisme-medieval"
    ],
    "oppositions": [
     "absolutisme"
@@ -190,7 +204,9 @@
    "raisons": {
     "francs-merovingiens": "François Hotman soutient en 1573 que les Francs élisaient leurs rois (Franco-Gallia).",
     "royaume-france": "Après les massacres de 1572, des protestants français, souvent réfugiés à Genève, justifient la résistance au roi.",
-    "empire-espagnol": "Le jésuite Mariana admet en 1599 que l'on puisse tuer un tyran."
+    "empire-espagnol": "Le jésuite Mariana admet en 1599 que l'on puisse tuer un tyran.",
+    "conciliarisme": "George Buchanan a eu pour maître John Mair, qui plaçait le concile au-dessus du pape, et le peuple au-dessus du roi.",
+    "constitutionnalisme-medieval": "François Hotman cite le serment que les Aragonais auraient prêté à leur roi : « sinon, non ». Il est légendaire."
    },
    "sources": [
     {
@@ -240,7 +256,9 @@
    ],
    "debat": "Le mot, péjoratif, naît à la fin du XVIIIᵉ siècle pour discréditer la monarchie. La chose elle-même est débattue : ces rois composaient avec la noblesse et les provinces, au point que l'historien Nicholas Henshall parle d'un « mythe ».",
    "influences": [
-    "droit-romain"
+    "droit-romain",
+    "legistes-royaux",
+    "royaute-sacree"
    ],
    "oppositions": [],
    "wiki": "Absolutisme",
@@ -253,7 +271,9 @@
    "raisons": {
     "droit-romain": "Les juristes reprennent les formules d'Ulpien : « ce qui plaît au prince a force de loi ».",
     "royaume-france": "Bodin écrit en pleine guerre de Religion : seule une autorité souveraine peut, selon lui, rétablir la paix (1576).",
-    "royaume-angleterre": "Jacques Iᵉʳ et Filmer défendent en Angleterre le droit divin des rois."
+    "royaume-angleterre": "Jacques Iᵉʳ et Filmer défendent en Angleterre le droit divin des rois.",
+    "legistes-royaux": "En 1576, Jean Bodin appelle « souveraineté » ce que les juristes du roi défendent depuis Philippe le Bel.",
+    "royaute-sacree": "« La personne des rois est sacrée », écrit Bossuet, qui en tire une obéissance presque sans limite."
    },
    "sources": [
     {
@@ -307,7 +327,8 @@
    "influences": [
     "scolastique-salamanque",
     "stoicisme",
-    "droit-romain"
+    "droit-romain",
+    "guerre-juste"
    ],
    "oppositions": [],
    "wiki": "Jusnaturalisme",
@@ -324,7 +345,8 @@
     "royaume-france": "Grotius, évadé de sa prison des Provinces-Unies, publie à Paris Le Droit de la guerre et de la paix (1625).",
     "provinces-unies": "En 1609, Grotius défend la liberté des mers au profit des navires hollandais.",
     "saint-empire": "Pufendorf enseigne le droit de la nature et des gens à Heidelberg.",
-    "droit-romain": "Grotius puise dans le Digeste une bonne part des droits qu'il reconnaît à chaque homme."
+    "droit-romain": "Grotius puise dans le Digeste une bonne part des droits qu'il reconnaît à chaque homme.",
+    "guerre-juste": "Grotius refond la doctrine de la guerre juste dans Le Droit de la guerre et de la paix (1625)."
    },
    "sources": [
     {
@@ -449,7 +471,8 @@
     "droit-naturel-moderne",
     "utilitarisme",
     "democratie-athenienne",
-    "theorie-des-regimes"
+    "theorie-des-regimes",
+    "constitutionnalisme-medieval"
    ],
    "oppositions": [
     "absolutisme"
@@ -467,7 +490,8 @@
     "utilitarisme": "John Stuart Mill fonde la liberté sur son utilité, non sur un droit naturel (De la liberté, 1859).",
     "provinces-unies": "Locke vit en exil en Hollande de 1683 à 1689 et y écrit la Lettre sur la tolérance.",
     "democratie-athenienne": "John Stuart Mill donne en exemple l'Athénien, formé à la vie publique par l'Assemblée et par les jurys (1861).",
-    "theorie-des-regimes": "Montesquieu refond la vieille liste des régimes : république, monarchie, despotisme (De l'esprit des lois, 1748)."
+    "theorie-des-regimes": "Montesquieu refond la vieille liste des régimes : république, monarchie, despotisme (De l'esprit des lois, 1748).",
+    "constitutionnalisme-medieval": "Edward Coke relit la Grande Charte au XVIIᵉ siècle ; elle nourrit la Pétition des droits (1628) et l'Habeas corpus (1679)."
    },
    "sources": [
     {
@@ -764,7 +788,8 @@
     "republique-romaine",
     "republique-venise",
     "humanisme-renaissance",
-    "theorie-des-regimes"
+    "theorie-des-regimes",
+    "humanisme-civique"
    ],
    "oppositions": [
     "absolutisme"
@@ -778,7 +803,8 @@
     "republique-romaine": "Machiavel commente l'histoire de Rome par Tite-Live pour penser la république.",
     "republique-venise": "Harrington tient Venise, son Sénat et ses scrutins secrets, pour un modèle de république durable (Oceana, 1656).",
     "humanisme-renaissance": "La lecture des Anciens rend aux Florentins le goût de la vie civique.",
-    "theorie-des-regimes": "Les républicains d'Italie et d'Angleterre tiennent d'Aristote et de Polybe l'idée d'un régime mixte."
+    "theorie-des-regimes": "Les républicains d'Italie et d'Angleterre tiennent d'Aristote et de Polybe l'idée d'un régime mixte.",
+    "humanisme-civique": "Machiavel, puis les républicains anglais, reprennent à Florence l'idée d'un citoyen en armes, maître de sa cité."
    },
    "sources": [
     {
@@ -824,7 +850,9 @@
     "Liberté de conscience et tolérance religieuse"
    ],
    "debat": "Voulaient-ils vraiment le suffrage pour tous ? C. B. Macpherson a soutenu en 1962 qu'ils en excluaient serviteurs et mendiants ; d'autres historiens, comme Keith Thomas, leur prêtent un programme plus large. Le nom vient de leurs adversaires : ils refusaient de niveler les fortunes.",
-   "influences": [],
+   "influences": [
+    "constitutionnalisme-medieval"
+   ],
    "oppositions": [
     "absolutisme"
    ],
@@ -841,7 +869,10 @@
      "texte": "« The Levellers and Foundational Ideas », Liberty Matters, Online Library of Liberty, 2019 (en anglais)",
      "url": "https://oll.libertyfund.org/publications/liberty-matters/2019-11-04-the-levellers-and-foundational-ideas"
     }
-   ]
+   ],
+   "raisons": {
+    "constitutionnalisme-medieval": "Jugé pour trahison en 1649, John Lilburne lit à ses juges le commentaire d'Edward Coke sur la Grande Charte."
+   }
   },
   {
    "id": "federalistes",
@@ -880,7 +911,8 @@
     "liberalisme-classique",
     "republique-romaine",
     "philosophie-des-lumieres",
-    "lumieres-ecossaises"
+    "lumieres-ecossaises",
+    "constitutionnalisme-medieval"
    ],
    "oppositions": [],
    "wiki": "Le Fédéraliste",
@@ -891,7 +923,8 @@
     "republique-romaine": "Les auteurs du Fédéraliste signent tous « Publius », du nom d'un des fondateurs de la République romaine.",
     "philosophie-des-lumieres": "Madison cite Montesquieu comme l'autorité sur la séparation des pouvoirs.",
     "lumieres-ecossaises": "Pour l'historien Douglass Adair, Madison doit à Hume l'idée qu'une grande république résiste mieux aux factions ; d'autres en doutent.",
-    "etats-unis": "Les quatre-vingt-cinq articles du Fédéraliste défendent la Constitution de 1787 devant les électeurs de New York."
+    "etats-unis": "Les quatre-vingt-cinq articles du Fédéraliste défendent la Constitution de 1787 devant les électeurs de New York.",
+    "constitutionnalisme-medieval": "Le cinquième amendement (1791) reprend une promesse de la Grande Charte : nul n'est puni sans un procès régulier."
    },
    "sources": [
     {
@@ -1038,7 +1071,9 @@
    "debat": "La liberté comme « non-domination » se distingue-t-elle vraiment de la liberté des libéraux ? Des critiques jugent la différence mince. On discute aussi de la fidélité de cette philosophie à la tradition romaine dont elle se réclame.",
    "influences": [
     "republicanisme-classique",
-    "droit-romain"
+    "droit-romain",
+    "humanisme-civique",
+    "communes-italiennes"
    ],
    "oppositions": [],
    "wiki": "Républicanisme",
@@ -1047,7 +1082,9 @@
    ],
    "raisons": {
     "etats-unis": "Pocock publie Le Moment machiavélien à Princeton en 1975.",
-    "droit-romain": "Quentin Skinner tire du Digeste l'opposition entre l'homme libre et l'esclave, soumis à la volonté d'un autre."
+    "droit-romain": "Quentin Skinner tire du Digeste l'opposition entre l'homme libre et l'esclave, soumis à la volonté d'un autre.",
+    "humanisme-civique": "John Pocock part de Florence pour raconter la tradition républicaine (Le Moment machiavélien, 1975).",
+    "communes-italiennes": "Quentin Skinner lit dans les fresques de Sienne une idée de la liberté née de Rome."
    },
    "sources": [
     {
@@ -1206,7 +1243,8 @@
    "influences": [
     "contre-revolution",
     "saint-empire",
-    "philosophies-vie"
+    "philosophies-vie",
+    "revoltes-medievales"
    ],
    "oppositions": [
     "liberalisme-classique",
@@ -1216,7 +1254,8 @@
    "raisons": {
     "saint-empire": "Moeller van den Bruck appelle Troisième Reich (1923) l'héritier du Saint-Empire et de l'Empire de Bismarck.",
     "philosophies-vie": "Spengler et Jünger lisent Nietzsche : la vie et la volonté plutôt que la raison.",
-    "marxisme": "Spengler et les siens opposent la nation à la lutte des classes."
+    "marxisme": "Spengler et les siens opposent la nation à la lutte des classes.",
+    "revoltes-medievales": "Le « troisième Reich » de Moeller van den Bruck (1923) fait écho au troisième âge de Joachim de Flore."
    },
    "sources": [
     {
@@ -1418,7 +1457,9 @@
     "Valeur des institutions héritées : famille, religion, propriété, monarchie"
    ],
    "debat": "Idéologie ou tournure d'esprit ? Beaucoup de conservateurs refusent le mot de doctrine et parlent d'une disposition à garder ce qui a fait ses preuves. Faire de Burke, un whig, leur fondateur est une lecture du début du XXᵉ siècle.",
-   "influences": [],
+   "influences": [
+    "feodalite"
+   ],
    "oppositions": [
     "jacobinisme"
    ],
@@ -1435,7 +1476,10 @@
      "texte": "Encyclopædia Universalis, « Conservatisme », par Jacques Ellul",
      "url": "https://www.universalis.fr/encyclopedie/conservatisme/"
     }
-   ]
+   ],
+   "raisons": {
+    "feodalite": "Edmund Burke pleure « l'âge de la chevalerie », sa fidélité et son honneur (1790)."
+   }
   },
   {
    "id": "contre-revolution",
@@ -1476,7 +1520,9 @@
    ],
    "debat": "Y eut-il un « génocide » en Vendée ? Reynald Secher l'a soutenu en 1986 ; la plupart des historiens, dont Jean-Clément Martin, parlent de massacres sans projet d'exterminer un peuple. Autre question : ce que les révoltes paysannes doivent aux idées de Burke ou de Maistre.",
    "influences": [
-    "royaume-france"
+    "royaume-france",
+    "theocratie-pontificale",
+    "royaute-sacree"
    ],
    "oppositions": [
     "jacobinisme",
@@ -1492,7 +1538,9 @@
     "royaume-france": "Maistre et Bonald défendent l'alliance du trône et de l'autel, celle de l'ancienne France.",
     "philosophie-des-lumieres": "Maistre accuse les philosophes du XVIIIᵉ siècle d'avoir préparé la Révolution.",
     "empire-espagnol": "Donoso Cortés, député à Madrid, réclame en 1849 une dictature contre la révolution.",
-    "russie-tsars": "Joseph de Maistre représente le roi de Sardaigne à Saint-Pétersbourg de 1803 à 1817."
+    "russie-tsars": "Joseph de Maistre représente le roi de Sardaigne à Saint-Pétersbourg de 1803 à 1817.",
+    "theocratie-pontificale": "Joseph de Maistre veut refaire du pape l'arbitre des souverains (Du pape, 1819).",
+    "royaute-sacree": "En 1825, Charles X se fait sacrer à Reims et touche encore les malades des écrouelles."
    },
    "sources": [
     {
@@ -2027,7 +2075,9 @@
    "debat": "Forme-t-il une seule famille ? Les uns veulent abolir l'État et la propriété, les autres défendent l'individu seul. Les « anarcho-capitalistes », partisans d'un marché sans État, s'en réclament aussi, ce que la plupart des anarchistes refusent.",
    "influences": [
     "premiers-socialismes",
-    "jeunes-hegeliens"
+    "jeunes-hegeliens",
+    "communes-italiennes",
+    "revoltes-medievales"
    ],
    "oppositions": [
     "marxisme"
@@ -2044,7 +2094,9 @@
     "marxisme": "Marx et Bakounine rompent en 1872, au congrès de La Haye de l'Internationale.",
     "russie-tsars": "Bakounine et Kropotkine, prisonniers du tsar, s'évadent, l'un en 1861, l'autre en 1876.",
     "empire-britannique": "Kropotkine s'installe à Londres en 1886 et y participe au journal Freedom.",
-    "etats-unis": "À Chicago, quatre anarchistes sont pendus après l'attentat de Haymarket (1886)."
+    "etats-unis": "À Chicago, quatre anarchistes sont pendus après l'attentat de Haymarket (1886).",
+    "communes-italiennes": "Pierre Kropotkine donne en exemple les communes et les guildes du Moyen Âge (L'Entraide, 1902).",
+    "revoltes-medievales": "Tolstoï salue en Petr Chelčický un devancier de la non-violence (Le Royaume des cieux est en vous, 1894)."
    },
    "sources": [
     {
@@ -2469,7 +2521,9 @@
     "abolitionnisme",
     "transcendantalisme",
     "pensee-africaine-americaine",
-    "satyagraha"
+    "satyagraha",
+    "augustinisme-politique",
+    "aristotelisme-medieval"
    ],
    "oppositions": [],
    "wiki": "Mouvement afro-américain des droits civiques",
@@ -2479,7 +2533,9 @@
    "raisons": {
     "transcendantalisme": "Martin Luther King s'inspire de La Désobéissance civile de Thoreau.",
     "pensee-africaine-americaine": "Du Bois participe en 1909 à la fondation de la NAACP, qui obtient en 1954 l'arrêt contre la ségrégation scolaire.",
-    "satyagraha": "Martin Luther King fait de la non-violence de Gandhi la méthode du mouvement."
+    "satyagraha": "Martin Luther King fait de la non-violence de Gandhi la méthode du mouvement.",
+    "augustinisme-politique": "Emprisonné à Birmingham en 1963, Martin Luther King cite Augustin : une loi injuste n'est pas une loi.",
+    "aristotelisme-medieval": "King cite aussi Thomas d'Aquin : une loi humaine contraire à la loi naturelle est injuste."
    },
    "sources": [
     {
@@ -6749,6 +6805,1182 @@
      "url": "https://www.thebritishacademy.ac.uk/documents/1972/pba117p237.pdf"
     }
    ]
+  },
+  {
+   "id": "augustinisme-politique",
+   "nom": "Augustinisme politique",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 413,
+   "fin": 1270,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Hippone (Annaba)",
+     "pays": "Algérie",
+     "lat": 36.9,
+     "lon": 7.767
+    },
+    {
+     "ville": "Rome",
+     "pays": "Italie",
+     "lat": 41.902,
+     "lon": 12.496
+    },
+    {
+     "ville": "Séville",
+     "pays": "Espagne",
+     "lat": 37.389,
+     "lon": -5.984
+    }
+   ],
+   "resume": "En 410, les Wisigoths pillent Rome. Augustin répond par La Cité de Dieu : deux cités se mêlent jusqu'à la fin des temps, celle des hommes qui aiment Dieu et celle des hommes qui n'aiment qu'eux-mêmes. L'État est une suite du péché ; il maintient la paix, mais ne sauve personne. À la fin du Vᵉ siècle, le pape Gélase Ier place l'autorité des évêques au-dessus du pouvoir des rois. Beaucoup en concluent que gouverner n'a de sens qu'au service de l'Église. Le retour d'Aristote, vers 1260, ébranle cette idée.",
+   "idees": [
+    "Deux amours ont fait deux cités : l'amour de soi et l'amour de Dieu",
+    "« Sans la justice, que sont les royaumes, sinon de grands brigandages ? »",
+    "Si l'homme commande à l'homme, c'est une suite du péché",
+    "L'autorité des évêques pèse plus lourd que le pouvoir des rois (Gélase Ier)",
+    "Le roi ne mérite son nom que s'il agit droitement (Isidore de Séville)"
+   ],
+   "debat": "Augustin est-il augustinien ? En 1934, Henri-Xavier Arquillière montre comment des lecteurs ont absorbé le droit naturel de l'État dans la justice de l'Église, en déformant sa pensée. Henri de Lubac va plus loin : Augustin laisse sa place à une justice naturelle, et les théologiens du pape ne tiennent pas leur doctrine de lui.",
+   "influences": [
+    "patristique",
+    "republique-romaine"
+   ],
+   "oppositions": [],
+   "wiki": "Augustinisme politique",
+   "berceaux": [
+    "empire-romain"
+   ],
+   "foyers": [
+    "empire-carolingien"
+   ],
+   "raisons": {
+    "patristique": "Augustin, évêque d'Hippone et Père de l'Église, écrit La Cité de Dieu de 413 à 426.",
+    "republique-romaine": "Augustin retourne la définition de Cicéron : sans vraie justice, dit-il, Rome n'a jamais été une république.",
+    "empire-romain": "La Cité de Dieu répond au sac de Rome par les Wisigoths, en 410.",
+    "empire-carolingien": "Selon Éginhard, La Cité de Dieu était le livre d'Augustin que Charlemagne préférait."
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Augustine of Hippo », par Christian Tornau (en anglais)",
+     "url": "https://plato.stanford.edu/entries/augustine/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Augustinisme », par Michel Meslin, Jeannine Quillet",
+     "url": "https://www.universalis.fr/encyclopedie/augustinisme/"
+    },
+    {
+     "texte": "Henri-Xavier Arquillière, L'Augustinisme politique. Essai sur la formation des théories politiques du Moyen Âge, Vrin, 1934"
+    }
+   ]
+  },
+  {
+   "id": "royaute-sacree",
+   "nom": "Royauté sacrée",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 751,
+   "fin": 1500,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Reims",
+     "pays": "France",
+     "lat": 49.258,
+     "lon": 4.032
+    },
+    {
+     "ville": "Aix-la-Chapelle",
+     "pays": "Allemagne",
+     "lat": 50.776,
+     "lon": 6.084
+    },
+    {
+     "ville": "Westminster",
+     "pays": "Angleterre",
+     "lat": 51.5,
+     "lon": -0.127
+    }
+   ],
+   "resume": "En 751, Pépin le Bref prend la couronne des Francs et se fait oindre d'huile sainte, comme les rois de la Bible. L'onction fait du roi l'élu de Dieu. Reims conserve une huile que l'on dit descendue du ciel pour le baptême de Clovis ; les rois de France et d'Angleterre touchent les malades des écrouelles pour les guérir. Mais le sacre oblige : le roi jure de protéger l'Église et de rendre justice. Les juristes distinguent peu à peu l'homme, qui meurt, et le roi, qui ne meurt jamais.",
+   "idees": [
+    "Le roi est choisi par Dieu ; l'huile sainte en est le signe",
+    "Un roi capable de guérir par le toucher",
+    "Un serment : défendre l'Église, rendre justice à tous",
+    "Les évêques sacrent le roi ; ils ont donc leur mot à dire (Hincmar)",
+    "Deux corps du roi : l'un mortel, l'autre immortel"
+   ],
+   "debat": "Croyait-on vraiment au miracle ? Marc Bloch en tire dès 1924 une histoire des croyances collectives (Les Rois thaumaturges). Ernst Kantorowicz montre en 1957 comment les « deux corps du roi » ont préparé l'idée d'État. Alain Boureau lui répond en 1988 que la sacralité des rois de France est restée fragile, toujours contestée.",
+   "influences": [
+    "augustinisme-politique",
+    "israel-juda"
+   ],
+   "oppositions": [],
+   "wiki": "Sacre des rois de France",
+   "berceaux": [
+    "empire-carolingien"
+   ],
+   "foyers": [
+    "royaume-france",
+    "royaume-angleterre",
+    "saint-empire"
+   ],
+   "raisons": {
+    "augustinisme-politique": "Pour les évêques carolingiens, le roi est un ministre de Dieu, chargé de mener son peuple au salut.",
+    "israel-juda": "Le sacre reprend un geste de la Bible : le prophète Samuel oint d'huile Saül, puis David.",
+    "empire-carolingien": "Pépin le Bref est sacré en 751, puis une seconde fois par le pape lui-même, en 754.",
+    "royaume-france": "Reims sacre presque tous les rois de France, jusqu'à Charles X en 1825.",
+    "royaume-angleterre": "À partir d'Henri II, les rois d'Angleterre touchent eux aussi les écrouelles.",
+    "saint-empire": "Otton Ier est sacré roi à Aix-la-Chapelle en 936, puis empereur à Rome en 962."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Droit divin », par Pierre-Robert Leclercq",
+     "url": "https://www.universalis.fr/encyclopedie/droit-divin/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Pépin le Bref », par Robert Folz",
+     "url": "https://www.universalis.fr/encyclopedie/pepin-le-bref/"
+    },
+    {
+     "texte": "Marc Bloch, Les Rois thaumaturges, 1924 ; rééd. Gallimard, 1983"
+    },
+    {
+     "texte": "Ernst Kantorowicz, Les Deux Corps du roi. Essai sur la théologie politique au Moyen Âge, 1957 ; trad. Gallimard, 1989"
+    }
+   ]
+  },
+  {
+   "id": "feodalite",
+   "nom": "Féodalité, trois ordres et paix de Dieu",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 989,
+   "fin": 1300,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Chartres",
+     "pays": "France",
+     "lat": 48.446,
+     "lon": 1.489
+    },
+    {
+     "ville": "Laon",
+     "pays": "France",
+     "lat": 49.564,
+     "lon": 3.62
+    },
+    {
+     "ville": "Charroux",
+     "pays": "France",
+     "lat": 46.143,
+     "lon": 0.404
+    }
+   ],
+   "resume": "Quand l'Empire carolingien se défait, le pouvoir passe aux maîtres des châteaux. Des hommes libres se lient par l'hommage : le vassal doit aide et conseil ; le seigneur, sa protection et, le plus souvent, une terre, le fief. L'Église veut contenir la guerre : la paix de Dieu (989) protège les paysans et les clercs, la trêve de Dieu interdit de combattre certains jours. Adalbéron de Laon range la société en trois ordres : ceux qui prient, ceux qui combattent, ceux qui travaillent.",
+   "idees": [
+    "Un contrat d'homme à homme : fidélité contre protection",
+    "Le vassal doit l'aide et le conseil",
+    "Trois ordres : prier, combattre, travailler",
+    "La paix de Dieu : ne toucher ni aux clercs ni aux paysans",
+    "Le seigneur aussi a des devoirs (Fulbert de Chartres)"
+   ],
+   "debat": "Le mot ne date que du XVIIᵉ siècle. Pour Georges Duby, tout bascule vers l'an mil, quand les châtelains s'emparent de la justice ; Dominique Barthélemy n'y voit qu'un changement lent. Elizabeth Brown (1974) et Susan Reynolds (1994) veulent se passer du mot : des juristes auraient fait, après coup, un système d'usages très divers.",
+   "influences": [
+    "augustinisme-politique"
+   ],
+   "oppositions": [],
+   "wiki": "Féodalité",
+   "berceaux": [
+    "empire-carolingien"
+   ],
+   "foyers": [
+    "royaume-france",
+    "royaume-angleterre"
+   ],
+   "raisons": {
+    "augustinisme-politique": "Pour Adalbéron de Laon, les trois ordres forment ensemble l'unique maison de Dieu.",
+    "empire-carolingien": "Le déclin des Carolingiens laisse la défense du pays aux seigneurs locaux.",
+    "royaume-france": "Les premiers conciles de paix se tiennent dans le royaume, à Charroux en 989.",
+    "royaume-angleterre": "Après 1066, Guillaume le Conquérant distribue l'Angleterre en fiefs à ses compagnons."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Féodalité », par Georges Duby",
+     "url": "https://www.universalis.fr/encyclopedie/feodalite/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Trêve de Dieu », par Pascal Buresi",
+     "url": "https://www.universalis.fr/encyclopedie/treve-de-dieu/"
+    },
+    {
+     "texte": "Susan Reynolds, Fiefs and Vassals. The Medieval Evidence Reinterpreted, Oxford University Press, 1994 (en anglais)",
+     "url": "https://academic.oup.com/book/47420"
+    }
+   ]
+  },
+  {
+   "id": "theocratie-pontificale",
+   "nom": "Théocratie pontificale",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1075,
+   "fin": 1330,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Rome",
+     "pays": "Italie",
+     "lat": 41.902,
+     "lon": 12.496
+    },
+    {
+     "ville": "Canossa",
+     "pays": "Italie",
+     "lat": 44.576,
+     "lon": 10.456
+    },
+    {
+     "ville": "Anagni",
+     "pays": "Italie",
+     "lat": 41.743,
+     "lon": 13.155
+    }
+   ],
+   "resume": "En 1075, Grégoire VII note en vingt-sept phrases que le pape peut déposer l'empereur et n'est jugé par personne. Il excommunie Henri IV, qui vient lui demander pardon à Canossa, en plein hiver (1077). Innocent III se dit placé entre Dieu et l'homme ; il arbitre entre les rois. Innocent IV dépose Frédéric II en 1245. Boniface VIII proclame en 1302 que toute créature doit être soumise au pape. L'année suivante, les hommes du roi de France s'emparent de lui à Anagni.",
+   "idees": [
+    "Le spirituel juge le temporel, et n'est jugé que par Dieu",
+    "Deux glaives : l'Église manie l'un, les rois manient l'autre pour elle",
+    "Au pape, vicaire du Christ, la plénitude du pouvoir",
+    "Délier les sujets du serment prêté à un prince excommunié",
+    "Soustraire l'Église à la main des laïcs"
+   ],
+   "debat": "Walter Ullmann oppose deux idées du pouvoir : l'une le fait descendre de Dieu, par le pape ; l'autre le fait monter du peuple. Francis Oakley (1973) juge ce tableau trop simple. Et que voulaient les papes : régner sur le monde, ou seulement juger les rois « en raison du péché », comme le disait Innocent III ?",
+   "influences": [
+    "augustinisme-politique",
+    "droit-savant"
+   ],
+   "oppositions": [
+    "idee-imperiale",
+    "legistes-royaux"
+   ],
+   "wiki": "Plenitudo potestatis",
+   "berceaux": [
+    "saint-empire"
+   ],
+   "foyers": [
+    "royaume-angleterre",
+    "royaume-france"
+   ],
+   "raisons": {
+    "augustinisme-politique": "Si l'autorité des évêques l'emporte sur celle des rois, le pape peut juger les rois : Grégoire VII tire cette conclusion.",
+    "droit-savant": "Le Décret de Gratien donne aux papes une arme juridique ; Innocent IV est lui-même un grand canoniste.",
+    "idee-imperiale": "Grégoire VII dépose Henri IV, Innocent IV dépose Frédéric II ; les empereurs répondent en nommant des antipapes.",
+    "legistes-royaux": "Philippe le Bel refuse que Boniface VIII le juge ; ses hommes s'emparent du pape à Anagni.",
+    "saint-empire": "La papauté s'affranchit de l'empereur, qui choisissait les papes depuis Otton Ier.",
+    "royaume-angleterre": "En 1213, Jean sans Terre remet son royaume au pape et le reçoit de lui en fief.",
+    "royaume-france": "Boniface VIII allait excommunier Philippe le Bel quand il fut arrêté ; en 1309, un pape français s'installe à Avignon."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Réforme grégorienne », par Marcel Pacaut",
+     "url": "https://www.universalis.fr/encyclopedie/reforme-gregorienne/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Dictatus papae », par Jean-Urbain Comby",
+     "url": "https://www.universalis.fr/encyclopedie/dictatus-papae/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Boniface VIII », par Marie-Dominique Chenu",
+     "url": "https://www.universalis.fr/encyclopedie/boniface-viii/"
+    },
+    {
+     "texte": "Francis Oakley, « Celestial Hierarchies Revisited: Walter Ullmann's Vision of Medieval Politics », Past & Present 60, 1973 (en anglais)"
+    }
+   ]
+  },
+  {
+   "id": "idee-imperiale",
+   "nom": "Idée impériale et gibelins",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 962,
+   "fin": 1356,
+   "lieux": [
+    {
+     "ville": "Aix-la-Chapelle",
+     "pays": "Allemagne",
+     "lat": 50.776,
+     "lon": 6.084
+    },
+    {
+     "ville": "Palerme",
+     "pays": "Italie",
+     "lat": 38.116,
+     "lon": 13.361
+    },
+    {
+     "ville": "Munich",
+     "pays": "Allemagne",
+     "lat": 48.137,
+     "lon": 11.575
+    },
+    {
+     "ville": "Florence",
+     "pays": "Italie",
+     "lat": 43.77,
+     "lon": 11.256
+    }
+   ],
+   "resume": "En 962, Otton Ier se fait couronner à Rome : l'empire de Charlemagne renaît. Ses héritiers se veulent successeurs des Césars ; Otton III rêve d'en refaire Rome la capitale. Contre les papes, Frédéric Barberousse puis Frédéric II disent tenir leur couronne de Dieu seul. Leurs partisans italiens s'appellent gibelins. Dante attend d'un empereur unique la paix du monde ; Marsile de Padoue refuse au clergé tout pouvoir de contraindre (1324). En 1356, la Bulle d'or fait élire l'empereur par sept princes, sans parler du pape.",
+   "idees": [
+    "L'Empire romain n'est pas mort : il est passé des Grecs aux Francs, puis aux Germains",
+    "Un seul monarque pour que l'humanité vive en paix (Dante)",
+    "L'empereur tient son pouvoir de Dieu, non du pape",
+    "Deux fins, deux guides : l'empereur pour cette vie, le pape pour l'autre",
+    "Le prêtre conseille ; il ne contraint personne (Marsile de Padoue)"
+   ],
+   "debat": "Rêve d'un passé mort ou première pensée laïque de l'État ? On a souvent dit que Dante regardait en arrière ; Claude Lefort lit chez lui l'idée, neuve, d'une humanité une. Marsile passe pour un père de la souveraineté du peuple ; George Garnett voit d'abord en lui un partisan de l'empereur.",
+   "influences": [
+    "empire-romain",
+    "droit-savant",
+    "averroisme-latin",
+    "nominalisme"
+   ],
+   "oppositions": [],
+   "wiki": "Lutte du sacerdoce et de l'Empire",
+   "berceaux": [
+    "saint-empire"
+   ],
+   "foyers": [
+    "empire-carolingien"
+   ],
+   "raisons": {
+    "empire-romain": "En 998, Otton III fait graver sur son sceau : « Renouveau de l'Empire romain ».",
+    "droit-savant": "En 1158, à Roncaglia, Frédéric Barberousse s'appuie sur le droit romain pour reprendre ses droits sur les villes d'Italie.",
+    "averroisme-latin": "Jean de Jandun, ami de Marsile de Padoue, est l'un des grands lecteurs d'Averroès à Paris.",
+    "nominalisme": "Excommunié, Guillaume d'Ockham rejoint Louis de Bavière et défend l'Empire contre le pape.",
+    "saint-empire": "Le titre impérial passe aux rois de Germanie avec Otton Ier, en 962.",
+    "empire-carolingien": "Les empereurs se réclament de Charlemagne ; Frédéric Barberousse le fait canoniser en 1165."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Guelfes & gibelins », par Michel Balard",
+     "url": "https://www.universalis.fr/encyclopedie/guelfes-et-gibelins/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Marsilius of Padua », par Alessandro Mulieri (en anglais)",
+     "url": "https://plato.stanford.edu/entries/marsilius-padua/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Dante Alighieri », par Jason Aleksander, Winthrop Wetherbee (en anglais)",
+     "url": "https://plato.stanford.edu/entries/dante/"
+    },
+    {
+     "texte": "George Garnett, Marsilius of Padua and « the Truth of History », Oxford University Press, 2006 (en anglais)",
+     "url": "https://academic.oup.com/book/1629"
+    }
+   ]
+  },
+  {
+   "id": "guerre-juste",
+   "nom": "Guerre juste et croisade",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1095,
+   "fin": 1500,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Clermont-Ferrand",
+     "pays": "France",
+     "lat": 45.777,
+     "lon": 3.087
+    },
+    {
+     "ville": "Bologne",
+     "pays": "Italie",
+     "lat": 44.494,
+     "lon": 11.343
+    },
+    {
+     "ville": "Constance",
+     "pays": "Allemagne",
+     "lat": 47.663,
+     "lon": 9.175
+    }
+   ],
+   "resume": "À quelles conditions un chrétien peut-il faire la guerre ? Vers 1140, le Décret de Gratien réunit les réponses d'Augustin. Thomas d'Aquin retient trois conditions : l'ordre d'un prince, une cause juste, une intention droite. Entre-temps, en 1095, Urbain II a prêché à Clermont une guerre qui efface les péchés : la croisade. Elle vise les musulmans, puis les païens de la Baltique, les hérétiques et jusqu'aux ennemis du pape. Au concile de Constance, le Polonais Paweł Włodkowic soutient qu'on n'a pas le droit de dépouiller des païens.",
+   "idees": [
+    "Trois conditions : l'ordre d'un prince, une cause juste, une intention droite",
+    "La croisade : une guerre voulue par Dieu, qui vaut pénitence",
+    "Dans la guerre, épargner ceux qui ne se battent pas",
+    "Les biens des païens leur appartiennent par droit naturel (Włodkowic)"
+   ],
+   "debat": "Guerre juste et guerre sainte : la même chose ? Carl Erdmann (1935) fait naître la croisade d'une longue christianisation du métier des armes, plus que de l'appel de Jérusalem. On discute encore le mot : ne compter que les expéditions vers Jérusalem, ou toutes les guerres bénies par le pape (Jonathan Riley-Smith) ?",
+   "influences": [
+    "augustinisme-politique",
+    "feodalite",
+    "theocratie-pontificale",
+    "droit-savant"
+   ],
+   "oppositions": [],
+   "wiki": "Guerre juste",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "saint-empire"
+   ],
+   "raisons": {
+    "augustinisme-politique": "Gratien et Thomas d'Aquin bâtissent leur doctrine sur des textes d'Augustin.",
+    "feodalite": "La paix de Dieu interdit de combattre les bons chrétiens : la violence se reporte sur les autres.",
+    "theocratie-pontificale": "Le pape lance les croisades ; elles servent son projet de gouverner la chrétienté.",
+    "droit-savant": "Les canonistes de Bologne fixent qui peut déclarer la guerre, et pour quelles causes.",
+    "royaume-france": "Urbain II, un pape champenois, prêche la croisade à Clermont, en Auvergne.",
+    "saint-empire": "Bernard de Clairvaux y prêche la deuxième croisade ; Frédéric Barberousse meurt pendant la troisième."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Croisades », par Jean Richard",
+     "url": "https://www.universalis.fr/encyclopedie/croisades/"
+    },
+    {
+     "texte": "Frederick H. Russell, The Just War in the Middle Ages, Cambridge University Press, 1975 (en anglais) ; compte rendu de Church History",
+     "url": "https://cambridge.org/core/journals/church-history/article/just-war-in-the-middle-ages-by-frederick-h-russell-cambridge-cambridge-university-press-1975-xi-332-pp-3250/A14A71311BE17322BB576E4FBBC1E6E6"
+    },
+    {
+     "texte": "Carl Erdmann, The Origin of the Idea of Crusade, 1935 ; trad. Princeton University Press, 1977 (en anglais)",
+     "url": "https://www.degruyterbrill.com/document/doi/10.1515/9780691197647/html"
+    }
+   ]
+  },
+  {
+   "id": "droit-savant",
+   "nom": "Droit savant (droits romain et canonique)",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1085,
+   "debutApprox": true,
+   "fin": 1500,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Bologne",
+     "pays": "Italie",
+     "lat": 44.494,
+     "lon": 11.343
+    },
+    {
+     "ville": "Orléans",
+     "pays": "France",
+     "lat": 47.902,
+     "lon": 1.909
+    },
+    {
+     "ville": "Pérouse",
+     "pays": "Italie",
+     "lat": 43.111,
+     "lon": 12.389
+    }
+   ],
+   "resume": "En 1076, un tribunal de Toscane cite de nouveau le Digeste de Justinien, oublié depuis plus de quatre siècles. À Bologne, Irnerius en fait un enseignement, et des étudiants viennent de toute l'Europe. Vers 1140, le Décret de Gratien accorde entre elles les règles de l'Église, qui se contredisaient. Droit romain et droit canonique forment un « droit commun » à l'Occident. Au XIVᵉ siècle, Bartole et Balde le marient aux lois des villes italiennes : une cité sans supérieur est à elle-même son prince.",
+   "idees": [
+    "Un droit écrit et enseigné, commun à tout l'Occident",
+    "Accorder les textes qui se contredisent en distinguant les cas",
+    "« Ce qui touche tous doit être approuvé par tous »",
+    "Qui ne reconnaît pas de supérieur est souverain chez lui",
+    "Nul ne doit être condamné sans avoir été entendu"
+   ],
+   "debat": "Pour Harold Berman (1983), l'État moderne ne naît pas chez les rois : avec Grégoire VII, l'Église se donne la première des lois, des juges et une administration. Kenneth Pennington (1993) suit une autre piste : en exaltant le prince, les juristes ont aussi fixé ce qu'il ne peut enlever à personne, comme le droit de se défendre.",
+   "influences": [
+    "droit-romain",
+    "scolastique"
+   ],
+   "oppositions": [],
+   "wiki": "Ius commune",
+   "berceaux": [
+    "saint-empire"
+   ],
+   "foyers": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "droit-romain": "Le Digeste de Justinien, retrouvé en Italie au XIᵉ siècle, est le livre de base de Bologne.",
+    "scolastique": "Gratien traite les canons comme les maîtres des écoles traitent leurs auteurs : opposer les textes, puis les accorder.",
+    "saint-empire": "Frédéric Barberousse prend sous sa protection les étudiants de Bologne.",
+    "royaume-france": "Orléans enseigne le droit romain, que le pape interdit à Paris en 1219."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Glossateurs, droit médiéval », par Jacqueline Barbin",
+     "url": "https://www.universalis.fr/encyclopedie/glossateurs-droit-medieval/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Décret de Gratien », par Jean-Urbain Comby",
+     "url": "https://www.universalis.fr/encyclopedie/decret-de-gratien/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Bartole », par Jean Gaudemet",
+     "url": "https://www.universalis.fr/encyclopedie/bartolo/"
+    },
+    {
+     "texte": "Harold J. Berman, Law and Revolution. The Formation of the Western Legal Tradition, Harvard University Press, 1983 (en anglais)",
+     "url": "https://nationalhumanitiescenter.org/?p=54978"
+    }
+   ]
+  },
+  {
+   "id": "communes-italiennes",
+   "nom": "Communes et cités libres",
+   "famille": "pol-republicanismes",
+   "autresFamilles": [
+    "pol-medieval"
+   ],
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1080,
+   "debutApprox": true,
+   "fin": 1400,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Milan",
+     "pays": "Italie",
+     "lat": 45.464,
+     "lon": 9.19
+    },
+    {
+     "ville": "Florence",
+     "pays": "Italie",
+     "lat": 43.77,
+     "lon": 11.256
+    },
+    {
+     "ville": "Sienne",
+     "pays": "Italie",
+     "lat": 43.318,
+     "lon": 11.331
+    },
+    {
+     "ville": "Gand",
+     "pays": "Belgique",
+     "lat": 51.054,
+     "lon": 3.725
+    }
+   ],
+   "resume": "À la fin du XIᵉ siècle, des villes d'Italie se passent de leur évêque et de leur comte : elles élisent des consuls, puis un podestat venu d'ailleurs, pour rester au-dessus des clans. Unies dans la Ligue lombarde, elles battent l'empereur à Legnano (1176). Florence écarte les grandes familles du gouvernement (1293) ; Sienne fait peindre le Bon et le Mauvais Gouvernement. En Flandre et en France aussi, des villes se font reconnaître des libertés. Au XIVᵉ siècle, des seigneurs reprennent la main presque partout.",
+   "idees": [
+    "Un serment entre habitants fonde la commune",
+    "Des magistrats élus, pour un an au plus",
+    "Le podestat, un étranger, arbitre entre les clans",
+    "Le bien commun avant l'intérêt des familles"
+   ],
+   "debat": "Un projet politique ? Pour Chris Wickham (2015), les élites italiennes ont glissé dans ce monde nouveau « en somnambules », sans voir ce qu'elles créaient. On se dispute aussi les fresques de Sienne : Nicolai Rubinstein y lit Aristote et Thomas d'Aquin, Quentin Skinner la leçon de Cicéron, transmise par Brunetto Latini.",
+   "influences": [
+    "republique-romaine",
+    "droit-savant"
+   ],
+   "oppositions": [
+    "idee-imperiale"
+   ],
+   "wiki": "Commune (Moyen Âge)",
+   "berceaux": [
+    "saint-empire"
+   ],
+   "foyers": [
+    "republique-venise",
+    "royaume-france"
+   ],
+   "raisons": {
+    "republique-romaine": "Les villes donnent à leurs magistrats le nom de consuls ; Brunetto Latini leur fait lire Cicéron.",
+    "droit-savant": "Bartole reconnaît aux cités qui n'ont pas de supérieur le droit de faire leurs lois.",
+    "idee-imperiale": "La Ligue lombarde bat Frédéric Barberousse, qui reconnaît les libertés des villes en 1183.",
+    "saint-empire": "Les villes d'Italie du Nord prennent à l'empereur l'impôt, la justice et la défense.",
+    "republique-venise": "Venise entre en 1167 dans la Ligue lombarde.",
+    "royaume-france": "Le Mans se donne une commune dès le XIᵉ siècle ; Étienne Marcel soulève Paris en 1358."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Ligue lombarde », par Jean-Marie Martin",
+     "url": "https://www.universalis.fr/encyclopedie/ligue-lombarde/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « République de Florence », par Charles-Marie de La Roncière",
+     "url": "https://www.universalis.fr/encyclopedie/republique-de-florence/"
+    },
+    {
+     "texte": "Chris Wickham, Sleepwalking into a New World. The Emergence of Italian City Communes in the Twelfth Century, Princeton University Press, 2015 (en anglais)",
+     "url": "https://global.history.ox.ac.uk/node/248221"
+    },
+    {
+     "texte": "Quentin Skinner, « Ambrogio Lorenzetti on the Power and Glory of Republics », dans Visions of Politics, Cambridge University Press, 2002 (en anglais)",
+     "url": "https://www.cambridge.org/core/books/visions-of-politics/ambrogio-lorenzetti-on-the-power-and-glory-of-republics/51EE09F3B4D3B778224CC677FEB5466E"
+    }
+   ]
+  },
+  {
+   "id": "miroirs-latins",
+   "nom": "Miroirs des princes latins",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 813,
+   "debutApprox": true,
+   "fin": 1516,
+   "lieux": [
+    {
+     "ville": "Aix-la-Chapelle",
+     "pays": "Allemagne",
+     "lat": 50.776,
+     "lon": 6.084
+    },
+    {
+     "ville": "Chartres",
+     "pays": "France",
+     "lat": 48.446,
+     "lon": 1.489
+    },
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    }
+   ],
+   "resume": "Comment former un bon roi ? Vers 813, Smaragde répond au futur Louis le Pieux ; Jonas d'Orléans et Hincmar le suivent. En 1159, Jean de Salisbury compare le royaume à un corps : le prince en est la tête, le clergé l'âme, les paysans les pieds. Gilles de Rome apprend au jeune Philippe le Bel à se gouverner lui-même, puis à gouverner sa maison et son royaume. Christine de Pizan écrit pour un dauphin, Érasme pour le futur Charles Quint (1516). Machiavel vient alors de renverser toutes leurs règles.",
+   "idees": [
+    "Qui veut gouverner les autres doit d'abord se gouverner",
+    "Le royaume est un corps : la tête a besoin des pieds",
+    "Le bon roi obéit à la loi ; le tyran la foule aux pieds",
+    "Un roi illettré est un âne couronné (Jean de Salisbury)",
+    "Tuer un tyran peut être juste (Jean de Salisbury)"
+   ],
+   "debat": "Forment-ils un vrai genre ? Einar Már Jónsson en doute : beaucoup ne se disent pas « miroirs », et ils se ressemblent peu. Michel Senellart (1995) y suit une longue histoire : gouverner a d'abord voulu dire conduire des âmes, avant de devenir l'art de conserver un État.",
+   "influences": [
+    "principat",
+    "augustinisme-politique",
+    "miroirs-des-princes",
+    "aristotelisme-medieval"
+   ],
+   "oppositions": [],
+   "wiki": "Policraticus",
+   "berceaux": [
+    "empire-carolingien"
+   ],
+   "foyers": [
+    "royaume-france",
+    "empire-espagnol"
+   ],
+   "raisons": {
+    "principat": "Du traité de Sénèque sur la clémence vient le modèle du prince maître de lui-même.",
+    "augustinisme-politique": "Augustin a tracé le portrait de l'empereur chrétien heureux : juste, humble, prompt au pardon.",
+    "miroirs-des-princes": "Traduit de l'arabe vers 1230, le Secret des secrets passe pour une lettre d'Aristote à Alexandre.",
+    "aristotelisme-medieval": "Gilles de Rome met la morale et la politique d'Aristote à la portée d'un prince.",
+    "empire-carolingien": "Smaragde, Jonas d'Orléans et Hincmar écrivent pour les descendants de Charlemagne.",
+    "royaume-france": "Gilles de Rome écrit pour Philippe le Bel ; Charles V fait traduire le Policraticus.",
+    "empire-espagnol": "Érasme dédie son livre au futur Charles Quint."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Jean de Salisbury », par Maurice de Gandillac",
+     "url": "https://www.universalis.fr/encyclopedie/jean-de-salisbury/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « John of Salisbury », par Karen Bollermann, Cary Nederman (en anglais)",
+     "url": "https://plato.stanford.edu/entries/john-salisbury/"
+    },
+    {
+     "texte": "Michel Senellart, Les Arts de gouverner. Du regimen médiéval au concept de gouvernement, Seuil, 1995"
+    }
+   ]
+  },
+  {
+   "id": "constitutionnalisme-medieval",
+   "nom": "Grande Charte et parlements",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1188,
+   "fin": 1485,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "León",
+     "pays": "Espagne",
+     "lat": 42.599,
+     "lon": -5.567
+    },
+    {
+     "ville": "Runnymede",
+     "pays": "Angleterre",
+     "lat": 51.444,
+     "lon": -0.565
+    },
+    {
+     "ville": "Westminster",
+     "pays": "Angleterre",
+     "lat": 51.5,
+     "lon": -0.127
+    },
+    {
+     "ville": "Tours",
+     "pays": "France",
+     "lat": 47.394,
+     "lon": 0.685
+    }
+   ],
+   "resume": "En 1188, à León, un roi de seize ans réunit pour la première fois des représentants des villes avec les évêques et les nobles. En 1215, des barons révoltés arrachent la Grande Charte à Jean sans Terre : pas d'impôt sans conseil, pas de prison sans jugement. Simon de Montfort appelle des élus des villes à son parlement (1265). De la Hongrie à l'Aragon, des chartes bornent le pouvoir des rois. Au XVᵉ siècle, John Fortescue oppose l'Angleterre, où le roi ne fait pas seul la loi, à la France.",
+   "idees": [
+    "Le roi est sous Dieu et sous la loi (Henry de Bracton)",
+    "Pas d'impôt sans l'accord du royaume",
+    "Nul homme libre n'est emprisonné sans jugement",
+    "« Ce qui touche tous doit être approuvé par tous »",
+    "On peut résister au roi qui manque à sa parole"
+   ],
+   "debat": "Charte des libertés ou privilège de barons ? En 1904, Edward Jenks dénonce un mythe, bâti au XVIIᵉ siècle par le juriste Edward Coke. J. C. Holt rappelle qu'elle fut d'abord un échec : on voulait une paix, on eut une guerre. Annulée par le pape au bout de deux mois, elle doit sa force à ses reprises, de 1216 à 1297.",
+   "influences": [
+    "feodalite",
+    "droit-savant"
+   ],
+   "oppositions": [],
+   "wiki": "Magna Carta",
+   "berceaux": [
+    "royaume-angleterre"
+   ],
+   "foyers": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "feodalite": "La Grande Charte est d'abord l'accord d'un seigneur, le roi, avec ses vassaux.",
+    "droit-savant": "En convoquant le parlement de 1295, Édouard Ier cite une maxime de juristes : ce qui touche tous doit être approuvé par tous.",
+    "royaume-angleterre": "La Grande Charte est scellée à Runnymede en juin 1215.",
+    "royaume-france": "En 1484, aux états généraux de Tours, Philippe Pot soutient que le peuple a fait les rois."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Grande Charte », par Roland Marx",
+     "url": "https://www.universalis.fr/encyclopedie/grande-charte-1215/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Provisions d'Oxford », par Roland Marx",
+     "url": "https://www.universalis.fr/encyclopedie/provisions-d-oxford/"
+    },
+    {
+     "texte": "J. C. Holt, Magna Carta, 3ᵉ éd., Cambridge University Press, 2015 (en anglais)",
+     "url": "https://www.cambridge.org/core/product/identifier/CBO9781316144596A015/type/BOOK_PART"
+    }
+   ]
+  },
+  {
+   "id": "aristotelisme-medieval",
+   "nom": "Aristotélisme politique",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1260,
+   "debutApprox": true,
+   "fin": 1400,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Cologne",
+     "pays": "Allemagne",
+     "lat": 50.938,
+     "lon": 6.957
+    },
+    {
+     "ville": "Rome",
+     "pays": "Italie",
+     "lat": 41.902,
+     "lon": 12.496
+    }
+   ],
+   "resume": "Vers 1260, Guillaume de Moerbeke traduit La Politique d'Aristote du grec en latin. Albert le Grand la commente, Thomas d'Aquin s'en nourrit : l'homme est fait pour vivre en cité ; le pouvoir n'est pas seulement un remède au péché. La loi vise le bien commun, et une loi injuste n'oblige pas en conscience. Ptolémée de Lucques préfère la République romaine aux rois ; Jean de Paris sépare le royaume du sacerdoce ; Nicole Oresme traduit Aristote en français pour Charles V.",
+   "idees": [
+    "L'homme est par nature un animal social et politique",
+    "La loi : un ordre de la raison en vue du bien commun (Thomas d'Aquin)",
+    "Le meilleur régime mêle un roi, des sages et le peuple",
+    "Une loi injuste n'oblige pas en conscience",
+    "Le pape administre les biens de l'Église, il n'en est pas le maître (Jean de Paris)"
+   ],
+   "debat": "Une révolution ? Walter Ullmann le croyait : avec Aristote, le sujet serait redevenu citoyen. Cary Nederman en doute : Cicéron avait déjà appris aux clercs que la cité est naturelle. Autre querelle : Michel Villey attribue à Guillaume d'Ockham l'invention des droits de l'individu, que Brian Tierney trouve dès le XIIᵉ siècle.",
+   "influences": [
+    "theorie-des-regimes",
+    "thomisme",
+    "scolastique"
+   ],
+   "oppositions": [
+    "augustinisme-politique"
+   ],
+   "wiki": "Bien commun",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "saint-empire"
+   ],
+   "raisons": {
+    "theorie-des-regimes": "La Politique d'Aristote, traduite vers 1260, donne aux maîtres un vocabulaire pour comparer les régimes.",
+    "thomisme": "Thomas d'Aquin accorde Aristote et la foi : la grâce ne détruit pas la nature, elle l'achève.",
+    "scolastique": "Les maîtres des universités commentent La Politique question par question.",
+    "augustinisme-politique": "Pour Thomas d'Aquin, il y aurait eu un gouvernement même sans le péché.",
+    "royaume-france": "Thomas d'Aquin, Gilles de Rome et Jean de Paris enseignent à Paris.",
+    "saint-empire": "Albert le Grand enseigne à Cologne, où Thomas d'Aquin a été son élève."
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Medieval Political Philosophy », par Cary Nederman, Alessandro Mulieri (en anglais)",
+     "url": "https://plato.stanford.edu/entries/medieval-political/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Aristotélisme médiéval », par Alain de Libera",
+     "url": "https://www.universalis.fr/encyclopedie/aristotelisme-medieval/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Aquinas' Moral, Political, and Legal Philosophy », par John Finnis (en anglais)",
+     "url": "https://plato.stanford.edu/entries/aquinas-moral-political/"
+    },
+    {
+     "texte": "Cary J. Nederman, Medieval Aristotelianism and its Limits, Variorum, 1997 (en anglais)",
+     "url": "https://www.routledge.com/Medieval-Aristotelianism-and-its-Limits-Classical-Traditions-in-Moral-and-Political-Philosophy-12th-15th-Centuries/Nederman/p/book/9780860786221"
+    }
+   ]
+  },
+  {
+   "id": "legistes-royaux",
+   "nom": "Légistes et royauté souveraine",
+   "famille": "pol-medieval",
+   "autresFamilles": [
+    "pol-etat"
+   ],
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1285,
+   "fin": 1484,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Montpellier",
+     "pays": "France",
+     "lat": 43.611,
+     "lon": 3.877
+    },
+    {
+     "ville": "Tours",
+     "pays": "France",
+     "lat": 47.394,
+     "lon": 0.685
+    }
+   ],
+   "resume": "Vers 1300, des hommes de loi formés au droit romain servent le roi de France. Leur maxime : « le roi est empereur en son royaume » ; il n'a de supérieur sur terre ni dans le pape, ni dans l'empereur. Philippe le Bel taxe le clergé, réunit les premiers états généraux (1302), fait saisir Boniface VIII et détruit l'ordre du Temple. En 1419, Jean de Terrevermeille enseigne que la couronne n'appartient pas au roi : il ne peut en disposer. L'État se distingue peu à peu de l'homme qui règne.",
+   "idees": [
+    "Le roi est empereur en son royaume",
+    "Le roi ne reconnaît aucun supérieur au temporel",
+    "Pour défendre le royaume, tous paient, même les clercs",
+    "La couronne est une charge : le roi n'en est pas propriétaire",
+    "De tout seigneur, on peut en appeler à la justice du roi"
+   ],
+   "debat": "Joseph Strayer cherche dans ces années les origines de l'État moderne (1970). Mais qui gouvernait ? Philippe le Bel parlait si peu qu'on le crut mené par ses conseillers, Flote, Nogaret et Marigny. Jacques Krynen (2022) lui rend le premier rôle : celui d'un roi qui se croit chargé par Dieu de son royaume.",
+   "influences": [
+    "droit-savant",
+    "royaute-sacree",
+    "aristotelisme-medieval"
+   ],
+   "oppositions": [
+    "idee-imperiale"
+   ],
+   "wiki": "Lois fondamentales du royaume de France",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "droit-savant": "Guillaume de Nogaret a enseigné le droit romain à Montpellier avant de servir le roi.",
+    "royaute-sacree": "Sacré à Reims, le roi se dit protecteur de l'Église de France ; il en fait un droit contre le pape.",
+    "aristotelisme-medieval": "Jean de Paris défend Philippe le Bel, et Oresme conseille Charles V, La Politique d'Aristote en main.",
+    "idee-imperiale": "Si le roi est empereur chez lui, l'empereur n'est plus le seigneur du monde.",
+    "royaume-france": "Philippe le Bel, puis Charles V, gouvernent avec des hommes de loi."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Philippe IV le Bel », par Jacques Le Goff",
+     "url": "https://www.universalis.fr/encyclopedie/philippe-iv-le-bel/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Guillaume de Nogaret », par Jean Favier",
+     "url": "https://www.universalis.fr/encyclopedie/guillaume-de-nogaret/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Pierre Dubois », par Jean Favier",
+     "url": "https://www.universalis.fr/encyclopedie/pierre-dubois/"
+    },
+    {
+     "texte": "Joseph R. Strayer, On the Medieval Origins of the Modern State, Princeton University Press, 1970 (en anglais)",
+     "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781400828579/html"
+    },
+    {
+     "texte": "Jacques Krynen, Philippe le Bel. La puissance et la grandeur, Gallimard, 2022 ; compte rendu de La Vie des idées",
+     "url": "https://laviedesidees.fr/De-fer-et-de-France"
+    }
+   ]
+  },
+  {
+   "id": "conciliarisme",
+   "nom": "Conciliarisme",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1378,
+   "fin": 1518,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Paris",
+     "pays": "France",
+     "lat": 48.857,
+     "lon": 2.352
+    },
+    {
+     "ville": "Constance",
+     "pays": "Allemagne",
+     "lat": 47.663,
+     "lon": 9.175
+    },
+    {
+     "ville": "Bâle",
+     "pays": "Suisse",
+     "lat": 47.558,
+     "lon": 7.588
+    }
+   ],
+   "resume": "En 1378, deux papes se disputent l'Église ; en 1409, ils sont trois. Qui peut les départager ? L'Église entière, réunie en concile, répondent Pierre d'Ailly et Jean Gerson. À Constance, le concile se proclame supérieur au pape (1415), écarte les trois rivaux et en fait élire un seul. À Bâle, il veut contrôler le pape pour de bon et finit isolé (1449). En 1460, Pie II interdit d'en appeler du pape au concile. À Paris, John Mair défend encore l'idée en 1518 : un corps peut juger son chef.",
+   "idees": [
+    "Le concile représente toute l'Église et tient son pouvoir du Christ",
+    "La tête est moins que le corps entier",
+    "Un pape qui ruine l'Église peut être déposé",
+    "Réunir un concile à dates fixes (décret Frequens, 1417)"
+   ],
+   "debat": "D'où vient l'idée ? Brian Tierney (1955) la trouve chez les canonistes du XIIᵉ siècle, qui se demandaient que faire d'un pape hérétique. J. N. Figgis en suit les effets jusqu'aux révolutions anglaises : le décret de 1415 lui paraît « sans doute le document officiel le plus révolutionnaire de l'histoire du monde ».",
+   "influences": [
+    "droit-savant",
+    "idee-imperiale",
+    "nominalisme"
+   ],
+   "oppositions": [
+    "theocratie-pontificale"
+   ],
+   "wiki": "Conciliarisme",
+   "berceaux": [
+    "royaume-france"
+   ],
+   "foyers": [
+    "saint-empire"
+   ],
+   "raisons": {
+    "droit-savant": "Dès le XIIᵉ siècle, le canoniste Huguccio admet qu'un pape hérétique puisse être déposé.",
+    "idee-imperiale": "Marsile de Padoue plaçait déjà le concile au-dessus du pape ; Sigismond, chef de l'Empire, pousse à réunir celui de Constance.",
+    "nominalisme": "Pierre d'Ailly et Jean Gerson sont formés à l'école de Guillaume d'Ockham.",
+    "theocratie-pontificale": "À Constance, le concile se dit supérieur au pape, que Boniface VIII plaçait au-dessus de tous.",
+    "royaume-france": "L'université de Paris réclame un concile pour mettre fin au schisme.",
+    "saint-empire": "Les conciles de Constance et de Bâle siègent en terre d'Empire, à l'appel de Sigismond pour le premier."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Grand Schisme d'Occident », par Marcel Pacaut",
+     "url": "https://www.universalis.fr/encyclopedie/schisme-d-occident-grand/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Concile de Constance », par Jean-Urbain Comby",
+     "url": "https://www.universalis.fr/encyclopedie/concile-de-constance/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Jean de Gerson », par Francis Ruello",
+     "url": "https://www.universalis.fr/encyclopedie/gerson-jean-le-charlier-dit-jean-de/"
+    },
+    {
+     "texte": "Brian Tierney, Foundations of the Conciliar Theory, Cambridge University Press, 1955 (en anglais) ; compte rendu de l'American Political Science Review",
+     "url": "https://cambridge.org/core/journals/american-political-science-review/article/abs/foundations-of-the-conciliar-theory-the-contribution-of-the-medieval-canonists-from-gration-to-the-great-schism-by-brian-tierney-new-york-cambridge-university-press-1955-pp-xi-280-500/7F9B68E3CFCD989D6A63CB5ADCD36ABF"
+    }
+   ]
+  },
+  {
+   "id": "humanisme-civique",
+   "nom": "Humanisme civique",
+   "famille": "pol-republicanismes",
+   "autresFamilles": [
+    "pol-medieval"
+   ],
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1375,
+   "fin": 1530,
+   "lieux": [
+    {
+     "ville": "Florence",
+     "pays": "Italie",
+     "lat": 43.77,
+     "lon": 11.256
+    }
+   ],
+   "resume": "En 1375, Coluccio Salutati devient chancelier de Florence ; ses lettres latines défendent la liberté de la ville. Son élève Leonardo Bruni loue une cité où chacun peut prétendre aux charges, fille de la Rome républicaine et non des Césars. Servir sa patrie vaut mieux que se retirer du monde. Les Médicis gardent les formes de la république et la vident de sa force. Savonarole la ranime, Machiavel la sert, Guichardin et Giannotti lui cherchent un régime mixte. En 1530, un siège y met fin.",
+   "idees": [
+    "Être libre, c'est prendre part au gouvernement de sa cité",
+    "La vie active vaut la vie de prière et d'étude",
+    "Florence, fille de la Rome républicaine (Leonardo Bruni)",
+    "L'éloquence et l'histoire forment le citoyen",
+    "Un régime mixte, à l'exemple de Venise"
+   ],
+   "debat": "L'expression est de Hans Baron (1925) : menacée par Milan vers 1400, Florence aurait redécouvert la liberté des Anciens. Jerrold Seigel (1966) voit plutôt en Salutati et Bruni des hommes de lettres, payés pour bien dire. John Pocock (1975) fait pourtant de Florence la source des républicains anglais et américains.",
+   "influences": [
+    "communes-italiennes",
+    "republique-romaine",
+    "trecento",
+    "aristotelisme-medieval",
+    "republique-venise"
+   ],
+   "oppositions": [],
+   "wiki": "République de Florence",
+   "raisons": {
+    "communes-italiennes": "Salutati et Bruni défendent les institutions que Florence s'est données au temps des communes.",
+    "republique-romaine": "Bruni fait naître Florence sous la République romaine et prend Cicéron pour modèle du citoyen.",
+    "trecento": "Salutati correspond avec Pétrarque et Boccace, dont il continue l'étude des Anciens.",
+    "aristotelisme-medieval": "Bruni refait la traduction de La Politique d'Aristote dans un latin plus élégant.",
+    "republique-venise": "Pour Giannotti et Guichardin, la stabilité de Venise prouve la valeur d'un régime mixte."
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Civic Humanism », par Cary Nederman (en anglais)",
+     "url": "https://plato.stanford.edu/entries/humanism-civic/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « République de Florence », par Charles-Marie de La Roncière",
+     "url": "https://www.universalis.fr/encyclopedie/republique-de-florence/"
+    },
+    {
+     "texte": "Hans Baron, The Crisis of the Early Italian Renaissance, Princeton University Press, 1955 (en anglais)"
+    }
+   ]
+  },
+  {
+   "id": "revoltes-medievales",
+   "nom": "Révoltes populaires et millénarismes",
+   "famille": "pol-medieval",
+   "domaines": [
+    "politique"
+   ],
+   "debut": 1260,
+   "debutApprox": true,
+   "fin": 1525,
+   "lieux": [
+    {
+     "ville": "Londres",
+     "pays": "Angleterre",
+     "lat": 51.507,
+     "lon": -0.128
+    },
+    {
+     "ville": "Tábor",
+     "pays": "Tchéquie",
+     "lat": 49.414,
+     "lon": 14.658
+    },
+    {
+     "ville": "Mühlhausen",
+     "pays": "Allemagne",
+     "lat": 51.209,
+     "lon": 10.453
+    },
+    {
+     "ville": "Florence",
+     "pays": "Italie",
+     "lat": 43.77,
+     "lon": 11.256
+    }
+   ],
+   "resume": "« Quand Adam bêchait et qu'Ève filait, où donc était le gentilhomme ? » demande John Ball aux paysans anglais en marche sur Londres (1381). Avant eux, les Jacques (1358) et les ouvriers de la laine de Florence, les Ciompi (1378), se sont soulevés. D'autres attendent un âge nouveau, celui de l'Esprit, annoncé par Joachim de Flore. En Bohême, après le supplice de Jan Hus (1415), les taborites veulent une société d'égaux. En 1525, les paysans allemands opposent l'Évangile au servage ; les princes les écrasent et Thomas Müntzer est décapité.",
+   "idees": [
+    "Devant Dieu, ni seigneur ni serf",
+    "Abolir le servage et les charges injustes",
+    "Après l'âge du Père et celui du Fils viendra l'âge de l'Esprit (Joachim de Flore)",
+    "Rendre l'Église à la pauvreté des apôtres",
+    "Ne jamais user de la force, même pour la foi (Petr Chelčický)"
+   ],
+   "debat": "Norman Cohn (1957) cherche chez ces prophètes les ancêtres des fanatismes du XXᵉ siècle ; on lui a reproché l'amalgame. Samuel Cohn, qui a étudié 1 112 soulèvements d'Italie, de France et de Flandre (2006), décrit des révoltes surtout urbaines et politiques, où le mot « liberté » se répand après la Peste noire.",
+   "influences": [
+    "communes-italiennes",
+    "mystique-rhenane"
+   ],
+   "oppositions": [
+    "feodalite"
+   ],
+   "wiki": "Millénarisme",
+   "berceaux": [
+    "royaume-angleterre",
+    "saint-empire"
+   ],
+   "foyers": [
+    "royaume-france"
+   ],
+   "raisons": {
+    "communes-italiennes": "Les Ciompi de Florence exigent leur place parmi les métiers qui gouvernent la commune.",
+    "mystique-rhenane": "Thomas Müntzer lit Tauler : Dieu parle à l'âme, sans passer par les clercs.",
+    "feodalite": "Les révoltés s'en prennent au servage et aux droits des seigneurs.",
+    "royaume-angleterre": "La révolte de 1381 atteint Londres et obtient, pour quelques jours, l'abolition du servage.",
+    "saint-empire": "Les hussites de Bohême, puis les paysans de Souabe et de Thuringe, y prennent les armes.",
+    "royaume-france": "En 1358, les Jacques se soulèvent en Île-de-France et en Beauvaisis."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Millénarisme », par Jacques Le Goff",
+     "url": "https://www.universalis.fr/encyclopedie/millenarisme/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « John Ball », par Roland Marx",
+     "url": "https://www.universalis.fr/encyclopedie/john-ball/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Guerre des Paysans », par Georges Livet",
+     "url": "https://www.universalis.fr/encyclopedie/guerre-des-paysans/"
+    },
+    {
+     "texte": "Samuel K. Cohn Jr., Lust for Liberty. The Politics of Social Revolt in Medieval Europe, 1200–1425, Harvard University Press, 2006 (en anglais) ; compte rendu de The Medieval Review",
+     "url": "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/16295"
+    }
+   ]
   }
  ],
  "personnes": [
@@ -6760,7 +7992,8 @@
    "pays": "Italie",
    "courants": [
     "realisme-politique",
-    "republicanisme-classique"
+    "republicanisme-classique",
+    "humanisme-civique"
    ],
    "resume": "Secrétaire de la République de Florence ; fonde la pensée politique moderne avec Le Prince et les Discours sur Tite-Live.",
    "moments": [
@@ -7016,6 +8249,9 @@
      "debut": 1570,
      "texte": "Précepteur du jeune roi Jacques VI"
     }
+   ],
+   "influences": [
+    "john-mair"
    ]
   },
   {
@@ -12583,7 +13819,9 @@
     "droits-civiques"
    ],
    "influences": [
-    "gandhi"
+    "gandhi",
+    "augustin",
+    "thomas-d-aquin"
    ],
    "resume": "Pasteur baptiste, chef de la lutte non violente pour les droits civiques ; prix Nobel de la paix 1964, assassiné en 1968.",
    "moments": [
@@ -19871,6 +21109,2784 @@
      "texte": "Abdique et se retire à Split"
     }
    ]
+  },
+  {
+   "id": "gregoire-le-grand",
+   "nom": "Grégoire le Grand",
+   "naissance": 540,
+   "naissanceApprox": true,
+   "mort": 604,
+   "pays": "Italie",
+   "courants": [
+    "augustinisme-politique"
+   ],
+   "influences": [
+    "augustin"
+   ],
+   "resume": "Pape venu d'une grande famille romaine ; pour lui, gouverner, c'est servir et conduire des âmes.",
+   "wiki": "Grégoire Ier",
+   "moments": [
+    {
+     "debut": 572,
+     "texte": "Préfet de Rome"
+    },
+    {
+     "debut": 575,
+     "approx": true,
+     "texte": "Fait de sa maison un monastère et s'y retire"
+    },
+    {
+     "debut": 590,
+     "texte": "Élu pape"
+    }
+   ]
+  },
+  {
+   "id": "isidore-de-seville",
+   "nom": "Isidore de Séville",
+   "naissance": 565,
+   "naissanceApprox": true,
+   "mort": 636,
+   "pays": "Espagne",
+   "courants": [
+    "augustinisme-politique"
+   ],
+   "influences": [
+    "augustin",
+    "gregoire-le-grand"
+   ],
+   "resume": "Évêque et encyclopédiste ; il transmet au Moyen Âge le savoir antique et l'idée que le roi doit mériter son nom.",
+   "moments": [
+    {
+     "debut": 601,
+     "texte": "Évêque de Séville"
+    },
+    {
+     "debut": 633,
+     "texte": "Préside le quatrième concile de Tolède"
+    }
+   ]
+  },
+  {
+   "id": "otton-de-freising",
+   "nom": "Otton de Freising",
+   "naissance": 1112,
+   "mort": 1158,
+   "pays": "Autriche",
+   "courants": [
+    "augustinisme-politique",
+    "idee-imperiale"
+   ],
+   "influences": [
+    "augustin"
+   ],
+   "resume": "Évêque et oncle de Frédéric Barberousse ; sa chronique relit toute l'histoire à la lumière des deux cités d'Augustin.",
+   "moments": [
+    {
+     "debut": 1132,
+     "texte": "Entre au monastère cistercien de Morimond"
+    },
+    {
+     "debut": 1147,
+     "texte": "Part pour la deuxième croisade",
+     "evenement": "croisades"
+    },
+    {
+     "debut": 1156,
+     "texte": "Arbitre la dispute du duché de Bavière"
+    }
+   ]
+  },
+  {
+   "id": "pepin-le-bref",
+   "nom": "Pépin le Bref",
+   "naissance": 714,
+   "naissanceApprox": true,
+   "mort": 768,
+   "pays": "France",
+   "courants": [
+    "royaute-sacree",
+    "empire-carolingien"
+   ],
+   "influences": [
+    "charles-martel"
+   ],
+   "resume": "Maire du palais devenu roi des Francs avec l'accord du pape ; le premier roi franc sacré.",
+   "moments": [
+    {
+     "debut": 741,
+     "texte": "Maire du palais avec son frère Carloman"
+    },
+    {
+     "debut": 751,
+     "texte": "Élu roi des Francs à Soissons",
+     "evenement": "sacre-pepin"
+    },
+    {
+     "debut": 754,
+     "texte": "Sacré de nouveau par le pape Étienne II, à Saint-Denis"
+    }
+   ]
+  },
+  {
+   "id": "hincmar",
+   "nom": "Hincmar de Reims",
+   "naissance": 806,
+   "mort": 882,
+   "pays": "France",
+   "courants": [
+    "royaute-sacree",
+    "miroirs-latins"
+   ],
+   "influences": [
+    "augustin",
+    "gregoire-le-grand"
+   ],
+   "resume": "Archevêque de Reims et conseiller de Charles le Chauve ; il fait du sacre un engagement du roi devant l'Église.",
+   "moments": [
+    {
+     "debut": 845,
+     "texte": "Archevêque de Reims"
+    },
+    {
+     "debut": 869,
+     "texte": "Sacre Charles le Chauve à Metz"
+    },
+    {
+     "debut": 882,
+     "texte": "Fuit une attaque des Normands et meurt à Épernay"
+    }
+   ]
+  },
+  {
+   "id": "suger",
+   "nom": "Suger",
+   "naissance": 1081,
+   "naissanceApprox": true,
+   "mort": 1151,
+   "pays": "France",
+   "courants": [
+    "royaute-sacree",
+    "royaume-france"
+   ],
+   "resume": "Abbé de Saint-Denis et conseiller de deux rois ; il fait de son abbaye le sanctuaire de la couronne.",
+   "moments": [
+    {
+     "debut": 1122,
+     "texte": "Abbé de Saint-Denis"
+    },
+    {
+     "debut": 1147,
+     "fin": 1149,
+     "texte": "Régent du royaume pendant la deuxième croisade",
+     "evenement": "croisades"
+    }
+   ]
+  },
+  {
+   "id": "abbon-de-fleury",
+   "nom": "Abbon de Fleury",
+   "naissance": 940,
+   "naissanceApprox": true,
+   "mort": 1004,
+   "pays": "France",
+   "courants": [
+    "royaute-sacree",
+    "feodalite"
+   ],
+   "resume": "Abbé de Fleury, sur la Loire ; il rappelle leurs devoirs aux premiers Capétiens et défend les moines contre les évêques.",
+   "moments": [
+    {
+     "debut": 985,
+     "texte": "Part enseigner en Angleterre, à l'abbaye de Ramsey"
+    },
+    {
+     "debut": 988,
+     "texte": "Abbé de Fleury"
+    },
+    {
+     "debut": 1004,
+     "texte": "Tué à La Réole"
+    }
+   ]
+  },
+  {
+   "id": "adalberon-de-laon",
+   "nom": "Adalbéron de Laon",
+   "naissance": 947,
+   "naissanceApprox": true,
+   "mort": 1030,
+   "mortApprox": true,
+   "pays": "France",
+   "courants": [
+    "feodalite"
+   ],
+   "resume": "Évêque de Laon ; dans un poème au roi Robert, il range la société en trois ordres.",
+   "moments": [
+    {
+     "debut": 977,
+     "texte": "Évêque de Laon"
+    },
+    {
+     "debut": 991,
+     "texte": "Livre à Hugues Capet le dernier prétendant carolingien"
+    }
+   ]
+  },
+  {
+   "id": "fulbert-de-chartres",
+   "nom": "Fulbert de Chartres",
+   "naissance": 960,
+   "naissanceApprox": true,
+   "mort": 1028,
+   "pays": "France",
+   "courants": [
+    "feodalite"
+   ],
+   "resume": "Évêque de Chartres ; sa lettre au duc d'Aquitaine reste la définition la plus célèbre du lien entre seigneur et vassal.",
+   "moments": [
+    {
+     "debut": 1006,
+     "texte": "Évêque de Chartres"
+    },
+    {
+     "debut": 1020,
+     "texte": "Sa cathédrale brûle"
+    }
+   ]
+  },
+  {
+   "id": "guillaume-le-marechal",
+   "nom": "Guillaume le Maréchal",
+   "naissance": 1147,
+   "naissanceApprox": true,
+   "mort": 1219,
+   "pays": "Angleterre",
+   "courants": [
+    "feodalite",
+    "constitutionnalisme-medieval"
+   ],
+   "resume": "Cadet sans terre devenu régent d'Angleterre ; son siècle voit en lui le parfait chevalier.",
+   "moments": [
+    {
+     "debut": 1167,
+     "texte": "Armé chevalier"
+    },
+    {
+     "debut": 1168,
+     "texte": "Défend Aliénor d'Aquitaine, attaquée près de Poitiers"
+    },
+    {
+     "debut": 1217,
+     "texte": "Régent du royaume, il bat le parti français à Lincoln"
+    }
+   ]
+  },
+  {
+   "id": "philippe-de-beaumanoir",
+   "nom": "Philippe de Beaumanoir",
+   "naissance": 1252,
+   "naissanceApprox": true,
+   "mort": 1296,
+   "pays": "France",
+   "courants": [
+    "feodalite",
+    "legistes-royaux"
+   ],
+   "resume": "Bailli du roi ; il met par écrit les coutumes du Beauvaisis, l'un des grands livres du droit féodal.",
+   "wiki": "Philippe de Beaumanoir (1250-1296)",
+   "moments": [
+    {
+     "debut": 1273,
+     "texte": "Bailli de Senlis"
+    },
+    {
+     "debut": 1280,
+     "texte": "Bailli de Clermont, en Beauvaisis"
+    },
+    {
+     "debut": 1292,
+     "texte": "Bailli de Tours"
+    }
+   ]
+  },
+  {
+   "id": "gregoire-vii",
+   "nom": "Grégoire VII",
+   "naissance": 1020,
+   "naissanceApprox": true,
+   "mort": 1085,
+   "pays": "Italie",
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "influences": [
+    "gregoire-le-grand"
+   ],
+   "resume": "Moine toscan devenu pape ; il veut arracher l'Église aux princes et se dit juge des rois.",
+   "moments": [
+    {
+     "debut": 1073,
+     "texte": "Élu pape, sous la pression du peuple romain"
+    },
+    {
+     "debut": 1075,
+     "texte": "Interdit de recevoir un évêché des mains d'un laïc",
+     "evenement": "querelle-investitures"
+    },
+    {
+     "debut": 1077,
+     "texte": "Pardonne à Henri IV à Canossa",
+     "evenement": "penitence-canossa"
+    },
+    {
+     "debut": 1085,
+     "texte": "Meurt en exil à Salerne"
+    }
+   ]
+  },
+  {
+   "id": "henri-iv-empereur",
+   "nom": "Henri IV (empereur)",
+   "naissance": 1050,
+   "mort": 1106,
+   "pays": "Allemagne",
+   "courants": [
+    "idee-imperiale",
+    "saint-empire"
+   ],
+   "resume": "Empereur que Grégoire VII excommunie ; il plie à Canossa, puis prend sa revanche.",
+   "wiki": "Henri IV (empereur du Saint-Empire)",
+   "moments": [
+    {
+     "debut": 1056,
+     "texte": "Roi à cinq ans, sous la régence de sa mère"
+    },
+    {
+     "debut": 1076,
+     "texte": "Réunit ses évêques à Worms contre le pape",
+     "evenement": "querelle-investitures"
+    },
+    {
+     "debut": 1077,
+     "texte": "Demande pardon à Canossa",
+     "evenement": "penitence-canossa"
+    },
+    {
+     "debut": 1084,
+     "texte": "Couronné empereur à Rome"
+    },
+    {
+     "debut": 1105,
+     "texte": "Forcé d'abdiquer par son fils"
+    }
+   ]
+  },
+  {
+   "id": "mathilde-de-toscane",
+   "nom": "Mathilde de Toscane",
+   "naissance": 1046,
+   "naissanceApprox": true,
+   "mort": 1115,
+   "pays": "Italie",
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "resume": "Comtesse qui tient l'Italie du Nord pour le pape ; c'est dans son château que l'empereur vient plier.",
+   "moments": [
+    {
+     "debut": 1069,
+     "texte": "Épouse Godefroid le Bossu"
+    },
+    {
+     "debut": 1077,
+     "texte": "Reçoit à Canossa le pape et Henri IV",
+     "evenement": "penitence-canossa"
+    },
+    {
+     "debut": 1102,
+     "texte": "Renouvelle le don de ses terres au Saint-Siège"
+    }
+   ]
+  },
+  {
+   "id": "manegold-de-lautenbach",
+   "nom": "Manegold de Lautenbach",
+   "naissance": 1030,
+   "naissanceApprox": true,
+   "mort": 1103,
+   "mortApprox": true,
+   "pays": "France",
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "resume": "Moine alsacien ; un roi qui trahit son peuple, dit-il, se renvoie comme un mauvais gardien de porcs.",
+   "moments": [
+    {
+     "debut": 1089,
+     "approx": true,
+     "texte": "Fonde le monastère de Marbach, en Alsace"
+    }
+   ]
+  },
+  {
+   "id": "bernard-de-clairvaux",
+   "nom": "Bernard de Clairvaux",
+   "naissance": 1090,
+   "mort": 1153,
+   "pays": "France",
+   "courants": [
+    "theocratie-pontificale",
+    "guerre-juste"
+   ],
+   "influences": [
+    "augustin"
+   ],
+   "resume": "Moine cistercien que rois et papes consultent ; il prêche la deuxième croisade et rappelle au pape que gouverner, c'est servir.",
+   "moments": [
+    {
+     "debut": 1112,
+     "texte": "Entre à l'abbaye de Cîteaux"
+    },
+    {
+     "debut": 1115,
+     "texte": "Fonde l'abbaye de Clairvaux"
+    },
+    {
+     "debut": 1146,
+     "texte": "Prêche la croisade à Vézelay",
+     "evenement": "croisades"
+    }
+   ]
+  },
+  {
+   "id": "thomas-becket",
+   "nom": "Thomas Becket",
+   "naissance": 1120,
+   "naissanceApprox": true,
+   "mort": 1170,
+   "pays": "Angleterre",
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "resume": "Chancelier puis archevêque de Cantorbéry ; il meurt pour avoir défendu contre Henri II les libertés de l'Église.",
+   "moments": [
+    {
+     "debut": 1155,
+     "texte": "Chancelier d'Angleterre"
+    },
+    {
+     "debut": 1162,
+     "texte": "Archevêque de Cantorbéry"
+    },
+    {
+     "debut": 1164,
+     "texte": "S'oppose au roi à Clarendon, puis s'exile en France"
+    },
+    {
+     "debut": 1170,
+     "texte": "Assassiné dans sa cathédrale",
+     "evenement": "meurtre-becket"
+    }
+   ]
+  },
+  {
+   "id": "innocent-iii",
+   "nom": "Innocent III",
+   "naissance": 1160,
+   "mort": 1216,
+   "pays": "Italie",
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "influences": [
+    "bernard-de-clairvaux"
+   ],
+   "resume": "Pape avant quarante ans ; il se dit vicaire du Christ et arbitre entre les rois.",
+   "moments": [
+    {
+     "debut": 1198,
+     "texte": "Élu pape"
+    },
+    {
+     "debut": 1208,
+     "texte": "Jette l'interdit sur l'Angleterre"
+    },
+    {
+     "debut": 1213,
+     "texte": "Jean sans Terre se soumet à lui"
+    },
+    {
+     "debut": 1215,
+     "texte": "Réunit le quatrième concile du Latran",
+     "evenement": "latran-iv"
+    }
+   ]
+  },
+  {
+   "id": "innocent-iv",
+   "nom": "Innocent IV",
+   "naissance": 1190,
+   "naissanceApprox": true,
+   "mort": 1254,
+   "pays": "Italie",
+   "courants": [
+    "theocratie-pontificale",
+    "droit-savant"
+   ],
+   "resume": "Grand juriste devenu pape ; il dépose l'empereur Frédéric II et se demande quels droits ont les infidèles.",
+   "moments": [
+    {
+     "debut": 1243,
+     "texte": "Élu pape à Anagni"
+    },
+    {
+     "debut": 1245,
+     "texte": "Dépose Frédéric II au concile de Lyon",
+     "evenement": "deposition-frederic-ii"
+    }
+   ]
+  },
+  {
+   "id": "boniface-viii",
+   "nom": "Boniface VIII",
+   "naissance": 1230,
+   "naissanceApprox": true,
+   "mort": 1303,
+   "pays": "Italie",
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "influences": [
+    "gilles-de-rome"
+   ],
+   "resume": "Pape des plus hautes prétentions : toute créature doit lui être soumise ; le roi de France le fait arrêter.",
+   "moments": [
+    {
+     "debut": 1294,
+     "texte": "Élu pape"
+    },
+    {
+     "debut": 1300,
+     "texte": "Proclame le premier jubilé"
+    },
+    {
+     "debut": 1303,
+     "texte": "Surpris à Anagni par les hommes de Philippe le Bel",
+     "evenement": "attentat-anagni"
+    }
+   ]
+  },
+  {
+   "id": "gilles-de-rome",
+   "nom": "Gilles de Rome",
+   "naissance": 1247,
+   "mort": 1316,
+   "pays": "Italie",
+   "courants": [
+    "miroirs-latins",
+    "theocratie-pontificale",
+    "aristotelisme-medieval"
+   ],
+   "influences": [
+    "thomas-d-aquin",
+    "aristote",
+    "augustin"
+   ],
+   "resume": "Élève de Thomas d'Aquin ; il écrit un art de gouverner pour le futur Philippe le Bel, puis une théorie de la toute-puissance du pape.",
+   "moments": [
+    {
+     "debut": 1269,
+     "texte": "Suit à Paris les leçons de Thomas d'Aquin"
+    },
+    {
+     "debut": 1285,
+     "texte": "Harangue Philippe le Bel, son élève, entré roi dans Paris"
+    },
+    {
+     "debut": 1292,
+     "texte": "Général de l'ordre des Augustins"
+    },
+    {
+     "debut": 1295,
+     "texte": "Archevêque de Bourges"
+    }
+   ]
+  },
+  {
+   "id": "jacques-de-viterbe",
+   "nom": "Jacques de Viterbe",
+   "naissance": 1255,
+   "naissanceApprox": true,
+   "mort": 1307,
+   "mortApprox": true,
+   "pays": "Italie",
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "influences": [
+    "gilles-de-rome"
+   ],
+   "resume": "Théologien de l'ordre des Augustins ; il décrit l'Église comme le plus parfait des royaumes.",
+   "moments": [
+    {
+     "debut": 1293,
+     "texte": "Docteur en théologie à Paris"
+    },
+    {
+     "debut": 1300,
+     "texte": "Enseigne à Naples"
+    },
+    {
+     "debut": 1302,
+     "texte": "Archevêque de Bénévent, puis de Naples"
+    }
+   ]
+  },
+  {
+   "id": "jean-xxii",
+   "nom": "Jean XXII",
+   "naissance": 1244,
+   "naissanceApprox": true,
+   "mort": 1334,
+   "pays": "France",
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "resume": "Pape d'Avignon ; il excommunie Louis de Bavière et condamne les franciscains qui veulent une Église sans biens.",
+   "moments": [
+    {
+     "debut": 1316,
+     "texte": "Élu pape",
+     "evenement": "papaute-avignon"
+    },
+    {
+     "debut": 1324,
+     "texte": "Excommunie Louis de Bavière"
+    },
+    {
+     "debut": 1327,
+     "texte": "Condamne Marsile de Padoue"
+    }
+   ]
+  },
+  {
+   "id": "otton-iii",
+   "nom": "Otton III",
+   "naissance": 980,
+   "mort": 1002,
+   "pays": "Allemagne",
+   "courants": [
+    "idee-imperiale",
+    "saint-empire"
+   ],
+   "influences": [
+    "otton-ier"
+   ],
+   "resume": "Empereur à quinze ans ; il s'installe à Rome et veut y faire revivre l'empire des Césars.",
+   "wiki": "Otton III (empereur du Saint-Empire)",
+   "moments": [
+    {
+     "debut": 996,
+     "texte": "Couronné empereur à Rome"
+    },
+    {
+     "debut": 999,
+     "texte": "Fait élire pape son maître, Gerbert d'Aurillac"
+    }
+   ]
+  },
+  {
+   "id": "frederic-ii-hohenstaufen",
+   "nom": "Frédéric II de Hohenstaufen",
+   "naissance": 1194,
+   "mort": 1250,
+   "pays": "Italie",
+   "courants": [
+    "idee-imperiale",
+    "saint-empire"
+   ],
+   "influences": [
+    "frederic-barberousse"
+   ],
+   "resume": "Empereur et roi de Sicile, savant et redouté ; excommunié, déposé, il tient tête aux papes jusqu'à sa mort.",
+   "wiki": "Frédéric II (empereur du Saint-Empire)",
+   "moments": [
+    {
+     "debut": 1220,
+     "texte": "Couronné empereur à Rome"
+    },
+    {
+     "debut": 1224,
+     "texte": "Fonde l'université de Naples"
+    },
+    {
+     "debut": 1229,
+     "texte": "Se couronne roi de Jérusalem"
+    },
+    {
+     "debut": 1245,
+     "texte": "Déposé par le pape au concile de Lyon",
+     "evenement": "deposition-frederic-ii"
+    }
+   ]
+  },
+  {
+   "id": "pierre-de-la-vigne",
+   "nom": "Pierre de la Vigne",
+   "naissance": 1190,
+   "naissanceApprox": true,
+   "mort": 1249,
+   "pays": "Italie",
+   "courants": [
+    "idee-imperiale",
+    "droit-savant"
+   ],
+   "resume": "Juriste et chancelier de Frédéric II ; il écrit les lettres de l'empereur contre les papes. Dante le croise en enfer.",
+   "moments": [
+    {
+     "debut": 1246,
+     "texte": "Premier notaire de la cour impériale"
+    },
+    {
+     "debut": 1249,
+     "texte": "Accusé de trahison"
+    }
+   ]
+  },
+  {
+   "id": "henri-vii",
+   "nom": "Henri VII de Luxembourg",
+   "naissance": 1278,
+   "naissanceApprox": true,
+   "mort": 1313,
+   "pays": "Luxembourg",
+   "courants": [
+    "idee-imperiale",
+    "saint-empire"
+   ],
+   "resume": "Empereur que Dante attendait pour pacifier l'Italie ; il meurt avant d'y parvenir.",
+   "moments": [
+    {
+     "debut": 1308,
+     "texte": "Élu roi des Romains"
+    },
+    {
+     "debut": 1311,
+     "texte": "Prend Crémone, puis Brescia"
+    },
+    {
+     "debut": 1312,
+     "texte": "Couronné empereur à Rome"
+    }
+   ]
+  },
+  {
+   "id": "louis-iv-baviere",
+   "nom": "Louis IV de Bavière",
+   "naissance": 1282,
+   "naissanceApprox": true,
+   "mort": 1347,
+   "pays": "Allemagne",
+   "courants": [
+    "idee-imperiale",
+    "saint-empire"
+   ],
+   "influences": [
+    "marsile-de-padoue"
+   ],
+   "resume": "Empereur excommunié ; Marsile de Padoue et Guillaume d'Ockham trouvent refuge auprès de lui.",
+   "wiki": "Louis IV (empereur du Saint-Empire)",
+   "moments": [
+    {
+     "debut": 1314,
+     "texte": "Élu roi par une partie des princes"
+    },
+    {
+     "debut": 1322,
+     "texte": "Bat son rival à Mühldorf"
+    },
+    {
+     "debut": 1324,
+     "texte": "Excommunié par Jean XXII"
+    },
+    {
+     "debut": 1328,
+     "texte": "Couronné empereur à Rome"
+    }
+   ]
+  },
+  {
+   "id": "charles-iv-empereur",
+   "nom": "Charles IV (empereur)",
+   "naissance": 1316,
+   "mort": 1378,
+   "pays": "Tchéquie",
+   "courants": [
+    "idee-imperiale",
+    "saint-empire"
+   ],
+   "resume": "Empereur élevé à la cour de France ; il embellit Prague et règle par la Bulle d'or l'élection de ses successeurs.",
+   "wiki": "Charles IV (empereur du Saint-Empire)",
+   "moments": [
+    {
+     "debut": 1348,
+     "texte": "Fonde l'université de Prague"
+    },
+    {
+     "debut": 1355,
+     "texte": "Couronné empereur à Rome"
+    },
+    {
+     "debut": 1356,
+     "texte": "Promulgue la Bulle d'or",
+     "evenement": "bulle-d-or"
+    }
+   ]
+  },
+  {
+   "id": "marsile-de-padoue",
+   "nom": "Marsile de Padoue",
+   "naissance": 1275,
+   "naissanceApprox": true,
+   "mort": 1342,
+   "mortApprox": true,
+   "pays": "Italie",
+   "courants": [
+    "idee-imperiale",
+    "aristotelisme-medieval"
+   ],
+   "influences": [
+    "aristote"
+   ],
+   "resume": "Médecin et recteur à Paris ; la loi, dit-il, vient du peuple, et le clergé ne peut contraindre personne.",
+   "moments": [
+    {
+     "debut": 1312,
+     "texte": "Recteur de l'université de Paris"
+    },
+    {
+     "debut": 1326,
+     "texte": "Se met au service de Louis de Bavière"
+    },
+    {
+     "debut": 1328,
+     "texte": "Entre à Rome avec l'empereur"
+    }
+   ]
+  },
+  {
+   "id": "jean-de-jandun",
+   "nom": "Jean de Jandun",
+   "naissance": 1280,
+   "naissanceApprox": true,
+   "mort": 1328,
+   "pays": "France",
+   "courants": [
+    "idee-imperiale",
+    "averroisme-latin"
+   ],
+   "influences": [
+    "aristote",
+    "averroes"
+   ],
+   "resume": "Maître parisien et grand lecteur d'Averroès ; il partage la fuite et l'excommunication de Marsile de Padoue.",
+   "moments": [
+    {
+     "debut": 1310,
+     "texte": "Maître ès arts à Paris"
+    },
+    {
+     "debut": 1326,
+     "texte": "Quitte Paris avec Marsile de Padoue"
+    }
+   ]
+  },
+  {
+   "id": "urbain-ii",
+   "nom": "Urbain II",
+   "naissance": 1035,
+   "naissanceApprox": true,
+   "mort": 1099,
+   "pays": "France",
+   "courants": [
+    "guerre-juste",
+    "theocratie-pontificale"
+   ],
+   "influences": [
+    "gregoire-vii"
+   ],
+   "resume": "Moine de Cluny devenu pape ; à Clermont, il appelle les chevaliers à délivrer Jérusalem.",
+   "moments": [
+    {
+     "debut": 1067,
+     "texte": "Moine à l'abbaye de Cluny"
+    },
+    {
+     "debut": 1088,
+     "texte": "Élu pape"
+    },
+    {
+     "debut": 1095,
+     "texte": "Prêche la croisade à Clermont",
+     "evenement": "appel-clermont"
+    }
+   ]
+  },
+  {
+   "id": "raymond-de-penafort",
+   "nom": "Raymond de Peñafort",
+   "naissance": 1175,
+   "naissanceApprox": true,
+   "mort": 1275,
+   "pays": "Espagne",
+   "courants": [
+    "droit-savant",
+    "guerre-juste"
+   ],
+   "resume": "Dominicain catalan ; il met en ordre le droit de l'Église et fixe les règles de la guerre juste.",
+   "moments": [
+    {
+     "debut": 1210,
+     "texte": "Part enseigner à Bologne"
+    },
+    {
+     "debut": 1230,
+     "texte": "Appelé à Rome par le pape Grégoire IX"
+    },
+    {
+     "debut": 1238,
+     "texte": "Maître général des dominicains"
+    }
+   ]
+  },
+  {
+   "id": "honore-bovet",
+   "nom": "Honorat Bovet",
+   "naissance": 1350,
+   "naissanceApprox": true,
+   "mort": 1410,
+   "mortApprox": true,
+   "pays": "France",
+   "courants": [
+    "guerre-juste",
+    "miroirs-latins"
+   ],
+   "resume": "Prieur provençal, conseiller de Charles VI ; son Arbre des batailles veut mettre paysans et voyageurs à l'abri de la guerre.",
+   "moments": [
+    {
+     "debut": 1371,
+     "texte": "Prieur de Selonnet, dans les Alpes"
+    },
+    {
+     "debut": 1386,
+     "texte": "Docteur en droit canon à Avignon"
+    },
+    {
+     "debut": 1400,
+     "texte": "Ambassadeur du roi auprès de Wenceslas"
+    }
+   ]
+  },
+  {
+   "id": "pawel-wlodkowic",
+   "nom": "Paweł Włodkowic",
+   "naissance": 1370,
+   "naissanceApprox": true,
+   "mort": 1435,
+   "pays": "Pologne",
+   "courants": [
+    "guerre-juste",
+    "conciliarisme"
+   ],
+   "influences": [
+    "innocent-iv"
+   ],
+   "resume": "Juriste de Cracovie ; à Constance, il défend les droits des païens contre les chevaliers Teutoniques.",
+   "moments": [
+    {
+     "debut": 1414,
+     "texte": "Recteur de l'Académie de Cracovie"
+    },
+    {
+     "debut": 1415,
+     "fin": 1418,
+     "texte": "Plaide pour la Pologne au concile de Constance",
+     "evenement": "concile-constance"
+    }
+   ]
+  },
+  {
+   "id": "irnerius",
+   "nom": "Irnerius",
+   "naissance": 1050,
+   "naissanceApprox": true,
+   "mort": 1130,
+   "mortApprox": true,
+   "pays": "Italie",
+   "courants": [
+    "droit-savant"
+   ],
+   "influences": [
+    "justinien-ier"
+   ],
+   "resume": "Maître de Bologne ; il explique le Digeste retrouvé et fait renaître l'étude du droit romain.",
+   "moments": [
+    {
+     "debut": 1085,
+     "approx": true,
+     "texte": "Fonde à Bologne une école de droit romain"
+    },
+    {
+     "debut": 1118,
+     "texte": "Défend l'antipape Grégoire VIII, choisi par l'empereur"
+    }
+   ]
+  },
+  {
+   "id": "huguccio",
+   "nom": "Huguccio de Pise",
+   "naissance": 1140,
+   "naissanceApprox": true,
+   "mort": 1210,
+   "pays": "Italie",
+   "courants": [
+    "droit-savant"
+   ],
+   "resume": "Canoniste de Bologne ; il se demande que faire d'un pape hérétique, question que reprendront les conciles.",
+   "moments": [
+    {
+     "debut": 1178,
+     "texte": "Enseigne le droit canonique"
+    },
+    {
+     "debut": 1190,
+     "texte": "Évêque de Ferrare"
+    }
+   ]
+  },
+  {
+   "id": "cino-da-pistoia",
+   "nom": "Cino da Pistoia",
+   "naissance": 1270,
+   "mort": 1336,
+   "mortApprox": true,
+   "pays": "Italie",
+   "courants": [
+    "droit-savant",
+    "trecento"
+   ],
+   "resume": "Juriste et poète, ami de Dante et maître de Bartole.",
+   "moments": [
+    {
+     "debut": 1302,
+     "texte": "Contraint de quitter Pistoia"
+    },
+    {
+     "debut": 1314,
+     "texte": "Achève son commentaire du Code de Justinien"
+    },
+    {
+     "debut": 1334,
+     "texte": "Professeur à Florence"
+    }
+   ]
+  },
+  {
+   "id": "bartole",
+   "nom": "Bartole",
+   "naissance": 1313,
+   "naissanceApprox": true,
+   "mort": 1357,
+   "pays": "Italie",
+   "courants": [
+    "droit-savant",
+    "communes-italiennes"
+   ],
+   "influences": [
+    "cino-da-pistoia",
+    "justinien-ier"
+   ],
+   "resume": "Le plus célèbre juriste du Moyen Âge ; une cité qui n'a pas de supérieur est, dit-il, à elle-même son prince.",
+   "moments": [
+    {
+     "debut": 1334,
+     "texte": "Docteur en droit à Bologne"
+    },
+    {
+     "debut": 1339,
+     "texte": "Enseigne à Pise"
+    },
+    {
+     "debut": 1343,
+     "approx": true,
+     "texte": "Professeur à Pérouse, jusqu'à sa mort"
+    }
+   ]
+  },
+  {
+   "id": "balde",
+   "nom": "Balde",
+   "naissance": 1327,
+   "mort": 1400,
+   "pays": "Italie",
+   "courants": [
+    "droit-savant"
+   ],
+   "influences": [
+    "bartole"
+   ],
+   "resume": "Élève et rival de Bartole ; il distingue le roi, qui meurt, et la dignité royale, qui demeure.",
+   "wiki": "Balde de Ubaldis",
+   "moments": [
+    {
+     "debut": 1348,
+     "texte": "Professeur de droit à Pérouse"
+    },
+    {
+     "debut": 1376,
+     "fin": 1379,
+     "texte": "Professeur à Padoue"
+    },
+    {
+     "debut": 1390,
+     "texte": "S'installe à Pavie, à l'invitation du seigneur de Milan"
+    }
+   ]
+  },
+  {
+   "id": "arnaud-de-brescia",
+   "nom": "Arnaud de Brescia",
+   "naissance": 1100,
+   "naissanceApprox": true,
+   "mort": 1155,
+   "pays": "Italie",
+   "courants": [
+    "communes-italiennes"
+   ],
+   "influences": [
+    "pierre-abelard"
+   ],
+   "resume": "Prédicateur qui veut une Église pauvre ; à Rome, il prend la tête de la commune dressée contre les papes.",
+   "moments": [
+    {
+     "debut": 1137,
+     "texte": "Se joint à la révolte de Brescia contre l'évêque"
+    },
+    {
+     "debut": 1140,
+     "texte": "Condamné au concile de Sens, avec Abélard"
+    },
+    {
+     "debut": 1155,
+     "texte": "Livré au pape et mis à mort"
+    }
+   ]
+  },
+  {
+   "id": "brunetto-latini",
+   "nom": "Brunetto Latini",
+   "naissance": 1220,
+   "naissanceApprox": true,
+   "mort": 1294,
+   "pays": "Italie",
+   "courants": [
+    "communes-italiennes"
+   ],
+   "influences": [
+    "ciceron",
+    "aristote"
+   ],
+   "resume": "Notaire et chancelier de Florence, maître de Dante ; il enseigne aux citoyens l'art de parler et de gouverner, d'après Cicéron.",
+   "moments": [
+    {
+     "debut": 1254,
+     "texte": "Notaire de la commune de Florence"
+    },
+    {
+     "debut": 1260,
+     "texte": "Exilé en France après la défaite de Montaperti"
+    },
+    {
+     "debut": 1266,
+     "texte": "Le retour des guelfes lui rouvre Florence"
+    },
+    {
+     "debut": 1272,
+     "texte": "Chancelier de Florence"
+    }
+   ]
+  },
+  {
+   "id": "giano-della-bella",
+   "nom": "Giano della Bella",
+   "naissance": 1240,
+   "naissanceApprox": true,
+   "mort": 1305,
+   "pays": "Italie",
+   "courants": [
+    "communes-italiennes"
+   ],
+   "resume": "Noble florentin passé au parti du peuple ; ses Ordonnances de justice écartent les grandes familles du pouvoir.",
+   "moments": [
+    {
+     "debut": 1293,
+     "texte": "Fait voter les Ordonnances de justice"
+    },
+    {
+     "debut": 1295,
+     "texte": "Contraint à l'exil, en France"
+    }
+   ]
+  },
+  {
+   "id": "dino-compagni",
+   "nom": "Dino Compagni",
+   "naissance": 1255,
+   "naissanceApprox": true,
+   "mort": 1324,
+   "pays": "Italie",
+   "courants": [
+    "communes-italiennes"
+   ],
+   "resume": "Marchand et magistrat de Florence ; sa chronique raconte, en témoin, la lutte des Blancs et des Noirs.",
+   "moments": [
+    {
+     "debut": 1282,
+     "fin": 1295,
+     "texte": "Parmi les chefs du métier de la soie"
+    },
+    {
+     "debut": 1293,
+     "texte": "Gonfalonier de justice, aux côtés de Giano della Bella"
+    },
+    {
+     "debut": 1300,
+     "texte": "Soutient le parti des Blancs"
+    },
+    {
+     "debut": 1301,
+     "texte": "Prieur de Florence quand les Noirs s'emparent de la ville"
+    }
+   ]
+  },
+  {
+   "id": "ambrogio-lorenzetti",
+   "nom": "Ambrogio Lorenzetti",
+   "naissance": 1290,
+   "naissanceApprox": true,
+   "mort": 1348,
+   "pays": "Italie",
+   "courants": [
+    "communes-italiennes",
+    "peinture-gothique"
+   ],
+   "resume": "Peintre siennois ; ses fresques rappellent chaque jour aux magistrats ce que produit un bon ou un mauvais gouvernement.",
+   "moments": [
+    {
+     "debut": 1319,
+     "texte": "Date sa première œuvre connue"
+    },
+    {
+     "debut": 1328,
+     "texte": "Inscrit à Florence au métier dont dépendent les peintres"
+    },
+    {
+     "debut": 1348,
+     "texte": "Meurt de la peste, à Sienne",
+     "evenement": "peste-noire"
+    }
+   ]
+  },
+  {
+   "id": "jacob-van-artevelde",
+   "nom": "Jacob van Artevelde",
+   "naissance": 1290,
+   "naissanceApprox": true,
+   "mort": 1345,
+   "pays": "Belgique",
+   "courants": [
+    "communes-italiennes"
+   ],
+   "resume": "Riche drapier de Gand ; il prend la tête de la ville et unit les cités flamandes.",
+   "moments": [
+    {
+     "debut": 1338,
+     "texte": "Dirige la ville de Gand"
+    },
+    {
+     "debut": 1340,
+     "texte": "Fait proclamer Édouard III roi de France à Gand"
+    },
+    {
+     "debut": 1345,
+     "texte": "Tué à Gand"
+    }
+   ]
+  },
+  {
+   "id": "etienne-marcel",
+   "nom": "Étienne Marcel",
+   "naissance": 1310,
+   "naissanceApprox": true,
+   "mort": 1358,
+   "pays": "France",
+   "courants": [
+    "constitutionnalisme-medieval",
+    "communes-italiennes"
+   ],
+   "resume": "Prévôt des marchands de Paris ; il veut une monarchie contrôlée par les états généraux.",
+   "moments": [
+    {
+     "debut": 1354,
+     "texte": "Prévôt des marchands de Paris"
+    },
+    {
+     "debut": 1357,
+     "texte": "Impose au dauphin une grande ordonnance de réforme",
+     "evenement": "etats-generaux-1356"
+    },
+    {
+     "debut": 1358,
+     "texte": "Soulève Paris contre le dauphin ; il est tué"
+    }
+   ]
+  },
+  {
+   "id": "cola-di-rienzo",
+   "nom": "Cola di Rienzo",
+   "naissance": 1313,
+   "naissanceApprox": true,
+   "mort": 1354,
+   "pays": "Italie",
+   "courants": [
+    "communes-italiennes"
+   ],
+   "influences": [
+    "tite-live"
+   ],
+   "resume": "Notaire romain ; nourri de Tite-Live, il se fait élire tribun et veut rendre à Rome sa République.",
+   "moments": [
+    {
+     "debut": 1343,
+     "texte": "Envoyé par le peuple de Rome auprès du pape, à Avignon"
+    },
+    {
+     "debut": 1347,
+     "texte": "Élu tribun, chassé en décembre",
+     "evenement": "cola-tribun"
+    },
+    {
+     "debut": 1350,
+     "texte": "Cherche à Prague l'appui de Charles IV"
+    },
+    {
+     "debut": 1354,
+     "texte": "Rentré à Rome, il y est tué"
+    }
+   ]
+  },
+  {
+   "id": "alcuin",
+   "nom": "Alcuin",
+   "naissance": 735,
+   "naissanceApprox": true,
+   "mort": 804,
+   "pays": "Angleterre",
+   "courants": [
+    "miroirs-latins",
+    "empire-carolingien"
+   ],
+   "influences": [
+    "augustin"
+   ],
+   "resume": "Savant d'York que Charlemagne place à la tête de l'école du palais ; ses lettres conseillent le roi.",
+   "moments": [
+    {
+     "debut": 778,
+     "texte": "Maître de l'école d'York"
+    },
+    {
+     "debut": 781,
+     "texte": "Voyage à Rome"
+    },
+    {
+     "debut": 790,
+     "texte": "Envoyé par Charlemagne auprès du roi Offa"
+    }
+   ]
+  },
+  {
+   "id": "jonas-d-orleans",
+   "nom": "Jonas d'Orléans",
+   "naissance": 760,
+   "naissanceApprox": true,
+   "mort": 843,
+   "mortApprox": true,
+   "pays": "France",
+   "courants": [
+    "miroirs-latins",
+    "augustinisme-politique"
+   ],
+   "influences": [
+    "augustin",
+    "isidore-de-seville"
+   ],
+   "resume": "Évêque d'Orléans ; il écrit pour un petit-fils de Charlemagne un traité du métier de roi.",
+   "moments": [
+    {
+     "debut": 818,
+     "texte": "Évêque d'Orléans, à la place de Théodulf, emprisonné"
+    }
+   ]
+  },
+  {
+   "id": "jean-de-salisbury",
+   "nom": "Jean de Salisbury",
+   "naissance": 1115,
+   "naissanceApprox": true,
+   "mort": 1180,
+   "pays": "Angleterre",
+   "courants": [
+    "miroirs-latins"
+   ],
+   "influences": [
+    "pierre-abelard",
+    "ciceron"
+   ],
+   "resume": "Élève d'Abélard et ami de Thomas Becket ; il compare le royaume à un corps dont le prince est la tête.",
+   "moments": [
+    {
+     "debut": 1136,
+     "texte": "Suit à Paris les leçons d'Abélard"
+    },
+    {
+     "debut": 1164,
+     "texte": "Partage l'exil de Becket, à Reims"
+    },
+    {
+     "debut": 1176,
+     "texte": "Évêque de Chartres"
+    }
+   ]
+  },
+  {
+   "id": "alphonse-x",
+   "nom": "Alphonse X le Sage",
+   "naissance": 1221,
+   "mort": 1284,
+   "pays": "Espagne",
+   "courants": [
+    "miroirs-latins",
+    "droit-savant"
+   ],
+   "resume": "Roi de Castille, juriste, poète et savant ; ses Siete Partidas disent en castillan les devoirs du roi.",
+   "wiki": "Alphonse X",
+   "moments": [
+    {
+     "debut": 1252,
+     "texte": "Roi de Castille"
+    },
+    {
+     "debut": 1257,
+     "texte": "Élu roi des Romains, il ne règnera jamais sur l'Empire"
+    }
+   ]
+  },
+  {
+   "id": "juan-manuel",
+   "nom": "Don Juan Manuel",
+   "naissance": 1282,
+   "mort": 1348,
+   "pays": "Espagne",
+   "courants": [
+    "miroirs-latins",
+    "litterature-medievale"
+   ],
+   "influences": [
+    "alphonse-x"
+   ],
+   "resume": "Prince castillan, neveu d'Alphonse X ; ses contes du Comte Lucanor enseignent la prudence aux puissants.",
+   "moments": [
+    {
+     "debut": 1319,
+     "fin": 1325,
+     "texte": "Régent de Castille"
+    },
+    {
+     "debut": 1325,
+     "texte": "Écarté par le roi, se retire à Peñafiel"
+    }
+   ]
+  },
+  {
+   "id": "philippe-de-mezieres",
+   "nom": "Philippe de Mézières",
+   "naissance": 1327,
+   "naissanceApprox": true,
+   "mort": 1405,
+   "pays": "France",
+   "courants": [
+    "miroirs-latins"
+   ],
+   "resume": "Chancelier de Chypre, puis conseiller de Charles V ; son Songe du vieil pèlerin guide le jeune Charles VI.",
+   "moments": [
+    {
+     "debut": 1346,
+     "texte": "Armé chevalier après la bataille de Smyrne"
+    },
+    {
+     "debut": 1360,
+     "approx": true,
+     "texte": "Chancelier de Chypre"
+    },
+    {
+     "debut": 1373,
+     "texte": "S'installe à Paris, auprès de Charles V"
+    }
+   ]
+  },
+  {
+   "id": "etienne-langton",
+   "nom": "Étienne Langton",
+   "naissance": 1150,
+   "naissanceApprox": true,
+   "mort": 1228,
+   "pays": "Angleterre",
+   "courants": [
+    "constitutionnalisme-medieval"
+   ],
+   "resume": "Maître en théologie à Paris, puis archevêque de Cantorbéry ; il sert d'intermédiaire entre Jean sans Terre et ses barons.",
+   "moments": [
+    {
+     "debut": 1213,
+     "texte": "Rentre en Angleterre après la soumission du roi"
+    },
+    {
+     "debut": 1215,
+     "texte": "Prend part aux accords de Runnymede",
+     "evenement": "grande-charte"
+    }
+   ]
+  },
+  {
+   "id": "jean-sans-terre",
+   "nom": "Jean sans Terre",
+   "naissance": 1166,
+   "naissanceApprox": true,
+   "mort": 1216,
+   "pays": "Angleterre",
+   "courants": [
+    "constitutionnalisme-medieval",
+    "royaume-angleterre"
+   ],
+   "resume": "Roi d'Angleterre vaincu et à court d'argent ; ses barons lui imposent la Grande Charte.",
+   "moments": [
+    {
+     "debut": 1199,
+     "texte": "Roi d'Angleterre"
+    },
+    {
+     "debut": 1204,
+     "texte": "Perd la Normandie"
+    },
+    {
+     "debut": 1214,
+     "texte": "Ses alliés sont battus à Bouvines",
+     "evenement": "bataille-bouvines"
+    },
+    {
+     "debut": 1215,
+     "texte": "Accepte la Grande Charte",
+     "evenement": "grande-charte"
+    }
+   ]
+  },
+  {
+   "id": "alphonse-ix",
+   "nom": "Alphonse IX de León",
+   "naissance": 1171,
+   "mort": 1230,
+   "pays": "Espagne",
+   "courants": [
+    "constitutionnalisme-medieval"
+   ],
+   "resume": "Roi de León à seize ans ; il appelle à ses côtés des élus des villes.",
+   "wiki": "Alphonse IX",
+   "moments": [
+    {
+     "debut": 1188,
+     "texte": "Roi de León, il réunit les cortès",
+     "evenement": "cortes-leon"
+    },
+    {
+     "debut": 1204,
+     "texte": "Doit se séparer de Bérengère de Castille, sa parente"
+    }
+   ]
+  },
+  {
+   "id": "andre-ii-hongrie",
+   "nom": "André II de Hongrie",
+   "naissance": 1177,
+   "naissanceApprox": true,
+   "mort": 1235,
+   "pays": "Hongrie",
+   "courants": [
+    "constitutionnalisme-medieval"
+   ],
+   "resume": "Roi de Hongrie à qui ses nobles arrachent une charte, sept ans après la Grande Charte.",
+   "moments": [
+    {
+     "debut": 1205,
+     "texte": "Roi de Hongrie"
+    },
+    {
+     "debut": 1222,
+     "texte": "Accorde la Bulle d'or à la noblesse",
+     "evenement": "bulle-or-hongroise"
+    }
+   ]
+  },
+  {
+   "id": "henry-de-bracton",
+   "nom": "Henry de Bracton",
+   "naissance": 1210,
+   "naissanceApprox": true,
+   "mort": 1268,
+   "mortApprox": true,
+   "pays": "Angleterre",
+   "courants": [
+    "constitutionnalisme-medieval",
+    "droit-savant"
+   ],
+   "resume": "Juge du roi ; dans le grand traité des lois anglaises qui porte son nom, le roi est sous Dieu et sous la loi.",
+   "moments": [
+    {
+     "debut": 1248,
+     "texte": "Juge dans l'ouest de l'Angleterre"
+    },
+    {
+     "debut": 1264,
+     "texte": "Chancelier de la cathédrale d'Exeter"
+    }
+   ]
+  },
+  {
+   "id": "simon-de-montfort",
+   "nom": "Simon de Montfort",
+   "naissance": 1208,
+   "naissanceApprox": true,
+   "mort": 1265,
+   "pays": "Angleterre",
+   "courants": [
+    "constitutionnalisme-medieval"
+   ],
+   "resume": "Comte de Leicester et beau-frère d'Henri III ; il prend la tête des barons et appelle des élus des villes au parlement.",
+   "wiki": "Simon V de Montfort",
+   "moments": [
+    {
+     "debut": 1238,
+     "texte": "Épouse Aliénor, sœur du roi"
+    },
+    {
+     "debut": 1258,
+     "texte": "Prend part aux Provisions d'Oxford",
+     "evenement": "provisions-oxford"
+    },
+    {
+     "debut": 1264,
+     "texte": "Capture le roi à la bataille de Lewes"
+    },
+    {
+     "debut": 1265,
+     "texte": "Tué à Evesham",
+     "evenement": "parlement-montfort"
+    }
+   ]
+  },
+  {
+   "id": "edouard-ier",
+   "nom": "Édouard Ier",
+   "naissance": 1239,
+   "mort": 1307,
+   "pays": "Angleterre",
+   "courants": [
+    "constitutionnalisme-medieval",
+    "royaume-angleterre"
+   ],
+   "resume": "Roi d'Angleterre, législateur et conquérant ; sous lui, le parlement devient une habitude.",
+   "wiki": "Édouard Ier (roi d'Angleterre)",
+   "moments": [
+    {
+     "debut": 1274,
+     "texte": "Couronné à Westminster"
+    },
+    {
+     "debut": 1290,
+     "texte": "Chasse les Juifs du royaume"
+    },
+    {
+     "debut": 1295,
+     "texte": "Réunit le « parlement modèle »",
+     "evenement": "parlement-modele"
+    }
+   ]
+  },
+  {
+   "id": "francesc-eiximenis",
+   "nom": "Francesc Eiximenis",
+   "naissance": 1330,
+   "naissanceApprox": true,
+   "mort": 1409,
+   "pays": "Espagne",
+   "courants": [
+    "constitutionnalisme-medieval",
+    "miroirs-latins"
+   ],
+   "resume": "Franciscain catalan ; il écrit pour les magistrats de Valence un traité du gouvernement de la cité.",
+   "moments": [
+    {
+     "debut": 1379,
+     "texte": "Commence Le Chrétien, une vaste encyclopédie"
+    },
+    {
+     "debut": 1381,
+     "texte": "S'installe à Valence"
+    }
+   ]
+  },
+  {
+   "id": "john-fortescue",
+   "nom": "John Fortescue",
+   "naissance": 1394,
+   "naissanceApprox": true,
+   "mort": 1479,
+   "mortApprox": true,
+   "pays": "Angleterre",
+   "courants": [
+    "constitutionnalisme-medieval"
+   ],
+   "resume": "Premier juge du royaume, exilé avec les Lancastre ; en Angleterre, dit-il, le roi ne change pas la loi sans son peuple.",
+   "wiki": "John Fortescue (juge)",
+   "moments": [
+    {
+     "debut": 1442,
+     "texte": "Président de la cour du Banc du roi"
+    },
+    {
+     "debut": 1463,
+     "texte": "Suit en exil la reine Marguerite d'Anjou"
+    },
+    {
+     "debut": 1471,
+     "texte": "Pris à Tewkesbury, il se rallie à Édouard IV"
+    }
+   ]
+  },
+  {
+   "id": "philippe-pot",
+   "nom": "Philippe Pot",
+   "naissance": 1428,
+   "mort": 1493,
+   "pays": "France",
+   "courants": [
+    "constitutionnalisme-medieval"
+   ],
+   "resume": "Grand seigneur bourguignon passé au roi ; il soutient que le peuple a fait les rois.",
+   "moments": [
+    {
+     "debut": 1461,
+     "texte": "Chevalier de la Toison d'or"
+    },
+    {
+     "debut": 1464,
+     "texte": "Grand chambellan du duc de Bourgogne"
+    },
+    {
+     "debut": 1484,
+     "texte": "Parle aux états généraux de Tours",
+     "evenement": "etats-generaux-1484"
+    }
+   ]
+  },
+  {
+   "id": "guillaume-de-moerbeke",
+   "nom": "Guillaume de Moerbeke",
+   "naissance": 1215,
+   "naissanceApprox": true,
+   "mort": 1286,
+   "pays": "Belgique",
+   "courants": [
+    "aristotelisme-medieval"
+   ],
+   "influences": [
+    "aristote"
+   ],
+   "resume": "Dominicain flamand ; il traduit du grec une grande part d'Aristote, dont La Politique.",
+   "moments": [
+    {
+     "debut": 1260,
+     "approx": true,
+     "texte": "Traduit La Politique d'Aristote"
+    },
+    {
+     "debut": 1274,
+     "texte": "Assiste au concile de Lyon"
+    },
+    {
+     "debut": 1278,
+     "approx": true,
+     "texte": "Archevêque de Corinthe, en Grèce"
+    }
+   ]
+  },
+  {
+   "id": "ptolemee-de-lucques",
+   "nom": "Ptolémée de Lucques",
+   "naissance": 1236,
+   "naissanceApprox": true,
+   "mort": 1327,
+   "mortApprox": true,
+   "pays": "Italie",
+   "courants": [
+    "aristotelisme-medieval",
+    "communes-italiennes"
+   ],
+   "influences": [
+    "thomas-d-aquin",
+    "aristote"
+   ],
+   "resume": "Confesseur de Thomas d'Aquin ; il termine son livre sur la royauté en faisant l'éloge de la République romaine.",
+   "moments": [
+    {
+     "debut": 1300,
+     "approx": true,
+     "texte": "Achève le traité de Thomas d'Aquin sur la royauté"
+    }
+   ]
+  },
+  {
+   "id": "jean-de-paris",
+   "nom": "Jean de Paris",
+   "naissance": 1255,
+   "naissanceApprox": true,
+   "mort": 1306,
+   "pays": "France",
+   "courants": [
+    "aristotelisme-medieval",
+    "legistes-royaux"
+   ],
+   "influences": [
+    "thomas-d-aquin",
+    "aristote"
+   ],
+   "resume": "Dominicain ; il sépare le pouvoir du roi et celui du pape, qui viennent chacun de Dieu.",
+   "wiki": "Jean de Paris (théologien)",
+   "moments": [
+    {
+     "debut": 1304,
+     "texte": "Reçoit sa maîtrise ; l'évêque lui interdit bientôt d'enseigner"
+    },
+    {
+     "debut": 1306,
+     "texte": "Meurt à Bordeaux en défendant sa doctrine"
+    }
+   ]
+  },
+  {
+   "id": "philippe-le-bel",
+   "nom": "Philippe le Bel",
+   "naissance": 1268,
+   "mort": 1314,
+   "pays": "France",
+   "courants": [
+    "legistes-royaux",
+    "royaume-france"
+   ],
+   "influences": [
+    "gilles-de-rome",
+    "louis-ix"
+   ],
+   "resume": "Roi de France entouré de juristes ; il taxe le clergé, affronte le pape et détruit l'ordre du Temple.",
+   "wiki": "Philippe IV le Bel",
+   "moments": [
+    {
+     "debut": 1285,
+     "texte": "Roi de France"
+    },
+    {
+     "debut": 1302,
+     "texte": "Réunit les premiers états généraux",
+     "evenement": "etats-generaux-1302"
+    },
+    {
+     "debut": 1303,
+     "texte": "Fait arrêter Boniface VIII à Anagni",
+     "evenement": "attentat-anagni"
+    },
+    {
+     "debut": 1307,
+     "texte": "Fait arrêter les Templiers",
+     "evenement": "proces-templiers"
+    }
+   ]
+  },
+  {
+   "id": "guillaume-de-nogaret",
+   "nom": "Guillaume de Nogaret",
+   "naissance": 1260,
+   "naissanceApprox": true,
+   "mort": 1313,
+   "pays": "France",
+   "courants": [
+    "legistes-royaux",
+    "droit-savant"
+   ],
+   "resume": "Professeur de droit romain devenu ministre ; il mène l'affaire d'Anagni, puis le procès des Templiers.",
+   "moments": [
+    {
+     "debut": 1287,
+     "texte": "Professeur de droit romain à Montpellier"
+    },
+    {
+     "debut": 1295,
+     "texte": "Entre au service du roi, à Paris"
+    },
+    {
+     "debut": 1303,
+     "texte": "Surprend Boniface VIII à Anagni",
+     "evenement": "attentat-anagni"
+    }
+   ]
+  },
+  {
+   "id": "pierre-dubois",
+   "nom": "Pierre Dubois",
+   "naissance": 1255,
+   "naissanceApprox": true,
+   "mort": 1321,
+   "mortApprox": true,
+   "pays": "France",
+   "courants": [
+    "legistes-royaux"
+   ],
+   "resume": "Avocat normand ; il propose qu'un concile et des arbitres règlent les querelles entre princes chrétiens.",
+   "wiki": "Pierre Dubois (légiste)",
+   "moments": [
+    {
+     "debut": 1300,
+     "texte": "Propose au roi d'abréger les guerres et les procès"
+    },
+    {
+     "debut": 1302,
+     "texte": "Représente Coutances devant le roi",
+     "evenement": "etats-generaux-1302"
+    }
+   ]
+  },
+  {
+   "id": "charles-v",
+   "nom": "Charles V le Sage",
+   "naissance": 1338,
+   "mort": 1380,
+   "pays": "France",
+   "courants": [
+    "legistes-royaux",
+    "royaume-france"
+   ],
+   "resume": "Roi entouré de juristes et de traducteurs ; il fait mettre La Politique d'Aristote en français.",
+   "moments": [
+    {
+     "debut": 1349,
+     "texte": "Premier dauphin de France"
+    },
+    {
+     "debut": 1356,
+     "texte": "Gouverne pendant la captivité de son père"
+    },
+    {
+     "debut": 1364,
+     "texte": "Sacré roi de France"
+    }
+   ]
+  },
+  {
+   "id": "jean-de-terrevermeille",
+   "nom": "Jean de Terrevermeille",
+   "naissance": 1370,
+   "naissanceApprox": true,
+   "mort": 1430,
+   "pays": "France",
+   "courants": [
+    "legistes-royaux"
+   ],
+   "resume": "Juriste nîmois ; le roi, dit-il, n'est pas propriétaire de la couronne : il ne peut en priver son fils.",
+   "moments": [
+    {
+     "debut": 1381,
+     "texte": "Étudie le droit à Montpellier"
+    }
+   ]
+  },
+  {
+   "id": "jean-juvenal-des-ursins",
+   "nom": "Jean Juvénal des Ursins",
+   "naissance": 1388,
+   "mort": 1473,
+   "pays": "France",
+   "courants": [
+    "legistes-royaux",
+    "royaute-sacree"
+   ],
+   "resume": "Juriste, évêque et historien ; il rappelle leurs devoirs aux rois et sacre Louis XI.",
+   "wiki": "Jean II Jouvenel des Ursins",
+   "moments": [
+    {
+     "debut": 1432,
+     "texte": "Évêque de Beauvais"
+    },
+    {
+     "debut": 1449,
+     "texte": "Archevêque de Reims"
+    },
+    {
+     "debut": 1461,
+     "texte": "Sacre Louis XI à Reims"
+    }
+   ]
+  },
+  {
+   "id": "louis-xi",
+   "nom": "Louis XI",
+   "naissance": 1423,
+   "mort": 1483,
+   "pays": "France",
+   "courants": [
+    "legistes-royaux",
+    "royaume-france"
+   ],
+   "resume": "Roi patient et rusé ; il abat les grands vassaux et agrandit le domaine royal.",
+   "moments": [
+    {
+     "debut": 1440,
+     "texte": "Rejoint la Praguerie, révolte contre son père"
+    },
+    {
+     "debut": 1461,
+     "texte": "Roi de France"
+    }
+   ]
+  },
+  {
+   "id": "pierre-d-ailly",
+   "nom": "Pierre d'Ailly",
+   "naissance": 1351,
+   "naissanceApprox": true,
+   "mort": 1420,
+   "pays": "France",
+   "courants": [
+    "conciliarisme",
+    "nominalisme"
+   ],
+   "influences": [
+    "guillaume-d-ockham"
+   ],
+   "resume": "Chancelier de l'université de Paris, puis cardinal ; il place le concile au-dessus du pape.",
+   "moments": [
+    {
+     "debut": 1389,
+     "texte": "Chancelier de l'université de Paris"
+    },
+    {
+     "debut": 1397,
+     "texte": "Évêque de Cambrai"
+    },
+    {
+     "debut": 1411,
+     "texte": "Cardinal"
+    },
+    {
+     "debut": 1414,
+     "fin": 1418,
+     "texte": "Siège au concile de Constance",
+     "evenement": "concile-constance"
+    }
+   ]
+  },
+  {
+   "id": "francesco-zabarella",
+   "nom": "Francesco Zabarella",
+   "naissance": 1360,
+   "mort": 1417,
+   "pays": "Italie",
+   "courants": [
+    "conciliarisme",
+    "droit-savant"
+   ],
+   "influences": [
+    "huguccio"
+   ],
+   "resume": "Juriste de Padoue et cardinal ; pour lui, le pouvoir du pape vient de l'Église entière.",
+   "moments": [
+    {
+     "debut": 1411,
+     "texte": "Cardinal"
+    },
+    {
+     "debut": 1414,
+     "texte": "Siège au concile de Constance",
+     "evenement": "concile-constance"
+    }
+   ]
+  },
+  {
+   "id": "jean-gerson",
+   "nom": "Jean Gerson",
+   "naissance": 1363,
+   "mort": 1429,
+   "pays": "France",
+   "courants": [
+    "conciliarisme",
+    "nominalisme"
+   ],
+   "influences": [
+    "pierre-d-ailly"
+   ],
+   "resume": "Chancelier de l'université de Paris ; à Constance, il soutient que l'Église peut juger son chef.",
+   "wiki": "Jean de Gerson",
+   "moments": [
+    {
+     "debut": 1395,
+     "texte": "Chancelier de l'université de Paris"
+    },
+    {
+     "debut": 1407,
+     "texte": "Dénonce le meurtre du duc d'Orléans"
+    },
+    {
+     "debut": 1415,
+     "texte": "Prend la défense du concile, à Constance",
+     "evenement": "concile-constance"
+    }
+   ]
+  },
+  {
+   "id": "sigismond",
+   "nom": "Sigismond de Luxembourg",
+   "naissance": 1368,
+   "mort": 1437,
+   "pays": "Allemagne",
+   "courants": [
+    "conciliarisme",
+    "saint-empire"
+   ],
+   "resume": "Roi de Hongrie, puis empereur ; il fait réunir le concile de Constance, qui brûle Jan Hus malgré son sauf-conduit.",
+   "moments": [
+    {
+     "debut": 1387,
+     "texte": "Roi de Hongrie"
+    },
+    {
+     "debut": 1411,
+     "texte": "Élu roi des Romains"
+    },
+    {
+     "debut": 1433,
+     "texte": "Couronné empereur"
+    }
+   ]
+  },
+  {
+   "id": "jean-de-segovie",
+   "nom": "Jean de Ségovie",
+   "naissance": 1395,
+   "naissanceApprox": true,
+   "mort": 1458,
+   "pays": "Espagne",
+   "courants": [
+    "conciliarisme"
+   ],
+   "resume": "Théologien et historien du concile de Bâle ; il veut parler avec l'islam plutôt que lui faire la guerre.",
+   "wiki": "Juan de Segovia",
+   "moments": [
+    {
+     "debut": 1432,
+     "texte": "Siège au concile de Bâle",
+     "evenement": "concile-bale"
+    },
+    {
+     "debut": 1440,
+     "texte": "Fait cardinal par l'antipape Félix V"
+    },
+    {
+     "debut": 1444,
+     "texte": "Se soumet au pape Eugène IV"
+    }
+   ]
+  },
+  {
+   "id": "pie-ii",
+   "nom": "Pie II",
+   "naissance": 1405,
+   "mort": 1464,
+   "pays": "Italie",
+   "courants": [
+    "conciliarisme"
+   ],
+   "resume": "Humaniste siennois, d'abord champion du concile de Bâle ; devenu pape, il interdit d'en appeler au concile.",
+   "moments": [
+    {
+     "debut": 1442,
+     "texte": "Couronné poète par l'empereur Frédéric III"
+    },
+    {
+     "debut": 1445,
+     "texte": "Se rallie au pape Eugène IV"
+    },
+    {
+     "debut": 1458,
+     "texte": "Élu pape"
+    },
+    {
+     "debut": 1460,
+     "texte": "Interdit l'appel au concile"
+    }
+   ]
+  },
+  {
+   "id": "john-mair",
+   "nom": "John Mair",
+   "naissance": 1467,
+   "naissanceApprox": true,
+   "mort": 1550,
+   "pays": "Écosse",
+   "courants": [
+    "conciliarisme",
+    "nominalisme"
+   ],
+   "influences": [
+    "jean-gerson",
+    "guillaume-d-ockham"
+   ],
+   "resume": "Théologien écossais, longtemps professeur à Paris ; un peuple est au-dessus de son roi comme l'Église au-dessus du pape.",
+   "moments": [
+    {
+     "debut": 1518,
+     "texte": "Quitte Paris pour Glasgow"
+    },
+    {
+     "debut": 1523,
+     "texte": "Enseigne à St Andrews, en Écosse"
+    },
+    {
+     "debut": 1526,
+     "approx": true,
+     "texte": "Reprend ses cours à Paris"
+    }
+   ]
+  },
+  {
+   "id": "coluccio-salutati",
+   "nom": "Coluccio Salutati",
+   "naissance": 1331,
+   "mort": 1406,
+   "pays": "Italie",
+   "courants": [
+    "humanisme-civique"
+   ],
+   "influences": [
+    "petrarque",
+    "ciceron"
+   ],
+   "resume": "Chancelier de Florence pendant trente ans ; ses lettres latines sont des armes pour la liberté de la ville.",
+   "moments": [
+    {
+     "debut": 1375,
+     "texte": "Chancelier de Florence"
+    },
+    {
+     "debut": 1397,
+     "texte": "Fait venir Manuel Chrysoloras, qui enseigne le grec"
+    }
+   ]
+  },
+  {
+   "id": "leonardo-bruni",
+   "nom": "Leonardo Bruni",
+   "naissance": 1370,
+   "naissanceApprox": true,
+   "mort": 1444,
+   "pays": "Italie",
+   "courants": [
+    "humanisme-civique"
+   ],
+   "influences": [
+    "coluccio-salutati",
+    "ciceron",
+    "aristote"
+   ],
+   "resume": "Historien et chancelier de Florence ; il loue une cité libre, héritière de la Rome républicaine.",
+   "moments": [
+    {
+     "debut": 1405,
+     "texte": "Secrétaire du pape Innocent VII"
+    },
+    {
+     "debut": 1427,
+     "texte": "Chancelier de Florence, jusqu'à sa mort"
+    }
+   ]
+  },
+  {
+   "id": "cosme-de-medicis",
+   "nom": "Cosme de Médicis",
+   "naissance": 1389,
+   "mort": 1464,
+   "pays": "Italie",
+   "courants": [
+    "humanisme-civique"
+   ],
+   "resume": "Banquier qui gouverne Florence sans en porter le titre, en plaçant ses amis dans les conseils.",
+   "moments": [
+    {
+     "debut": 1433,
+     "texte": "Arrêté, puis exilé à Venise"
+    },
+    {
+     "debut": 1434,
+     "texte": "Rentre à Florence, acclamé"
+    }
+   ]
+  },
+  {
+   "id": "leon-battista-alberti",
+   "nom": "Leon Battista Alberti",
+   "naissance": 1404,
+   "mort": 1472,
+   "pays": "Italie",
+   "courants": [
+    "humanisme-civique",
+    "premiere-renaissance"
+   ],
+   "resume": "Architecte, écrivain et savant d'une famille florentine exilée ; il pense ensemble la famille, la ville et la beauté.",
+   "moments": [
+    {
+     "debut": 1434,
+     "approx": true,
+     "texte": "Découvre Florence, la ville de sa famille"
+    },
+    {
+     "debut": 1454,
+     "approx": true,
+     "texte": "Transforme une église de Rimini en temple des Malatesta"
+    }
+   ]
+  },
+  {
+   "id": "matteo-palmieri",
+   "nom": "Matteo Palmieri",
+   "naissance": 1406,
+   "mort": 1475,
+   "pays": "Italie",
+   "courants": [
+    "humanisme-civique"
+   ],
+   "influences": [
+    "leonardo-bruni",
+    "ciceron"
+   ],
+   "resume": "Apothicaire et magistrat ; son dialogue La Vie civile forme le citoyen de Florence.",
+   "moments": [
+    {
+     "debut": 1434,
+     "texte": "Siège au conseil qui rappelle Cosme de Médicis"
+    },
+    {
+     "debut": 1455,
+     "texte": "Ambassadeur à Naples"
+    }
+   ]
+  },
+  {
+   "id": "lorenzo-valla",
+   "nom": "Lorenzo Valla",
+   "naissance": 1407,
+   "naissanceApprox": true,
+   "mort": 1457,
+   "pays": "Italie",
+   "courants": [
+    "humanisme-renaissance"
+   ],
+   "resume": "Philologue romain ; il prouve que la Donation de Constantin, titre de pouvoir des papes, est un faux.",
+   "wiki": "Laurent Valla",
+   "moments": [
+    {
+     "debut": 1435,
+     "texte": "Entre au service du roi Alphonse V d'Aragon"
+    },
+    {
+     "debut": 1447,
+     "texte": "Scribe du pape à Rome ; il traduit Thucydide et Hérodote"
+    },
+    {
+     "debut": 1455,
+     "texte": "Secrétaire du pape"
+    }
+   ]
+  },
+  {
+   "id": "laurent-de-medicis",
+   "nom": "Laurent de Médicis",
+   "naissance": 1449,
+   "mort": 1492,
+   "pays": "Italie",
+   "courants": [
+    "humanisme-civique",
+    "premiere-renaissance"
+   ],
+   "influences": [
+    "cosme-de-medicis"
+   ],
+   "resume": "Dit le Magnifique ; prince sans titre d'une république, poète et protecteur des artistes.",
+   "moments": [
+    {
+     "debut": 1469,
+     "texte": "Succède à son père à la tête de Florence"
+    },
+    {
+     "debut": 1478,
+     "texte": "Échappe à la conjuration des Pazzi"
+    }
+   ]
+  },
+  {
+   "id": "savonarole",
+   "nom": "Jérôme Savonarole",
+   "naissance": 1452,
+   "mort": 1498,
+   "pays": "Italie",
+   "courants": [
+    "humanisme-civique",
+    "revoltes-medievales"
+   ],
+   "resume": "Moine prédicateur ; les Médicis chassés, il veut faire de Florence une république selon l'Évangile.",
+   "moments": [
+    {
+     "debut": 1494,
+     "texte": "Prend l'ascendant sur Florence",
+     "evenement": "republique-savonarole"
+    },
+    {
+     "debut": 1497,
+     "texte": "Brûle livres et parures au bûcher des vanités ; le pape l'excommunie"
+    },
+    {
+     "debut": 1498,
+     "texte": "Pendu et brûlé à Florence"
+    }
+   ]
+  },
+  {
+   "id": "guichardin",
+   "nom": "Guichardin",
+   "naissance": 1483,
+   "mort": 1540,
+   "pays": "Italie",
+   "courants": [
+    "humanisme-civique",
+    "realisme-politique"
+   ],
+   "influences": [
+    "nicolas-machiavel"
+   ],
+   "resume": "Ami de Machiavel et gouverneur au service des papes ; il préfère à la vertu romaine un sénat d'hommes d'expérience.",
+   "wiki": "François Guichardin",
+   "moments": [
+    {
+     "debut": 1511,
+     "texte": "Ambassadeur de Florence en Espagne"
+    },
+    {
+     "debut": 1516,
+     "texte": "Gouverneur de Modène"
+    }
+   ]
+  },
+  {
+   "id": "donato-giannotti",
+   "nom": "Donato Giannotti",
+   "naissance": 1492,
+   "mort": 1573,
+   "pays": "Italie",
+   "courants": [
+    "humanisme-civique",
+    "republicanisme-classique"
+   ],
+   "influences": [
+    "aristote",
+    "nicolas-machiavel"
+   ],
+   "resume": "Secrétaire de la dernière république de Florence, puis exilé ; il prend pour modèle celle de Venise.",
+   "moments": [
+    {
+     "debut": 1531,
+     "texte": "Écrit sur la république de Florence"
+    },
+    {
+     "debut": 1540,
+     "texte": "Publie un livre sur la république de Venise"
+    }
+   ]
+  },
+  {
+   "id": "joachim-de-flore",
+   "nom": "Joachim de Flore",
+   "naissance": 1135,
+   "naissanceApprox": true,
+   "mort": 1202,
+   "pays": "Italie",
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "resume": "Abbé calabrais ; il annonce un troisième âge, celui de l'Esprit, dont rêveront bien des révoltés.",
+   "moments": [
+    {
+     "debut": 1167,
+     "approx": true,
+     "texte": "Part en pèlerinage en Terre sainte"
+    },
+    {
+     "debut": 1177,
+     "approx": true,
+     "texte": "Abbé de Corazzo"
+    },
+    {
+     "debut": 1190,
+     "texte": "Fonde le monastère de San Giovanni in Fiore"
+    }
+   ]
+  },
+  {
+   "id": "dolcino",
+   "nom": "Fra Dolcino",
+   "naissance": 1250,
+   "naissanceApprox": true,
+   "mort": 1307,
+   "pays": "Italie",
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "influences": [
+    "joachim-de-flore"
+   ],
+   "resume": "Chef des Apostoliques, qui veulent vivre pauvres et égaux ; une croisade les écrase dans les Alpes.",
+   "moments": [
+    {
+     "debut": 1300,
+     "texte": "Prend la tête des Apostoliques"
+    },
+    {
+     "debut": 1307,
+     "texte": "Vaincu au mont Rubello et brûlé"
+    }
+   ]
+  },
+  {
+   "id": "john-wyclif",
+   "nom": "John Wyclif",
+   "naissance": 1330,
+   "naissanceApprox": true,
+   "mort": 1384,
+   "pays": "Angleterre",
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "influences": [
+    "augustin"
+   ],
+   "resume": "Théologien d'Oxford ; un clergé en état de péché n'a, dit-il, aucun droit sur ses biens.",
+   "moments": [
+    {
+     "debut": 1356,
+     "texte": "Bachelier à Oxford"
+    },
+    {
+     "debut": 1374,
+     "texte": "Reçoit la cure de Lutterworth"
+    },
+    {
+     "debut": 1381,
+     "texte": "Quitte Oxford après son traité sur l'Eucharistie"
+    }
+   ]
+  },
+  {
+   "id": "john-ball",
+   "nom": "John Ball",
+   "naissance": 1338,
+   "naissanceApprox": true,
+   "mort": 1381,
+   "pays": "Angleterre",
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "resume": "Prêtre errant ; il prêche que tous les hommes ont été créés égaux.",
+   "wiki": "John Ball (prêtre)",
+   "moments": [
+    {
+     "debut": 1366,
+     "texte": "Excommunié pour ses prêches"
+    },
+    {
+     "debut": 1381,
+     "texte": "Prêche aux paysans révoltés, puis est exécuté",
+     "evenement": "revolte-paysans-anglais"
+    }
+   ]
+  },
+  {
+   "id": "michele-di-lando",
+   "nom": "Michele di Lando",
+   "naissance": 1343,
+   "mort": 1401,
+   "mortApprox": true,
+   "pays": "Italie",
+   "courants": [
+    "revoltes-medievales",
+    "communes-italiennes"
+   ],
+   "resume": "Cardeur de laine porté à la tête de Florence par les Ciompi.",
+   "moments": [
+    {
+     "debut": 1378,
+     "texte": "Gonfalonier de justice pendant la révolte des Ciompi",
+     "evenement": "revolte-ciompi"
+    }
+   ]
+  },
+  {
+   "id": "jan-zizka",
+   "nom": "Jan Žižka",
+   "naissance": 1360,
+   "naissanceApprox": true,
+   "mort": 1424,
+   "pays": "Tchéquie",
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "influences": [
+    "jan-hus"
+   ],
+   "resume": "Chef de guerre des hussites, borgne puis aveugle ; ses chariots tiennent tête aux armées de l'empereur.",
+   "moments": [
+    {
+     "debut": 1419,
+     "texte": "Prend part à la première défenestration de Prague"
+    },
+    {
+     "debut": 1421,
+     "texte": "Perd la vue, mais commande encore",
+     "evenement": "guerres-hussites"
+    }
+   ]
+  },
+  {
+   "id": "jan-hus",
+   "nom": "Jan Hus",
+   "naissance": 1372,
+   "naissanceApprox": true,
+   "mort": 1415,
+   "pays": "Tchéquie",
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "influences": [
+    "john-wyclif"
+   ],
+   "resume": "Prédicateur et recteur de Prague ; brûlé à Constance, il devient le martyr de la Bohême.",
+   "moments": [
+    {
+     "debut": 1400,
+     "texte": "Ordonné prêtre"
+    },
+    {
+     "debut": 1402,
+     "texte": "Prêche en tchèque à la chapelle de Bethléem"
+    },
+    {
+     "debut": 1409,
+     "texte": "Recteur de l'université de Prague"
+    },
+    {
+     "debut": 1415,
+     "texte": "Brûlé à Constance",
+     "evenement": "concile-constance"
+    }
+   ]
+  },
+  {
+   "id": "petr-chelcicky",
+   "nom": "Petr Chelčický",
+   "naissance": 1390,
+   "naissanceApprox": true,
+   "mort": 1460,
+   "mortApprox": true,
+   "pays": "Tchéquie",
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "influences": [
+    "jan-hus",
+    "john-wyclif"
+   ],
+   "resume": "Penseur de Bohême ; un chrétien, dit-il, ne peut ni tuer, ni juger, ni régner sur les autres.",
+   "moments": [
+    {
+     "debut": 1420,
+     "approx": true,
+     "texte": "Refuse qu'on prenne les armes pour la foi"
+    },
+    {
+     "debut": 1421,
+     "approx": true,
+     "texte": "S'établit à Chelčice, où il travaille la terre"
+    }
+   ]
+  },
+  {
+   "id": "thomas-muntzer",
+   "nom": "Thomas Müntzer",
+   "naissance": 1489,
+   "naissanceApprox": true,
+   "mort": 1525,
+   "pays": "Allemagne",
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "influences": [
+    "joachim-de-flore"
+   ],
+   "resume": "Pasteur passé de Luther à la révolte ; il meurt avec les paysans de Thuringe.",
+   "moments": [
+    {
+     "debut": 1520,
+     "texte": "Pasteur à Zwickau"
+    },
+    {
+     "debut": 1521,
+     "texte": "Écrit le Manifeste de Prague"
+    },
+    {
+     "debut": 1523,
+     "texte": "Arrive à Allstedt, où il réforme la messe"
+    },
+    {
+     "debut": 1525,
+     "texte": "Vaincu à Frankenhausen, puis exécuté",
+     "evenement": "guerre-des-paysans"
+    }
+   ]
   }
  ],
  "oeuvres": [
@@ -19896,7 +23912,8 @@
     "nicolas-machiavel"
    ],
    "courants": [
-    "republicanisme-classique"
+    "republicanisme-classique",
+    "humanisme-civique"
    ],
    "note": "Rédigés vers 1513–1519 : la grande œuvre républicaine de Machiavel, à partir de l'histoire de Rome."
   },
@@ -24406,6 +28423,814 @@
     "droit-romain"
    ],
    "note": "Premier recueil officiel des lois impériales, voulu par l'empereur Théodose II."
+  },
+  {
+   "id": "gregoire-regle-pastorale",
+   "titre": "Le Livre de la règle pastorale",
+   "titreOriginal": "Regula pastoralis",
+   "annee": 591,
+   "anneeApprox": true,
+   "auteurs": [
+    "gregoire-le-grand"
+   ],
+   "courants": [
+    "augustinisme-politique",
+    "miroirs-latins"
+   ],
+   "note": "Comment conduire les hommes, chacun selon son caractère. Écrit pour les évêques, il servira aussi à penser le métier de roi."
+  },
+  {
+   "id": "isidore-etymologies",
+   "titre": "Étymologies",
+   "titreOriginal": "Etymologiae",
+   "annee": 630,
+   "anneeApprox": true,
+   "auteurs": [
+    "isidore-de-seville"
+   ],
+   "courants": [
+    "augustinisme-politique"
+   ],
+   "note": "Tout le savoir expliqué par l'origine des mots. On y lit un vieux dicton : « Tu seras roi si tu agis droitement. »"
+  },
+  {
+   "id": "freising-deux-cites",
+   "titre": "Histoire des deux cités",
+   "titreOriginal": "Chronica sive Historia de duabus civitatibus",
+   "annee": 1146,
+   "anneeApprox": true,
+   "auteurs": [
+    "otton-de-freising"
+   ],
+   "courants": [
+    "augustinisme-politique",
+    "idee-imperiale"
+   ],
+   "note": "L'histoire du monde jusqu'au XIIᵉ siècle, lue comme la lutte de la cité de Dieu et de la cité terrestre."
+  },
+  {
+   "id": "hincmar-palais",
+   "titre": "L'Organisation du palais",
+   "titreOriginal": "De ordine palatii",
+   "annee": 882,
+   "auteurs": [
+    "hincmar"
+   ],
+   "courants": [
+    "royaute-sacree",
+    "miroirs-latins"
+   ],
+   "note": "Comment doivent marcher la cour et les assemblées du roi ; écrit pour guider le jeune Carloman."
+  },
+  {
+   "id": "sainte-chapelle",
+   "titre": "Sainte-Chapelle",
+   "annee": 1248,
+   "auteurs": [
+    "louis-ix"
+   ],
+   "courants": [
+    "royaute-sacree",
+    "royaume-france"
+   ],
+   "type": "architecture",
+   "conservation": "Sainte-Chapelle",
+   "ville": "Paris",
+   "note": "Une châsse de verre bâtie dans le palais du roi pour abriter la couronne d'épines : le roi de France, gardien du Christ."
+  },
+  {
+   "id": "fulbert-lettre",
+   "titre": "Lettre au duc d'Aquitaine",
+   "annee": 1020,
+   "anneeApprox": true,
+   "auteurs": [
+    "fulbert-de-chartres"
+   ],
+   "courants": [
+    "feodalite"
+   ],
+   "note": "Six mots résument ce que le vassal doit à son seigneur : sain et sauf, sûr, honnête, utile, facile, possible."
+  },
+  {
+   "id": "adalberon-poeme",
+   "titre": "Poème au roi Robert",
+   "titreOriginal": "Carmen ad Rotbertum regem",
+   "annee": 1030,
+   "anneeApprox": true,
+   "auteurs": [
+    "adalberon-de-laon"
+   ],
+   "courants": [
+    "feodalite"
+   ],
+   "note": "« Les uns prient, les autres combattent, les autres travaillent » : la société en trois ordres."
+  },
+  {
+   "id": "coutumes-beauvaisis",
+   "titre": "Coutumes de Beauvaisis",
+   "annee": 1283,
+   "auteurs": [
+    "philippe-de-beaumanoir"
+   ],
+   "courants": [
+    "feodalite",
+    "legistes-royaux"
+   ],
+   "note": "Un bailli met par écrit les usages de son pays. « Chaque baron est souverain en sa baronnie », mais le roi l'est par-dessus tous."
+  },
+  {
+   "id": "miroir-des-saxons",
+   "titre": "Miroir des Saxons",
+   "titreOriginal": "Sachsenspiegel",
+   "annee": 1230,
+   "anneeApprox": true,
+   "auteurs": [],
+   "attribution": "Eike von Repgow",
+   "courants": [
+    "feodalite"
+   ],
+   "note": "Les coutumes et les fiefs de Saxe mis par écrit en allemand ; des manuscrits les racontent en images."
+  },
+  {
+   "id": "donation-de-constantin",
+   "titre": "Donation de Constantin",
+   "titreOriginal": "Constitutum Constantini",
+   "annee": 760,
+   "anneeApprox": true,
+   "auteurs": [],
+   "attribution": "Faussaire inconnu, au VIIIᵉ siècle",
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "note": "Un faux : l'empereur Constantin y donnerait au pape Rome et tout l'Occident. Lorenzo Valla le démonte en 1440."
+  },
+  {
+   "id": "dictatus-papae",
+   "titre": "Dictatus papae",
+   "titreOriginal": "Dictatus papae",
+   "annee": 1075,
+   "auteurs": [
+    "gregoire-vii"
+   ],
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "note": "Vingt-sept phrases sur les pouvoirs du pape : lui seul peut déposer les évêques, et même les empereurs."
+  },
+  {
+   "id": "bernard-consideration",
+   "titre": "De la considération",
+   "titreOriginal": "De consideratione",
+   "annee": 1152,
+   "anneeApprox": true,
+   "auteurs": [
+    "bernard-de-clairvaux"
+   ],
+   "courants": [
+    "theocratie-pontificale",
+    "miroirs-latins"
+   ],
+   "note": "Conseils à Eugène III, un de ses moines devenu pape : qu'il réforme sa cour, et garde du temps pour prier."
+  },
+  {
+   "id": "unam-sanctam",
+   "titre": "Unam sanctam",
+   "annee": 1302,
+   "auteurs": [
+    "boniface-viii"
+   ],
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "note": "Bulle écrite contre Philippe le Bel : les deux glaives, spirituel et temporel, sont au pouvoir de l'Église."
+  },
+  {
+   "id": "gilles-puissance-ecclesiastique",
+   "titre": "Traité de la puissance ecclésiastique",
+   "titreOriginal": "De ecclesiastica potestate",
+   "annee": 1302,
+   "anneeApprox": true,
+   "auteurs": [
+    "gilles-de-rome"
+   ],
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "note": "Le pape a un droit sur toute chose et toute personne. La bulle Unam sanctam lui doit beaucoup."
+  },
+  {
+   "id": "jacques-gouvernement-chretien",
+   "titre": "Du gouvernement chrétien",
+   "titreOriginal": "De regimine christiano",
+   "annee": 1302,
+   "anneeApprox": true,
+   "auteurs": [
+    "jacques-de-viterbe"
+   ],
+   "courants": [
+    "theocratie-pontificale"
+   ],
+   "note": "L'Église est un royaume, le plus parfait de tous, et le pape en est le roi."
+  },
+  {
+   "id": "couronne-saint-empire",
+   "titre": "Couronne du Saint-Empire",
+   "titreOriginal": "Reichskrone",
+   "annee": 962,
+   "anneeApprox": true,
+   "auteurs": [],
+   "attribution": "Atelier de l'Empire",
+   "courants": [
+    "idee-imperiale",
+    "royaute-sacree"
+   ],
+   "conservation": "Trésor impérial de la Hofburg",
+   "ville": "Vienne",
+   "note": "Huit plaques d'or, de perles et de pierres ; David et Salomon y donnent l'exemple au souverain."
+  },
+  {
+   "id": "constitutions-de-melfi",
+   "titre": "Constitutions de Melfi",
+   "titreOriginal": "Liber Augustalis",
+   "annee": 1231,
+   "auteurs": [
+    "frederic-ii-hohenstaufen"
+   ],
+   "courants": [
+    "idee-imperiale",
+    "droit-savant"
+   ],
+   "note": "Lois du royaume de Sicile : le roi y reprend la justice aux seigneurs, en s'inspirant du droit romain."
+  },
+  {
+   "id": "dante-monarchie",
+   "titre": "La Monarchie",
+   "titreOriginal": "De Monarchia",
+   "annee": 1313,
+   "anneeApprox": true,
+   "auteurs": [
+    "dante-alighieri"
+   ],
+   "courants": [
+    "idee-imperiale"
+   ],
+   "note": "Il faut un seul empereur pour donner la paix à tous ; son pouvoir vient de Dieu, sans passer par le pape. Le livre est brûlé en 1329."
+  },
+  {
+   "id": "defenseur-de-la-paix",
+   "titre": "Le Défenseur de la paix",
+   "titreOriginal": "Defensor pacis",
+   "annee": 1324,
+   "auteurs": [
+    "marsile-de-padoue"
+   ],
+   "courants": [
+    "idee-imperiale",
+    "aristotelisme-medieval"
+   ],
+   "note": "La loi vient du peuple ; le clergé ne peut contraindre personne. Condamné, le livre servira deux siècles plus tard à Thomas Cromwell contre Rome."
+  },
+  {
+   "id": "ockham-court-traite",
+   "titre": "Court traité du pouvoir tyrannique",
+   "titreOriginal": "Breviloquium de principatu tyrannico",
+   "annee": 1342,
+   "anneeApprox": true,
+   "auteurs": [
+    "guillaume-d-ockham"
+   ],
+   "courants": [
+    "idee-imperiale"
+   ],
+   "note": "Le pape n'a pas tous les pouvoirs : la loi de l'Évangile est une loi de liberté."
+  },
+  {
+   "id": "arbre-des-batailles",
+   "titre": "L'Arbre des batailles",
+   "annee": 1389,
+   "anneeApprox": true,
+   "auteurs": [
+    "honore-bovet"
+   ],
+   "courants": [
+    "guerre-juste",
+    "miroirs-latins"
+   ],
+   "note": "Le droit de la guerre expliqué en français à Charles VI : le laboureur et son bœuf doivent rester en paix."
+  },
+  {
+   "id": "dubois-terre-sainte",
+   "titre": "De la récupération de la Terre sainte",
+   "titreOriginal": "De recuperatione Terrae Sanctae",
+   "annee": 1307,
+   "auteurs": [
+    "pierre-dubois"
+   ],
+   "courants": [
+    "legistes-royaux",
+    "guerre-juste"
+   ],
+   "note": "Pour reprendre Jérusalem, que les princes chrétiens fassent d'abord la paix entre eux, devant des arbitres."
+  },
+  {
+   "id": "decret-de-gratien",
+   "titre": "Décret",
+   "titreOriginal": "Concordia discordantium canonum",
+   "annee": 1140,
+   "anneeApprox": true,
+   "auteurs": [],
+   "attribution": "Gratien, maître à Bologne",
+   "courants": [
+    "droit-savant",
+    "guerre-juste",
+    "theocratie-pontificale"
+   ],
+   "note": "Des siècles de textes d'Église classés et accordés entre eux ; on l'enseignera pendant des siècles."
+  },
+  {
+   "id": "decretales-gregoire-ix",
+   "titre": "Décrétales de Grégoire IX",
+   "titreOriginal": "Liber Extra",
+   "annee": 1234,
+   "auteurs": [
+    "raymond-de-penafort"
+   ],
+   "courants": [
+    "droit-savant",
+    "theocratie-pontificale"
+   ],
+   "note": "Cinq livres de lettres des papes qui ont force de loi ; l'Église s'en servira jusqu'en 1917."
+  },
+  {
+   "id": "siete-partidas",
+   "titre": "Les Siete Partidas",
+   "titreOriginal": "Siete Partidas",
+   "annee": 1265,
+   "anneeApprox": true,
+   "auteurs": [
+    "alphonse-x"
+   ],
+   "courants": [
+    "droit-savant",
+    "miroirs-latins"
+   ],
+   "note": "Tout le droit en castillan, en sept parties ; la deuxième décrit le bon roi, et le tyran."
+  },
+  {
+   "id": "latini-tresor",
+   "titre": "Le Livre du Trésor",
+   "titreOriginal": "Li livres dou Tresor",
+   "annee": 1266,
+   "anneeApprox": true,
+   "auteurs": [
+    "brunetto-latini"
+   ],
+   "courants": [
+    "communes-italiennes",
+    "miroirs-latins"
+   ],
+   "note": "Une encyclopédie écrite en français par un exilé florentin ; elle finit par l'art de gouverner une ville."
+  },
+  {
+   "id": "compagni-chronique",
+   "titre": "Chronique",
+   "titreOriginal": "Cronica delle cose occorrenti ne' tempi suoi",
+   "annee": 1312,
+   "anneeApprox": true,
+   "auteurs": [
+    "dino-compagni"
+   ],
+   "courants": [
+    "communes-italiennes"
+   ],
+   "note": "Florence déchirée entre Blancs et Noirs, racontée par un magistrat du camp vaincu."
+  },
+  {
+   "id": "lorenzetti-bon-gouvernement",
+   "titre": "Allégorie et effets du Bon et du Mauvais Gouvernement",
+   "titreOriginal": "Allegoria ed effetti del Buono e del Cattivo Governo",
+   "annee": 1339,
+   "auteurs": [
+    "ambrogio-lorenzetti"
+   ],
+   "courants": [
+    "communes-italiennes",
+    "peinture-gothique"
+   ],
+   "type": "peinture",
+   "conservation": "Palazzo Pubblico, salle des Neuf",
+   "ville": "Sienne",
+   "note": "Dans la salle où siégeaient les Neuf de Sienne, la ville en paix face à la ville du tyran."
+  },
+  {
+   "id": "jonas-institution-royale",
+   "titre": "L'Institution royale",
+   "titreOriginal": "De institutione regia",
+   "annee": 831,
+   "auteurs": [
+    "jonas-d-orleans"
+   ],
+   "courants": [
+    "miroirs-latins",
+    "augustinisme-politique"
+   ],
+   "note": "Un roi qui gouverne mal n'est plus qu'un tyran : le métier de roi, expliqué à Pépin d'Aquitaine."
+  },
+  {
+   "id": "policraticus",
+   "titre": "Policraticus",
+   "annee": 1159,
+   "auteurs": [
+    "jean-de-salisbury"
+   ],
+   "courants": [
+    "miroirs-latins"
+   ],
+   "note": "Le royaume est un corps : le prince en est la tête, les paysans les pieds. Le tyran, lui, peut être tué."
+  },
+  {
+   "id": "gilles-gouvernement-des-princes",
+   "titre": "Du gouvernement des princes",
+   "titreOriginal": "De regimine principum",
+   "annee": 1279,
+   "anneeApprox": true,
+   "auteurs": [
+    "gilles-de-rome"
+   ],
+   "courants": [
+    "miroirs-latins",
+    "aristotelisme-medieval"
+   ],
+   "note": "Se gouverner, gouverner sa maison, gouverner un royaume : Aristote mis à la portée du futur Philippe le Bel."
+  },
+  {
+   "id": "comte-lucanor",
+   "titre": "Le Comte Lucanor",
+   "titreOriginal": "El conde Lucanor",
+   "annee": 1335,
+   "auteurs": [
+    "juan-manuel"
+   ],
+   "courants": [
+    "miroirs-latins",
+    "litterature-medievale"
+   ],
+   "type": "litterature",
+   "note": "Un seigneur demande conseil, son serviteur répond par un conte : la prudence apprise en souriant."
+  },
+  {
+   "id": "songe-du-vieil-pelerin",
+   "titre": "Le Songe du vieil pèlerin",
+   "titreOriginal": "Le Songe du Vieil Pelerin",
+   "annee": 1389,
+   "auteurs": [
+    "philippe-de-mezieres"
+   ],
+   "courants": [
+    "miroirs-latins"
+   ],
+   "note": "Un voyage rêvé à travers le monde, pour apprendre au jeune Charles VI à réformer son royaume."
+  },
+  {
+   "id": "pizan-corps-de-policie",
+   "titre": "Le Livre du corps de policie",
+   "annee": 1407,
+   "anneeApprox": true,
+   "auteurs": [
+    "christine-de-pizan"
+   ],
+   "courants": [
+    "miroirs-latins"
+   ],
+   "note": "Princes, nobles et peuple forment un seul corps, où chaque membre a besoin des autres."
+  },
+  {
+   "id": "erasme-prince-chretien",
+   "titre": "L'Éducation du prince chrétien",
+   "titreOriginal": "Institutio principis christiani",
+   "annee": 1516,
+   "auteurs": [
+    "erasme"
+   ],
+   "courants": [
+    "miroirs-latins"
+   ],
+   "note": "Écrit pour le futur Charles Quint : un prince règne pour ses sujets, et la paix vaut mieux que la gloire."
+  },
+  {
+   "id": "magna-carta",
+   "titre": "Grande Charte",
+   "titreOriginal": "Magna Carta",
+   "annee": 1215,
+   "auteurs": [
+    "jean-sans-terre"
+   ],
+   "courants": [
+    "constitutionnalisme-medieval"
+   ],
+   "conservation": "British Library, cathédrales de Lincoln et de Salisbury",
+   "ville": "Londres",
+   "note": "Le roi promet à ses barons de ne plus lever certains impôts sans conseil, ni arrêter un homme libre sans jugement."
+  },
+  {
+   "id": "bracton-lois",
+   "titre": "Des lois et coutumes d'Angleterre",
+   "titreOriginal": "De legibus et consuetudinibus Angliae",
+   "annee": 1250,
+   "anneeApprox": true,
+   "auteurs": [
+    "henry-de-bracton"
+   ],
+   "courants": [
+    "constitutionnalisme-medieval",
+    "droit-savant"
+   ],
+   "note": "Le grand traité du droit anglais au XIIIᵉ siècle : le roi n'est sous aucun homme, mais sous Dieu et sous la loi."
+  },
+  {
+   "id": "eiximenis-chose-publique",
+   "titre": "Le Gouvernement de la chose publique",
+   "titreOriginal": "Regiment de la cosa pública",
+   "annee": 1383,
+   "auteurs": [
+    "francesc-eiximenis"
+   ],
+   "courants": [
+    "constitutionnalisme-medieval",
+    "miroirs-latins"
+   ],
+   "note": "Dédié aux magistrats de Valence : le pouvoir naît d'un accord entre la communauté et son seigneur."
+  },
+  {
+   "id": "fortescue-louanges",
+   "titre": "Louanges des lois d'Angleterre",
+   "titreOriginal": "De laudibus legum Angliae",
+   "annee": 1470,
+   "anneeApprox": true,
+   "auteurs": [
+    "john-fortescue"
+   ],
+   "courants": [
+    "constitutionnalisme-medieval"
+   ],
+   "note": "Un juge explique à un prince en exil pourquoi le roi d'Angleterre ne peut changer les lois tout seul."
+  },
+  {
+   "id": "thomas-royaute",
+   "titre": "De la royauté",
+   "titreOriginal": "De regno",
+   "annee": 1267,
+   "anneeApprox": true,
+   "auteurs": [
+    "thomas-d-aquin",
+    "ptolemee-de-lucques"
+   ],
+   "courants": [
+    "aristotelisme-medieval",
+    "miroirs-latins"
+   ],
+   "note": "Écrit pour un roi de Chypre et laissé inachevé ; Ptolémée de Lucques le termine en préférant la république."
+  },
+  {
+   "id": "jean-de-paris-puissance",
+   "titre": "De la puissance royale et papale",
+   "titreOriginal": "De potestate regia et papali",
+   "annee": 1302,
+   "anneeApprox": true,
+   "auteurs": [
+    "jean-de-paris"
+   ],
+   "courants": [
+    "aristotelisme-medieval",
+    "legistes-royaux"
+   ],
+   "note": "Deux pouvoirs, chacun chez soi : le roi ne tient pas le sien du pape, mais de Dieu et du peuple."
+  },
+  {
+   "id": "oresme-politiques",
+   "titre": "Le Livre de Politiques d'Aristote",
+   "annee": 1374,
+   "anneeApprox": true,
+   "auteurs": [
+    "nicole-oresme"
+   ],
+   "courants": [
+    "aristotelisme-medieval",
+    "legistes-royaux"
+   ],
+   "note": "La Politique traduite et commentée en français pour Charles V, avec des mots nouveaux pour parler de l'État."
+  },
+  {
+   "id": "songe-du-vergier",
+   "titre": "Le Songe du vergier",
+   "titreOriginal": "Somnium viridarii",
+   "annee": 1378,
+   "auteurs": [],
+   "attribution": "Évrart de Trémaugon",
+   "courants": [
+    "legistes-royaux"
+   ],
+   "note": "Dans un jardin, un clerc et un chevalier disputent des droits du pape et du roi ; écrit pour Charles V."
+  },
+  {
+   "id": "terrevermeille-rebelles",
+   "titre": "Contre les sujets rebelles à leurs rois",
+   "titreOriginal": "Contra rebelles suorum regum",
+   "annee": 1419,
+   "auteurs": [
+    "jean-de-terrevermeille"
+   ],
+   "courants": [
+    "legistes-royaux"
+   ],
+   "note": "La couronne n'est pas un héritage dont le roi dispose : elle passe à l'aîné par la seule force de la coutume."
+  },
+  {
+   "id": "haec-sancta",
+   "titre": "Haec sancta",
+   "annee": 1415,
+   "auteurs": [],
+   "attribution": "Concile de Constance",
+   "courants": [
+    "conciliarisme"
+   ],
+   "note": "Décret du 6 avril : le concile tient son pouvoir du Christ, et chacun doit lui obéir, « même le pape »."
+  },
+  {
+   "id": "gerson-pouvoir-eglise",
+   "titre": "Du pouvoir de l'Église",
+   "titreOriginal": "De potestate ecclesiastica",
+   "annee": 1417,
+   "auteurs": [
+    "jean-gerson"
+   ],
+   "courants": [
+    "conciliarisme"
+   ],
+   "note": "Le pouvoir appartient à l'Église entière ; le pape l'exerce, le concile le corrige."
+  },
+  {
+   "id": "cues-concordance",
+   "titre": "La Concordance catholique",
+   "titreOriginal": "De concordantia catholica",
+   "annee": 1434,
+   "anneeApprox": true,
+   "auteurs": [
+    "nicolas-de-cues"
+   ],
+   "courants": [
+    "conciliarisme"
+   ],
+   "note": "Écrit pour le concile de Bâle : toute autorité, dans l'Église comme dans l'Empire, repose sur le consentement."
+  },
+  {
+   "id": "mair-histoire",
+   "titre": "Histoire de la Grande-Bretagne",
+   "titreOriginal": "Historia Majoris Britanniae",
+   "annee": 1521,
+   "auteurs": [
+    "john-mair"
+   ],
+   "courants": [
+    "conciliarisme"
+   ],
+   "note": "L'Angleterre et l'Écosse racontées ensemble ; un peuple libre, y lit-on, a donné leur pouvoir aux premiers rois."
+  },
+  {
+   "id": "bruni-eloge-florence",
+   "titre": "Éloge de Florence",
+   "titreOriginal": "Laudatio Florentinae urbis",
+   "annee": 1404,
+   "anneeApprox": true,
+   "auteurs": [
+    "leonardo-bruni"
+   ],
+   "courants": [
+    "humanisme-civique"
+   ],
+   "note": "Florence, fille de la Rome républicaine et non des Césars : une ville belle parce que libre."
+  },
+  {
+   "id": "palmieri-vie-civile",
+   "titre": "La Vie civile",
+   "titreOriginal": "Della vita civile",
+   "annee": 1439,
+   "anneeApprox": true,
+   "auteurs": [
+    "matteo-palmieri"
+   ],
+   "courants": [
+    "humanisme-civique"
+   ],
+   "note": "Quatre livres de dialogue sur l'éducation, la vertu et le service de la cité."
+  },
+  {
+   "id": "valla-donation",
+   "titre": "Sur la Donation de Constantin",
+   "titreOriginal": "De falso credita et ementita Constantini donatione",
+   "annee": 1440,
+   "auteurs": [
+    "lorenzo-valla"
+   ],
+   "courants": [
+    "humanisme-renaissance"
+   ],
+   "note": "Le latin du document n'est pas celui du IVᵉ siècle : la critique des textes fait tomber un titre des papes."
+  },
+  {
+   "id": "savonarole-traite",
+   "titre": "Traité sur le gouvernement de Florence",
+   "titreOriginal": "Trattato circa il reggimento e governo della città di Firenze",
+   "annee": 1498,
+   "auteurs": [
+    "savonarole"
+   ],
+   "courants": [
+    "humanisme-civique"
+   ],
+   "note": "La monarchie est le meilleur régime, mais pas pour un peuple habitué à la liberté : à Florence, il faut un Grand Conseil."
+  },
+  {
+   "id": "guichardin-dialogue",
+   "titre": "Dialogue sur la façon de régir Florence",
+   "titreOriginal": "Dialogo del reggimento di Firenze",
+   "annee": 1526,
+   "anneeApprox": true,
+   "auteurs": [
+    "guichardin"
+   ],
+   "courants": [
+    "humanisme-civique",
+    "realisme-politique"
+   ],
+   "note": "Peuple, Médicis ou sénat des plus sages ? Guichardin juge les régimes à leurs effets."
+  },
+  {
+   "id": "joachim-concorde",
+   "titre": "Concorde de l'Ancien et du Nouveau Testament",
+   "titreOriginal": "Concordia Novi ac Veteris Testamenti",
+   "annee": 1190,
+   "anneeApprox": true,
+   "auteurs": [
+    "joachim-de-flore"
+   ],
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "note": "L'histoire en trois âges : celui du Père, celui du Fils, et celui de l'Esprit, qui approche."
+  },
+  {
+   "id": "wyclif-seigneurie-civile",
+   "titre": "De la seigneurie civile",
+   "titreOriginal": "De civili dominio",
+   "annee": 1376,
+   "anneeApprox": true,
+   "auteurs": [
+    "john-wyclif"
+   ],
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "note": "Dieu seul est seigneur ; qui vit dans le péché perd tout droit de commander et de posséder."
+  },
+  {
+   "id": "chelcicky-filet",
+   "titre": "Le Filet de la vraie foi",
+   "titreOriginal": "Sieť viery pravé",
+   "annee": 1440,
+   "anneeApprox": true,
+   "auteurs": [
+    "petr-chelcicky"
+   ],
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "note": "Le pape et l'empereur, deux gros poissons, ont déchiré le filet de l'Église primitive."
+  },
+  {
+   "id": "muntzer-sermon",
+   "titre": "Sermon aux princes",
+   "titreOriginal": "Auslegung des andern Unterschieds Danielis",
+   "annee": 1524,
+   "auteurs": [
+    "thomas-muntzer"
+   ],
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "note": "Que les princes servent les élus, ou le glaive leur sera retiré ; prêché devant les ducs de Saxe."
+  },
+  {
+   "id": "douze-articles",
+   "titre": "Douze Articles",
+   "titreOriginal": "Die Zwölf Artikel",
+   "annee": 1525,
+   "auteurs": [],
+   "attribution": "Sebastian Lotzer et Christoph Schappeler",
+   "courants": [
+    "revoltes-medievales"
+   ],
+   "note": "Les paysans de Souabe veulent choisir leur pasteur, chasser, pêcher et ne plus être serfs, au nom de l'Évangile."
   }
  ],
  "evenements": [
@@ -25677,6 +30502,380 @@
    "domaine": "politique",
    "lieu": "Rome (Italie)",
    "description": "César est poignardé en plein Sénat aux ides de mars par des conjurés républicains.",
+   "majeur": true
+  },
+  {
+   "id": "sacre-pepin",
+   "titre": "Pépin le Bref, roi sacré",
+   "debut": 751,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Soissons (France)",
+   "description": "Pépin écarte le dernier Mérovingien avec l'accord du pape ; des évêques l'oignent d'huile sainte."
+  },
+  {
+   "id": "paix-de-charroux",
+   "titre": "Paix de Dieu à Charroux",
+   "debut": 989,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Charroux (France)",
+   "description": "Des évêques d'Aquitaine maudissent ceux qui pillent les églises et volent le bétail des paysans."
+  },
+  {
+   "id": "querelle-investitures",
+   "titre": "Querelle des Investitures",
+   "debut": 1075,
+   "fin": 1122,
+   "domaine": "politique",
+   "lieu": "Allemagne et Italie",
+   "description": "Qui nomme les évêques, le pape ou l'empereur ? Le concordat de Worms partage enfin les rôles."
+  },
+  {
+   "id": "penitence-canossa",
+   "titre": "Canossa",
+   "debut": 1077,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Canossa (Italie)",
+   "description": "Excommunié, Henri IV attend trois jours dans la neige le pardon de Grégoire VII.",
+   "majeur": true
+  },
+  {
+   "id": "appel-clermont",
+   "titre": "Appel de Clermont",
+   "debut": 1095,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Clermont-Ferrand (France)",
+   "description": "Le 27 novembre, Urbain II appelle les chevaliers à délivrer Jérusalem."
+  },
+  {
+   "id": "meurtre-becket",
+   "titre": "Meurtre de Thomas Becket",
+   "debut": 1170,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Cantorbéry (Angleterre)",
+   "description": "Quatre chevaliers d'Henri II tuent l'archevêque dans sa cathédrale, le 29 décembre."
+  },
+  {
+   "id": "bataille-legnano",
+   "titre": "Bataille de Legnano",
+   "debut": 1176,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Legnano (Italie)",
+   "description": "Le 29 mai, les villes lombardes battent Frédéric Barberousse ; il reconnaît leurs libertés en 1183."
+  },
+  {
+   "id": "cortes-leon",
+   "titre": "Cortès de León",
+   "debut": 1188,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "León (Espagne)",
+   "description": "Alphonse IX réunit des élus des villes avec les évêques et les nobles : sans doute une première en Europe."
+  },
+  {
+   "id": "bataille-bouvines",
+   "titre": "Bataille de Bouvines",
+   "debut": 1214,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Bouvines (France)",
+   "description": "Le 27 juillet, Philippe Auguste bat l'empereur Otton IV, allié de Jean sans Terre."
+  },
+  {
+   "id": "grande-charte",
+   "titre": "Grande Charte",
+   "debut": 1215,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Runnymede (Angleterre)",
+   "description": "Des barons révoltés obligent Jean sans Terre à se soumettre à des règles écrites, le 15 juin.",
+   "majeur": true
+  },
+  {
+   "id": "latran-iv",
+   "titre": "Quatrième concile du Latran",
+   "debut": 1215,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "Innocent III réunit plus de 400 évêques : confession chaque année, habit distinct imposé aux Juifs."
+  },
+  {
+   "id": "bulle-or-hongroise",
+   "titre": "Bulle d'or de Hongrie",
+   "debut": 1222,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Hongrie",
+   "description": "André II reconnaît les droits de ses nobles, jusqu'à celui de lui résister s'il viole la loi."
+  },
+  {
+   "id": "deposition-frederic-ii",
+   "titre": "Le pape dépose Frédéric II",
+   "debut": 1245,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Lyon (France)",
+   "description": "Au concile de Lyon, Innocent IV déclare l'empereur déchu ; Frédéric II refuse et se bat."
+  },
+  {
+   "id": "provisions-oxford",
+   "titre": "Provisions d'Oxford",
+   "debut": 1258,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Oxford (Angleterre)",
+   "description": "Des barons imposent à Henri III un conseil de quinze membres et trois parlements par an."
+  },
+  {
+   "id": "parlement-montfort",
+   "titre": "Parlement de Simon de Montfort",
+   "debut": 1265,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Londres (Angleterre)",
+   "description": "Pour la première fois en Angleterre, des élus des villes siègent avec les barons et les chevaliers."
+  },
+  {
+   "id": "vepres-siciliennes",
+   "titre": "Vêpres siciliennes",
+   "debut": 1282,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Palerme (Italie)",
+   "description": "À Pâques, les Siciliens massacrent les Français de Charles d'Anjou, puis se donnent au roi d'Aragon."
+  },
+  {
+   "id": "pacte-1291",
+   "titre": "Pacte fédéral suisse",
+   "debut": 1291,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Suisse",
+   "description": "Début août, trois vallées des Alpes se jurent assistance. La Suisse en fera plus tard son acte de naissance."
+  },
+  {
+   "id": "ordonnances-justice",
+   "titre": "Ordonnances de justice",
+   "debut": 1293,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Florence (Italie)",
+   "description": "Les gens de métier écartent les grandes familles du gouvernement de la ville."
+  },
+  {
+   "id": "parlement-modele",
+   "titre": "Parlement modèle",
+   "debut": 1295,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Londres (Angleterre)",
+   "description": "Édouard Ier convoque clergé, barons, chevaliers et bourgeois : « ce qui touche tout le monde doit être approuvé par tous »."
+  },
+  {
+   "id": "etats-generaux-1302",
+   "titre": "Premiers états généraux",
+   "debut": 1302,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Paris (France)",
+   "description": "Le 10 avril, à Notre-Dame, Philippe le Bel cherche contre le pape l'appui du clergé, des nobles et des villes."
+  },
+  {
+   "id": "bataille-courtrai",
+   "titre": "Bataille des Éperons d'or",
+   "debut": 1302,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Courtrai (Belgique)",
+   "description": "Le 11 juillet, les milices des villes flamandes battent la chevalerie de Philippe le Bel."
+  },
+  {
+   "id": "attentat-anagni",
+   "titre": "Attentat d'Anagni",
+   "debut": 1303,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Anagni (Italie)",
+   "description": "En septembre, les hommes de Philippe le Bel s'emparent de Boniface VIII, qui meurt un mois plus tard."
+  },
+  {
+   "id": "proces-templiers",
+   "titre": "Procès des Templiers",
+   "debut": 1307,
+   "fin": 1314,
+   "domaine": "politique",
+   "lieu": "Paris (France)",
+   "description": "Arrêtés sur ordre du roi le 13 octobre 1307, supprimés par le pape en 1312 ; leur maître est brûlé en 1314."
+  },
+  {
+   "id": "papaute-avignon",
+   "titre": "Papauté d'Avignon",
+   "debut": 1309,
+   "fin": 1377,
+   "domaine": "politique",
+   "lieu": "Avignon (France)",
+   "description": "Sept papes, tous français, gouvernent l'Église loin de Rome ; le dernier y rentre en 1377."
+  },
+  {
+   "id": "declaration-arbroath",
+   "titre": "Déclaration d'Arbroath",
+   "debut": 1320,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Arbroath (Écosse)",
+   "description": "Des nobles écossais écrivent au pape : ils chasseraient leur roi s'il les soumettait aux Anglais."
+  },
+  {
+   "id": "cola-tribun",
+   "titre": "Cola di Rienzo, tribun de Rome",
+   "debut": 1347,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "En mai, un notaire se fait acclamer au Capitole et promet de relever Rome ; il est chassé en décembre."
+  },
+  {
+   "id": "bulle-d-or",
+   "titre": "Bulle d'or",
+   "debut": 1356,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Nuremberg (Allemagne)",
+   "description": "Charles IV confie à sept princes l'élection du roi des Romains, sans un mot sur l'accord du pape."
+  },
+  {
+   "id": "etats-generaux-1356",
+   "titre": "États généraux contre le dauphin",
+   "debut": 1356,
+   "fin": 1358,
+   "domaine": "politique",
+   "lieu": "Paris (France)",
+   "description": "Le roi est prisonnier des Anglais ; Étienne Marcel veut contrôler l'impôt et les conseillers."
+  },
+  {
+   "id": "jacquerie",
+   "titre": "Grande Jacquerie",
+   "debut": 1358,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Beauvais (France)",
+   "description": "De fin mai à juin, les paysans menés par Guillaume Cale s'en prennent aux nobles, qui les massacrent."
+  },
+  {
+   "id": "revolte-ciompi",
+   "titre": "Révolte des Ciompi",
+   "debut": 1378,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Florence (Italie)",
+   "description": "Les ouvriers de la laine, sans métier reconnu, portent l'un des leurs à la tête de Florence."
+  },
+  {
+   "id": "grand-schisme",
+   "titre": "Grand Schisme d'Occident",
+   "debut": 1378,
+   "fin": 1417,
+   "domaine": "politique",
+   "lieu": "Rome et Avignon",
+   "description": "Deux papes, puis trois, se disputent l'Église. Qui peut juger un pape ?",
+   "majeur": true
+  },
+  {
+   "id": "revolte-paysans-anglais",
+   "titre": "Révolte des paysans anglais",
+   "debut": 1381,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Londres (Angleterre)",
+   "description": "Contre un nouvel impôt, les paysans menés par Wat Tyler entrent dans Londres ; Richard II promet, puis se dédit."
+  },
+  {
+   "id": "concile-constance",
+   "titre": "Concile de Constance",
+   "debut": 1414,
+   "fin": 1418,
+   "domaine": "politique",
+   "lieu": "Constance (Allemagne)",
+   "description": "Le concile écarte trois papes, en élit un seul, et fait brûler Jan Hus."
+  },
+  {
+   "id": "guerres-hussites",
+   "titre": "Guerres hussites",
+   "debut": 1420,
+   "fin": 1434,
+   "domaine": "politique",
+   "lieu": "Tábor (Tchéquie)",
+   "description": "Cinq croisades échouent contre la Bohême de Jan Hus."
+  },
+  {
+   "id": "concile-bale",
+   "titre": "Concile de Bâle",
+   "debut": 1431,
+   "fin": 1449,
+   "domaine": "politique",
+   "lieu": "Bâle (Suisse)",
+   "description": "Le concile veut gouverner l'Église et élit son propre pape ; Rome finit par l'emporter."
+  },
+  {
+   "id": "pragmatique-sanction",
+   "titre": "Pragmatique Sanction de Bourges",
+   "debut": 1438,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Bourges (France)",
+   "description": "Charles VII reprend les décrets de Bâle : l'Église de France dépendra moins de Rome."
+  },
+  {
+   "id": "guerre-deux-roses",
+   "titre": "Guerre des Deux-Roses",
+   "debut": 1455,
+   "fin": 1485,
+   "domaine": "politique",
+   "lieu": "Angleterre",
+   "description": "Les maisons de Lancastre et d'York se disputent la couronne ; les Tudors s'imposent."
+  },
+  {
+   "id": "etats-generaux-1484",
+   "titre": "États généraux de Tours",
+   "debut": 1484,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Tours (France)",
+   "description": "Philippe Pot y soutient que le pouvoir vient du peuple, qui l'a confié au roi."
+  },
+  {
+   "id": "republique-savonarole",
+   "titre": "République de Savonarole",
+   "debut": 1494,
+   "fin": 1498,
+   "domaine": "politique",
+   "lieu": "Florence (Italie)",
+   "description": "Les Médicis chassés, un Grand Conseil gouverne Florence, sous l'ascendant d'un moine."
+  },
+  {
+   "id": "guerre-des-paysans",
+   "titre": "Guerre des Paysans allemands",
+   "debut": 1524,
+   "fin": 1526,
+   "domaine": "politique",
+   "lieu": "Allemagne",
+   "description": "De la Souabe à la Thuringe, des paysans se soulèvent au nom de l'Évangile ; les princes les écrasent.",
+   "majeur": true
+  },
+  {
+   "id": "couronnement-charlemagne",
+   "titre": "Couronnement de Charlemagne",
+   "debut": 800,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "Le jour de Noël, à Rome, le pape Léon III couronne Charlemagne empereur : l'Occident a de nouveau un empereur.",
    "majeur": true
   }
  ]

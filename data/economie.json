@@ -112,7 +112,8 @@
    "influences": [
     "scolastique-economique",
     "thomisme",
-    "droit-romain"
+    "droit-romain",
+    "guerre-juste"
    ],
    "oppositions": [],
    "wiki": "École de Salamanque",
@@ -122,7 +123,8 @@
    "raisons": {
     "thomisme": "Vitoria commente la Somme de Thomas d'Aquin et la donne à étudier.",
     "empire-espagnol": "L'or et l'argent d'Amérique font monter les prix en Espagne : l'école y voit l'effet de l'abondance de monnaie.",
-    "droit-romain": "Vitoria reprend à Gaius la définition du droit des gens, mais écrit « peuples » là où Gaius disait « hommes »."
+    "droit-romain": "Vitoria reprend à Gaius la définition du droit des gens, mais écrit « peuples » là où Gaius disait « hommes ».",
+    "guerre-juste": "Francisco de Vitoria juge la conquête des Indes avec les règles de la guerre juste (1539)."
    },
    "sources": [
     {
@@ -1650,7 +1652,8 @@
     "ecole-classique",
     "premiers-socialismes",
     "iroquois",
-    "jeunes-hegeliens"
+    "jeunes-hegeliens",
+    "revoltes-medievales"
    ],
    "oppositions": [],
    "wiki": "Marxisme",
@@ -1664,7 +1667,8 @@
     "iroquois": "Engels décrit la société iroquoise d'après l'anthropologue Lewis Henry Morgan (L'Origine de la famille, 1884).",
     "jeunes-hegeliens": "Marx et Engels sortent des Jeunes hégéliens, avec lesquels ils rompent en 1845-1846.",
     "empire-britannique": "Le Manifeste est imprimé à Londres en février 1848 ; Marx, exilé dans cette ville, y écrit Le Capital.",
-    "russie-tsars": "Le Capital est traduit en russe avant toute autre langue, à Saint-Pétersbourg, en 1872."
+    "russie-tsars": "Le Capital est traduit en russe avant toute autre langue, à Saint-Pétersbourg, en 1872.",
+    "revoltes-medievales": "Friedrich Engels fait de Thomas Müntzer un révolutionnaire en avance sur son temps (La Guerre des paysans en Allemagne, 1850)."
    },
    "sources": [
     {
@@ -2059,7 +2063,8 @@
    "influences": [
     "oikonomia-grecque",
     "aristotelisme",
-    "scolastique"
+    "scolastique",
+    "droit-savant"
    ],
    "oppositions": [],
    "wiki": "Juste prix",
@@ -2069,7 +2074,8 @@
    "raisons": {
     "aristotelisme": "Thomas d'Aquin reprend à Aristote la justice dans les échanges et la condamnation de l'usure.",
     "scolastique": "Le juste prix et l'usure sont des questions de théologiens.",
-    "royaume-france": "Thomas d'Aquin enseigne à Paris quand il traite du juste prix et de l'usure."
+    "royaume-france": "Thomas d'Aquin enseigne à Paris quand il traite du juste prix et de l'usure.",
+    "droit-savant": "Vers 1140, le Décret de Gratien rassemble les textes qui condamnent l'usure ; les théologiens les discuteront."
    },
    "sources": [
     {
@@ -3350,7 +3356,8 @@
     "karl-marx",
     "robert-owen",
     "charles-fourier",
-    "hegel"
+    "hegel",
+    "thomas-muntzer"
    ],
    "resume": "Industriel à Manchester ; coauteur du Manifeste, éditeur des livres II et III du Capital.",
    "moments": [
@@ -6459,7 +6466,8 @@
    "mort": 1382,
    "pays": "France",
    "courants": [
-    "scolastique-economique"
+    "scolastique-economique",
+    "aristotelisme-medieval"
    ],
    "resume": "Maître parisien, conseiller de Charles V, puis évêque de Lisieux ; traduit Aristote en français et écrit le premier traité consacré à la monnaie.",
    "influences": [
@@ -8400,7 +8408,8 @@
     "nicole-oresme"
    ],
    "courants": [
-    "scolastique-economique"
+    "scolastique-economique",
+    "aristotelisme-medieval"
    ],
    "note": "Premier traité consacré à la monnaie : le prince n'en est pas le propriétaire et ne doit pas l'altérer."
   },

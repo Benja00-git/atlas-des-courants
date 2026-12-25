@@ -6365,7 +6365,8 @@
    "pays": "Algérie",
    "courants": [
     "patristique",
-    "empire-romain"
+    "empire-romain",
+    "augustinisme-politique"
    ],
    "resume": "Rhéteur converti, évêque d’Hippone, le plus influent des Pères latins.",
    "influences": [
@@ -6876,7 +6877,8 @@
    "mort": 1109,
    "pays": "Italie",
    "courants": [
-    "scolastique"
+    "scolastique",
+    "theocratie-pontificale"
    ],
    "resume": "Moine du Bec puis archevêque de Cantorbéry, auteur de l’argument ontologique.",
    "influences": [
@@ -6973,7 +6975,8 @@
    "mort": 1280,
    "pays": "Allemagne",
    "courants": [
-    "scolastique"
+    "scolastique",
+    "aristotelisme-medieval"
    ],
    "resume": "Dominicain encyclopédiste, maître de Thomas d’Aquin à Cologne.",
    "naissanceApprox": true,
@@ -7043,7 +7046,9 @@
    "courants": [
     "thomisme",
     "scolastique",
-    "scolastique-economique"
+    "scolastique-economique",
+    "aristotelisme-medieval",
+    "guerre-juste"
    ],
    "resume": "Dominicain et maître à Paris, docteur de l’Église.",
    "naissanceApprox": true,
@@ -7151,7 +7156,8 @@
    "mort": 1347,
    "pays": "Royaume-Uni",
    "courants": [
-    "nominalisme"
+    "nominalisme",
+    "idee-imperiale"
    ],
    "resume": "Franciscain anglais, logicien et adversaire de la papauté d’Avignon.",
    "naissanceApprox": true,
@@ -7162,7 +7168,8 @@
    "moments": [
     {
      "debut": 1324,
-     "texte": "Convoqué à Avignon, soupçonné d’hérésie"
+     "texte": "Convoqué à Avignon, soupçonné d’hérésie",
+     "evenement": "papaute-avignon"
     },
     {
      "debut": 1328,
@@ -7234,7 +7241,8 @@
    "mort": 1464,
    "pays": "Allemagne",
    "courants": [
-    "mystique-rhenane"
+    "mystique-rhenane",
+    "conciliarisme"
    ],
    "resume": "Cardinal et penseur de la « docte ignorance » et de l’infini.",
    "influences": [
@@ -7243,7 +7251,8 @@
    "moments": [
     {
      "debut": 1432,
-     "texte": "Prend part au concile de Bâle"
+     "texte": "Prend part au concile de Bâle",
+     "evenement": "concile-bale"
     },
     {
      "debut": 1437,
@@ -12586,7 +12595,9 @@
     "augustin"
    ],
    "courants": [
-    "patristique"
+    "patristique",
+    "augustinisme-politique",
+    "guerre-juste"
    ],
    "note": "Écrite après le sac de Rome par les Goths : l’histoire comme lutte de deux cités.",
    "titreOriginal": "De civitate Dei"
@@ -12841,7 +12852,9 @@
    ],
    "courants": [
     "thomisme",
-    "scolastique-economique"
+    "scolastique-economique",
+    "aristotelisme-medieval",
+    "guerre-juste"
    ],
    "note": "Inachevée : Dieu, l’homme et le Christ en questions et articles.",
    "titreOriginal": "Summa theologiae",

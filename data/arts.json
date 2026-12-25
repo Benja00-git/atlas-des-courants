@@ -378,7 +378,8 @@
    ],
    "debat": "Giotto a-t-il peint la vie de saint François à Assise ? La tradition le dit, et beaucoup d'Italiens la suivent ; d'autres historiens, surtout anglais et américains, y voient d'autres mains. Tout le récit des débuts de la peinture moderne en dépend.",
    "influences": [
-    "art-byzantin"
+    "art-byzantin",
+    "communes-italiennes"
    ],
    "oppositions": [],
    "wiki": "Peinture gothique",
@@ -386,7 +387,8 @@
     "royaume-france"
    ],
    "raisons": {
-    "royaume-france": "Les frères de Limbourg peignent les Très Riches Heures pour le duc de Berry, vers 1411-1416."
+    "royaume-france": "Les frères de Limbourg peignent les Très Riches Heures pour le duc de Berry, vers 1411-1416.",
+    "communes-italiennes": "La commune de Sienne commande à Ambrogio Lorenzetti les fresques du Bon et du Mauvais Gouvernement (1338)."
    },
    "sources": [
     {
@@ -2816,7 +2818,8 @@
    ],
    "debat": "Faut-il rendre leurs couleurs aux cathédrales ? À Chartres, le nettoyage a éclairci les murs et la Vierge noire : « scandale », a écrit le critique Martin Filler en 2014 ; retour prudent au décor du XIIIᵉ siècle, répondent les restaurateurs.",
    "influences": [
-    "sculpture-romane"
+    "sculpture-romane",
+    "royaute-sacree"
    ],
    "oppositions": [],
    "wiki": "Sculpture gothique",
@@ -2835,7 +2838,10 @@
      "texte": "« Architect Defends Controversial Chartres Cathedral Restoration », Artnet News (en anglais)",
      "url": "https://news.artnet.com/art-world/architect-defends-controversial-chartres-cathedral-restoration-203623"
     }
-   ]
+   ],
+   "raisons": {
+    "royaute-sacree": "La cathédrale de Reims, église des sacres, aligne des rois tout en haut de sa façade."
+   }
   },
   {
    "id": "sculpture-renaissance",
@@ -3667,7 +3673,9 @@
     "Une influence arabo-andalouse souvent supposée, toujours débattue"
    ],
    "debat": "D'où vient l'amour courtois ? Des poètes arabes d'Andalousie, comme l'ont soutenu Julián Ribera et Alois Nykl, de la liturgie latine ou des chansons du peuple ? On admet aujourd'hui plutôt un mélange. L'expression « amour courtois », elle, a été lancée par Gaston Paris en 1883.",
-   "influences": [],
+   "influences": [
+    "feodalite"
+   ],
    "oppositions": [],
    "wiki": "Troubadour",
    "berceaux": [
@@ -3677,7 +3685,8 @@
     "saint-empire"
    ],
    "raisons": {
-    "saint-empire": "Les Minnesänger, comme Walther von der Vogelweide, chantent l'amour courtois en allemand."
+    "saint-empire": "Les Minnesänger, comme Walther von der Vogelweide, chantent l'amour courtois en allemand.",
+    "feodalite": "Le poète sert sa dame comme un vassal son seigneur ; il l'appelle midons, « mon seigneur »."
    },
    "sources": [
     {
@@ -5413,7 +5422,8 @@
    "influences": [
     "litterature-latine",
     "troubadours",
-    "empire-carolingien"
+    "empire-carolingien",
+    "feodalite"
    ],
    "oppositions": [],
    "wiki": "Littérature médiévale",
@@ -5424,7 +5434,8 @@
     "royaume-angleterre"
    ],
    "raisons": {
-    "empire-carolingien": "La Chanson de Roland transforme en épopée l'embuscade de Roncevaux (778)."
+    "empire-carolingien": "La Chanson de Roland transforme en épopée l'embuscade de Roncevaux (778).",
+    "feodalite": "La Chanson de Roland met en vers la fidélité du vassal à son seigneur, jusqu'à la mort."
    },
    "sources": [
     {
@@ -5473,12 +5484,14 @@
    "influences": [
     "litterature-medievale",
     "litterature-latine",
-    "thomisme"
+    "thomisme",
+    "communes-italiennes"
    ],
    "oppositions": [],
    "wiki": "Trecento",
    "raisons": {
-    "thomisme": "Dante place Thomas d'Aquin au Paradis et suit en partie sa vision du monde."
+    "thomisme": "Dante place Thomas d'Aquin au Paradis et suit en partie sa vision du monde.",
+    "communes-italiennes": "Banni de Florence en 1302, Dante fait entrer dans La Divine Comédie les haines des cités italiennes."
    },
    "sources": [
     {
@@ -5546,7 +5559,8 @@
     "trecento",
     "litterature-latine",
     "scepticisme-antique",
-    "empire-byzantin"
+    "empire-byzantin",
+    "humanisme-civique"
    ],
    "oppositions": [],
    "wiki": "Humanisme",
@@ -5560,7 +5574,8 @@
     "scepticisme-antique": "Montaigne lit Sextus Empiricus vers 1576 et fait peindre des sentences sceptiques sur les poutres de sa bibliothèque.",
     "empire-byzantin": "Le Byzantin Chrysoloras enseigne le grec à Florence dès 1397 ; Bessarion lègue 746 manuscrits à Venise en 1468.",
     "saint-empire": "Gutenberg imprime sa Bible à Mayence vers 1455 ; Érasme vient des Pays-Bas bourguignons, terre d'Empire.",
-    "republique-venise": "Alde Manuce imprime à Venise les classiques grecs à partir de 1495."
+    "republique-venise": "Alde Manuce imprime à Venise les classiques grecs à partir de 1495.",
+    "humanisme-civique": "En 1397, le chancelier Coluccio Salutati fait venir à Florence Manuel Chrysoloras, qui y enseigne le grec."
    },
    "sources": [
     {
@@ -15532,7 +15547,8 @@
    "mortApprox": true,
    "pays": "France",
    "courants": [
-    "litterature-medievale"
+    "litterature-medievale",
+    "miroirs-latins"
    ],
    "resume": "Née à Venise, veuve à 25 ans, elle vit de sa plume et défend les femmes contre la misogynie des clercs.",
    "moments": [
@@ -15558,6 +15574,11 @@
      "texte": "Célèbre Jeanne d'Arc dans son dernier poème",
      "evenement": "guerre-cent-ans"
     }
+   ],
+   "influences": [
+    "jean-de-salisbury",
+    "honore-bovet",
+    "gilles-de-rome"
    ]
   },
   {
@@ -15602,10 +15623,12 @@
    "mort": 1321,
    "pays": "Italie",
    "courants": [
-    "trecento"
+    "trecento",
+    "idee-imperiale"
    ],
    "influences": [
-    "virgile"
+    "virgile",
+    "brunetto-latini"
    ],
    "resume": "Poète florentin exilé en 1302, mort à Ravenne ; le « père de la langue italienne ».",
    "moments": [
@@ -15720,7 +15743,8 @@
    "mort": 1536,
    "pays": "Pays-Bas",
    "courants": [
-    "humanisme-renaissance"
+    "humanisme-renaissance",
+    "miroirs-latins"
    ],
    "resume": "Humaniste né à Rotterdam, « prince des humanistes », partisan d'une réforme pacifique de l'Église.",
    "moments": [
@@ -17359,7 +17383,8 @@
    ],
    "influences": [
     "jean-jacques-rousseau",
-    "stendhal"
+    "stendhal",
+    "petr-chelcicky"
    ],
    "resume": "Comte devenu le prophète d'un christianisme non violent et anarchisant, qui inspire Gandhi.",
    "moments": [
@@ -24859,7 +24884,8 @@
    "attribution": "Anonyme (attribuée à Turold)",
    "courants": [
     "litterature-medievale",
-    "royaume-france"
+    "royaume-france",
+    "feodalite"
    ],
    "type": "litterature",
    "conservation": "Bodleian Library (manuscrit d'Oxford)",
@@ -24956,7 +24982,8 @@
     "dante-alighieri"
    ],
    "courants": [
-    "trecento"
+    "trecento",
+    "idee-imperiale"
    ],
    "type": "litterature",
    "note": "Achevée l'année de sa mort ; Virgile guide Dante en Enfer et au Purgatoire, Béatrice au Paradis."

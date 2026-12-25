@@ -6985,7 +6985,8 @@
    "mort": 814,
    "pays": "Allemagne",
    "courants": [
-    "empire-carolingien"
+    "empire-carolingien",
+    "royaute-sacree"
    ],
    "resume": "Roi des Francs puis empereur d’Occident en 800 ; il conquiert la Lombardie, la Saxe et la Bavière, et protège les lettres.",
    "naissanceApprox": true,
@@ -7130,7 +7131,9 @@
    "mort": 973,
    "pays": "Allemagne",
    "courants": [
-    "saint-empire"
+    "saint-empire",
+    "idee-imperiale",
+    "royaute-sacree"
    ],
    "resume": "Roi de Germanie, vainqueur des Hongrois au Lechfeld (955), couronné empereur à Rome en 962.",
    "wiki": "Otton Ier (empereur du Saint-Empire)",
@@ -7160,7 +7163,8 @@
    "mort": 1190,
    "pays": "Allemagne",
    "courants": [
-    "saint-empire"
+    "saint-empire",
+    "idee-imperiale"
    ],
    "resume": "Empereur qui lutte contre les villes d’Italie du Nord et la papauté ; il meurt noyé pendant la troisième croisade.",
    "naissanceApprox": true,
@@ -7179,7 +7183,8 @@
     },
     {
      "debut": 1176,
-     "texte": "Battu à Legnano par les villes lombardes"
+     "texte": "Battu à Legnano par les villes lombardes",
+     "evenement": "bataille-legnano"
     },
     {
      "debut": 1190,
@@ -7233,7 +7238,9 @@
    "mort": 996,
    "pays": "France",
    "courants": [
-    "royaume-france"
+    "royaume-france",
+    "royaute-sacree",
+    "feodalite"
    ],
    "resume": "Élu roi des Francs en 987, il fonde la dynastie capétienne qui règnera sur la France jusqu’en 1848.",
    "naissanceApprox": true,
@@ -7255,7 +7262,8 @@
    "mort": 1223,
    "pays": "France",
    "courants": [
-    "royaume-france"
+    "royaume-france",
+    "feodalite"
    ],
    "resume": "Roi qui reprend la Normandie aux Plantagenêts et bat l’empereur et ses alliés à Bouvines en 1214.",
    "moments": [
@@ -7275,7 +7283,8 @@
     },
     {
      "debut": 1214,
-     "texte": "Bat l’empereur et ses alliés à Bouvines"
+     "texte": "Bat l’empereur et ses alliés à Bouvines",
+     "evenement": "bataille-bouvines"
     }
    ]
   },
@@ -7286,7 +7295,8 @@
    "mort": 1270,
    "pays": "France",
    "courants": [
-    "royaume-france"
+    "royaume-france",
+    "royaute-sacree"
    ],
    "resume": "Roi justicier et croisé, mort devant Tunis pendant la huitième croisade ; canonisé en 1297.",
    "moments": [
@@ -7324,7 +7334,8 @@
    "mort": 1431,
    "pays": "France",
    "courants": [
-    "royaume-france"
+    "royaume-france",
+    "royaute-sacree"
    ],
    "resume": "Jeune paysanne lorraine qui fait lever le siège d’Orléans et sacrer Charles VII à Reims ; capturée, elle est brûlée à Rouen.",
    "naissanceApprox": true,
@@ -7398,7 +7409,8 @@
    "mort": 1087,
    "pays": "France",
    "courants": [
-    "royaume-angleterre"
+    "royaume-angleterre",
+    "feodalite"
    ],
    "resume": "Duc de Normandie qui conquiert l’Angleterre en 1066 à Hastings et en fait recenser les terres dans le Domesday Book.",
    "naissanceApprox": true,
@@ -11253,7 +11265,8 @@
    ],
    "courants": [
     "empire-byzantin",
-    "droit-romain"
+    "droit-romain",
+    "droit-savant"
    ],
    "note": "Compilation du droit romain ordonnée par Justinien ; redécouverte en Occident au XIe siècle, elle fonde le droit civil européen."
   },
@@ -11335,7 +11348,8 @@
     "charlemagne"
    ],
    "courants": [
-    "empire-carolingien"
+    "empire-carolingien",
+    "royaute-sacree"
    ],
    "note": "Chapelle octogonale du palais de Charlemagne, où il est enterré ; cœur de la cathédrale d’Aix-la-Chapelle.",
    "anneeApprox": true,
@@ -11351,7 +11365,8 @@
     "eginhard"
    ],
    "courants": [
-    "empire-carolingien"
+    "empire-carolingien",
+    "royaute-sacree"
    ],
    "note": "Biographie de l’empereur sur le modèle des vies des Césars de Suétone.",
    "titreOriginal": "Vita Karoli Magni",
@@ -11365,7 +11380,8 @@
     "guillaume-le-conquerant"
    ],
    "courants": [
-    "royaume-angleterre"
+    "royaume-angleterre",
+    "feodalite"
    ],
    "note": "Grand recensement des terres et des biens de l’Angleterre conquise, pour fixer l’impôt.",
    "conservation": "Archives nationales du Royaume-Uni",
@@ -12530,16 +12546,6 @@
    "lieu": "Reims (France)",
    "description": "Clovis se fait baptiser par l’évêque Remi, avec des milliers de guerriers francs.",
    "debutApprox": true
-  },
-  {
-   "id": "couronnement-charlemagne",
-   "titre": "Couronnement de Charlemagne",
-   "debut": 800,
-   "fin": null,
-   "domaine": "civilisations",
-   "lieu": "Rome (Italie)",
-   "description": "Le pape Léon III couronne Charlemagne empereur le jour de Noël.",
-   "majeur": true
   },
   {
    "id": "traite-verdun",
