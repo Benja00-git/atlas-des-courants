@@ -111,7 +111,8 @@
    "debat": "Ces penseurs sont-ils les ancêtres du libéralisme économique ? On les a souvent dits précurseurs de l'école autrichienne, parce qu'ils tirent le prix de l'estime des acheteurs. Mais ce sont d'abord des théologiens et des juristes, qui jugent le commerce au nom de la morale.",
    "influences": [
     "scolastique-economique",
-    "thomisme"
+    "thomisme",
+    "droit-romain"
    ],
    "oppositions": [],
    "wiki": "École de Salamanque",
@@ -120,7 +121,8 @@
    ],
    "raisons": {
     "thomisme": "Vitoria commente la Somme de Thomas d'Aquin et la donne à étudier.",
-    "empire-espagnol": "L'or et l'argent d'Amérique font monter les prix en Espagne : l'école y voit l'effet de l'abondance de monnaie."
+    "empire-espagnol": "L'or et l'argent d'Amérique font monter les prix en Espagne : l'école y voit l'effet de l'abondance de monnaie.",
+    "droit-romain": "Vitoria reprend à Gaius la définition du droit des gens, mais écrit « peuples » là où Gaius disait « hommes »."
    },
    "sources": [
     {

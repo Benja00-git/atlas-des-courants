@@ -250,7 +250,8 @@
    ],
    "debat": "On les connaît surtout par Platon, leur adversaire. Hegel, puis George Grote, qui voyait en eux des penseurs de progrès, les ont réhabilités ; le sens de « l’homme est la mesure de toutes choses » reste, lui, une controverse ouverte.",
    "influences": [
-    "presocratiques"
+    "presocratiques",
+    "democratie-athenienne"
    ],
    "oppositions": [],
    "wiki": "Sophiste",
@@ -266,7 +267,10 @@
      "texte": "Stanford Encyclopedia of Philosophy, « The Sophists », par C.C.W. Taylor, Mi-Kyoung Lee (en anglais)",
      "url": "https://plato.stanford.edu/entries/sophists/"
     }
-   ]
+   ],
+   "raisons": {
+    "democratie-athenienne": "À Athènes, qui sait parler à l’Assemblée et au tribunal l’emporte : les sophistes enseignent cet art contre salaire."
+   }
   },
   {
    "id": "socratisme",
@@ -2032,7 +2036,8 @@
    "influences": [
     "aristotelisme",
     "neoplatonisme",
-    "kalam"
+    "kalam",
+    "theorie-des-regimes"
    ],
    "oppositions": [
     "kalam"
@@ -2045,7 +2050,8 @@
     "almoravides-almohades"
    ],
    "raisons": {
-    "almoravides-almohades": "Averroès est juge et médecin des Almohades, avant d’être exilé en 1195."
+    "almoravides-almohades": "Averroès est juge et médecin des Almohades, avant d’être exilé en 1195.",
+    "theorie-des-regimes": "Al-Fārābī fait de la cité juste de Platon une « cité vertueuse » ; Averroès commente La République."
    },
    "sources": [
     {
@@ -4645,7 +4651,8 @@
    "mort": -420,
    "pays": "Grèce",
    "courants": [
-    "sophistique"
+    "sophistique",
+    "democratie-athenienne"
    ],
    "resume": "Le plus célèbre des sophistes : « l’homme est la mesure de toutes choses ».",
    "naissanceApprox": true,
@@ -4716,7 +4723,9 @@
    "pays": "Grèce",
    "courants": [
     "socratisme",
-    "oikonomia-grecque"
+    "oikonomia-grecque",
+    "modele-spartiate",
+    "theorie-des-regimes"
    ],
    "resume": "Disciple de Socrate, historien et soldat, auteur des Mémorables.",
    "naissanceApprox": true,
@@ -4744,7 +4753,8 @@
    "courants": [
     "platonisme",
     "socratisme",
-    "grece-classique"
+    "grece-classique",
+    "theorie-des-regimes"
    ],
    "resume": "Disciple de Socrate, fondateur de l’Académie, auteur de dialogues qui ont façonné toute la philosophie occidentale.",
    "naissanceApprox": true,
@@ -4793,7 +4803,8 @@
    "courants": [
     "aristotelisme",
     "grece-classique",
-    "oikonomia-grecque"
+    "oikonomia-grecque",
+    "theorie-des-regimes"
    ],
    "resume": "Élève de Platon et précepteur d’Alexandre ; logique, physique, biologie, morale, politique, poétique.",
    "influences": [
@@ -4996,7 +5007,8 @@
    "pays": "Espagne",
    "courants": [
     "stoicisme",
-    "empire-romain"
+    "empire-romain",
+    "principat"
    ],
    "resume": "Philosophe, dramaturge et précepteur de Néron, qui le contraint au suicide.",
    "naissanceApprox": true,
@@ -5058,7 +5070,8 @@
    "pays": "Italie",
    "courants": [
     "stoicisme",
-    "empire-romain"
+    "empire-romain",
+    "principat"
    ],
    "resume": "Empereur romain qui écrivit pour lui-même des Pensées stoïciennes.",
    "influences": [
@@ -5097,12 +5110,18 @@
    "courants": [
     "scepticisme-antique",
     "stoicisme",
-    "rome-republique"
+    "rome-republique",
+    "republique-romaine",
+    "theorie-des-regimes",
+    "droit-romain"
    ],
    "resume": "Orateur et homme d’État romain qui transmet en latin la philosophie grecque.",
    "influences": [
     "platon",
-    "chrysippe"
+    "chrysippe",
+    "panetius",
+    "demosthene",
+    "scaevola"
    ],
    "wiki": "Cicéron",
    "moments": [
@@ -5117,7 +5136,8 @@
     },
     {
      "debut": -63,
-     "texte": "Consul, déjoue la conjuration de Catilina"
+     "texte": "Consul, déjoue la conjuration de Catilina",
+     "evenement": "conjuration-catilina"
     },
     {
      "debut": -58,
@@ -11892,7 +11912,8 @@
     "platon"
    ],
    "courants": [
-    "platonisme"
+    "platonisme",
+    "theorie-des-regimes"
    ],
    "note": "La justice, la cité idéale et l’allégorie de la caverne.",
    "anneeApprox": true
@@ -11971,7 +11992,8 @@
    ],
    "courants": [
     "aristotelisme",
-    "oikonomia-grecque"
+    "oikonomia-grecque",
+    "theorie-des-regimes"
    ],
    "note": "L’homme, animal politique, et les régimes de la cité.",
    "anneeApprox": true
@@ -12052,7 +12074,8 @@
     "marc-aurele"
    ],
    "courants": [
-    "stoicisme"
+    "stoicisme",
+    "principat"
    ],
    "note": "Carnet d’exercices spirituels de l’empereur.",
    "anneeApprox": true

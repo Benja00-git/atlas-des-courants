@@ -5087,7 +5087,8 @@
    "influences": [
     "epopee-grecque",
     "perse-achemenide",
-    "sophistique"
+    "sophistique",
+    "democratie-athenienne"
    ],
    "oppositions": [],
    "wiki": "Théâtre grec antique",
@@ -5100,7 +5101,8 @@
    "raisons": {
     "perse-achemenide": "Eschyle met en scène la défaite de Xerxès vue de la cour perse (Les Perses, 472 av. J.-C.).",
     "sophistique": "Les débats d'Euripide doivent à l'art des sophistes ; Aristophane s'en moque dans Les Nuées.",
-    "monde-hellenistique": "Ménandre fait jouer ses comédies à Athènes après la mort d'Alexandre."
+    "monde-hellenistique": "Ménandre fait jouer ses comédies à Athènes après la mort d'Alexandre.",
+    "democratie-athenienne": "Dans Les Euménides (458 av. J.-C.), Eschyle met en scène l'Aréopage, qu'Éphialte vient de réduire à son rôle de tribunal."
    },
    "sources": [
     {
@@ -15051,7 +15053,8 @@
    "mortApprox": true,
    "pays": "Grèce",
    "courants": [
-    "theatre-grec"
+    "theatre-grec",
+    "democratie-athenienne"
    ],
    "resume": "Maître de la comédie ancienne, satiriste des dirigeants d'Athènes.",
    "moments": [
@@ -15885,7 +15888,8 @@
    "influences": [
     "erasme",
     "seneque",
-    "sextus-empiricus"
+    "sextus-empiricus",
+    "plutarque"
    ],
    "resume": "Magistrat et maire de Bordeaux, sceptique et tolérant au milieu des guerres de Religion.",
    "moments": [
@@ -16045,7 +16049,8 @@
    ],
    "influences": [
     "christopher-marlowe",
-    "ovide"
+    "ovide",
+    "plutarque"
    ],
    "resume": "Acteur, poète et dramaturge du Globe : environ trente-sept pièces et cent cinquante-quatre sonnets.",
    "moments": [
@@ -21973,7 +21978,8 @@
    "attribution": "Anonyme",
    "courants": [
     "sculpture-romaine",
-    "empire-romain"
+    "empire-romain",
+    "principat"
    ],
    "type": "sculpture",
    "conservation": "Musée de l'Ara Pacis",
@@ -21989,7 +21995,8 @@
    "attribution": "Anonyme",
    "courants": [
     "sculpture-romaine",
-    "empire-romain"
+    "empire-romain",
+    "principat"
    ],
    "type": "sculpture",
    "conservation": "Musées du Vatican",
@@ -24575,7 +24582,8 @@
     "eschyle"
    ],
    "courants": [
-    "theatre-grec"
+    "theatre-grec",
+    "democratie-athenienne"
    ],
    "type": "litterature",
    "note": "La seule trilogie tragique conservée : la justice de la cité remplace la vengeance."
@@ -24668,7 +24676,8 @@
    ],
    "courants": [
     "litterature-latine",
-    "empire-romain"
+    "empire-romain",
+    "principat"
    ],
    "type": "litterature",
    "note": "Le Troyen Énée fuit Troie en flammes pour fonder en Italie la lignée des Romains."

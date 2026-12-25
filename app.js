@@ -34,7 +34,9 @@ const REPERES = {
     [2008, 'Crise financière mondiale'],
   ],
   politique: [
+    [-508, 'Démocratie à Athènes'],
     [-221, 'Unification de la Chine par Qin'],
+    [-27, 'Auguste, premier empereur romain'],
     [680, 'Bataille de Karbala'],
     [1236, 'Charte du Mandé'],
     [1513, 'Machiavel écrit Le Prince'],
@@ -1890,7 +1892,7 @@ for (const s of ('Paris 48.86 2.35|Versailles 48.80 2.13|Saint-Cloud 48.84 2.22|
   + '|New York 40.71 -74.01|Boston 42.36 -71.06|Philadelphie 39.95 -75.17|Washington 38.91 -77.04|Chicago 41.88 -87.63|Detroit 42.33 -83.05|Pittsburgh 40.44 -80.00|Atlanta 33.75 -84.39|Montgomery 32.38 -86.30|Seneca Falls 42.91 -76.80|Bretton Woods 44.26 -71.44|Los Angeles 34.05 -118.24|San Francisco 37.77 -122.42|Montréal 45.50 -73.57|Québec 46.81 -71.21|Toronto 43.65 -79.38|Ottawa 45.42 -75.70'
   + '|Mexico 19.43 -99.13|La Havane 23.11 -82.37|Port-au-Prince 18.54 -72.34|Saint-Domingue 19.76 -72.20|Fort-de-France 14.60 -61.07|Basse-Terre 16.00 -61.73|Cayenne 4.92 -52.33|Kingston 17.97 -76.79|Port-d’Espagne 10.65 -61.51|Managua 12.11 -86.24|Bogota 4.71 -74.07|Caracas 10.48 -66.90|Quito -0.18 -78.47|Lima -12.05 -77.04|La Paz -16.50 -68.15|Potosí -19.58 -65.75|Santiago -33.45 -70.67|Buenos Aires -34.60 -58.38|Montevideo -34.90 -56.16|Asuncion -25.26 -57.58|Rio de Janeiro -22.91 -43.17|São Paulo -23.55 -46.63|Medellín 6.24 -75.58|Baltimore 39.29 -76.61|Davos 46.80 9.84|Xi’an 34.34 108.94|Nicosie 35.17 33.36|Kinshasa -4.32 15.31|Porto-Novo 6.50 2.60|Yaoundé 3.87 11.52|Tachkent 41.30 69.24|Astana 51.17 71.45'
   + '|Qadesh 34.56 36.52|Actium 38.95 20.77|Verdun 49.16 5.38|Lindisfarne 55.68 -1.80|Hastings 50.91 0.49|Palos de la Frontera 37.23 -6.89|Lublin 51.25 22.57|Talas 42.52 72.24|Malazgirt 39.14 42.54|Aïn Djalout 32.55 35.36|Tchaldiran 39.07 44.38|Jhelum 32.94 73.73|Dhauli 20.19 85.84|Panipat 29.39 76.97|Talikota 16.47 76.31|Palashi 23.80 88.25|Meerut 28.98 77.71|Fukuoka 33.59 130.40|Busan 35.18 129.08|Sekigahara 35.36 136.47|Adoua 14.17 38.90|Cajamarca -7.16 -78.51|Bichkek 42.87 74.59|Phnom Penh 11.56 104.92|Bamako 12.64 -8.00|Guatemala 14.63 -90.51|Oulan-Bator 47.92 106.92|Bangkok 13.76 100.50|Luanda -8.84 13.23|Colombo 6.93 79.85|Khartoum 15.50 32.56|Nouakchott 18.08 -15.98|Conakry 9.64 -13.58|N’Djamena 12.13 15.06|Harare -17.83 31.05|Skopje 42.00 21.43|Pyongyang 39.02 125.75|Naypyidaw 19.76 96.08|Tegucigalpa 14.07 -87.19|Castries 14.01 -60.99|Kaifeng 34.80 114.31|Dodoma -6.16 35.75'
-  + '|Karbala 32.61 44.02|Dariya 24.73 46.57|Sokoto 13.06 5.24|Mossoul 36.34 43.13|Gaza 31.50 34.47|Port-Saïd 31.26 32.30|Salonique 40.64 22.94|Amritsar 31.63 74.87|Ayodhya 26.80 82.20|Nagpur 21.15 79.09|Wuchang 30.54 114.31|Shimonoseki 33.96 130.94|Diên Biên Phu 21.39 103.02|Sharpeville -26.69 27.87|Soweto -26.27 27.86|San Cristóbal de Las Casas 16.74 -92.64|Parihaka -39.29 173.84|Kuala Lumpur 3.14 101.69|Taipei 25.03 121.57|Ramallah 31.90 35.20|Bissau 11.86 -15.60|Maputo -25.97 32.58|Ouagadougou 12.37 -1.52').split('|')) {
+  + '|Chéronée 38.50 22.84|Capoue 41.08 14.25|Nicomédie 40.77 29.92|Karbala 32.61 44.02|Dariya 24.73 46.57|Sokoto 13.06 5.24|Mossoul 36.34 43.13|Gaza 31.50 34.47|Port-Saïd 31.26 32.30|Salonique 40.64 22.94|Amritsar 31.63 74.87|Ayodhya 26.80 82.20|Nagpur 21.15 79.09|Wuchang 30.54 114.31|Shimonoseki 33.96 130.94|Diên Biên Phu 21.39 103.02|Sharpeville -26.69 27.87|Soweto -26.27 27.86|San Cristóbal de Las Casas 16.74 -92.64|Parihaka -39.29 173.84|Kuala Lumpur 3.14 101.69|Taipei 25.03 121.57|Ramallah 31.90 35.20|Bissau 11.86 -15.60|Maputo -25.97 32.58|Ouagadougou 12.37 -1.52').split('|')) {
   const m = /^(.+) (-?[\d.]+) (-?[\d.]+)$/.exec(s);
   if (m) GEO.set(norm(m[1]), [Number(m[2]), Number(m[3])]);
 }
@@ -2938,7 +2940,7 @@ function fichePersonne(p) {
   const ws = D.worksBy.get(p.id) || [];
   // Seules les années sont connues : l'âge est à un an près, d'où « environ ».
   const age = Number.isFinite(p.naissance) ? num(p.mort, NOW) - p.naissance : null;
-  const gy = ws.length && Number.isFinite(ws[0].annee) ? ws[0].annee : Number.isFinite(p.naissance) ? Math.min(NOW, p.naissance + 35) : null;
+  const gy = ws.length && Number.isFinite(ws[0].annee) ? ws[0].annee : Number.isFinite(p.naissance) ? Math.min(Number.isFinite(p.mort) ? p.mort : NOW, p.naissance + 35) : null;
   const on = ui.person === p.id;
   const filterBtn = `<button type="button" class="btn ghost sm" data-act="person" aria-pressed="${on}">${on ? 'Retirer le filtre' : 'Filtrer la frise'}</button>`;
   return `<div class="tags">${cs.length ? cs.map(tagC).join('') : '<span class="hint">Aucun courant renseigné</span>'}</div>

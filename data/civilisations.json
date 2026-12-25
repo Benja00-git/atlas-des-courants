@@ -6102,7 +6102,8 @@
    "mort": -558,
    "pays": "Grèce",
    "courants": [
-    "grece-classique"
+    "grece-classique",
+    "democratie-athenienne"
    ],
    "resume": "Législateur athénien qui abolit l’esclavage pour dettes et répartit les droits politiques selon la fortune.",
    "naissanceApprox": true,
@@ -6110,7 +6111,8 @@
    "moments": [
     {
      "debut": -594,
-     "texte": "Élu archonte, il abolit l’esclavage pour dettes"
+     "texte": "Élu archonte, il abolit l’esclavage pour dettes",
+     "evenement": "reformes-solon"
     }
    ]
   },
@@ -6121,7 +6123,8 @@
    "mort": -508,
    "pays": "Grèce",
    "courants": [
-    "grece-classique"
+    "grece-classique",
+    "democratie-athenienne"
    ],
    "resume": "Aristocrate athénien dont les réformes de 508 av. J.-C. fondent la démocratie : les citoyens sont répartis en dix tribus mêlant ville, côte et intérieur.",
    "naissanceApprox": true,
@@ -6149,7 +6152,8 @@
    "mort": -480,
    "pays": "Grèce",
    "courants": [
-    "grece-classique"
+    "grece-classique",
+    "modele-spartiate"
    ],
    "resume": "Roi de Sparte, mort avec ses hoplites en défendant le défilé des Thermopyles contre l’armée de Xerxès.",
    "naissanceApprox": true,
@@ -6168,12 +6172,14 @@
    "mort": -429,
    "pays": "Grèce",
    "courants": [
-    "grece-classique"
+    "grece-classique",
+    "democratie-athenienne"
    ],
    "resume": "Stratège qui domine la vie d’Athènes pendant trente ans : il fait bâtir le Parthénon et conduit la cité au sommet de sa puissance, puis dans la guerre du Péloponnèse.",
    "naissanceApprox": true,
    "influences": [
-    "clisthene"
+    "clisthene",
+    "ephialte"
    ],
    "moments": [
     {
@@ -6182,7 +6188,8 @@
     },
     {
      "debut": -461,
-     "texte": "S’impose à la tête des démocrates d’Athènes"
+     "texte": "S’impose à la tête des démocrates d’Athènes",
+     "evenement": "reforme-areopage"
     },
     {
      "debut": -451,
@@ -6210,7 +6217,8 @@
    "mort": -425,
    "pays": "Turquie",
    "courants": [
-    "grece-classique"
+    "grece-classique",
+    "theorie-des-regimes"
    ],
    "resume": "Né à Halicarnasse, il enquête sur les guerres médiques et sur les peuples du monde connu ; Cicéron l’appelle « le père de l’histoire ».",
    "naissanceApprox": true,
@@ -6230,7 +6238,8 @@
    "mort": -400,
    "pays": "Grèce",
    "courants": [
-    "grece-classique"
+    "grece-classique",
+    "democratie-athenienne"
    ],
    "resume": "Stratège athénien exilé, il écrit l’histoire de la guerre du Péloponnèse en cherchant les causes des événements, sans intervention des dieux.",
    "naissanceApprox": true,
@@ -6381,7 +6390,8 @@
    "mort": -183,
    "pays": "Italie",
    "courants": [
-    "rome-republique"
+    "rome-republique",
+    "republique-romaine"
    ],
    "resume": "Général romain vainqueur d’Hannibal à Zama en 202 av. J.-C., ce qui met fin à la deuxième guerre punique.",
    "wiki": "Scipion l'Africain",
@@ -6417,7 +6427,8 @@
    "pays": "Grèce",
    "courants": [
     "rome-republique",
-    "monde-hellenistique"
+    "monde-hellenistique",
+    "theorie-des-regimes"
    ],
    "resume": "Historien grec otage à Rome, il cherche à expliquer comment Rome a conquis le monde en un peu plus de cinquante ans.",
    "naissanceApprox": true,
@@ -6448,7 +6459,8 @@
    "mort": -44,
    "pays": "Italie",
    "courants": [
-    "rome-republique"
+    "rome-republique",
+    "populares"
    ],
    "resume": "Général et homme politique romain : il conquiert la Gaule, franchit le Rubicon, devient dictateur et meurt assassiné aux ides de mars 44 av. J.-C.",
    "moments": [
@@ -6488,7 +6500,8 @@
    "pays": "Italie",
    "courants": [
     "rome-republique",
-    "empire-romain"
+    "empire-romain",
+    "principat"
    ],
    "resume": "Petit-neveu et héritier de César, vainqueur d’Antoine et de Cléopâtre, il devient le premier empereur romain et règne plus de quarante ans.",
    "influences": [
@@ -6511,7 +6524,8 @@
     },
     {
      "debut": -27,
-     "texte": "Reçoit le titre d’Auguste"
+     "texte": "Reçoit le titre d’Auguste",
+     "evenement": "octave-devient-auguste"
     },
     {
      "debut": 9,
@@ -6526,7 +6540,8 @@
    "mort": 17,
    "pays": "Italie",
    "courants": [
-    "empire-romain"
+    "empire-romain",
+    "republique-romaine"
    ],
    "resume": "Historien romain qui consacre sa vie à une histoire de Rome depuis sa fondation, en 142 livres dont 35 nous sont parvenus.",
    "naissanceApprox": true,
@@ -6547,7 +6562,8 @@
    "mort": 120,
    "pays": "Italie",
    "courants": [
-    "empire-romain"
+    "empire-romain",
+    "principat"
    ],
    "resume": "Sénateur et historien des premiers empereurs, dont il peint sans complaisance la tyrannie ; il décrit aussi les Germains.",
    "naissanceApprox": true,
@@ -6565,6 +6581,9 @@
      "debut": 98,
      "texte": "Publie La Vie d’Agricola et La Germanie"
     }
+   ],
+   "influences": [
+    "salluste"
    ]
   },
   {
@@ -6574,7 +6593,8 @@
    "mort": 117,
    "pays": "Espagne",
    "courants": [
-    "empire-romain"
+    "empire-romain",
+    "principat"
    ],
    "resume": "Premier empereur né hors d’Italie ; il conquiert la Dacie et porte l’empire à son extension maximale.",
    "moments": [
@@ -6609,7 +6629,8 @@
    "mort": 138,
    "pays": "Espagne",
    "courants": [
-    "empire-romain"
+    "empire-romain",
+    "principat"
    ],
    "resume": "Empereur voyageur et amoureux de la Grèce, il renonce aux conquêtes et fortifie les frontières, dont le mur qui porte son nom.",
    "influences": [
@@ -6658,7 +6679,8 @@
     },
     {
      "debut": 313,
-     "texte": "Accorde la liberté de culte aux chrétiens"
+     "texte": "Accorde la liberté de culte aux chrétiens",
+     "evenement": "edit-milan"
     },
     {
      "debut": 324,
@@ -6681,7 +6703,8 @@
    "mort": 565,
    "pays": "Macédoine du Nord",
    "courants": [
-    "empire-byzantin"
+    "empire-byzantin",
+    "droit-romain"
    ],
    "resume": "Empereur byzantin qui reconquiert l’Italie et l’Afrique, fait rédiger le Code de Justinien et bâtir Sainte-Sophie.",
    "moments": [
@@ -11109,7 +11132,8 @@
     "herodote"
    ],
    "courants": [
-    "grece-classique"
+    "grece-classique",
+    "theorie-des-regimes"
    ],
    "note": "Enquête sur les guerres entre Grecs et Perses, et sur les coutumes des peuples, de l’Égypte à la Scythie.",
    "titreOriginal": "Ἱστορίαι",
@@ -11123,7 +11147,8 @@
     "thucydide"
    ],
    "courants": [
-    "grece-classique"
+    "grece-classique",
+    "democratie-athenienne"
    ],
    "note": "Récit de la guerre entre Athènes et Sparte, avec l’oraison funèbre de Périclès et le dialogue mélien.",
    "anneeApprox": true
@@ -11136,7 +11161,9 @@
     "polybe"
    ],
    "courants": [
-    "rome-republique"
+    "rome-republique",
+    "theorie-des-regimes",
+    "republique-romaine"
    ],
    "note": "Histoire de l’essor de Rome, de 264 à 146 av. J.-C., qui loue sa constitution mixte.",
    "titreOriginal": "Ἱστορίαι",
@@ -11150,7 +11177,8 @@
     "tite-live"
    ],
    "courants": [
-    "empire-romain"
+    "empire-romain",
+    "republique-romaine"
    ],
    "note": "Histoire de Rome depuis sa fondation (Ab Urbe condita), écrite sur plus de quarante ans à partir de 27 av. J.-C. environ.",
    "titreOriginal": "Ab Urbe condita libri",
@@ -11164,7 +11192,8 @@
     "auguste"
    ],
    "courants": [
-    "empire-romain"
+    "empire-romain",
+    "principat"
    ],
    "note": "Bilan de son règne rédigé par Auguste lui-même, gravé à sa mort devant son mausolée et dans les temples de l’empire.",
    "titreOriginal": "Res gestae divi Augusti",
@@ -11207,7 +11236,8 @@
     "tacite"
    ],
    "courants": [
-    "empire-romain"
+    "empire-romain",
+    "principat"
    ],
    "note": "Histoire des empereurs de Tibère à Néron, où Tacite dénonce la servilité du Sénat.",
    "titreOriginal": "Annales",
@@ -11218,10 +11248,12 @@
    "titre": "Corpus juris civilis",
    "annee": 534,
    "auteurs": [
-    "justinien-ier"
+    "justinien-ier",
+    "tribonien"
    ],
    "courants": [
-    "empire-byzantin"
+    "empire-byzantin",
+    "droit-romain"
    ],
    "note": "Compilation du droit romain ordonnée par Justinien ; redécouverte en Occident au XIe siècle, elle fonde le droit civil européen."
   },
@@ -12401,15 +12433,6 @@
    "description": "Date traditionnelle des premiers Jeux d’Olympie, d’où les Grecs comptent les années."
   },
   {
-   "id": "reformes-clisthene",
-   "titre": "Réformes de Clisthène",
-   "debut": -508,
-   "fin": null,
-   "domaine": "civilisations",
-   "lieu": "Athènes (Grèce)",
-   "description": "Naissance de la démocratie athénienne."
-  },
-  {
    "id": "guerres-mediques",
    "titre": "Guerres médiques",
    "debut": -490,
@@ -12447,16 +12470,6 @@
    "domaine": "civilisations",
    "lieu": "Carthage (Tunisie)",
    "description": "Trois guerres entre Rome et Carthage ; la dernière s’achève par la destruction de Carthage.",
-   "majeur": true
-  },
-  {
-   "id": "assassinat-cesar",
-   "titre": "Assassinat de Jules César",
-   "debut": -44,
-   "fin": null,
-   "domaine": "civilisations",
-   "lieu": "Rome (Italie)",
-   "description": "César est poignardé en plein Sénat aux ides de mars par des conjurés républicains.",
    "majeur": true
   },
   {

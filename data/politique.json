@@ -2,11 +2,11 @@
  "familles": [
   {
    "id": "pol-traditions",
-   "nom": "Traditions politiques d'Asie, d'Afrique et d'Amérique",
+   "nom": "Traditions politiques anciennes",
    "domaine": "politique",
    "ordre": 0,
    "slot": 9,
-   "description": "Gouverner hors d'Europe avant l'époque coloniale : mandat du Ciel et légisme chinois, art de régner indien, royauté bouddhique, charte du Mandé, confédération iroquoise."
+   "description": "Gouverner avant l'État moderne : Sparte, la science grecque des régimes, le Principat et le droit de Rome, mandat du Ciel et légisme chinois, art de régner indien, royauté bouddhique, charte du Mandé, confédération iroquoise."
   },
   {
    "id": "pol-etat",
@@ -30,7 +30,7 @@
    "domaine": "politique",
    "ordre": 3,
    "slot": 3,
-   "description": "Le gouvernement des citoyens par eux-mêmes : vertu civique, souveraineté du peuple, révolutions d'Europe et des Amériques, République laïque, liberté comme non-domination, constitutions d'Iran, de Chine, de Turquie et d'Indonésie."
+   "description": "Le gouvernement des citoyens par eux-mêmes : démocratie d'Athènes et République romaine, vertu civique, souveraineté du peuple, révolutions d'Europe et des Amériques, République laïque, liberté comme non-domination, constitutions d'Iran, de Chine, de Turquie et d'Indonésie."
   },
   {
    "id": "pol-nationalismes",
@@ -113,14 +113,17 @@
     "Entre États sans arbitre, la puissance et l'équilibre des forces décident (Morgenthau, 1948)"
    ],
    "debat": "Machiavel est-il un maître du mal, un républicain masqué ou le premier savant de la politique ? La querelle dure depuis le XVIᵉ siècle ; la dernière lecture a perdu du terrain. Faire de Thucydide le père du « réalisme » moderne est aussi discuté.",
-   "influences": [],
+   "influences": [
+    "theorie-des-regimes"
+   ],
    "oppositions": [],
    "wiki": "Machiavélisme",
    "foyers": [
     "etats-unis"
    ],
    "raisons": {
-    "etats-unis": "Morgenthau, réfugié d'Allemagne, fait du réalisme une théorie des relations internationales, à Chicago (1948)."
+    "etats-unis": "Morgenthau, réfugié d'Allemagne, fait du réalisme une théorie des relations internationales, à Chicago (1948).",
+    "theorie-des-regimes": "Machiavel reprend à Polybe le cycle des régimes (Discours sur la première décade de Tite-Live, I, 2)."
    },
    "sources": [
     {
@@ -237,7 +240,7 @@
    ],
    "debat": "Le mot, péjoratif, naît à la fin du XVIIIᵉ siècle pour discréditer la monarchie. La chose elle-même est débattue : ces rois composaient avec la noblesse et les provinces, au point que l'historien Nicholas Henshall parle d'un « mythe ».",
    "influences": [
-    "empire-romain"
+    "droit-romain"
    ],
    "oppositions": [],
    "wiki": "Absolutisme",
@@ -248,7 +251,7 @@
     "royaume-angleterre"
    ],
    "raisons": {
-    "empire-romain": "Les juristes reprennent les formules d'Ulpien : « ce qui plaît au prince a force de loi ».",
+    "droit-romain": "Les juristes reprennent les formules d'Ulpien : « ce qui plaît au prince a force de loi ».",
     "royaume-france": "Bodin écrit en pleine guerre de Religion : seule une autorité souveraine peut, selon lui, rétablir la paix (1576).",
     "royaume-angleterre": "Jacques Iᵉʳ et Filmer défendent en Angleterre le droit divin des rois."
    },
@@ -303,7 +306,8 @@
    "debat": "Grotius fonde-t-il un droit sans Dieu ? Il écrit que ses principes vaudraient « même si » Dieu n'existait pas, mais l'hypothèse est plus ancienne que lui. Faut-il dater la rupture de lui, ou remonter à Thomas d'Aquin ? Les spécialistes en discutent.",
    "influences": [
     "scolastique-salamanque",
-    "stoicisme"
+    "stoicisme",
+    "droit-romain"
    ],
    "oppositions": [],
    "wiki": "Jusnaturalisme",
@@ -319,7 +323,8 @@
     "stoicisme": "Grotius reprend aux stoïciens, à travers Cicéron, une loi de la raison commune à tous les hommes.",
     "royaume-france": "Grotius, évadé de sa prison des Provinces-Unies, publie à Paris Le Droit de la guerre et de la paix (1625).",
     "provinces-unies": "En 1609, Grotius défend la liberté des mers au profit des navires hollandais.",
-    "saint-empire": "Pufendorf enseigne le droit de la nature et des gens à Heidelberg."
+    "saint-empire": "Pufendorf enseigne le droit de la nature et des gens à Heidelberg.",
+    "droit-romain": "Grotius puise dans le Digeste une bonne part des droits qu'il reconnaît à chaque homme."
    },
    "sources": [
     {
@@ -372,7 +377,8 @@
    ],
    "debat": "Le contrat est-il un fait, une possibilité ou une pure hypothèse ? Hume objectait déjà que l'accord des ancêtres n'oblige pas leurs descendants. Des critiques, dont Carole Pateman et Charles Mills, soulignent aussi ceux que ce contrat excluait.",
    "influences": [
-    "droit-naturel-moderne"
+    "droit-naturel-moderne",
+    "modele-spartiate"
    ],
    "oppositions": [],
    "wiki": "Contrat social",
@@ -386,7 +392,8 @@
     "royaume-france"
    ],
    "raisons": {
-    "royaume-france": "Rousseau achève Du contrat social à Montmorency, près de Paris (1762)."
+    "royaume-france": "Rousseau achève Du contrat social à Montmorency, près de Paris (1762).",
+    "modele-spartiate": "Rousseau oppose Sparte, cité de citoyens vertueux, à Athènes, cité des arts et des beaux parleurs."
    },
    "sources": [
     {
@@ -440,7 +447,9 @@
    "influences": [
     "contractualisme",
     "droit-naturel-moderne",
-    "utilitarisme"
+    "utilitarisme",
+    "democratie-athenienne",
+    "theorie-des-regimes"
    ],
    "oppositions": [
     "absolutisme"
@@ -456,7 +465,9 @@
    ],
    "raisons": {
     "utilitarisme": "John Stuart Mill fonde la liberté sur son utilité, non sur un droit naturel (De la liberté, 1859).",
-    "provinces-unies": "Locke vit en exil en Hollande de 1683 à 1689 et y écrit la Lettre sur la tolérance."
+    "provinces-unies": "Locke vit en exil en Hollande de 1683 à 1689 et y écrit la Lettre sur la tolérance.",
+    "democratie-athenienne": "John Stuart Mill donne en exemple l'Athénien, formé à la vie publique par l'Assemblée et par les jurys (1861).",
+    "theorie-des-regimes": "Montesquieu refond la vieille liste des régimes : république, monarchie, despotisme (De l'esprit des lois, 1748)."
    },
    "sources": [
     {
@@ -750,9 +761,10 @@
    ],
    "debat": "Quel idéal vient de Rome et de Machiavel : participer à la vie de la cité, comme le lisent J. G. A. Pocock et Hans Baron, ou n'être soumis à aucun maître, comme le veut Quentin Skinner ? James Hankins a rouvert le dossier pour l'Italie.",
    "influences": [
-    "rome-republique",
+    "republique-romaine",
     "republique-venise",
-    "humanisme-renaissance"
+    "humanisme-renaissance",
+    "theorie-des-regimes"
    ],
    "oppositions": [
     "absolutisme"
@@ -763,9 +775,10 @@
     "etats-unis"
    ],
    "raisons": {
-    "rome-republique": "Machiavel commente l'histoire de Rome par Tite-Live pour penser la république.",
+    "republique-romaine": "Machiavel commente l'histoire de Rome par Tite-Live pour penser la république.",
     "republique-venise": "Harrington tient Venise, son Sénat et ses scrutins secrets, pour un modèle de république durable (Oceana, 1656).",
-    "humanisme-renaissance": "La lecture des Anciens rend aux Florentins le goût de la vie civique."
+    "humanisme-renaissance": "La lecture des Anciens rend aux Florentins le goût de la vie civique.",
+    "theorie-des-regimes": "Les républicains d'Italie et d'Angleterre tiennent d'Aristote et de Polybe l'idée d'un régime mixte."
    },
    "sources": [
     {
@@ -865,7 +878,7 @@
    "influences": [
     "republicanisme-classique",
     "liberalisme-classique",
-    "rome-republique",
+    "republique-romaine",
     "philosophie-des-lumieres",
     "lumieres-ecossaises"
    ],
@@ -875,7 +888,7 @@
     "etats-unis"
    ],
    "raisons": {
-    "rome-republique": "Les auteurs du Fédéraliste signent tous « Publius », du nom d'un des fondateurs de la République romaine.",
+    "republique-romaine": "Les auteurs du Fédéraliste signent tous « Publius », du nom d'un des fondateurs de la République romaine.",
     "philosophie-des-lumieres": "Madison cite Montesquieu comme l'autorité sur la séparation des pouvoirs.",
     "lumieres-ecossaises": "Pour l'historien Douglass Adair, Madison doit à Hume l'idée qu'une grande république résiste mieux aux factions ; d'autres en doutent.",
     "etats-unis": "Les quatre-vingt-cinq articles du Fédéraliste défendent la Constitution de 1787 devant les électeurs de New York."
@@ -918,7 +931,9 @@
    "debat": "La Terreur est-elle au cœur du jacobinisme ou un accident de la guerre ? Les historiens s'opposent sur ce point depuis deux siècles. Le sens actuel du mot, « centralisme », tient lui aussi en partie du cliché, pour des spécialistes de la Révolution.",
    "influences": [
     "contractualisme",
-    "republicanisme-classique"
+    "republicanisme-classique",
+    "modele-spartiate",
+    "republique-romaine"
    ],
    "oppositions": [
     "contre-revolution",
@@ -929,7 +944,9 @@
     "royaume-france"
    ],
    "raisons": {
-    "royaume-france": "Les Jacobins naissent en 1789 sous la monarchie ; la royauté est abolie le 21 septembre 1792."
+    "royaume-france": "Les Jacobins naissent en 1789 sous la monarchie ; la royauté est abolie le 21 septembre 1792.",
+    "modele-spartiate": "« Sparte brille comme un éclair », dit Robespierre à la Convention le 7 mai 1794.",
+    "republique-romaine": "« Le monde est vide depuis les Romains », dit Saint-Just à la Convention le 31 mars 1794."
    },
    "sources": [
     {
@@ -1020,7 +1037,8 @@
    ],
    "debat": "La liberté comme « non-domination » se distingue-t-elle vraiment de la liberté des libéraux ? Des critiques jugent la différence mince. On discute aussi de la fidélité de cette philosophie à la tradition romaine dont elle se réclame.",
    "influences": [
-    "republicanisme-classique"
+    "republicanisme-classique",
+    "droit-romain"
    ],
    "oppositions": [],
    "wiki": "Républicanisme",
@@ -1028,7 +1046,8 @@
     "etats-unis"
    ],
    "raisons": {
-    "etats-unis": "Pocock publie Le Moment machiavélien à Princeton en 1975."
+    "etats-unis": "Pocock publie Le Moment machiavélien à Princeton en 1975.",
+    "droit-romain": "Quentin Skinner tire du Digeste l'opposition entre l'homme libre et l'esclave, soumis à la volonté d'un autre."
    },
    "sources": [
     {
@@ -1243,7 +1262,8 @@
    "debat": "Le nazisme est-il un fascisme ? Les historiens tendent à les distinguer, à cause de la place du racisme. On débat aussi des origines françaises de cette idéologie, défendues par Zeev Sternhell, et des causes de son succès.",
    "influences": [
     "nationalisme-integral",
-    "futurisme-litteraire"
+    "futurisme-litteraire",
+    "principat"
    ],
    "oppositions": [
     "liberalisme-classique",
@@ -1252,7 +1272,8 @@
    "wiki": "Fascisme",
    "raisons": {
     "futurisme-litteraire": "Marinetti fonde un parti futuriste en 1918 et rejoint Mussolini en 1919.",
-    "marxisme": "Les escouades fascistes s'en prennent d'abord aux syndicats et aux socialistes."
+    "marxisme": "Les escouades fascistes s'en prennent d'abord aux syndicats et aux socialistes.",
+    "principat": "En 1937, Mussolini célèbre les deux mille ans d'Auguste par une grande exposition et se pose en héritier."
    },
    "sources": [
     {
@@ -1298,7 +1319,8 @@
    "debat": "Hitler avait-il programmé le génocide, ou celui-ci est-il né d'une surenchère entre services rivaux ? Ce débat entre « intentionnalistes » et « fonctionnalistes » a dominé les années 1970-1980. Beaucoup d'historiens combinent aujourd'hui les deux lectures.",
    "influences": [
     "fascisme",
-    "revolution-conservatrice"
+    "revolution-conservatrice",
+    "modele-spartiate"
    ],
    "oppositions": [
     "marxisme",
@@ -1306,7 +1328,8 @@
    ],
    "wiki": "Nazisme",
    "raisons": {
-    "marxisme": "Les communistes et les socialistes sont parmi les premiers internés dans les camps, en 1933."
+    "marxisme": "Les communistes et les socialistes sont parmi les premiers internés dans les camps, en 1933.",
+    "modele-spartiate": "Selon l'historienne Helen Roche, Hitler voyait en Sparte le premier État racial de l'Antiquité."
    },
    "sources": [
     {
@@ -1512,12 +1535,14 @@
    ],
    "debat": "De droite ou de gauche ? René Rémond en a fait l'une des trois droites françaises ; d'autres rappellent ses rameaux « rouges » et son héritage révolutionnaire. Des marxistes y ont cherché un ancêtre du fascisme.",
    "influences": [
-    "empire-romain"
+    "principat",
+    "droit-romain"
    ],
    "oppositions": [],
    "wiki": "Bonapartisme",
    "raisons": {
-    "empire-romain": "Napoléon, consul puis empereur, prend pour emblème l'aigle des légions."
+    "principat": "Napoléon, consul puis empereur, prend pour emblème l'aigle des légions.",
+    "droit-romain": "Le Code civil de 1804 tient beaucoup du droit romain, que son rédacteur Portalis connaît à fond."
    },
    "sources": [
     {
@@ -2507,7 +2532,8 @@
    "debat": "Faut-il corriger la croissance ou y renoncer ? « Développement durable » et décroissance s'opposent. L'« écologie profonde » d'Arne Næss, qui donne une valeur à la nature elle-même, est accusée par d'autres d'oublier les inégalités entre les hommes.",
    "influences": [
     "economie-ecologique",
-    "anarchisme"
+    "anarchisme",
+    "democratie-athenienne"
    ],
    "oppositions": [],
    "wiki": "Écologie politique",
@@ -2516,7 +2542,8 @@
    ],
    "raisons": {
     "economie-ecologique": "Le rapport Meadows sur les limites de la croissance (1972) donne à l'écologie politique ses premiers chiffres.",
-    "etats-unis": "Rachel Carson dénonce les pesticides aux États-Unis dès 1962 (Printemps silencieux)."
+    "etats-unis": "Rachel Carson dénonce les pesticides aux États-Unis dès 1962 (Printemps silencieux).",
+    "democratie-athenienne": "Murray Bookchin veut des assemblées de citoyens face à face, à l'exemple d'Athènes."
    },
    "sources": [
     {
@@ -3825,7 +3852,8 @@
    "debat": "Bolívar, républicain ou césar ? Sa Constitution de 1826 prévoit un président à vie, et il finit par gouverner en dictateur. On discute aussi de la portée du mouvement : vraie révolution, ou simple relève des Espagnols par les riches créoles, sans grand profit pour les Indiens et les esclaves ?",
    "influences": [
     "contractualisme",
-    "revolution-haitienne"
+    "revolution-haitienne",
+    "republique-romaine"
    ],
    "oppositions": [
     "federalistes"
@@ -3838,7 +3866,8 @@
     "contractualisme": "Bolívar a pour maître un disciple de Rousseau et cite Montesquieu à Angostura.",
     "revolution-haitienne": "En 1816, le président d'Haïti, Pétion, arme Bolívar contre la promesse de libérer les esclaves.",
     "federalistes": "Bolívar juge le fédéralisme des États-Unis trop faible pour des républiques en guerre.",
-    "empire-espagnol": "Le mouvement naît dans ses colonies, quand la monarchie espagnole s'effondre."
+    "empire-espagnol": "Le mouvement naît dans ses colonies, quand la monarchie espagnole s'effondre.",
+    "republique-romaine": "En 1805, sur une colline de Rome, Bolívar jure de libérer sa patrie ; son serment évoque les Gracques et Brutus."
    },
    "sources": [
     {
@@ -6290,6 +6319,436 @@
      "url": "https://scilit.com/publications/10244daa68f2a69bb9e8660f1e5589c4"
     }
    ]
+  },
+  {
+   "id": "democratie-athenienne",
+   "nom": "Démocratie athénienne",
+   "famille": "pol-republicanismes",
+   "autresFamilles": [
+    "pol-traditions"
+   ],
+   "domaines": [
+    "politique"
+   ],
+   "debut": -508,
+   "fin": -322,
+   "lieux": [
+    {
+     "ville": "Athènes",
+     "pays": "Grèce",
+     "lat": 37.984,
+     "lon": 23.728
+    }
+   ],
+   "resume": "En 508 av. J.-C., Clisthène répartit les citoyens d'Athènes en dix tribus qui mêlent ville, côte et campagne. Peu à peu, l'Assemblée du peuple décide des lois et de la guerre ; un Conseil de 500 citoyens tirés au sort prépare ses séances ; des centaines de jurés rendent la justice. Périclès fait payer les jurés : les pauvres peuvent siéger. Femmes, esclaves et étrangers restent exclus. En 322, la Macédoine victorieuse abolit ce régime.",
+   "idees": [
+    "L'égalité devant la loi (isonomie) et le même droit de parole pour tous les citoyens",
+    "Décider soi-même à l'Assemblée, sans représentants",
+    "Tirer au sort presque tous les magistrats, pour un an",
+    "Payer ceux qui jugent et qui siègent, pour que les pauvres participent",
+    "Bannir dix ans, par un vote, l'homme jugé trop puissant (ostracisme)"
+   ],
+   "debat": "Quand naît-elle ? Josiah Ober la date du soulèvement de 508, Robert Wallace la fait remonter à Solon (594), Kurt Raaflaub ne la juge complète qu'après 462. On discute aussi de son prix : pour Moses Finley, la liberté des citoyens a grandi avec l'esclavage, et l'empire d'Athènes a payé une part de ses institutions.",
+   "influences": [],
+   "oppositions": [
+    "modele-spartiate"
+   ],
+   "wiki": "Démocratie athénienne",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "raisons": {
+    "modele-spartiate": "Pendant la guerre du Péloponnèse, Athènes soutient les démocrates des autres cités, Sparte les oligarques.",
+    "grece-classique": "Athènes chasse son tyran en 510 av. J.-C., puis adopte les réformes de Clisthène."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Instauration de la démocratie à Athènes », par Bernard Holtzmann",
+     "url": "https://www.universalis.fr/encyclopedie/instauration-de-la-democratie-a-athenes/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Ancient Political Philosophy », par Melissa Lane (en anglais)",
+     "url": "https://plato.stanford.edu/entries/ancient-political/"
+    },
+    {
+     "texte": "Kurt Raaflaub, Josiah Ober et Robert Wallace, Origins of Democracy in Ancient Greece, University of California Press, 2007 (en anglais)",
+     "url": "https://www.degruyterbrill.com/document/doi/10.1525/9780520932173/html"
+    }
+   ]
+  },
+  {
+   "id": "modele-spartiate",
+   "nom": "Modèle spartiate",
+   "famille": "pol-traditions",
+   "domaines": [
+    "politique"
+   ],
+   "debut": -650,
+   "debutApprox": true,
+   "fin": -188,
+   "lieux": [
+    {
+     "ville": "Sparte",
+     "pays": "Grèce",
+     "lat": 37.074,
+     "lon": 22.43
+    }
+   ],
+   "resume": "La tradition attribue les lois de Sparte à Lycurgue, sans doute légendaire. Deux rois commandent l'armée ; vingt-huit anciens et cinq éphores élus chaque année surveillent la cité ; l'assemblée approuve ou rejette. Élevés en commun dès sept ans, les citoyens, ou « Égaux », ne font que le métier des armes : des paysans asservis, les hilotes, les nourrissent. Au IIIᵉ siècle av. J.-C., les rois Agis IV et Cléomène III veulent rétablir ces lois en partageant les terres.",
+   "idees": [
+    "Des citoyens « égaux », soumis aux mêmes lois et aux mêmes repas",
+    "L'éducation des enfants confiée à la cité",
+    "Des pouvoirs qui se surveillent : deux rois, les anciens, les éphores",
+    "La cité avant l'individu, les armes avant l'argent"
+   ],
+   "debat": "Que sait-on de la vraie Sparte ? Des admirateurs athéniens, puis Plutarque, ont bâti ce que François Ollier appelle le « mirage spartiate ». Stephen Hodkinson la trouve moins différente des autres cités qu'on ne l'a dit : les fortunes y étaient privées, et très inégales.",
+   "influences": [],
+   "oppositions": [],
+   "wiki": "Organisation politique de Sparte",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "foyers": [
+    "monde-hellenistique"
+   ],
+   "raisons": {
+    "grece-classique": "Sparte domine le Péloponnèse, puis bat Athènes en 404 av. J.-C.",
+    "monde-hellenistique": "Agis IV puis Cléomène III tentent d'y rétablir les lois de Lycurgue (244–222 av. J.-C.)."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Sparte », par Pierre Lévêque",
+     "url": "https://www.universalis.fr/encyclopedie/sparte/"
+    },
+    {
+     "texte": "Stephen Hodkinson, Property and Wealth in Classical Sparta, Duckworth, 2000 (en anglais) ; compte rendu de la Bryn Mawr Classical Review",
+     "url": "https://bmcr.brynmawr.edu/?p=22389"
+    }
+   ]
+  },
+  {
+   "id": "theorie-des-regimes",
+   "nom": "Théorie grecque des régimes",
+   "famille": "pol-traditions",
+   "domaines": [
+    "politique"
+   ],
+   "debut": -430,
+   "debutApprox": true,
+   "fin": -118,
+   "finApprox": true,
+   "lieux": [
+    {
+     "ville": "Athènes",
+     "pays": "Grèce",
+     "lat": 37.984,
+     "lon": 23.728
+    },
+    {
+     "ville": "Mégalopolis",
+     "pays": "Grèce",
+     "lat": 37.401,
+     "lon": 22.136
+    },
+    {
+     "ville": "Rome",
+     "pays": "Italie",
+     "lat": 41.902,
+     "lon": 12.496
+    }
+   ],
+   "resume": "Qui doit gouverner : un seul, quelques-uns ou tous ? Hérodote pose la question vers 430 av. J.-C. Platon veut confier le pouvoir aux philosophes, puis aux lois. Aristote compare les constitutions de 158 cités : est juste le régime qui vise le bien commun ; le plus sûr mêle les formes et s'appuie sur la classe moyenne. Polybe explique par un tel équilibre la force de Rome. Monarchie, oligarchie, démocratie : nous parlons encore leur langue.",
+   "idees": [
+    "Un, quelques-uns, tous : des formes justes et leurs formes dévoyées",
+    "L'homme est par nature un animal politique (Aristote)",
+    "Le pouvoir revient à ceux qui savent (Platon)",
+    "Les régimes se corrompent et se succèdent en un cycle (Polybe)",
+    "Mêler les formes, pour que chaque pouvoir freine les autres"
+   ],
+   "debat": "Platon est-il l'ancêtre du totalitarisme ? Karl Popper l'accuse en 1945 de sacrifier l'individu à l'unité de la cité. Gregory Vlastos répond que, pour Platon, le bien de la cité n'est que celui de tous ses citoyens. Autre gêne : Aristote, fondateur de la science politique, justifie l'esclavage « par nature ».",
+   "influences": [
+    "platonisme",
+    "aristotelisme",
+    "sophistique",
+    "modele-spartiate"
+   ],
+   "oppositions": [
+    "democratie-athenienne"
+   ],
+   "wiki": "Anacyclose",
+   "berceaux": [
+    "grece-classique"
+   ],
+   "foyers": [
+    "monde-hellenistique",
+    "rome-republique"
+   ],
+   "raisons": {
+    "platonisme": "Dans La République puis dans Les Lois, Platon cherche le régime qui rend une cité juste.",
+    "aristotelisme": "Aristote étudie les constitutions comme il classe les animaux, par comparaison (La Politique).",
+    "sophistique": "Avant Platon, les sophistes demandent déjà si les lois viennent de la nature ou d'une convention.",
+    "modele-spartiate": "Xénophon et Platon voient dans Sparte une cité tenue par ses lois ; Polybe y voit un régime mixte.",
+    "democratie-athenienne": "Pour Platon, la démocratie, ivre de liberté, finit en tyrannie (La République, livre VIII).",
+    "grece-classique": "Hérodote, Platon et Aristote comparent les régimes que se donnent les cités.",
+    "monde-hellenistique": "Polybe, officier de la Ligue achéenne, décrit le cycle des régimes au IIᵉ siècle av. J.-C.",
+    "rome-republique": "Otage à Rome, Polybe y trouve l'exemple d'un équilibre entre consuls, Sénat et peuple."
+   },
+   "sources": [
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Ancient Political Philosophy », par Melissa Lane (en anglais)",
+     "url": "https://plato.stanford.edu/entries/ancient-political/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Aristotle’s Political Theory », par Fred Miller (en anglais)",
+     "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+    },
+    {
+     "texte": "Stanford Encyclopedia of Philosophy, « Plato’s Ethics and Politics in The Republic », par Eric Brown (en anglais)",
+     "url": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+    }
+   ]
+  },
+  {
+   "id": "republique-romaine",
+   "nom": "République romaine (res publica)",
+   "famille": "pol-republicanismes",
+   "autresFamilles": [
+    "pol-traditions"
+   ],
+   "domaines": [
+    "politique"
+   ],
+   "debut": -509,
+   "fin": -27,
+   "lieux": [
+    {
+     "ville": "Rome",
+     "pays": "Italie",
+     "lat": 41.902,
+     "lon": 12.496
+    }
+   ],
+   "resume": "Selon la tradition, Rome chasse son dernier roi en 509 av. J.-C. Deux consuls élus pour un an le remplacent, sous l'œil du Sénat ; le peuple élit et vote les lois ; dès 494, des tribuns protègent la plèbe par leur veto. Polybe admire cet équilibre. Cicéron définit la république comme « la chose du peuple », unie par le droit. Les guerres civiles l'épuisent : en 27 av. J.-C., Auguste réunit tous les pouvoirs.",
+   "idees": [
+    "Être libre, c'est n'avoir pas de maître : plus jamais de roi",
+    "Des magistrats élus pour un an, et toujours à plusieurs",
+    "L'équilibre entre les consuls, le Sénat et le peuple",
+    "Le veto des tribuns, bouclier de la plèbe",
+    "La coutume des ancêtres et le service de la cité avant l'intérêt privé"
+   ],
+   "debat": "Un modèle d'équilibre ? Polybe l'admirait, et Machiavel après lui. Ronald Syme y voit plutôt une oligarchie : quelle que soit la façade d'un régime, écrit-il en 1939, quelques familles gouvernent. Le peuple votait d'ailleurs par groupes, où les riches pesaient plus que les pauvres.",
+   "influences": [
+    "theorie-des-regimes",
+    "stoicisme"
+   ],
+   "oppositions": [],
+   "wiki": "République romaine",
+   "berceaux": [
+    "rome-republique"
+   ],
+   "raisons": {
+    "theorie-des-regimes": "Cicéron reprend Platon, Aristote et Polybe pour défendre le régime mixte de Rome.",
+    "stoicisme": "Caton d'Utique, stoïcien, fait de la vertu civique une résistance à César.",
+    "rome-republique": "Rome passe des rois aux consuls vers 509 av. J.-C."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Rome et Empire romain - La République », par Raymond Bloch",
+     "url": "https://www.universalis.fr/encyclopedie/rome-et-empire-romain-la-republique/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Tribun de la plèbe », par Yann Le Bohec",
+     "url": "https://www.universalis.fr/encyclopedie/tribun-de-la-plebe/"
+    },
+    {
+     "texte": "Ronald Syme, The Roman Revolution, Oxford University Press, 1939 (en anglais)"
+    }
+   ]
+  },
+  {
+   "id": "populares",
+   "nom": "Populares et réformes des Gracques",
+   "famille": "pol-republicanismes",
+   "autresFamilles": [
+    "pol-traditions"
+   ],
+   "domaines": [
+    "politique"
+   ],
+   "debut": -133,
+   "fin": -44,
+   "lieux": [
+    {
+     "ville": "Rome",
+     "pays": "Italie",
+     "lat": 41.902,
+     "lon": 12.496
+    }
+   ],
+   "resume": "En 133 av. J.-C., le tribun Tiberius Gracchus fait voter le partage des terres publiques accaparées par les riches ; des sénateurs le tuent. Dix ans plus tard, son frère Caius ajoute le blé à prix réduit et veut donner la citoyenneté aux Latins ; il meurt à son tour. D'autres reprennent ce programme et s'adressent au peuple par-dessus le Sénat : Saturninus, Clodius, puis César. Leurs adversaires s'appellent eux-mêmes les optimates, « les meilleurs ».",
+   "idees": [
+    "La terre publique doit revenir aux citoyens pauvres",
+    "Du blé à prix réduit, garanti par l'État",
+    "Le vote du peuple l'emporte sur l'avis du Sénat",
+    "Le tribun de la plèbe, porte-voix du peuple"
+   ],
+   "debat": "Un parti, une méthode ou une idée ? Pour Christian Meier, est popularis l'aristocrate qui passe par le peuple au lieu du Sénat, quel que soit son but. T. P. Wiseman y voit un vrai conflit d'idées sur la part du peuple. César en fut-il l'héritier ou le fossoyeur ? On en discute encore.",
+   "influences": [
+    "republique-romaine",
+    "stoicisme"
+   ],
+   "oppositions": [],
+   "wiki": "Populares",
+   "berceaux": [
+    "rome-republique"
+   ],
+   "raisons": {
+    "republique-romaine": "Les Gracques se servent du tribunat, né de la révolte de la plèbe en 494 av. J.-C.",
+    "stoicisme": "Blossius de Cumes, philosophe stoïcien, est le maître de Tiberius Gracchus.",
+    "rome-republique": "Les conquêtes ruinent les petits paysans et font grossir les grands domaines."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Gracques (les) », par Claude Nicolet",
+     "url": "https://www.universalis.fr/encyclopedie/gracques-les/"
+    },
+    {
+     "texte": "Nicola Mackie, « Popularis Ideology and Popular Politics at Rome », Rheinisches Museum für Philologie 135, 1992 (en anglais)",
+     "url": "https://journals.ub.uni-koeln.de/index.php/rhm/article/download/10635/10853/21960"
+    }
+   ]
+  },
+  {
+   "id": "principat",
+   "nom": "Principat",
+   "famille": "pol-traditions",
+   "domaines": [
+    "politique"
+   ],
+   "debut": -27,
+   "fin": 284,
+   "lieux": [
+    {
+     "ville": "Rome",
+     "pays": "Italie",
+     "lat": 41.902,
+     "lon": 12.496
+    }
+   ],
+   "resume": "En 27 av. J.-C., Octave rend ses pouvoirs au Sénat, qui les lui redonne avec le titre d'Auguste. Il garde les formes de la République et se dit princeps, premier des citoyens ; l'armée, la puissance des tribuns et le culte impérial en font un monarque. Sénèque demande au prince la clémence, Pline loue Trajan de se soumettre aux lois, Tacite décrit la peur et la servilité. Après 284, Dioclétien gouverne en maître absolu.",
+   "idees": [
+    "Un seul gouverne, sous les formes de la République",
+    "La paix et l'ordre en échange de la liberté politique",
+    "Le bon prince se reconnaît à sa clémence et à son respect des lois",
+    "Adopter le meilleur pour successeur, de Nerva à Antonin"
+   ],
+   "debat": "République restaurée ou monarchie masquée ? Theodor Mommsen parlait de dyarchie, un pouvoir partagé entre le prince et le Sénat ; on ne le suit plus guère. Depuis Ronald Syme, on y voit surtout la victoire d'un chef de parti, de ses soldats et de ses clients.",
+   "influences": [
+    "populares",
+    "stoicisme",
+    "monde-hellenistique"
+   ],
+   "oppositions": [
+    "republique-romaine"
+   ],
+   "wiki": "Principat",
+   "berceaux": [
+    "rome-republique"
+   ],
+   "foyers": [
+    "empire-romain"
+   ],
+   "raisons": {
+    "populares": "Héritier de César, Auguste a les populares pour lui et prend la puissance des tribuns.",
+    "stoicisme": "Sénèque, conseiller de Néron, puis Marc Aurèle font du prince le serviteur du bien commun.",
+    "monde-hellenistique": "Le culte du souverain vient des royaumes grecs d'Orient.",
+    "republique-romaine": "Sous l'Empire, Brutus et Caton restent les héros de ceux qui regrettent la liberté.",
+    "rome-republique": "Octave sort seul vainqueur des guerres civiles, à Actium, en 31 av. J.-C.",
+    "empire-romain": "C'est la première forme de l'Empire, jusqu'à Dioclétien."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Césarisme », par Yann Le Bohec",
+     "url": "https://www.universalis.fr/encyclopedie/cesarisme/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Auguste ou Octave (63 av. J.-C.-14 apr. J.-C.) », par Claude Nicolet",
+     "url": "https://www.universalis.fr/encyclopedie/caius-julius-caesar-octavianus-augustus-auguste/"
+    }
+   ]
+  },
+  {
+   "id": "droit-romain",
+   "nom": "Droit romain",
+   "famille": "pol-traditions",
+   "domaines": [
+    "politique"
+   ],
+   "debut": -451,
+   "fin": 534,
+   "lieux": [
+    {
+     "ville": "Rome",
+     "pays": "Italie",
+     "lat": 41.902,
+     "lon": 12.496
+    },
+    {
+     "ville": "Beyrouth",
+     "pays": "Liban",
+     "lat": 33.894,
+     "lon": 35.502
+    },
+    {
+     "ville": "Constantinople",
+     "pays": "Turquie",
+     "lat": 41.008,
+     "lon": 28.978
+    }
+   ],
+   "resume": "Vers 450 av. J.-C., la plèbe obtient que la loi soit écrite et affichée : ce sont les Douze Tables. Des juristes en tirent une science, jusqu'à Gaius, Papinien et Ulpien : distinguer les personnes, les choses et les actions, raisonner sur des cas, chercher l'équité. En 212, presque tous les hommes libres de l'Empire deviennent citoyens. Justinien fait rassembler ce droit (529–534). Redécouvert en Italie à la fin du XIᵉ siècle, il façonne celui de l'Europe.",
+   "idees": [
+    "La loi est écrite, et connue de tous",
+    "La justice : attribuer à chacun son droit (Ulpien)",
+    "Un droit commun à tous les peuples, fondé sur la raison (Gaius)",
+    "« Ce qui plaît au prince a force de loi » (Ulpien)",
+    "La citoyenneté peut s'étendre aux vaincus"
+   ],
+   "debat": "À qui sert-il ? Les rois y ont puisé la toute-puissance du prince. Quentin Skinner y trouve au contraire la liberté des républicains : est libre celui qui ne dépend de la volonté de personne. Les érudits cherchent aussi ce que les commissaires de Justinien ont changé dans les textes des juristes.",
+   "influences": [
+    "republique-romaine",
+    "stoicisme"
+   ],
+   "oppositions": [],
+   "wiki": "Droit romain",
+   "berceaux": [
+    "rome-republique"
+   ],
+   "foyers": [
+    "empire-romain",
+    "empire-byzantin"
+   ],
+   "raisons": {
+    "republique-romaine": "Les Douze Tables sont arrachées aux patriciens par la plèbe.",
+    "stoicisme": "Cicéron fonde le droit sur une idée stoïcienne : une loi naturelle, la même pour tous les hommes.",
+    "rome-republique": "Les Douze Tables sont affichées sur le Forum vers 450 av. J.-C.",
+    "empire-romain": "Les grands juristes travaillent auprès des empereurs, d'Hadrien à Sévère Alexandre.",
+    "empire-byzantin": "Justinien fait rédiger le Code, le Digeste et les Institutes à Constantinople."
+   },
+   "sources": [
+    {
+     "texte": "Encyclopædia Universalis, « Droit romain », par Jean Gaudemet",
+     "url": "https://www.universalis.fr/encyclopedie/droit-romain/"
+    },
+    {
+     "texte": "Encyclopædia Universalis, « Droit justinien », par Jehan de Malafosse",
+     "url": "https://www.universalis.fr/encyclopedie/droit-justinien/"
+    },
+    {
+     "texte": "Quentin Skinner, « A Third Concept of Liberty », Proceedings of the British Academy 117, 2002 (en anglais)",
+     "url": "https://www.thebritishacademy.ac.uk/documents/1972/pba117p237.pdf"
+    }
+   ]
   }
  ],
  "personnes": [
@@ -6329,6 +6788,10 @@
      "debut": 1520,
      "texte": "Chargé d'écrire l'histoire de Florence"
     }
+   ],
+   "influences": [
+    "tite-live",
+    "polybe"
    ]
   },
   {
@@ -6837,7 +7300,8 @@
    ],
    "influences": [
     "jean-bodin",
-    "hugo-grotius"
+    "hugo-grotius",
+    "thucydide"
    ],
    "resume": "Philosophe de la guerre civile anglaise ; fonde la souveraineté absolue sur un contrat né de la peur.",
    "moments": [
@@ -6923,7 +7387,8 @@
     "thomas-hobbes",
     "john-locke",
     "montesquieu",
-    "nicolas-machiavel"
+    "nicolas-machiavel",
+    "plutarque"
    ],
    "resume": "« Citoyen de Genève » ; pense la souveraineté du peuple et la volonté générale.",
    "moments": [
@@ -18068,6 +18533,1344 @@
      "texte": "Fonde le Conseil mondial des peuples autochtones"
     }
    ]
+  },
+  {
+   "id": "themistocle",
+   "nom": "Thémistocle",
+   "naissance": -524,
+   "naissanceApprox": true,
+   "mort": -459,
+   "mortApprox": true,
+   "pays": "Grèce",
+   "courants": [
+    "democratie-athenienne",
+    "grece-classique"
+   ],
+   "resume": "Stratège qui fait d'Athènes une puissance navale ; les rameurs, citoyens pauvres, y gagnent du poids.",
+   "moments": [
+    {
+     "debut": -493,
+     "texte": "Archonte, veut fortifier le port du Pirée"
+    },
+    {
+     "debut": -483,
+     "texte": "Fait construire une flotte avec l'argent des mines du Laurion"
+    },
+    {
+     "debut": -480,
+     "texte": "Bat la flotte perse à Salamine",
+     "evenement": "guerres-mediques"
+    },
+    {
+     "debut": -471,
+     "approx": true,
+     "texte": "Frappé d'ostracisme, finit sa vie chez le roi de Perse"
+    }
+   ]
+  },
+  {
+   "id": "ephialte",
+   "nom": "Éphialte",
+   "naissance": -495,
+   "naissanceApprox": true,
+   "mort": -461,
+   "mortApprox": true,
+   "pays": "Grèce",
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "influences": [
+    "clisthene"
+   ],
+   "resume": "Chef des démocrates avant Périclès ; il ôte à l'Aréopage, conseil des anciens archontes, ses pouvoirs politiques.",
+   "wiki": "Éphialtès d'Athènes",
+   "moments": [
+    {
+     "debut": -462,
+     "texte": "Fait réduire les pouvoirs de l'Aréopage",
+     "evenement": "reforme-areopage"
+    },
+    {
+     "debut": -461,
+     "approx": true,
+     "texte": "Meurt assassiné"
+    }
+   ]
+  },
+  {
+   "id": "aspasie",
+   "nom": "Aspasie",
+   "naissance": -470,
+   "naissanceApprox": true,
+   "mort": -400,
+   "mortApprox": true,
+   "pays": "Turquie",
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "resume": "Née à Milet, compagne de Périclès, célèbre pour son esprit ; Socrate et ses amis la fréquentent.",
+   "moments": [
+    {
+     "debut": -450,
+     "approx": true,
+     "texte": "Vit à Athènes, où elle devient la compagne de Périclès"
+    },
+    {
+     "debut": -429,
+     "texte": "Perd Périclès, emporté par la peste"
+    }
+   ]
+  },
+  {
+   "id": "alcibiade",
+   "nom": "Alcibiade",
+   "naissance": -450,
+   "mort": -404,
+   "pays": "Grèce",
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "influences": [
+    "socrate"
+   ],
+   "resume": "Pupille de Périclès et ami de Socrate, stratège brillant qui sert tour à tour Athènes, Sparte et les Perses.",
+   "moments": [
+    {
+     "debut": -432,
+     "texte": "Sauvé par Socrate au combat devant Potidée"
+    },
+    {
+     "debut": -420,
+     "texte": "Élu stratège"
+    },
+    {
+     "debut": -415,
+     "texte": "Pousse Athènes à attaquer la Sicile, puis passe à Sparte",
+     "evenement": "guerre-peloponnese"
+    },
+    {
+     "debut": -404,
+     "texte": "Assassiné en Asie Mineure"
+    }
+   ]
+  },
+  {
+   "id": "critias",
+   "nom": "Critias",
+   "naissance": -460,
+   "naissanceApprox": true,
+   "mort": -403,
+   "pays": "Grèce",
+   "courants": [
+    "modele-spartiate",
+    "sophistique"
+   ],
+   "influences": [
+    "socrate"
+   ],
+   "resume": "Parent de Platon et admirateur de Sparte ; à la tête des Trente, il gouverne Athènes par la terreur.",
+   "moments": [
+    {
+     "debut": -404,
+     "texte": "Prend la tête des Trente, imposés par Sparte",
+     "evenement": "les-trente"
+    },
+    {
+     "debut": -403,
+     "texte": "Tué au combat contre les démocrates, près du Pirée",
+     "evenement": "les-trente"
+    }
+   ]
+  },
+  {
+   "id": "thrasybule",
+   "nom": "Thrasybule",
+   "naissance": -445,
+   "naissanceApprox": true,
+   "mort": -388,
+   "mortApprox": true,
+   "pays": "Grèce",
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "resume": "Stratège athénien qui chasse les Trente et rétablit la démocratie.",
+   "wiki": "Thrasybule de Stiria",
+   "moments": [
+    {
+     "debut": -411,
+     "texte": "Soulève la flotte de Samos contre les oligarques d'Athènes"
+    },
+    {
+     "debut": -403,
+     "texte": "Prend le Pirée et rétablit la démocratie",
+     "evenement": "les-trente"
+    },
+    {
+     "debut": -395,
+     "texte": "Fait alliance avec Thèbes contre Sparte"
+    },
+    {
+     "debut": -388,
+     "approx": true,
+     "texte": "Tué en campagne à Aspendos, en Asie Mineure"
+    }
+   ]
+  },
+  {
+   "id": "lysias",
+   "nom": "Lysias",
+   "naissance": -440,
+   "naissanceApprox": true,
+   "mort": -380,
+   "mortApprox": true,
+   "pays": "Grèce",
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "resume": "Étranger établi à Athènes, il écrit les discours que d'autres prononcent au tribunal.",
+   "moments": [
+    {
+     "debut": -412,
+     "approx": true,
+     "texte": "Revient à Athènes après des années en Italie du Sud"
+    },
+    {
+     "debut": -404,
+     "texte": "Arrêté par les Trente, s'échappe à Mégare",
+     "evenement": "les-trente"
+    },
+    {
+     "debut": -403,
+     "texte": "Accuse l'un des Trente de la mort de son frère",
+     "evenement": "les-trente"
+    }
+   ]
+  },
+  {
+   "id": "isocrate",
+   "nom": "Isocrate",
+   "naissance": -436,
+   "mort": -338,
+   "pays": "Grèce",
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "influences": [
+    "gorgias"
+   ],
+   "resume": "Maître d'éloquence ; il veut assagir la démocratie et unir les Grecs contre la Perse.",
+   "moments": [
+    {
+     "debut": -393,
+     "approx": true,
+     "texte": "Ouvre à Athènes une école d'éloquence"
+    },
+    {
+     "debut": -380,
+     "texte": "Appelle les cités grecques à s'unir contre la Perse"
+    },
+    {
+     "debut": -338,
+     "texte": "Meurt peu après la défaite de Chéronée",
+     "evenement": "bataille-cheronee"
+    }
+   ]
+  },
+  {
+   "id": "demosthene",
+   "nom": "Démosthène",
+   "naissance": -384,
+   "mort": -322,
+   "pays": "Grèce",
+   "courants": [
+    "democratie-athenienne",
+    "grece-classique"
+   ],
+   "resume": "Le plus célèbre des orateurs grecs, voix de la liberté d'Athènes contre Philippe de Macédoine.",
+   "moments": [
+    {
+     "debut": -363,
+     "texte": "Fait un procès à ses tuteurs, qui ont dilapidé son héritage"
+    },
+    {
+     "debut": -351,
+     "texte": "Appelle pour la première fois à résister à Philippe"
+    },
+    {
+     "debut": -346,
+     "texte": "Négocie la paix avec Philippe"
+    },
+    {
+     "debut": -338,
+     "texte": "Combat à Chéronée",
+     "evenement": "bataille-cheronee"
+    },
+    {
+     "debut": -322,
+     "texte": "S'empoisonne pour ne pas être pris par les Macédoniens",
+     "evenement": "fin-democratie-athenienne"
+    }
+   ]
+  },
+  {
+   "id": "eschine",
+   "nom": "Eschine",
+   "naissance": -390,
+   "naissanceApprox": true,
+   "mort": -314,
+   "mortApprox": true,
+   "pays": "Grèce",
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "resume": "Ancien acteur devenu orateur, partisan de la paix avec Philippe et adversaire de Démosthène.",
+   "moments": [
+    {
+     "debut": -346,
+     "texte": "Négocie la paix avec Philippe de Macédoine"
+    },
+    {
+     "debut": -330,
+     "texte": "Perd son procès contre Démosthène et quitte Athènes"
+    }
+   ]
+  },
+  {
+   "id": "hippodamos",
+   "nom": "Hippodamos de Milet",
+   "naissance": -498,
+   "naissanceApprox": true,
+   "mort": -408,
+   "mortApprox": true,
+   "pays": "Turquie",
+   "courants": [
+    "theorie-des-regimes"
+   ],
+   "resume": "Auteur du plan en damier du Pirée ; selon Aristote, le premier à décrire la meilleure constitution sans avoir gouverné.",
+   "wiki": "Hippodamos",
+   "moments": [
+    {
+     "debut": -444,
+     "approx": true,
+     "texte": "Suit les colons athéniens qui fondent Thourioi, en Italie du Sud"
+    }
+   ]
+  },
+  {
+   "id": "demetrios-de-phalere",
+   "nom": "Démétrios de Phalère",
+   "naissance": -350,
+   "naissanceApprox": true,
+   "mort": -283,
+   "mortApprox": true,
+   "pays": "Grèce",
+   "courants": [
+    "theorie-des-regimes",
+    "aristotelisme"
+   ],
+   "influences": [
+    "theophraste"
+   ],
+   "resume": "Philosophe du Lycée placé dix ans à la tête d'Athènes par la Macédoine.",
+   "moments": [
+    {
+     "debut": -317,
+     "texte": "Gouverne Athènes au nom de Cassandre"
+    },
+    {
+     "debut": -307,
+     "texte": "Chassé d'Athènes, se réfugie en Égypte"
+    },
+    {
+     "debut": -288,
+     "approx": true,
+     "texte": "Inspire à Ptolémée la bibliothèque d'Alexandrie",
+     "evenement": "bibliotheque-alexandrie"
+    }
+   ]
+  },
+  {
+   "id": "agesilas-ii",
+   "nom": "Agésilas II",
+   "naissance": -444,
+   "naissanceApprox": true,
+   "mort": -358,
+   "mortApprox": true,
+   "pays": "Grèce",
+   "courants": [
+    "modele-spartiate"
+   ],
+   "resume": "Roi boiteux et austère, loué par son ami Xénophon ; sous son règne, Sparte passe de la suprématie au déclin.",
+   "moments": [
+    {
+     "debut": -398,
+     "texte": "Devient roi de Sparte avec l'appui de Lysandre"
+    },
+    {
+     "debut": -396,
+     "fin": -394,
+     "texte": "Fait campagne contre les Perses en Asie Mineure"
+    },
+    {
+     "debut": -394,
+     "texte": "Bat Thèbes et ses alliés à Coronée"
+    },
+    {
+     "debut": -361,
+     "approx": true,
+     "texte": "Part combattre en Égypte pour payer ses soldats"
+    }
+   ]
+  },
+  {
+   "id": "agis-iv",
+   "nom": "Agis IV",
+   "naissance": -265,
+   "naissanceApprox": true,
+   "mort": -241,
+   "pays": "Grèce",
+   "courants": [
+    "modele-spartiate"
+   ],
+   "resume": "Jeune roi de Sparte qui veut effacer les dettes et partager les terres pour rétablir les lois de Lycurgue.",
+   "moments": [
+    {
+     "debut": -244,
+     "texte": "Devient roi de Sparte"
+    },
+    {
+     "debut": -241,
+     "texte": "Condamné par les éphores et mis à mort"
+    }
+   ]
+  },
+  {
+   "id": "cleomene-iii",
+   "nom": "Cléomène III",
+   "naissance": -260,
+   "naissanceApprox": true,
+   "mort": -219,
+   "pays": "Grèce",
+   "courants": [
+    "modele-spartiate"
+   ],
+   "influences": [
+    "agis-iv"
+   ],
+   "resume": "Roi de Sparte qui réussit par la force ce qu'Agis IV avait tenté : partage des terres et fin des éphores.",
+   "moments": [
+    {
+     "debut": -235,
+     "texte": "Devient roi de Sparte"
+    },
+    {
+     "debut": -227,
+     "texte": "Fait tuer les éphores et partage les terres"
+    },
+    {
+     "debut": -222,
+     "texte": "Battu à Sellasie par la Macédoine, s'enfuit en Égypte"
+    },
+    {
+     "debut": -219,
+     "texte": "Se tue à Alexandrie"
+    }
+   ]
+  },
+  {
+   "id": "panetius",
+   "nom": "Panétius de Rhodes",
+   "naissance": -185,
+   "naissanceApprox": true,
+   "mort": -110,
+   "mortApprox": true,
+   "pays": "Grèce",
+   "courants": [
+    "theorie-des-regimes",
+    "stoicisme"
+   ],
+   "influences": [
+    "chrysippe"
+   ],
+   "resume": "Stoïcien proche de Scipion Émilien ; Cicéron tire de lui son traité des devoirs.",
+   "wiki": "Panétios de Rhodes",
+   "moments": [
+    {
+     "debut": -146,
+     "approx": true,
+     "texte": "Devient à Rome le conseiller de Scipion Émilien"
+    },
+    {
+     "debut": -129,
+     "approx": true,
+     "texte": "Prend la tête de l'école stoïcienne d'Athènes"
+    }
+   ]
+  },
+  {
+   "id": "cincinnatus",
+   "nom": "Cincinnatus",
+   "naissance": -519,
+   "naissanceApprox": true,
+   "mort": -430,
+   "mortApprox": true,
+   "pays": "Italie",
+   "courants": [
+    "republique-romaine"
+   ],
+   "resume": "Patricien tiré de sa charrue pour sauver Rome : pour la tradition, le modèle du chef qui rend le pouvoir.",
+   "wiki": "Lucius Quinctius Cincinnatus",
+   "moments": [
+    {
+     "debut": -460,
+     "texte": "Consul"
+    },
+    {
+     "debut": -458,
+     "texte": "Dictateur, bat les Èques et abdique au bout de seize jours"
+    },
+    {
+     "debut": -439,
+     "texte": "Rappelé comme dictateur contre une révolte de la plèbe"
+    }
+   ]
+  },
+  {
+   "id": "caton-l-ancien",
+   "nom": "Caton l'Ancien",
+   "naissance": -234,
+   "mort": -149,
+   "pays": "Italie",
+   "courants": [
+    "republique-romaine",
+    "rome-republique"
+   ],
+   "resume": "Censeur sévère, gardien des mœurs des ancêtres contre le luxe et la mode grecque.",
+   "moments": [
+    {
+     "debut": -195,
+     "texte": "Consul"
+    },
+    {
+     "debut": -184,
+     "texte": "Élu censeur, combat le luxe et les abus des grands"
+    },
+    {
+     "debut": -149,
+     "texte": "Meurt alors que commence la dernière guerre contre Carthage",
+     "evenement": "guerres-puniques"
+    }
+   ]
+  },
+  {
+   "id": "scipion-emilien",
+   "nom": "Scipion Émilien",
+   "naissance": -185,
+   "naissanceApprox": true,
+   "mort": -129,
+   "pays": "Italie",
+   "courants": [
+    "republique-romaine"
+   ],
+   "influences": [
+    "polybe"
+   ],
+   "resume": "Vainqueur de Carthage et de Numance, ami de Polybe et de Panétius ; Cicéron en fait le héros de son traité sur la république.",
+   "moments": [
+    {
+     "debut": -146,
+     "texte": "Prend et détruit Carthage",
+     "evenement": "guerres-puniques"
+    },
+    {
+     "debut": -133,
+     "texte": "Prend Numance, en Espagne"
+    },
+    {
+     "debut": -129,
+     "texte": "Meurt subitement, après s'être opposé au partage des terres"
+    }
+   ]
+  },
+  {
+   "id": "sylla",
+   "nom": "Sylla",
+   "naissance": -138,
+   "mort": -78,
+   "pays": "Italie",
+   "courants": [
+    "republique-romaine",
+    "rome-republique"
+   ],
+   "resume": "Dictateur qui rend le pouvoir au Sénat par la guerre civile et les listes de proscrits.",
+   "moments": [
+    {
+     "debut": -105,
+     "texte": "Se fait livrer Jugurtha, roi de Numidie"
+    },
+    {
+     "debut": -88,
+     "texte": "Consul, marche sur Rome avec son armée"
+    },
+    {
+     "debut": -82,
+     "texte": "Dictateur, fait afficher les noms des hommes à tuer",
+     "evenement": "dictature-sylla"
+    },
+    {
+     "debut": -79,
+     "texte": "Se retire de la vie politique en Campanie",
+     "evenement": "dictature-sylla"
+    }
+   ]
+  },
+  {
+   "id": "pompee",
+   "nom": "Pompée",
+   "naissance": -106,
+   "mort": -48,
+   "pays": "Italie",
+   "courants": [
+    "republique-romaine",
+    "rome-republique"
+   ],
+   "resume": "Général couvert de victoires, allié puis rival de César ; il défend le Sénat dans la guerre civile.",
+   "moments": [
+    {
+     "debut": -70,
+     "texte": "Consul avec Crassus"
+    },
+    {
+     "debut": -67,
+     "texte": "Débarrasse la Méditerranée des pirates"
+    },
+    {
+     "debut": -60,
+     "texte": "S'allie à César et à Crassus"
+    },
+    {
+     "debut": -48,
+     "texte": "Battu à Pharsale, assassiné en Égypte"
+    }
+   ]
+  },
+  {
+   "id": "caton-d-utique",
+   "nom": "Caton d'Utique",
+   "naissance": -95,
+   "mort": -46,
+   "pays": "Italie",
+   "courants": [
+    "republique-romaine",
+    "stoicisme"
+   ],
+   "influences": [
+    "caton-l-ancien"
+   ],
+   "resume": "Stoïcien intraitable, adversaire de César ; son suicide en fait le martyr de la liberté romaine.",
+   "moments": [
+    {
+     "debut": -63,
+     "texte": "Fait condamner à mort les complices de Catilina",
+     "evenement": "conjuration-catilina"
+    },
+    {
+     "debut": -58,
+     "texte": "Chargé d'annexer Chypre"
+    },
+    {
+     "debut": -46,
+     "texte": "Se tue à Utique plutôt que de devoir la vie à César"
+    }
+   ]
+  },
+  {
+   "id": "brutus",
+   "nom": "Brutus",
+   "naissance": -85,
+   "naissanceApprox": true,
+   "mort": -42,
+   "pays": "Italie",
+   "courants": [
+    "republique-romaine"
+   ],
+   "influences": [
+    "caton-d-utique",
+    "ciceron"
+   ],
+   "resume": "Sénateur et philosophe, l'un des chefs des meurtriers de César, qu'il tue pour sauver la République.",
+   "wiki": "Marcus Junius Brutus",
+   "moments": [
+    {
+     "debut": -48,
+     "texte": "Combat César à Pharsale, puis reçoit son pardon"
+    },
+    {
+     "debut": -44,
+     "texte": "Frappe César avec les autres conjurés",
+     "evenement": "assassinat-cesar"
+    },
+    {
+     "debut": -42,
+     "texte": "Vaincu à Philippes, se donne la mort"
+    }
+   ]
+  },
+  {
+   "id": "cornelia",
+   "nom": "Cornelia",
+   "naissance": -189,
+   "naissanceApprox": true,
+   "mort": -110,
+   "mortApprox": true,
+   "pays": "Italie",
+   "courants": [
+    "populares"
+   ],
+   "resume": "Fille de Scipion l'Africain et mère des Gracques, qu'elle fait instruire par des maîtres grecs.",
+   "wiki": "Cornelia Africana",
+   "moments": [
+    {
+     "debut": -153,
+     "approx": true,
+     "texte": "Veuve, refuse d'épouser le roi d'Égypte"
+    },
+    {
+     "debut": -121,
+     "texte": "Perd Caius, le second de ses fils"
+    }
+   ]
+  },
+  {
+   "id": "tiberius-gracchus",
+   "nom": "Tiberius Gracchus",
+   "naissance": -163,
+   "naissanceApprox": true,
+   "mort": -133,
+   "pays": "Italie",
+   "courants": [
+    "populares"
+   ],
+   "influences": [
+    "cornelia"
+   ],
+   "resume": "Tribun de la plèbe assassiné pour avoir partagé les terres publiques entre les citoyens pauvres.",
+   "moments": [
+    {
+     "debut": -146,
+     "approx": true,
+     "texte": "Se bat au siège de Carthage",
+     "evenement": "guerres-puniques"
+    },
+    {
+     "debut": -137,
+     "texte": "Questeur en Espagne, sauve une armée par un traité"
+    },
+    {
+     "debut": -133,
+     "texte": "Tribun, fait voter le partage des terres et meurt assassiné",
+     "evenement": "reforme-gracques"
+    }
+   ]
+  },
+  {
+   "id": "caius-gracchus",
+   "nom": "Caius Gracchus",
+   "naissance": -154,
+   "mort": -121,
+   "pays": "Italie",
+   "courants": [
+    "populares"
+   ],
+   "influences": [
+    "tiberius-gracchus"
+   ],
+   "resume": "Il reprend les réformes de son frère et y ajoute le blé à prix réduit et des colonies pour les pauvres.",
+   "moments": [
+    {
+     "debut": -126,
+     "texte": "Questeur en Sardaigne"
+    },
+    {
+     "debut": -123,
+     "texte": "Tribun de la plèbe, réélu l'année suivante"
+    },
+    {
+     "debut": -121,
+     "texte": "Encerclé sur l'Aventin, meurt avec ses partisans"
+    }
+   ]
+  },
+  {
+   "id": "marius",
+   "nom": "Marius",
+   "naissance": -157,
+   "mort": -86,
+   "pays": "Italie",
+   "courants": [
+    "populares",
+    "rome-republique"
+   ],
+   "resume": "Homme sans ancêtres illustres, sept fois consul ; il ouvre l'armée aux citoyens sans terre.",
+   "wiki": "Caius Marius",
+   "moments": [
+    {
+     "debut": -119,
+     "texte": "Tribun de la plèbe"
+    },
+    {
+     "debut": -107,
+     "texte": "Consul, enrôle les citoyens les plus pauvres"
+    },
+    {
+     "debut": -102,
+     "texte": "Écrase les Teutons près d'Aix-en-Provence"
+    },
+    {
+     "debut": -88,
+     "texte": "Chassé de Rome par Sylla"
+    },
+    {
+     "debut": -86,
+     "texte": "Meurt au début de son septième consulat"
+    }
+   ]
+  },
+  {
+   "id": "saturninus",
+   "nom": "Saturninus",
+   "naissance": -138,
+   "naissanceApprox": true,
+   "mort": -100,
+   "pays": "Italie",
+   "courants": [
+    "populares"
+   ],
+   "influences": [
+    "caius-gracchus"
+   ],
+   "resume": "Tribun allié de Marius ; il fait voter des terres pour les vétérans et du blé à bas prix, puis meurt lynché.",
+   "wiki": "Lucius Appuleius Saturninus",
+   "moments": [
+    {
+     "debut": -103,
+     "texte": "Tribun de la plèbe pour la première fois"
+    },
+    {
+     "debut": -100,
+     "texte": "De nouveau tribun, lapidé par ses adversaires"
+    }
+   ]
+  },
+  {
+   "id": "catilina",
+   "nom": "Catilina",
+   "naissance": -108,
+   "naissanceApprox": true,
+   "mort": -62,
+   "pays": "Italie",
+   "courants": [
+    "populares"
+   ],
+   "resume": "Patricien ruiné qui promet d'effacer les dettes, puis tente de prendre le pouvoir par la force.",
+   "moments": [
+    {
+     "debut": -68,
+     "texte": "Préteur"
+    },
+    {
+     "debut": -63,
+     "texte": "Battu aux élections, prépare un coup de force",
+     "evenement": "conjuration-catilina"
+    },
+    {
+     "debut": -62,
+     "texte": "Meurt au combat près de Pistoia",
+     "evenement": "conjuration-catilina"
+    }
+   ]
+  },
+  {
+   "id": "clodius",
+   "nom": "Clodius",
+   "naissance": -93,
+   "naissanceApprox": true,
+   "mort": -52,
+   "pays": "Italie",
+   "courants": [
+    "populares"
+   ],
+   "resume": "Patricien passé à la plèbe pour devenir tribun ; il donne le blé gratuit et tient la rue avec ses bandes.",
+   "wiki": "Publius Clodius Pulcher",
+   "moments": [
+    {
+     "debut": -59,
+     "texte": "Se fait adopter par un plébéien"
+    },
+    {
+     "debut": -58,
+     "texte": "Tribun, rend le blé gratuit et fait exiler Cicéron"
+    },
+    {
+     "debut": -52,
+     "texte": "Tué sur la voie Appienne par les hommes de son rival Milon"
+    }
+   ]
+  },
+  {
+   "id": "salluste",
+   "nom": "Salluste",
+   "naissance": -86,
+   "mort": -35,
+   "mortApprox": true,
+   "pays": "Italie",
+   "courants": [
+    "populares"
+   ],
+   "influences": [
+    "thucydide"
+   ],
+   "resume": "Partisan de César devenu historien ; il explique la crise de la République par l'avidité des nobles.",
+   "moments": [
+    {
+     "debut": -52,
+     "texte": "Tribun de la plèbe"
+    },
+    {
+     "debut": -50,
+     "texte": "Exclu du Sénat"
+    },
+    {
+     "debut": -46,
+     "texte": "Gouverne la Numidie, conquise par César"
+    },
+    {
+     "debut": -44,
+     "texte": "Se retire et se consacre à l'histoire",
+     "evenement": "assassinat-cesar"
+    }
+   ]
+  },
+  {
+   "id": "neron",
+   "nom": "Néron",
+   "naissance": 37,
+   "mort": 68,
+   "pays": "Italie",
+   "courants": [
+    "principat",
+    "empire-romain"
+   ],
+   "influences": [
+    "seneque"
+   ],
+   "resume": "Empereur formé par Sénèque, qui passe des promesses de clémence à la tyrannie.",
+   "moments": [
+    {
+     "debut": 54,
+     "texte": "Devient empereur à la mort de Claude"
+    },
+    {
+     "debut": 59,
+     "texte": "Fait tuer sa mère, Agrippine"
+    },
+    {
+     "debut": 64,
+     "texte": "Accuse les chrétiens de l'incendie de Rome"
+    },
+    {
+     "debut": 68,
+     "texte": "Renversé, se donne la mort"
+    }
+   ]
+  },
+  {
+   "id": "vespasien",
+   "nom": "Vespasien",
+   "naissance": 9,
+   "mort": 79,
+   "pays": "Italie",
+   "courants": [
+    "principat",
+    "empire-romain"
+   ],
+   "resume": "Général de famille modeste ; il rétablit l'ordre après la guerre civile de 69.",
+   "moments": [
+    {
+     "debut": 67,
+     "approx": true,
+     "texte": "Chargé d'écraser la révolte de Judée"
+    },
+    {
+     "debut": 69,
+     "texte": "Proclamé empereur par les légions d'Orient"
+    },
+    {
+     "debut": 70,
+     "approx": true,
+     "texte": "Lance le chantier du Colisée"
+    }
+   ]
+  },
+  {
+   "id": "plutarque",
+   "nom": "Plutarque",
+   "naissance": 46,
+   "naissanceApprox": true,
+   "mort": 125,
+   "mortApprox": true,
+   "pays": "Grèce",
+   "courants": [
+    "principat"
+   ],
+   "influences": [
+    "platon"
+   ],
+   "resume": "Prêtre de Delphes et moraliste ; ses récits font vivre Sparte et Rome dans l'imagination de l'Europe.",
+   "moments": [
+    {
+     "debut": 65,
+     "approx": true,
+     "texte": "Étudie la philosophie à Athènes"
+    },
+    {
+     "debut": 96,
+     "approx": true,
+     "texte": "Prêtre d'Apollon à Delphes"
+    }
+   ]
+  },
+  {
+   "id": "dion-de-pruse",
+   "nom": "Dion de Pruse",
+   "naissance": 40,
+   "naissanceApprox": true,
+   "mort": 120,
+   "mortApprox": true,
+   "pays": "Turquie",
+   "courants": [
+    "principat"
+   ],
+   "resume": "Orateur et philosophe banni par Domitien ; il explique à Trajan ce qui sépare le roi du tyran.",
+   "moments": [
+    {
+     "debut": 82,
+     "texte": "Banni par Domitien, mène une vie errante"
+    },
+    {
+     "debut": 96,
+     "texte": "Rappelé d'exil à la mort de Domitien"
+    },
+    {
+     "debut": 102,
+     "approx": true,
+     "texte": "Rentre dans sa ville et entreprend de l'embellir"
+    }
+   ]
+  },
+  {
+   "id": "pline-le-jeune",
+   "nom": "Pline le Jeune",
+   "naissance": 61,
+   "naissanceApprox": true,
+   "mort": 113,
+   "mortApprox": true,
+   "pays": "Italie",
+   "courants": [
+    "principat"
+   ],
+   "resume": "Avocat et sénateur ; ses lettres à Trajan montrent l'Empire au travail.",
+   "moments": [
+    {
+     "debut": 79,
+     "texte": "Voit l'éruption du Vésuve, où meurt son oncle"
+    },
+    {
+     "debut": 100,
+     "texte": "Consul, remercie Trajan devant le Sénat"
+    },
+    {
+     "debut": 111,
+     "fin": 113,
+     "texte": "Gouverne la Bithynie et consulte Trajan sur les chrétiens"
+    }
+   ]
+  },
+  {
+   "id": "suetone",
+   "nom": "Suétone",
+   "naissance": 69,
+   "naissanceApprox": true,
+   "mort": 126,
+   "mortApprox": true,
+   "pays": "Italie",
+   "courants": [
+    "principat"
+   ],
+   "resume": "Secrétaire de l'empereur Hadrien ; il raconte la vie privée des Césars autant que leurs actes.",
+   "moments": [
+    {
+     "debut": 122,
+     "texte": "Perd son poste à la cour d'Hadrien"
+    }
+   ]
+  },
+  {
+   "id": "aelius-aristide",
+   "nom": "Aelius Aristide",
+   "naissance": 117,
+   "mort": 185,
+   "mortApprox": true,
+   "pays": "Turquie",
+   "courants": [
+    "principat"
+   ],
+   "resume": "Orateur grec de Smyrne, admirateur de la paix romaine et de la citoyenneté ouverte aux provinciaux.",
+   "moments": [
+    {
+     "debut": 142,
+     "approx": true,
+     "texte": "Voyage en Égypte"
+    },
+    {
+     "debut": 143,
+     "approx": true,
+     "texte": "Tombe malade pendant son séjour à Rome"
+    },
+    {
+     "debut": 178,
+     "approx": true,
+     "texte": "Obtient de Marc Aurèle la reconstruction de Smyrne"
+    }
+   ]
+  },
+  {
+   "id": "dion-cassius",
+   "nom": "Dion Cassius",
+   "naissance": 163,
+   "naissanceApprox": true,
+   "mort": 235,
+   "mortApprox": true,
+   "pays": "Turquie",
+   "courants": [
+    "principat"
+   ],
+   "influences": [
+    "thucydide"
+   ],
+   "resume": "Sénateur né à Nicée ; il écrit en grec l'histoire de Rome et compare république et monarchie.",
+   "wiki": "Cassius Dion",
+   "moments": [
+    {
+     "debut": 205,
+     "approx": true,
+     "texte": "Consul"
+    },
+    {
+     "debut": 229,
+     "texte": "Consul pour la seconde fois, avec l'empereur"
+    }
+   ]
+  },
+  {
+   "id": "caracalla",
+   "nom": "Caracalla",
+   "naissance": 188,
+   "mort": 217,
+   "pays": "France",
+   "courants": [
+    "principat",
+    "droit-romain",
+    "empire-romain"
+   ],
+   "resume": "Empereur brutal, né à Lyon, qui donne la citoyenneté romaine à presque tous les hommes libres.",
+   "moments": [
+    {
+     "debut": 211,
+     "texte": "Devient empereur avec son frère Géta, qu'il fait bientôt tuer"
+    },
+    {
+     "debut": 212,
+     "texte": "Étend la citoyenneté à tout l'Empire",
+     "evenement": "edit-caracalla"
+    },
+    {
+     "debut": 217,
+     "texte": "Assassiné en campagne contre les Parthes"
+    }
+   ]
+  },
+  {
+   "id": "scaevola",
+   "nom": "Quintus Mucius Scaevola",
+   "naissance": -140,
+   "naissanceApprox": true,
+   "mort": -82,
+   "pays": "Italie",
+   "courants": [
+    "droit-romain"
+   ],
+   "resume": "Grand pontife et consul ; il met le premier le droit civil en ordre, en dix-huit livres, et forme Cicéron.",
+   "wiki": "Quintus Mucius Scævola (consul en -95)",
+   "moments": [
+    {
+     "debut": -95,
+     "texte": "Consul"
+    },
+    {
+     "debut": -82,
+     "texte": "Assassiné pendant la guerre civile",
+     "evenement": "dictature-sylla"
+    }
+   ]
+  },
+  {
+   "id": "gaius",
+   "nom": "Gaius",
+   "naissance": 120,
+   "naissanceApprox": true,
+   "mort": 180,
+   "mortApprox": true,
+   "pays": "Turquie",
+   "courants": [
+    "droit-romain"
+   ],
+   "resume": "Professeur de droit venu de l'Orient grec ; son manuel a servi de modèle pendant des siècles."
+  },
+  {
+   "id": "papinien",
+   "nom": "Papinien",
+   "naissance": 142,
+   "naissanceApprox": true,
+   "mort": 212,
+   "pays": "Syrie",
+   "courants": [
+    "droit-romain"
+   ],
+   "resume": "Le plus admiré des juristes romains, premier magistrat de l'Empire après l'empereur.",
+   "moments": [
+    {
+     "debut": 205,
+     "approx": true,
+     "texte": "Préfet du prétoire"
+    },
+    {
+     "debut": 212,
+     "texte": "Mis à mort après le meurtre de Géta, le frère de Caracalla"
+    }
+   ]
+  },
+  {
+   "id": "ulpien",
+   "nom": "Ulpien",
+   "naissance": 170,
+   "naissanceApprox": true,
+   "mort": 223,
+   "pays": "Liban",
+   "courants": [
+    "droit-romain"
+   ],
+   "influences": [
+    "papinien"
+   ],
+   "resume": "Juriste né à Tyr, le plus cité dans le recueil de Justinien.",
+   "moments": [
+    {
+     "debut": 222,
+     "texte": "Préfet du prétoire et principal conseiller de Sévère Alexandre"
+    },
+    {
+     "debut": 223,
+     "texte": "Tué par la garde sous les yeux de l'empereur"
+    }
+   ]
+  },
+  {
+   "id": "tribonien",
+   "nom": "Tribonien",
+   "naissance": 500,
+   "naissanceApprox": true,
+   "mort": 542,
+   "mortApprox": true,
+   "pays": "Turquie",
+   "courants": [
+    "droit-romain"
+   ],
+   "influences": [
+    "ulpien",
+    "gaius"
+   ],
+   "resume": "Ministre de Justinien, maître d'œuvre du grand recueil du droit romain.",
+   "moments": [
+    {
+     "debut": 528,
+     "texte": "Entre dans la commission chargée du nouveau code"
+    },
+    {
+     "debut": 529,
+     "texte": "Questeur du palais, chef de la justice"
+    },
+    {
+     "debut": 532,
+     "texte": "Écarté quelque temps pendant la révolte de Constantinople"
+    }
+   ]
+  },
+  {
+   "id": "spartacus",
+   "nom": "Spartacus",
+   "naissance": -100,
+   "naissanceApprox": true,
+   "mort": -71,
+   "pays": "Bulgarie",
+   "courants": [
+    "rome-republique"
+   ],
+   "resume": "Gladiateur venu de Thrace, chef de la plus grande révolte d'esclaves de l'Antiquité.",
+   "moments": [
+    {
+     "debut": -73,
+     "texte": "S'évade d'une école de gladiateurs de Capoue",
+     "evenement": "revolte-spartacus"
+    },
+    {
+     "debut": -71,
+     "texte": "Tué au combat contre les légions de Crassus",
+     "evenement": "revolte-spartacus"
+    }
+   ]
+  },
+  {
+   "id": "diocletien",
+   "nom": "Dioclétien",
+   "naissance": 244,
+   "naissanceApprox": true,
+   "mort": 311,
+   "mortApprox": true,
+   "pays": "Croatie",
+   "courants": [
+    "empire-romain"
+   ],
+   "resume": "Empereur sorti du rang, qui partage le pouvoir entre quatre princes pour sauver l'Empire.",
+   "moments": [
+    {
+     "debut": 284,
+     "texte": "Proclamé empereur par l'armée"
+    },
+    {
+     "debut": 286,
+     "texte": "Partage le pouvoir avec Maximien"
+    },
+    {
+     "debut": 293,
+     "texte": "S'adjoint deux autres princes",
+     "evenement": "tetrarchie"
+    },
+    {
+     "debut": 305,
+     "texte": "Abdique et se retire à Split"
+    }
+   ]
   }
  ],
  "oeuvres": [
@@ -22105,6 +23908,504 @@
     "peuples-autochtones"
    ],
    "note": "Adoptée le 13 septembre à une très large majorité ; quatre États votent contre."
+  },
+  {
+   "id": "tyrannoctones",
+   "titre": "Les Tyrannoctones",
+   "annee": -477,
+   "auteurs": [],
+   "attribution": "Critios et Nésiotès",
+   "courants": [
+    "democratie-athenienne",
+    "sculpture-grecque"
+   ],
+   "type": "sculpture",
+   "conservation": "Musée archéologique national (copie romaine)",
+   "ville": "Naples",
+   "note": "Harmodios et Aristogiton, meurtriers du frère du tyran Hippias, honorés sur l'agora. L'original en bronze est perdu."
+  },
+  {
+   "id": "vieil-oligarque",
+   "titre": "La Constitution des Athéniens du « vieil oligarque »",
+   "annee": -425,
+   "anneeApprox": true,
+   "auteurs": [],
+   "attribution": "Transmis parmi les œuvres de Xénophon",
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "note": "Un ennemi de la démocratie, resté anonyme, admet qu'elle sert fort bien les intérêts des pauvres."
+  },
+  {
+   "id": "aristophane-cavaliers",
+   "titre": "Les Cavaliers",
+   "annee": -424,
+   "auteurs": [
+    "aristophane"
+   ],
+   "courants": [
+    "theatre-grec",
+    "democratie-athenienne"
+   ],
+   "type": "litterature",
+   "note": "Le Peuple est un vieillard crédule, mené par un esclave flatteur : c'est Cléon, alors maître d'Athènes."
+  },
+  {
+   "id": "euripide-suppliantes",
+   "titre": "Les Suppliantes",
+   "annee": -423,
+   "anneeApprox": true,
+   "auteurs": [
+    "euripide"
+   ],
+   "courants": [
+    "theatre-grec",
+    "democratie-athenienne"
+   ],
+   "type": "litterature",
+   "note": "Face au héraut d'un tyran, Thésée fait l'éloge de la cité libre où gouverne le peuple."
+  },
+  {
+   "id": "aristophane-assemblee-femmes",
+   "titre": "L'Assemblée des femmes",
+   "annee": -392,
+   "anneeApprox": true,
+   "auteurs": [
+    "aristophane"
+   ],
+   "courants": [
+    "theatre-grec",
+    "democratie-athenienne"
+   ],
+   "type": "litterature",
+   "note": "Déguisées en hommes, les Athéniennes se font voter le pouvoir et mettent tous les biens en commun."
+  },
+  {
+   "id": "isocrate-areopagitique",
+   "titre": "Aréopagitique",
+   "annee": -355,
+   "anneeApprox": true,
+   "auteurs": [
+    "isocrate"
+   ],
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "note": "Pour guérir la démocratie : revenir à celle de Solon et de Clisthène, sous la garde de l'Aréopage."
+  },
+  {
+   "id": "demosthene-philippiques",
+   "titre": "Philippiques",
+   "annee": -351,
+   "auteurs": [
+    "demosthene"
+   ],
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "note": "Discours prononcés de 351 à 341 av. J.-C. pour réveiller Athènes face à Philippe de Macédoine."
+  },
+  {
+   "id": "loi-contre-la-tyrannie",
+   "titre": "Loi contre la tyrannie",
+   "annee": -336,
+   "auteurs": [],
+   "attribution": "Proposée par Eucratès",
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "conservation": "Musée de l'Agora antique",
+   "ville": "Athènes",
+   "note": "Qui tue un homme voulant renverser le peuple reste innocent. Sur la stèle, la Démocratie couronne le Peuple."
+  },
+  {
+   "id": "demosthene-couronne",
+   "titre": "Sur la couronne",
+   "annee": -330,
+   "auteurs": [
+    "demosthene"
+   ],
+   "courants": [
+    "democratie-athenienne"
+   ],
+   "note": "Attaqué par Eschine, Démosthène défend toute sa politique contre la Macédoine et l'emporte."
+  },
+  {
+   "id": "aristote-constitution-athenes",
+   "titre": "Constitution des Athéniens",
+   "annee": -328,
+   "anneeApprox": true,
+   "auteurs": [
+    "aristote"
+   ],
+   "courants": [
+    "democratie-athenienne",
+    "theorie-des-regimes",
+    "aristotelisme"
+   ],
+   "note": "Histoire et fonctionnement des institutions d'Athènes, publiés en 1891 d'après un papyrus d'Égypte."
+  },
+  {
+   "id": "elegies-tyrtee",
+   "titre": "Élégies de Tyrtée",
+   "annee": -640,
+   "anneeApprox": true,
+   "auteurs": [],
+   "attribution": "Tyrtée",
+   "courants": [
+    "modele-spartiate"
+   ],
+   "note": "Chants de guerre qui appellent les Spartiates à tenir ferme au premier rang ; il en reste des fragments."
+  },
+  {
+   "id": "xenophon-constitution-lacedemoniens",
+   "titre": "Constitution des Lacédémoniens",
+   "annee": -378,
+   "anneeApprox": true,
+   "auteurs": [
+    "xenophon"
+   ],
+   "courants": [
+    "modele-spartiate",
+    "theorie-des-regimes"
+   ],
+   "note": "Éloge des lois de Lycurgue : éducation des enfants, repas en commun, obéissance."
+  },
+  {
+   "id": "xenophon-cyropedie",
+   "titre": "Cyropédie",
+   "annee": -370,
+   "anneeApprox": true,
+   "auteurs": [
+    "xenophon"
+   ],
+   "courants": [
+    "theorie-des-regimes"
+   ],
+   "note": "L'éducation romancée de Cyrus le Grand, portrait du chef idéal ; modèle des miroirs des princes."
+  },
+  {
+   "id": "platon-politique",
+   "titre": "Le Politique",
+   "annee": -360,
+   "anneeApprox": true,
+   "auteurs": [
+    "platon"
+   ],
+   "courants": [
+    "theorie-des-regimes",
+    "platonisme"
+   ],
+   "note": "Gouverner est un savoir, comparable au tissage : unir des caractères opposés en une seule étoffe."
+  },
+  {
+   "id": "platon-lois",
+   "titre": "Les Lois",
+   "annee": -348,
+   "anneeApprox": true,
+   "auteurs": [
+    "platon"
+   ],
+   "courants": [
+    "theorie-des-regimes",
+    "platonisme"
+   ],
+   "note": "Le dernier dialogue de Platon : faute de philosophes au pouvoir, une cité gouvernée par de bonnes lois."
+  },
+  {
+   "id": "ciceron-catilinaires",
+   "titre": "Catilinaires",
+   "annee": -63,
+   "auteurs": [
+    "ciceron"
+   ],
+   "courants": [
+    "republique-romaine"
+   ],
+   "note": "« Jusques à quand, Catilina, abuseras-tu de notre patience ? » Quatre discours du consul contre le complot."
+  },
+  {
+   "id": "ciceron-de-la-republique",
+   "titre": "De la république",
+   "titreOriginal": "De re publica",
+   "annee": -54,
+   "anneeApprox": true,
+   "auteurs": [
+    "ciceron"
+   ],
+   "courants": [
+    "republique-romaine",
+    "theorie-des-regimes"
+   ],
+   "note": "Scipion Émilien y cherche la meilleure constitution. Longtemps perdu, retrouvé en partie au XIXᵉ siècle."
+  },
+  {
+   "id": "ciceron-des-lois",
+   "titre": "Des lois",
+   "titreOriginal": "De legibus",
+   "annee": -52,
+   "anneeApprox": true,
+   "auteurs": [
+    "ciceron"
+   ],
+   "courants": [
+    "droit-romain",
+    "republique-romaine"
+   ],
+   "note": "La loi véritable est la raison même, inscrite dans la nature avant toute loi écrite."
+  },
+  {
+   "id": "ciceron-des-devoirs",
+   "titre": "Des devoirs",
+   "titreOriginal": "De officiis",
+   "annee": -44,
+   "auteurs": [
+    "ciceron"
+   ],
+   "courants": [
+    "republique-romaine",
+    "stoicisme"
+   ],
+   "note": "À son fils, sur ce qui est honnête et ce qui est utile, d'après le stoïcien Panétius."
+  },
+  {
+   "id": "ciceron-philippiques",
+   "titre": "Philippiques",
+   "annee": -44,
+   "auteurs": [
+    "ciceron"
+   ],
+   "courants": [
+    "republique-romaine"
+   ],
+   "note": "Quatorze discours contre Marc Antoine, nommés d'après ceux de Démosthène. Cicéron les paie de sa vie."
+  },
+  {
+   "id": "denier-ides-de-mars",
+   "titre": "Denier des ides de mars",
+   "annee": -42,
+   "auteurs": [
+    "brutus"
+   ],
+   "courants": [
+    "republique-romaine"
+   ],
+   "conservation": "Ashmolean Museum (un des exemplaires connus)",
+   "ville": "Oxford",
+   "note": "Au revers du portrait de Brutus, le bonnet des esclaves affranchis entre deux poignards : la liberté rendue à Rome."
+  },
+  {
+   "id": "cesar-guerre-des-gaules",
+   "titre": "La Guerre des Gaules",
+   "titreOriginal": "Commentarii de bello Gallico",
+   "annee": -51,
+   "anneeApprox": true,
+   "auteurs": [
+    "jules-cesar"
+   ],
+   "courants": [
+    "populares"
+   ],
+   "note": "César raconte ses campagnes à la troisième personne et soigne sa gloire auprès des Romains."
+  },
+  {
+   "id": "salluste-catilina",
+   "titre": "La Conjuration de Catilina",
+   "annee": -42,
+   "anneeApprox": true,
+   "auteurs": [
+    "salluste"
+   ],
+   "courants": [
+    "populares"
+   ],
+   "note": "Le complot de 63 av. J.-C., signe d'une cité corrompue par l'argent et l'ambition."
+  },
+  {
+   "id": "salluste-jugurtha",
+   "titre": "La Guerre de Jugurtha",
+   "annee": -40,
+   "anneeApprox": true,
+   "auteurs": [
+    "salluste"
+   ],
+   "courants": [
+    "populares"
+   ],
+   "note": "Rome, « ville à vendre » : l'orgueil de la noblesse, pour la première fois contesté par Marius."
+  },
+  {
+   "id": "seneque-clemence",
+   "titre": "De la clémence",
+   "titreOriginal": "De clementia",
+   "annee": 56,
+   "anneeApprox": true,
+   "auteurs": [
+    "seneque"
+   ],
+   "courants": [
+    "principat",
+    "stoicisme"
+   ],
+   "note": "Adressé au jeune Néron : le roi se distingue du tyran par ses actes, non par son titre."
+  },
+  {
+   "id": "loi-vespasien",
+   "titre": "Loi sur les pouvoirs de Vespasien",
+   "titreOriginal": "Lex de imperio Vespasiani",
+   "annee": 70,
+   "anneeApprox": true,
+   "auteurs": [],
+   "attribution": "Sénat et peuple romains",
+   "courants": [
+    "principat",
+    "droit-romain"
+   ],
+   "conservation": "Musées du Capitole",
+   "ville": "Rome",
+   "note": "Le seul texte officiel conservé qui donne ses pouvoirs à un empereur, gravé sur une table de bronze."
+  },
+  {
+   "id": "tacite-agricola",
+   "titre": "Vie d'Agricola",
+   "titreOriginal": "De vita Agricolae",
+   "annee": 98,
+   "auteurs": [
+    "tacite"
+   ],
+   "courants": [
+    "principat"
+   ],
+   "note": "Le beau-père de Tacite, gouverneur de Bretagne : comment servir l'État sous un tyran."
+  },
+  {
+   "id": "pline-panegyrique",
+   "titre": "Panégyrique de Trajan",
+   "annee": 100,
+   "auteurs": [
+    "pline-le-jeune"
+   ],
+   "courants": [
+    "principat"
+   ],
+   "note": "Remerciement d'un consul à l'empereur : le bon prince se tient pour l'un des citoyens et obéit aux lois."
+  },
+  {
+   "id": "dion-royaute",
+   "titre": "Discours sur la royauté",
+   "annee": 100,
+   "anneeApprox": true,
+   "auteurs": [
+    "dion-de-pruse"
+   ],
+   "courants": [
+    "principat"
+   ],
+   "note": "Quatre discours dédiés à Trajan, sur ce qui fait un bon roi et ce qui fait un tyran."
+  },
+  {
+   "id": "tacite-histoires",
+   "titre": "Histoires",
+   "titreOriginal": "Historiae",
+   "annee": 108,
+   "anneeApprox": true,
+   "auteurs": [
+    "tacite"
+   ],
+   "courants": [
+    "principat",
+    "empire-romain"
+   ],
+   "note": "L'année 69 et ses quatre empereurs : les légions découvrent qu'elles peuvent faire un prince loin de Rome."
+  },
+  {
+   "id": "plutarque-vies",
+   "titre": "Vies parallèles",
+   "annee": 110,
+   "anneeApprox": true,
+   "auteurs": [
+    "plutarque"
+   ],
+   "courants": [
+    "principat"
+   ],
+   "note": "Un Grec et un Romain mis côte à côte. Montaigne, Shakespeare et Rousseau y puisent leurs héros."
+  },
+  {
+   "id": "suetone-cesars",
+   "titre": "Vie des douze Césars",
+   "annee": 121,
+   "anneeApprox": true,
+   "auteurs": [
+    "suetone"
+   ],
+   "courants": [
+    "principat"
+   ],
+   "note": "De César à Domitien, les princes vus à travers leurs mœurs, leurs manies et leurs crimes."
+  },
+  {
+   "id": "aristide-rome",
+   "titre": "Éloge de Rome",
+   "annee": 143,
+   "anneeApprox": true,
+   "auteurs": [
+    "aelius-aristide"
+   ],
+   "courants": [
+    "principat"
+   ],
+   "note": "Rome a fait du monde une seule cité, ouverte aux meilleurs. Discours de 143 ou de 155."
+  },
+  {
+   "id": "dion-cassius-histoire",
+   "titre": "Histoire romaine",
+   "annee": 229,
+   "anneeApprox": true,
+   "auteurs": [
+    "dion-cassius"
+   ],
+   "courants": [
+    "principat"
+   ],
+   "note": "Quatre-vingts livres, des origines à 229 ; Agrippa y plaide pour la république, Mécène pour la monarchie."
+  },
+  {
+   "id": "douze-tables",
+   "titre": "Loi des Douze Tables",
+   "annee": -450,
+   "anneeApprox": true,
+   "auteurs": [],
+   "attribution": "Collège des décemvirs",
+   "courants": [
+    "droit-romain"
+   ],
+   "note": "Les premières lois écrites de Rome. Le texte est perdu ; il en reste des citations."
+  },
+  {
+   "id": "gaius-institutes",
+   "titre": "Institutes",
+   "annee": 161,
+   "anneeApprox": true,
+   "auteurs": [
+    "gaius"
+   ],
+   "courants": [
+    "droit-romain"
+   ],
+   "note": "Manuel qui range le droit en personnes, choses et actions. Perdu, puis retrouvé à Vérone en 1816."
+  },
+  {
+   "id": "code-theodosien",
+   "titre": "Code théodosien",
+   "titreOriginal": "Codex Theodosianus",
+   "annee": 438,
+   "auteurs": [],
+   "attribution": "Commission réunie par Théodose II",
+   "courants": [
+    "droit-romain"
+   ],
+   "note": "Premier recueil officiel des lois impériales, voulu par l'empereur Théodose II."
   }
  ],
  "evenements": [
@@ -23198,6 +25499,185 @@
    "domaine": "politique",
    "lieu": "Canberra (Australie)",
    "description": "La Haute Cour d'Australie juge, le 3 juin, que l'île de Mer avait un peuple et des droits avant les Européens."
+  },
+  {
+   "id": "reformes-solon",
+   "titre": "Réformes de Solon",
+   "debut": -594,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Athènes (Grèce)",
+   "description": "L'archonte Solon efface les dettes, interdit qu'un Athénien soit réduit en esclavage pour dettes et ouvre l'assemblée aux plus pauvres."
+  },
+  {
+   "id": "fondation-republique-romaine",
+   "titre": "Fondation de la République romaine",
+   "debut": -509,
+   "debutApprox": true,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "Selon la tradition, Rome chasse son dernier roi, Tarquin le Superbe, et le remplace par deux consuls élus pour un an.",
+   "majeur": true
+  },
+  {
+   "id": "secession-plebe",
+   "titre": "Sécession de la plèbe",
+   "debut": -494,
+   "debutApprox": true,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "Selon la tradition, les plébéiens se retirent en masse sur le mont Sacré ; ils obtiennent des tribuns pour les protéger."
+  },
+  {
+   "id": "reforme-areopage",
+   "titre": "Réforme de l'Aréopage",
+   "debut": -462,
+   "fin": -461,
+   "domaine": "politique",
+   "lieu": "Athènes (Grèce)",
+   "description": "Éphialte fait passer les pouvoirs politiques du vieux conseil à l'Assemblée, au Conseil des 500 et aux tribunaux."
+  },
+  {
+   "id": "redaction-douze-tables",
+   "titre": "Rédaction des Douze Tables",
+   "debut": -451,
+   "fin": -449,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "Dix magistrats mettent par écrit les lois de Rome, réclamées par la plèbe et affichées sur le Forum."
+  },
+  {
+   "id": "les-trente",
+   "titre": "Les Trente à Athènes",
+   "debut": -404,
+   "fin": -403,
+   "domaine": "politique",
+   "lieu": "Athènes (Grèce)",
+   "description": "Sparte victorieuse impose à Athènes trente oligarques, qui font exécuter leurs adversaires ; Thrasybule rétablit la démocratie."
+  },
+  {
+   "id": "bataille-cheronee",
+   "titre": "Bataille de Chéronée",
+   "debut": -338,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Chéronée (Grèce)",
+   "description": "Philippe II de Macédoine bat Athènes et Thèbes : les cités grecques passent sous sa domination."
+  },
+  {
+   "id": "fin-democratie-athenienne",
+   "titre": "Fin de la démocratie athénienne",
+   "debut": -322,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Athènes (Grèce)",
+   "description": "Athènes, révoltée puis vaincue, reçoit une garnison macédonienne ; seuls les citoyens les plus aisés gardent leurs droits politiques."
+  },
+  {
+   "id": "reforme-gracques",
+   "titre": "Réforme agraire de Tiberius Gracchus",
+   "debut": -133,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "Le tribun fait voter le partage des terres publiques ; des sénateurs le tuent avec trois cents de ses partisans.",
+   "majeur": true
+  },
+  {
+   "id": "guerre-sociale",
+   "titre": "Guerre sociale",
+   "debut": -91,
+   "fin": -88,
+   "domaine": "politique",
+   "lieu": "Italie",
+   "description": "Les alliés italiens de Rome se soulèvent pour devenir citoyens ; Rome les bat, mais leur accorde la citoyenneté."
+  },
+  {
+   "id": "dictature-sylla",
+   "titre": "Dictature de Sylla",
+   "debut": -82,
+   "fin": -79,
+   "finApprox": true,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "Vainqueur de la guerre civile, Sylla fait tuer ses ennemis inscrits sur des listes, les proscriptions, et rend le pouvoir au Sénat."
+  },
+  {
+   "id": "revolte-spartacus",
+   "titre": "Révolte de Spartacus",
+   "debut": -73,
+   "fin": -71,
+   "domaine": "politique",
+   "lieu": "Capoue (Italie)",
+   "description": "Des gladiateurs évadés entraînent des dizaines de milliers d'esclaves ; vaincus, 6 000 d'entre eux sont crucifiés sur la route de Rome."
+  },
+  {
+   "id": "conjuration-catilina",
+   "titre": "Conjuration de Catilina",
+   "debut": -63,
+   "fin": -62,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "Le consul Cicéron dénonce un complot de nobles endettés et fait exécuter leurs chefs sans procès."
+  },
+  {
+   "id": "octave-devient-auguste",
+   "titre": "Octave devient Auguste",
+   "debut": -27,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "Octave remet ses pouvoirs au Sénat, qui les lui rend avec le titre d'Auguste : la République laisse place au Principat.",
+   "majeur": true
+  },
+  {
+   "id": "edit-caracalla",
+   "titre": "Édit de Caracalla",
+   "debut": 212,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "L'empereur donne la citoyenneté romaine à presque tous les hommes libres de l'Empire."
+  },
+  {
+   "id": "tetrarchie",
+   "titre": "Tétrarchie",
+   "debut": 293,
+   "fin": 305,
+   "domaine": "politique",
+   "lieu": "Nicomédie (Turquie)",
+   "description": "Dioclétien partage le pouvoir entre deux Augustes et deux Césars, pour défendre toutes les frontières à la fois."
+  },
+  {
+   "id": "edit-milan",
+   "titre": "Édit de Milan",
+   "debut": 313,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Milan (Italie)",
+   "description": "Constantin et Licinius accordent à chacun, chrétien ou non, la liberté de suivre sa religion."
+  },
+  {
+   "id": "reformes-clisthene",
+   "titre": "Réformes de Clisthène",
+   "debut": -508,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Athènes (Grèce)",
+   "description": "Clisthène répartit les citoyens en dix tribus qui mêlent ville, côte et campagne : la démocratie athénienne commence.",
+   "majeur": true
+  },
+  {
+   "id": "assassinat-cesar",
+   "titre": "Assassinat de Jules César",
+   "debut": -44,
+   "fin": null,
+   "domaine": "politique",
+   "lieu": "Rome (Italie)",
+   "description": "César est poignardé en plein Sénat aux ides de mars par des conjurés républicains.",
+   "majeur": true
   }
  ]
 }
