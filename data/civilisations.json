@@ -6663,7 +6663,8 @@
    "mort": 337,
    "pays": "Serbie",
    "courants": [
-    "empire-romain"
+    "empire-romain",
+    "ideologie-imperiale-byzantine"
    ],
    "resume": "Empereur qui se convertit au christianisme, accorde la liberté de culte aux chrétiens et fonde Constantinople, nouvelle capitale de l’empire.",
    "naissanceApprox": true,
@@ -6688,11 +6689,13 @@
     },
     {
      "debut": 325,
-     "texte": "Réunit le concile de Nicée"
+     "texte": "Réunit le concile de Nicée",
+     "evenement": "nicee-325"
     },
     {
      "debut": 330,
-     "texte": "Inaugure Constantinople"
+     "texte": "Inaugure Constantinople",
+     "evenement": "fondation-constantinople"
     }
    ]
   },
@@ -6704,7 +6707,9 @@
    "pays": "Macédoine du Nord",
    "courants": [
     "empire-byzantin",
-    "droit-romain"
+    "droit-romain",
+    "ideologie-imperiale-byzantine",
+    "symphonie-des-pouvoirs"
    ],
    "resume": "Empereur byzantin qui reconquiert l’Italie et l’Afrique, fait rédiger le Code de Justinien et bâtir Sainte-Sophie.",
    "moments": [
@@ -6723,7 +6728,8 @@
     },
     {
      "debut": 532,
-     "texte": "Écrase dans le sang la sédition Nika"
+     "texte": "Écrase dans le sang la sédition Nika",
+     "evenement": "sedition-nika"
     },
     {
      "debut": 533,
@@ -6742,7 +6748,8 @@
    "mort": 548,
    "pays": "Turquie",
    "courants": [
-    "empire-byzantin"
+    "empire-byzantin",
+    "ideologie-imperiale-byzantine"
    ],
    "resume": "Ancienne actrice devenue impératrice, épouse et conseillère de Justinien ; lors de la sédition Nika, elle le convainc de rester et de combattre.",
    "naissanceApprox": true,
@@ -6758,7 +6765,8 @@
     },
     {
      "debut": 532,
-     "texte": "Décide Justinien à résister à la sédition Nika"
+     "texte": "Décide Justinien à résister à la sédition Nika",
+     "evenement": "sedition-nika"
     }
    ]
   },
@@ -6769,7 +6777,8 @@
    "mort": 565,
    "pays": "Israël",
    "courants": [
-    "empire-byzantin"
+    "empire-byzantin",
+    "ideologie-imperiale-byzantine"
    ],
    "resume": "Historien des guerres de Justinien, auteur aussi d’une Histoire secrète féroce contre l’empereur et Théodora.",
    "naissanceApprox": true,
@@ -6796,7 +6805,8 @@
    "mort": 1025,
    "pays": "Turquie",
    "courants": [
-    "empire-byzantin"
+    "empire-byzantin",
+    "ideologie-imperiale-byzantine"
    ],
    "resume": "Empereur byzantin qui soumet la Bulgarie et laisse un empire à son apogée médiéval.",
    "moments": [
@@ -6825,7 +6835,8 @@
    "mort": 1153,
    "pays": "Turquie",
    "courants": [
-    "empire-byzantin"
+    "empire-byzantin",
+    "ideologie-imperiale-byzantine"
    ],
    "resume": "Princesse byzantine, l’une des premières historiennes connues ; son Alexiade raconte le règne de son père et le passage de la première croisade.",
    "moments": [
@@ -6838,6 +6849,9 @@
      "debut": 1118,
      "texte": "Échoue à écarter son frère du trône, puis se retire dans un couvent"
     }
+   ],
+   "influences": [
+    "michel-psellos"
    ]
   },
   {
@@ -6847,7 +6861,8 @@
    "mort": 1453,
    "pays": "Turquie",
    "courants": [
-    "empire-byzantin"
+    "empire-byzantin",
+    "reforme-mistra"
    ],
    "resume": "Dernier empereur byzantin, mort en défendant Constantinople contre les Ottomans de Mehmed II.",
    "moments": [
@@ -7546,7 +7561,8 @@
    "mort": 1015,
    "pays": "Ukraine",
    "courants": [
-    "rus-de-kiev"
+    "rus-de-kiev",
+    "princes-de-la-rus"
    ],
    "resume": "Grand-prince de Kiev qui se convertit au christianisme byzantin en 988 et fait baptiser son peuple.",
    "naissanceApprox": true,
@@ -7557,8 +7573,12 @@
     },
     {
      "debut": 988,
-     "texte": "Se convertit au christianisme byzantin"
+     "texte": "Se convertit au christianisme byzantin",
+     "evenement": "bapteme-rus"
     }
+   ],
+   "influences": [
+    "olga-de-kiev"
    ]
   },
   {
@@ -7568,7 +7588,8 @@
    "mort": 1054,
    "pays": "Ukraine",
    "courants": [
-    "rus-de-kiev"
+    "rus-de-kiev",
+    "princes-de-la-rus"
    ],
    "resume": "Grand-prince sous qui la Rus’ atteint son apogée : il fait bâtir Sainte-Sophie de Kiev et rédiger le premier code de lois russe.",
    "naissanceApprox": true,
@@ -7601,7 +7622,9 @@
    "mort": 1584,
    "pays": "Russie",
    "courants": [
-    "russie-tsars"
+    "russie-tsars",
+    "autocratie-moscovite",
+    "moscou-troisieme-rome"
    ],
    "resume": "Premier grand-prince de Moscou couronné tsar ; il conquiert Kazan et Astrakhan et terrorise la noblesse.",
    "wiki": "Ivan le Terrible",
@@ -7612,7 +7635,8 @@
     },
     {
      "debut": 1547,
-     "texte": "Couronné tsar"
+     "texte": "Couronné tsar",
+     "evenement": "sacre-ivan-iv"
     },
     {
      "debut": 1552,
@@ -7620,7 +7644,8 @@
     },
     {
      "debut": 1565,
-     "texte": "Crée l’opritchnina, instrument de sa terreur"
+     "texte": "Crée l’opritchnina, instrument de sa terreur",
+     "evenement": "opritchnina"
     },
     {
      "debut": 1570,
@@ -7630,6 +7655,9 @@
      "debut": 1581,
      "texte": "Tue son fils dans un accès de colère"
     }
+   ],
+   "influences": [
+    "macaire-de-moscou"
    ]
   },
   {
@@ -7639,7 +7667,9 @@
    "mort": 1725,
    "pays": "Russie",
    "courants": [
-    "russie-tsars"
+    "russie-tsars",
+    "despotisme-eclaire-russe",
+    "autocratie-moscovite"
    ],
    "resume": "Tsar réformateur qui modernise l’armée et l’État sur le modèle européen et fonde Saint-Pétersbourg.",
    "wiki": "Pierre Ier le Grand",
@@ -7660,7 +7690,8 @@
     },
     {
      "debut": 1709,
-     "texte": "Bat les Suédois à Poltava"
+     "texte": "Bat les Suédois à Poltava",
+     "evenement": "poltava-1709"
     },
     {
      "debut": 1718,
@@ -7679,12 +7710,14 @@
    "mort": 1796,
    "pays": "Russie",
    "courants": [
-    "russie-tsars"
+    "russie-tsars",
+    "despotisme-eclaire-russe"
    ],
    "resume": "Princesse allemande devenue impératrice de Russie ; elle correspond avec Voltaire et Diderot, agrandit l’empire vers la mer Noire et partage la Pologne.",
    "influences": [
     "pierre-le-grand",
-    "voltaire"
+    "voltaire",
+    "montesquieu"
    ],
    "moments": [
     {
@@ -7697,7 +7730,8 @@
     },
     {
      "debut": 1767,
-     "texte": "Rédige une instruction pour réformer les lois"
+     "texte": "Réunit des députés pour refaire les lois",
+     "evenement": "commission-1767"
     },
     {
      "debut": 1772,
@@ -7707,7 +7741,8 @@
     {
      "debut": 1773,
      "fin": 1775,
-     "texte": "Écrase la révolte de Pougatchev"
+     "texte": "Écrase la révolte de Pougatchev",
+     "evenement": "revolte-pougatchev"
     },
     {
      "debut": 1783,
@@ -11278,7 +11313,8 @@
     "justinien-ier"
    ],
    "courants": [
-    "empire-byzantin"
+    "empire-byzantin",
+    "ideologie-imperiale-byzantine"
    ],
    "note": "Basilique de Constantinople à la coupole immense, cathédrale pendant neuf siècles puis mosquée.",
    "type": "architecture",
@@ -11293,7 +11329,8 @@
     "procope-de-cesaree"
    ],
    "courants": [
-    "empire-byzantin"
+    "empire-byzantin",
+    "ideologie-imperiale-byzantine"
    ],
    "note": "Récit des guerres de Justinien contre les Perses, les Vandales et les Goths.",
    "anneeApprox": true
@@ -11306,7 +11343,8 @@
     "anne-comnene"
    ],
    "courants": [
-    "empire-byzantin"
+    "empire-byzantin",
+    "ideologie-imperiale-byzantine"
    ],
    "note": "Histoire du règne de l’empereur Alexis Ier Comnène, son père, qui montre les croisés vus de Byzance.",
    "anneeApprox": true
@@ -11391,9 +11429,12 @@
    "id": "chronique-temps-passes",
    "titre": "Chronique des temps passés",
    "annee": 1113,
-   "auteurs": [],
+   "auteurs": [
+    "nestor-de-kiev"
+   ],
    "courants": [
-    "rus-de-kiev"
+    "rus-de-kiev",
+    "princes-de-la-rus"
    ],
    "note": "Chronique de la Rus’ depuis les origines, attribuée au moine Nestor de Kiev.",
    "anneeApprox": true,

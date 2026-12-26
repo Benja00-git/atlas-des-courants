@@ -3418,12 +3418,18 @@
     },
     {
      "debut": 1903,
-     "texte": "Prend la tête des bolcheviks lors de la scission du parti"
+     "texte": "Prend la tête des bolcheviks lors de la scission du parti",
+     "evenement": "scission-1903"
     },
     {
      "debut": 1917,
      "texte": "Rentre d'exil et prend le pouvoir en octobre",
      "evenement": "revolution-russe"
+    },
+    {
+     "debut": 1918,
+     "texte": "Dissout l'Assemblée constituante",
+     "evenement": "constituante-1918"
     },
     {
      "debut": 1921,

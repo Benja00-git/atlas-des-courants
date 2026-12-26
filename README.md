@@ -4,7 +4,7 @@ Un atlas interactif pour apprendre l'histoire par ses courants : écoles de pens
 
 **[Ouvrir l'atlas](https://benja00-git.github.io/atlas-des-courants/)**
 
-L'atlas contient aujourd'hui 471 courants, 1 431 personnes, 1 421 œuvres et 346 événements.
+L'atlas contient aujourd'hui 496 courants, 1 640 personnes, 1 545 œuvres et 411 événements.
 
 ## Ce qu'on peut y faire
 

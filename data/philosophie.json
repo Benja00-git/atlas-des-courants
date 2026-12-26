@@ -2621,7 +2621,8 @@
    "debat": "Une école ou un simple mot ? Jacques Maritain comptait dès 1947 au moins une douzaine de doctrines personnalistes, qui n’avaient parfois en commun que le mot « personne ». Le rôle de certains de ses partisans sous Vichy est aussi discuté.",
    "influences": [
     "thomisme",
-    "philosophie-du-dialogue"
+    "philosophie-du-dialogue",
+    "liberalisme-russe"
    ],
    "oppositions": [],
    "wiki": "Personnalisme",
@@ -2634,7 +2635,10 @@
      "texte": "Encyclopædia Universalis, « Personnalisme », par Lucien Jerphagnon",
      "url": "https://www.universalis.fr/encyclopedie/personnalisme/"
     }
-   ]
+   ],
+   "raisons": {
+    "liberalisme-russe": "Berdiaev, un des auteurs de Jalons, écrit dans les premiers numéros d’Esprit et inspire Mounier."
+   }
   },
   {
    "id": "platonisme-renaissance",
@@ -2671,7 +2675,8 @@
    "influences": [
     "neoplatonisme",
     "platonisme",
-    "empire-byzantin"
+    "empire-byzantin",
+    "reforme-mistra"
    ],
    "oppositions": [
     "scolastique"
@@ -2682,7 +2687,8 @@
    ],
    "raisons": {
     "empire-byzantin": "Venu au concile de Florence en 1439, Gémiste Pléthon y fait redécouvrir Platon.",
-    "empire-espagnol": "Telesio, Bruno et Campanella viennent du royaume de Naples, alors espagnol."
+    "empire-espagnol": "Telesio, Bruno et Campanella viennent du royaume de Naples, alors espagnol.",
+    "reforme-mistra": "En 1439, Pléthon parle de Platon à Florence ; Cosme de Médicis fait plus tard traduire tout Platon par Ficin."
    },
    "sources": [
     {
@@ -3572,7 +3578,8 @@
    "debat": "Méthode, philosophie ou mode ? Michel Foucault a refusé l’étiquette que tous lui donnaient. La querelle a marqué les années 1960 : Claude Lévi-Strauss s’en prend à Jean-Paul Sartre dès 1962 ; Sartre reproche au mouvement d’effacer l’histoire.",
    "influences": [
     "phenomenologie",
-    "epistemologie-historique"
+    "epistemologie-historique",
+    "eurasisme"
    ],
    "oppositions": [
     "existentialisme"
@@ -3587,7 +3594,10 @@
      "texte": "Encyclopédie Larousse, « Structuralisme »",
      "url": "https://www.larousse.fr/encyclopedie/divers/structuralisme/94130"
     }
-   ]
+   ],
+   "raisons": {
+    "eurasisme": "Troubetzkoï et Jakobson montrent que des langues voisines, en Eurasie, finissent par se ressembler ; leur étude des sons sert de modèle à Lévi-Strauss."
+   }
   },
   {
    "id": "post-structuralisme",

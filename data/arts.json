@@ -288,7 +288,8 @@
    "debat": "Un art figé ? Les historiens y distinguent au contraire des styles et des retours à l'antique. Autre débat, les deux crises où l'Empire interdit les images : Leslie Brubaker pense que les destructions furent moins massives que ne l'ont écrit les vainqueurs.",
    "influences": [
     "peinture-antique",
-    "patristique"
+    "patristique",
+    "symphonie-des-pouvoirs"
    ],
    "oppositions": [],
    "wiki": "Art byzantin",
@@ -307,7 +308,8 @@
     "omeyyades": "Les mosaïques à fond d'or de la grande mosquée de Damas (vers 715) sont de style byzantin.",
     "omeyyades-cordoue": "L'empereur Nicéphore II envoie des mosaïstes décorer le mihrab de Cordoue, vers 965.",
     "rus-de-kiev": "La cathédrale Sainte-Sophie de Kiev se couvre de mosaïques et de fresques au XIᵉ siècle.",
-    "republique-venise": "La basilique Saint-Marc suit le modèle des églises de Constantinople."
+    "republique-venise": "La basilique Saint-Marc suit le modèle des églises de Constantinople.",
+    "symphonie-des-pouvoirs": "De 726 à 843, palais et moines se battent pour savoir si l'on peut peindre le Christ ; les images l'emportent."
    },
    "sources": [
     {
@@ -4103,7 +4105,9 @@
    "influences": [
     "musique-romantique",
     "principe-des-nationalites",
-    "rus-de-kiev"
+    "rus-de-kiev",
+    "vieux-croyants",
+    "slavophiles"
    ],
    "oppositions": [],
    "wiki": "Nationalisme romantique",
@@ -4113,7 +4117,9 @@
    "raisons": {
     "principe-des-nationalites": "Chaque peuple veut sa musique, tirée de ses chants et de ses légendes.",
     "rus-de-kiev": "Borodine tire Le Prince Igor de l'épopée d'un prince russe du XIIᵉ siècle (créé en 1890).",
-    "russie-tsars": "Glinka ouvre la voie avec l'opéra Une vie pour le tsar (1836)."
+    "russie-tsars": "Glinka ouvre la voie avec l'opéra Une vie pour le tsar (1836).",
+    "vieux-croyants": "Moussorgski met en musique la fin des vieux-croyants, qui se brûlent dans La Khovanchtchina.",
+    "slavophiles": "Balakirev et ses amis cherchent, comme les slavophiles, une Russie sans modèle allemand."
    },
    "sources": [
     {
@@ -6095,7 +6101,8 @@
     "lumieres-litteraires",
     "nasrides",
     "empire-mongol",
-    "idealisme-allemand"
+    "idealisme-allemand",
+    "grande-idee-grecque"
    ],
    "oppositions": [
     "classicisme-litteraire"
@@ -6114,7 +6121,8 @@
     "empire-mongol": "Coleridge imagine le palais de Kubilaï à Xanadu (Kubla Khan, 1816).",
     "idealisme-allemand": "Novalis et Friedrich Schlegel suivent Fichte à Iéna.",
     "saint-empire": "Les frères Schlegel lancent la revue Athenaeum en 1798, autour du cercle d'Iéna.",
-    "empire-britannique": "Wordsworth et Coleridge publient les Ballades lyriques en 1798."
+    "empire-britannique": "Wordsworth et Coleridge publient les Ballades lyriques en 1798.",
+    "grande-idee-grecque": "L'insurrection de 1821 enflamme les poètes : Byron meurt à Missolonghi, Hugo écrit Les Orientales."
    },
    "sources": [
     {
@@ -6187,7 +6195,8 @@
    "debat": "Un roman peut-il copier le réel ? Pour Roland Barthes, en 1968, ses détails inutiles, comme le baromètre d'Un cœur simple chez Flaubert, ne montrent pas le monde : ils produisent un « effet de réel ». Jacques Rancière y voit plutôt une égalité nouvelle entre toutes les choses.",
    "influences": [
     "romantisme-litteraire",
-    "premiers-socialismes"
+    "premiers-socialismes",
+    "occidentalistes"
    ],
    "oppositions": [],
    "wiki": "Réalisme (littérature)",
@@ -6196,7 +6205,8 @@
     "russie-tsars"
    ],
    "raisons": {
-    "premiers-socialismes": "Dostoïevski est arrêté en 1849 avec un cercle qui lisait Fourier."
+    "premiers-socialismes": "Dostoïevski est arrêté en 1849 avec un cercle qui lisait Fourier.",
+    "occidentalistes": "Belinski demande aux romanciers de montrer la Russie telle qu'elle est ; Tourgueniev et le jeune Dostoïevski l'écoutent."
    },
    "sources": [
     {
@@ -8557,7 +8567,8 @@
     },
     {
      "debut": 1824,
-     "texte": "Expose Scènes des massacres de Scio"
+     "texte": "Expose Scènes des massacres de Scio",
+     "evenement": "insurrection-grecque"
     },
     {
      "debut": 1832,
@@ -13105,7 +13116,8 @@
     },
     {
      "debut": 1918,
-     "texte": "Quitte la Russie"
+     "texte": "Quitte la Russie",
+     "evenement": "guerre-civile-russe"
     },
     {
      "debut": 1936,
@@ -16842,7 +16854,8 @@
     },
     {
      "debut": 1824,
-     "texte": "Meurt des fièvres à Missolonghi"
+     "texte": "Meurt des fièvres à Missolonghi",
+     "evenement": "insurrection-grecque"
     }
    ]
   },
@@ -17336,11 +17349,14 @@
    "mort": 1881,
    "pays": "Russie",
    "courants": [
-    "realisme-litteraire"
+    "realisme-litteraire",
+    "slavophiles"
    ],
    "influences": [
     "charles-dickens",
-    "honore-de-balzac"
+    "honore-de-balzac",
+    "nicolas-gogol",
+    "alexei-khomiakov"
    ],
    "resume": "Condamné à mort, gracié devant le peloton, bagnard en Sibérie : le romancier des abîmes de l'âme.",
    "moments": [
@@ -17391,7 +17407,8 @@
     {
      "debut": 1854,
      "fin": 1855,
-     "texte": "Officier au siège de Sébastopol"
+     "texte": "Officier au siège de Sébastopol",
+     "evenement": "guerre-crimee"
     },
     {
      "debut": 1859,
@@ -19790,7 +19807,8 @@
    "auteurs": [],
    "attribution": "Anonyme",
    "courants": [
-    "art-byzantin"
+    "art-byzantin",
+    "ideologie-imperiale-byzantine"
    ],
    "type": "peinture",
    "conservation": "Basilique San Vitale",
