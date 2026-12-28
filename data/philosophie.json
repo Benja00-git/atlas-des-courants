@@ -2037,7 +2037,8 @@
     "aristotelisme",
     "neoplatonisme",
     "kalam",
-    "theorie-des-regimes"
+    "theorie-des-regimes",
+    "ismaelisme"
    ],
    "oppositions": [
     "kalam"
@@ -2051,7 +2052,8 @@
    ],
    "raisons": {
     "almoravides-almohades": "Averroès est juge et médecin des Almohades, avant d’être exilé en 1195.",
-    "theorie-des-regimes": "Al-Fārābī fait de la cité juste de Platon une « cité vertueuse » ; Averroès commente La République."
+    "theorie-des-regimes": "Al-Fārābī fait de la cité juste de Platon une « cité vertueuse » ; Averroès commente La République.",
+    "ismaelisme": "Avicenne raconte que son père, gagné aux ismaéliens, parlait chez lui de l’âme et de l’intellect ; enfant, il écoute sans y croire."
    },
    "sources": [
     {
@@ -4131,7 +4133,9 @@
     "Chercher un fondement stable dans un monde changeant"
    ],
    "debat": "Les textes nous viennent d’après la conquête, par des religieux espagnols et des descendants de la noblesse aztèque : que reste-t-il de la pensée d’origine ? Et peut-on parler de « philosophie » ? James Maffie, comme Miguel León-Portilla, répond oui.",
-   "influences": [],
+   "influences": [
+    "altepetl"
+   ],
    "oppositions": [],
    "wiki": "Philosophie aztèque",
    "berceaux": [
@@ -4141,7 +4145,8 @@
     "empire-espagnol"
    ],
    "raisons": {
-    "empire-espagnol": "Après la conquête, le franciscain Sahagún recueille la parole des anciens du Mexique."
+    "empire-espagnol": "Après la conquête, le franciscain Sahagún recueille la parole des anciens du Mexique.",
+    "altepetl": "Nezahualcoyotl, le roi poète, gouverne Texcoco, l’une des trois cités alliées depuis 1428."
    },
    "sources": [
     {
@@ -4365,7 +4370,8 @@
     "phenomenologie",
     "marxisme",
     "anticolonialisme",
-    "panafricanisme"
+    "panafricanisme",
+    "conseils-et-palabres"
    ],
    "oppositions": [],
    "wiki": "Philosophie africaine",
@@ -4373,7 +4379,8 @@
     "negritude": "Senghor fait de la négritude une pensée ; Paulin Hountondji la critique.",
     "marxisme": "Nkrumah veut unir le matérialisme et les valeurs africaines (Le Consciencisme, 1964).",
     "anticolonialisme": "Nkrumah, philosophe de formation, est aussi le premier président du Ghana.",
-    "panafricanisme": "Kwame Nkrumah veut donner une philosophie à l’Afrique unie."
+    "panafricanisme": "Kwame Nkrumah veut donner une philosophie à l’Afrique unie.",
+    "conseils-et-palabres": "Kwasi Wiredu propose une démocratie sans partis, par consensus, sur le modèle des conseils ashanti."
    },
    "sources": [
     {
@@ -6110,7 +6117,8 @@
    "mort": 1584,
    "pays": "Corée du Sud",
    "courants": [
-    "neo-confucianisme"
+    "neo-confucianisme",
+    "critiques-confuceens"
    ],
    "resume": "Lettré coréen qui débattit avec Yi Hwang du rapport entre principe et énergie.",
    "influences": [
@@ -6136,7 +6144,8 @@
    "mort": 1728,
    "pays": "Japon",
    "courants": [
-    "neo-confucianisme"
+    "neo-confucianisme",
+    "gouvernement-des-guerriers"
    ],
    "resume": "Confucéen japonais qui revient aux classiques anciens contre Zhu Xi.",
    "influences": [
@@ -6160,7 +6169,8 @@
    "mort": 1801,
    "pays": "Japon",
    "courants": [
-    "kokugaku"
+    "kokugaku",
+    "ecole-de-mito"
    ],
    "resume": "Médecin de Matsusaka et grand maître des études nationales.",
    "moments": [
@@ -6506,7 +6516,8 @@
    "mort": 950,
    "pays": "Kazakhstan",
    "courants": [
-    "falsafa"
+    "falsafa",
+    "cite-vertueuse"
    ],
    "resume": "Le « second maître » après Aristote : logique, musique, politique.",
    "naissanceApprox": true,
@@ -6530,7 +6541,8 @@
    "mort": 1037,
    "pays": "Ouzbékistan",
    "courants": [
-    "falsafa"
+    "falsafa",
+    "cite-vertueuse"
    ],
    "resume": "Médecin et philosophe persan, auteur du Canon de la médecine et du Livre de la guérison.",
    "influences": [
@@ -6594,7 +6606,8 @@
    "mort": 1185,
    "pays": "Espagne",
    "courants": [
-    "falsafa"
+    "falsafa",
+    "cite-vertueuse"
    ],
    "resume": "Médecin et vizir à Marrakech, auteur d’un roman philosophique.",
    "naissanceApprox": true,
@@ -6621,7 +6634,8 @@
    "pays": "Espagne",
    "courants": [
     "falsafa",
-    "almoravides-almohades"
+    "almoravides-almohades",
+    "cite-vertueuse"
    ],
    "resume": "Juge de Cordoue et « Commentateur » d’Aristote pour toute l’Europe latine.",
    "influences": [
@@ -11161,7 +11175,8 @@
    "pays": "Mexique",
    "courants": [
     "pensee-nahua",
-    "azteques"
+    "azteques",
+    "altepetl"
    ],
    "resume": "Roi-poète de Texcoco, bâtisseur et législateur.",
    "wiki": "Nezahualcóyotl",
@@ -11172,7 +11187,8 @@
     },
     {
      "debut": 1428,
-     "texte": "S’allie à Tenochtitlan et bat Azcapotzalco"
+     "texte": "S’allie à Tenochtitlan et bat Azcapotzalco",
+     "evenement": "triple-alliance-mexique"
     },
     {
      "debut": 1431,
@@ -11497,7 +11513,8 @@
    "mort": 2022,
    "pays": "Ghana",
    "courants": [
-    "philosophie-africaine"
+    "philosophie-africaine",
+    "conseils-et-palabres"
    ],
    "resume": "Philosophe ghanéen de la décolonisation conceptuelle.",
    "influences": [
@@ -11698,7 +11715,8 @@
    "mort": 1997,
    "pays": "Brésil",
    "courants": [
-    "philosophie-liberation"
+    "philosophie-liberation",
+    "democratie-participative"
    ],
    "resume": "Pédagogue de l’alphabétisation des paysans du Nordeste.",
    "influences": [
@@ -12661,7 +12679,8 @@
     "al-farabi"
    ],
    "courants": [
-    "falsafa"
+    "falsafa",
+    "cite-vertueuse"
    ],
    "note": "La cité idéale gouvernée par le philosophe.",
    "anneeApprox": true
@@ -12701,7 +12720,8 @@
     "ibn-tufayl"
    ],
    "courants": [
-    "falsafa"
+    "falsafa",
+    "cite-vertueuse"
    ],
    "note": "Un enfant seul sur une île découvre par la raison toute la philosophie.",
    "titreOriginal": "Ḥayy ibn Yaqẓān",
@@ -14617,7 +14637,8 @@
    "annee": 1580,
    "auteurs": [],
    "courants": [
-    "pensee-nahua"
+    "pensee-nahua",
+    "altepetl"
    ],
    "note": "Recueil de chants nahuatl préhispaniques, transcrits au XVIe siècle.",
    "anneeApprox": true,

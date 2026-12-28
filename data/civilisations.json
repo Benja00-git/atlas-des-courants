@@ -5643,7 +5643,8 @@
    "mort": -1750,
    "pays": "Irak",
    "courants": [
-    "babylone-ancienne"
+    "babylone-ancienne",
+    "rois-de-justice"
    ],
    "resume": "Roi de Babylone de 1792 à 1750 av. J.-C. Par la guerre et la diplomatie, il unifie la Mésopotamie et fait graver un recueil de lois qui porte son nom.",
    "naissanceApprox": true,
@@ -5669,7 +5670,8 @@
    "mort": -631,
    "pays": "Irak",
    "courants": [
-    "assyrie"
+    "assyrie",
+    "rois-de-justice"
    ],
    "resume": "Dernier grand roi d’Assyrie (668-631 av. J.-C. environ). Il soumet l’Égypte et l’Élam, et réunit à Ninive une bibliothèque de milliers de tablettes, d’où vient l’essentiel de ce que l’on sait de la littérature mésopotamienne.",
    "naissanceApprox": true,
@@ -5701,7 +5703,8 @@
    "mort": -562,
    "pays": "Irak",
    "courants": [
-    "neo-babylonien"
+    "neo-babylonien",
+    "rois-de-justice"
    ],
    "resume": "Roi de Babylone de 605 à 562 av. J.-C. Il prend Jérusalem, déporte une partie de ses habitants et reconstruit Babylone avec faste.",
    "naissanceApprox": true,
@@ -5728,7 +5731,8 @@
    "mort": -530,
    "pays": "Iran",
    "courants": [
-    "perse-achemenide"
+    "perse-achemenide",
+    "roi-des-rois"
    ],
    "resume": "Fondateur de l’Empire perse. Il soumet les Mèdes, la Lydie et Babylone, et laisse les Judéens exilés rentrer à Jérusalem, ce qui lui vaut une image de souverain tolérant.",
    "naissanceApprox": true,
@@ -5760,7 +5764,8 @@
    "mort": -486,
    "pays": "Iran",
    "courants": [
-    "perse-achemenide"
+    "perse-achemenide",
+    "roi-des-rois"
    ],
    "resume": "Roi des Perses de 522 à 486 av. J.-C. Il organise l’empire en satrapies, fait bâtir Persépolis et la route royale, et lance contre Athènes l’expédition arrêtée à Marathon.",
    "naissanceApprox": true,
@@ -5794,7 +5799,8 @@
    "mort": -465,
    "pays": "Iran",
    "courants": [
-    "perse-achemenide"
+    "perse-achemenide",
+    "roi-des-rois"
    ],
    "resume": "Fils de Darius, roi de 486 à 465 av. J.-C. Il envahit la Grèce, prend Athènes mais perd sa flotte à Salamine en 480 av. J.-C.",
    "naissanceApprox": true,
@@ -5853,14 +5859,16 @@
    "mort": 242,
    "pays": "Iran",
    "courants": [
-    "sassanides"
+    "sassanides",
+    "roi-des-rois"
    ],
    "resume": "Fondateur de l’Empire sassanide. Il renverse le dernier roi parthe en 224 et se proclame « roi des rois d’Iran ».",
    "naissanceApprox": true,
    "moments": [
     {
      "debut": 224,
-     "texte": "Bat et tue le dernier roi parthe"
+     "texte": "Bat et tue le dernier roi parthe",
+     "evenement": "avenement-sassanides"
     },
     {
      "debut": 226,
@@ -5875,7 +5883,8 @@
    "mort": 270,
    "pays": "Iran",
    "courants": [
-    "sassanides"
+    "sassanides",
+    "roi-des-rois"
    ],
    "resume": "Roi sassanide qui bat trois empereurs romains et capture l’un d’eux, Valérien, en 260 ; il fait sculpter ses victoires sur les falaises de Naqsh-e Rostam.",
    "naissanceApprox": true,
@@ -5905,7 +5914,8 @@
    "mort": 579,
    "pays": "Iran",
    "courants": [
-    "sassanides"
+    "sassanides",
+    "roi-des-rois"
    ],
    "resume": "Roi sassanide (531-579), réformateur de l’impôt et de l’armée, protecteur des savants ; sous son règne la cour accueille les philosophes chassés d’Athènes.",
    "naissanceApprox": true,
@@ -5935,7 +5945,8 @@
    "mort": -1458,
    "pays": "Égypte",
    "courants": [
-    "egypte-nouvel-empire"
+    "egypte-nouvel-empire",
+    "maat-egypte"
    ],
    "resume": "Reine devenue pharaon, elle règne une vingtaine d’années, envoie une expédition au pays de Pount et fait bâtir le temple de Deir el-Bahari.",
    "naissanceApprox": true,
@@ -5960,7 +5971,8 @@
    "mort": -1425,
    "pays": "Égypte",
    "courants": [
-    "egypte-nouvel-empire"
+    "egypte-nouvel-empire",
+    "maat-egypte"
    ],
    "resume": "Pharaon conquérant, vainqueur à Megiddo ; il porte l’empire égyptien à son extension maximale.",
    "naissanceApprox": true,
@@ -5985,7 +5997,8 @@
    "mort": -1323,
    "pays": "Égypte",
    "courants": [
-    "egypte-nouvel-empire"
+    "egypte-nouvel-empire",
+    "maat-egypte"
    ],
    "resume": "Jeune pharaon qui rétablit le culte d’Amon après Akhénaton ; sa tombe, découverte intacte en 1922, l’a rendu célèbre.",
    "naissanceApprox": true,
@@ -6005,7 +6018,8 @@
    "mort": -1213,
    "pays": "Égypte",
    "courants": [
-    "egypte-nouvel-empire"
+    "egypte-nouvel-empire",
+    "maat-egypte"
    ],
    "resume": "Pharaon pendant 66 ans, il combat les Hittites à Qadesh puis signe la paix avec eux, et couvre l’Égypte de monuments, dont Abou Simbel.",
    "naissanceApprox": true,
@@ -6021,7 +6035,8 @@
     },
     {
      "debut": -1259,
-     "texte": "Conclut la paix avec les Hittites"
+     "texte": "Conclut la paix avec les Hittites",
+     "evenement": "traite-egypto-hittite"
     }
    ]
   },
@@ -6068,7 +6083,8 @@
    "mort": -30,
    "pays": "Égypte",
    "courants": [
-    "egypte-ptolemaique"
+    "egypte-ptolemaique",
+    "maat-egypte"
    ],
    "resume": "Dernière reine d’Égypte, alliée de César puis d’Antoine. Vaincue à Actium par Octavien, elle se donne la mort ; l’Égypte devient romaine.",
    "moments": [
@@ -6652,7 +6668,8 @@
     {
      "debut": 132,
      "fin": 135,
-     "texte": "Écrase la révolte juive de Bar Kokhba"
+     "texte": "Écrase la révolte juive de Bar Kokhba",
+     "evenement": "revolte-bar-kokhba"
     }
    ]
   },
@@ -8331,7 +8348,8 @@
     },
     {
      "debut": 657,
-     "texte": "Affronte Muawiya à Siffin"
+     "texte": "Affronte Muawiya à Siffin",
+     "evenement": "bataille-siffin"
     },
     {
      "debut": 661,
@@ -8359,7 +8377,8 @@
     },
     {
      "debut": 657,
-     "texte": "Affronte Ali à Siffin"
+     "texte": "Affronte Ali à Siffin",
+     "evenement": "bataille-siffin"
     },
     {
      "debut": 661,
@@ -8507,7 +8526,8 @@
    "mort": 975,
    "pays": "Tunisie",
    "courants": [
-    "fatimides"
+    "fatimides",
+    "ismaelisme"
    ],
    "resume": "Calife fatimide sous qui ses troupes conquièrent l’Égypte ; il s’installe au Caire en 973.",
    "wiki": "Al-Muʿizz li-Dīn Allāh",
@@ -8518,7 +8538,8 @@
     },
     {
      "debut": 969,
-     "texte": "Son général Jawhar prend l’Égypte et fonde Le Caire"
+     "texte": "Son général Jawhar prend l’Égypte et fonde Le Caire",
+     "evenement": "fondation-caire"
     },
     {
      "debut": 973,
@@ -8717,7 +8738,8 @@
    "mort": 1405,
    "pays": "Ouzbékistan",
    "courants": [
-    "timourides"
+    "timourides",
+    "royaute-des-steppes"
    ],
    "resume": "Conquérant turco-mongol qui bâtit un empire de Delhi à Ankara en ravageant les villes qui lui résistent.",
    "moments": [
@@ -8810,7 +8832,8 @@
    "mort": 1481,
    "pays": "Turquie",
    "courants": [
-    "empire-ottoman"
+    "empire-ottoman",
+    "cercle-de-justice"
    ],
    "resume": "Sultan qui prend Constantinople en 1453 et en fait sa capitale.",
    "moments": [
@@ -8844,7 +8867,8 @@
    "mort": 1566,
    "pays": "Turquie",
    "courants": [
-    "empire-ottoman"
+    "empire-ottoman",
+    "cercle-de-justice"
    ],
    "resume": "Sultan législateur ; il conquiert Belgrade, la Hongrie et Bagdad, et assiège Vienne en 1529.",
    "moments": [
@@ -9002,7 +9026,8 @@
    "mort": 1605,
    "pays": "Pakistan",
    "courants": [
-    "moghols"
+    "moghols",
+    "sulh-i-kull"
    ],
    "resume": "Empereur moghol qui unifie le nord de l’Inde, associe les nobles hindous au pouvoir et invite les religions au débat.",
    "influences": [
@@ -9023,7 +9048,8 @@
     },
     {
      "debut": 1575,
-     "texte": "Fait débattre les religions devant lui"
+     "texte": "Fait débattre les religions devant lui",
+     "evenement": "maison-adoration"
     },
     {
      "debut": 1582,
@@ -9063,7 +9089,8 @@
     },
     {
      "debut": 1658,
-     "texte": "Emprisonné par son fils Aurangzeb"
+     "texte": "Emprisonné par son fils Aurangzeb",
+     "evenement": "guerre-succession-moghole"
     }
    ]
   },
@@ -9088,7 +9115,8 @@
     },
     {
      "debut": 1679,
-     "texte": "Rétablit l’impôt sur les non-musulmans"
+     "texte": "Rétablit l’impôt sur les non-musulmans",
+     "evenement": "retablissement-jizya"
     },
     {
      "debut": 1687,
@@ -9330,7 +9358,8 @@
    "mort": 1529,
    "pays": "Inde",
    "courants": [
-    "vijayanagara"
+    "vijayanagara",
+    "rajadharma"
    ],
    "resume": "Empereur de Vijayanagara à son apogée, conquérant et poète en télougou.",
    "wiki": "Krishna Deva Raya",
@@ -9352,7 +9381,8 @@
    "mort": 1680,
    "pays": "Inde",
    "courants": [
-    "empire-maratha"
+    "empire-maratha",
+    "rajadharma"
    ],
    "resume": "Fondateur du royaume marathe, couronné en 1674 après des années de guérilla contre les Moghols.",
    "moments": [
@@ -9370,7 +9400,8 @@
     },
     {
      "debut": 1674,
-     "texte": "Couronné roi à Raigad"
+     "texte": "Couronné roi à Raigad",
+     "evenement": "couronnement-shivaji"
     }
    ]
   },
@@ -9381,7 +9412,8 @@
    "mort": 1839,
    "pays": "Pakistan",
    "courants": [
-    "empire-sikh"
+    "empire-sikh",
+    "khalsa"
    ],
    "resume": "Maharaja qui unifie le Pendjab et fonde l’Empire sikh, surnommé le « lion du Pendjab ».",
    "moments": [
@@ -9618,7 +9650,8 @@
    "mort": 649,
    "pays": "Chine",
    "courants": [
-    "empire-tibetain"
+    "empire-tibetain",
+    "gouvernement-tibetain"
    ],
    "resume": "Roi qui unifie le Tibet, fonde Lhassa et épouse une princesse chinoise et une princesse népalaise.",
    "naissanceApprox": true,
@@ -9707,7 +9740,8 @@
    "mort": 1086,
    "pays": "Chine",
    "courants": [
-    "song"
+    "song",
+    "critiques-confuceens"
    ],
    "resume": "Lettré et ministre conservateur, auteur d’une histoire générale de la Chine sur 1 362 ans.",
    "moments": [
@@ -9737,14 +9771,16 @@
    "mort": 1227,
    "pays": "Mongolie",
    "courants": [
-    "empire-mongol"
+    "empire-mongol",
+    "royaute-des-steppes"
    ],
    "resume": "Témudjin unifie les tribus mongoles, prend le titre de Gengis Khan en 1206 et conquiert la Chine du Nord et l’Asie centrale.",
    "naissanceApprox": true,
    "moments": [
     {
      "debut": 1206,
-     "texte": "Proclamé souverain de tous les Mongols"
+     "texte": "Proclamé souverain de tous les Mongols",
+     "evenement": "quriltai-1206"
     },
     {
      "debut": 1211,
@@ -9772,7 +9808,8 @@
    "mort": 1294,
    "pays": "Mongolie",
    "courants": [
-    "empire-mongol"
+    "empire-mongol",
+    "royaute-des-steppes"
    ],
    "resume": "Petit-fils de Gengis Khan, il achève la conquête de la Chine, fonde la dynastie Yuan et s’installe à Pékin.",
    "influences": [
@@ -9989,7 +10026,8 @@
     },
     {
      "debut": 1900,
-     "texte": "Soutient les Boxers, puis fuit Pékin"
+     "texte": "Soutient les Boxers, puis fuit Pékin",
+     "evenement": "revolte-boxers"
     }
    ]
   },
@@ -10021,7 +10059,8 @@
    "mort": 1199,
    "pays": "Japon",
    "courants": [
-    "japon-shoguns"
+    "japon-shoguns",
+    "gouvernement-des-guerriers"
    ],
    "resume": "Vainqueur de la guerre de Genpei, il fonde à Kamakura le premier shogunat (1192).",
    "moments": [
@@ -10031,7 +10070,8 @@
     },
     {
      "debut": 1180,
-     "texte": "Se soulève contre les Taira"
+     "texte": "Se soulève contre les Taira",
+     "evenement": "guerre-de-genpei"
     },
     {
      "debut": 1185,
@@ -10050,7 +10090,8 @@
    "mort": 1582,
    "pays": "Japon",
    "courants": [
-    "japon-shoguns"
+    "japon-shoguns",
+    "gouvernement-des-guerriers"
    ],
    "resume": "Seigneur de guerre qui commence l’unification du Japon en utilisant les armes à feu.",
    "moments": [
@@ -10087,7 +10128,8 @@
    "mort": 1598,
    "pays": "Japon",
    "courants": [
-    "japon-shoguns"
+    "japon-shoguns",
+    "gouvernement-des-guerriers"
    ],
    "resume": "Fils de paysan, successeur de Nobunaga, il achève l’unification du Japon et envahit la Corée.",
    "influences": [
@@ -10124,7 +10166,8 @@
    "mort": 1616,
    "pays": "Japon",
    "courants": [
-    "japon-shoguns"
+    "japon-shoguns",
+    "gouvernement-des-guerriers"
    ],
    "resume": "Vainqueur à Sekigahara, il fonde en 1603 le shogunat d’Edo, qui assure deux siècles et demi de paix.",
    "influences": [
@@ -10510,7 +10553,8 @@
    "mort": 1468,
    "pays": "Éthiopie",
    "courants": [
-    "ethiopie-salomonide"
+    "ethiopie-salomonide",
+    "royaute-salomonide"
    ],
    "resume": "Empereur réformateur et théologien, qui renforce l’Église et le pouvoir central.",
    "wiki": "Zara Yaqob",
@@ -10536,7 +10580,8 @@
    "mort": 1667,
    "pays": "Éthiopie",
    "courants": [
-    "ethiopie-salomonide"
+    "ethiopie-salomonide",
+    "royaute-salomonide"
    ],
    "resume": "Empereur qui chasse les jésuites et fonde Gondar, sa capitale fortifiée.",
    "naissanceApprox": true,
@@ -10555,7 +10600,8 @@
    "mort": 1913,
    "pays": "Éthiopie",
    "courants": [
-    "ethiopie-salomonide"
+    "ethiopie-salomonide",
+    "royaute-salomonide"
    ],
    "resume": "Empereur qui fonde Addis-Abeba, agrandit le pays et bat l’armée italienne à Adoua en 1896.",
    "moments": [
@@ -10586,7 +10632,9 @@
    "pays": "Éthiopie",
    "courants": [
     "ethiopie-salomonide",
-    "panafricanisme"
+    "panafricanisme",
+    "royaute-salomonide",
+    "rastafari"
    ],
    "resume": "Dernier empereur d’Éthiopie (1930-1974), qui plaide devant la Société des Nations contre l’invasion italienne de 1935.",
    "influences": [
@@ -10607,7 +10655,8 @@
     },
     {
      "debut": 1936,
-     "texte": "Plaide à Genève contre l’invasion italienne"
+     "texte": "Plaide à Genève contre l’invasion italienne",
+     "evenement": "invasion-ethiopie-1935"
     },
     {
      "debut": 1941,
@@ -10619,8 +10668,14 @@
      "evenement": "creation-oua"
     },
     {
+     "debut": 1966,
+     "texte": "Accueilli en Jamaïque par des milliers de rastas",
+     "evenement": "visite-selassie-1966"
+    },
+    {
      "debut": 1974,
-     "texte": "Renversé par l’armée"
+     "texte": "Renversé par l’armée",
+     "evenement": "revolution-ethiopienne"
     }
    ]
   },
@@ -10631,7 +10686,8 @@
    "mort": 1717,
    "pays": "Ghana",
    "courants": [
-    "ashanti"
+    "ashanti",
+    "conseils-et-palabres"
    ],
    "resume": "Fondateur de l’Empire ashanti, qui unit les chefs akan autour du Tabouret d’or.",
    "naissanceApprox": true,
@@ -10726,13 +10782,15 @@
    "mort": 1487,
    "pays": "Mexique",
    "courants": [
-    "azteques"
+    "azteques",
+    "altepetl"
    ],
    "resume": "Conseiller de plusieurs souverains mexica, artisan de la Triple Alliance et de l’idéologie impériale aztèque.",
    "moments": [
     {
      "debut": 1428,
-     "texte": "Contribue à la victoire sur Azcapotzalco, naissance de la Triple Alliance"
+     "texte": "Contribue à la victoire sur Azcapotzalco, naissance de la Triple Alliance",
+     "evenement": "triple-alliance-mexique"
     }
    ]
   },
@@ -10743,7 +10801,8 @@
    "mort": 1469,
    "pays": "Mexique",
    "courants": [
-    "azteques"
+    "azteques",
+    "altepetl"
    ],
    "resume": "Souverain mexica qui étend l’empire jusqu’au golfe du Mexique.",
    "naissanceApprox": true,
@@ -10765,7 +10824,8 @@
    "mort": 1520,
    "pays": "Mexique",
    "courants": [
-    "azteques"
+    "azteques",
+    "altepetl"
    ],
    "resume": "Souverain aztèque qui reçoit Cortés à Tenochtitlan en 1519 ; il meurt pendant la révolte de la ville contre les Espagnols.",
    "naissanceApprox": true,
@@ -10791,7 +10851,8 @@
    "mort": 1525,
    "pays": "Mexique",
    "courants": [
-    "azteques"
+    "azteques",
+    "altepetl"
    ],
    "resume": "Dernier souverain aztèque, défenseur de Tenochtitlan assiégée ; capturé, il est exécuté par Cortés.",
    "naissanceApprox": true,
@@ -10814,7 +10875,8 @@
    "mort": 1471,
    "pays": "Pérou",
    "courants": [
-    "incas"
+    "incas",
+    "tawantinsuyu"
    ],
    "resume": "Souverain qui transforme le royaume de Cuzco en empire et reconstruit Cuzco ; on lui attribue Machu Picchu.",
    "naissanceApprox": true,
@@ -10833,7 +10895,8 @@
    "mort": 1493,
    "pays": "Pérou",
    "courants": [
-    "incas"
+    "incas",
+    "tawantinsuyu"
    ],
    "resume": "Fils de Pachacútec, il conquiert le royaume chimú et pousse l’empire jusqu’au Chili.",
    "naissanceApprox": true,
@@ -10861,7 +10924,8 @@
    "mort": 1527,
    "pays": "Pérou",
    "courants": [
-    "incas"
+    "incas",
+    "tawantinsuyu"
    ],
    "resume": "Empereur inca sous qui l’empire atteint sa plus grande extension ; sa mort, sans doute de la variole, déclenche une guerre de succession.",
    "naissanceApprox": true,
@@ -10881,7 +10945,8 @@
    "mort": 1533,
    "pays": "Équateur",
    "courants": [
-    "incas"
+    "incas",
+    "tawantinsuyu"
    ],
    "resume": "Dernier empereur inca, vainqueur de son frère Huáscar, capturé par Pizarro à Cajamarca et exécuté malgré une rançon d’or.",
    "naissanceApprox": true,
@@ -10905,7 +10970,8 @@
    "pays": "Pérou",
    "courants": [
     "incas",
-    "empire-espagnol"
+    "empire-espagnol",
+    "tawantinsuyu"
    ],
    "resume": "Fils d’un conquistador et d’une princesse inca, il écrit en Espagne l’histoire des Incas.",
    "moments": [
@@ -10927,7 +10993,8 @@
    "pays": "Pérou",
    "courants": [
     "incas",
-    "empire-espagnol"
+    "empire-espagnol",
+    "tawantinsuyu"
    ],
    "resume": "Noble andin qui adresse au roi d’Espagne une longue chronique illustrée dénonçant les abus de la colonisation.",
    "naissanceApprox": true,
@@ -11013,7 +11080,8 @@
    "annee": -2100,
    "auteurs": [],
    "courants": [
-    "sumer"
+    "sumer",
+    "rois-de-justice"
    ],
    "note": "Le plus ancien recueil de lois connu, sous la troisième dynastie d’Ur : les peines y sont souvent des amendes.",
    "anneeApprox": true,
@@ -11059,7 +11127,8 @@
     "cyrus-le-grand"
    ],
    "courants": [
-    "perse-achemenide"
+    "perse-achemenide",
+    "roi-des-rois"
    ],
    "note": "Cylindre d’argile où Cyrus raconte sa prise de Babylone et le retour des peuples déportés dans leurs sanctuaires.",
    "anneeApprox": true,
@@ -11074,7 +11143,8 @@
     "darius-ier"
    ],
    "courants": [
-    "perse-achemenide"
+    "perse-achemenide",
+    "roi-des-rois"
    ],
    "note": "Relief gravé sur une falaise en trois langues (vieux-perse, élamite, babylonien) ; il a permis de déchiffrer le cunéiforme.",
    "anneeApprox": true,
@@ -11090,7 +11160,8 @@
     "darius-ier"
    ],
    "courants": [
-    "perse-achemenide"
+    "perse-achemenide",
+    "roi-des-rois"
    ],
    "note": "Capitale de cérémonie des rois perses, avec ses escaliers sculptés de délégations venues de tout l’empire ; incendiée par Alexandre.",
    "anneeApprox": true,
@@ -11519,7 +11590,8 @@
    ],
    "courants": [
     "empire-espagnol",
-    "azteques"
+    "azteques",
+    "altepetl"
    ],
    "note": "Encyclopédie illustrée, en nahuatl et en espagnol, de la religion, de la société et de l’histoire des Aztèques.",
    "titreOriginal": "Historia general de las cosas de Nueva España",
@@ -11596,7 +11668,8 @@
     "al-muizz"
    ],
    "courants": [
-    "fatimides"
+    "fatimides",
+    "ismaelisme"
    ],
    "note": "Mosquée fondée avec Le Caire, devenue l’une des plus anciennes universités du monde.",
    "type": "architecture",
@@ -11669,7 +11742,8 @@
     "sinan"
    ],
    "courants": [
-    "empire-ottoman"
+    "empire-ottoman",
+    "cercle-de-justice"
    ],
    "note": "Mosquée impériale de Soliman le Magnifique, dominant la Corne d’Or.",
    "type": "architecture",
@@ -11696,7 +11770,8 @@
    "annee": 1602,
    "auteurs": [],
    "courants": [
-    "moghols"
+    "moghols",
+    "sulh-i-kull"
    ],
    "note": "Chronique officielle et illustrée du règne d’Akbar.",
    "anneeApprox": true,
@@ -11913,7 +11988,8 @@
     "sima-guang"
    ],
    "courants": [
-    "song"
+    "song",
+    "critiques-confuceens"
    ],
    "note": "Histoire de la Chine de 403 av. J.-C. à 959, écrite pour instruire l’empereur.",
    "titreOriginal": "Zizhi tongjian"
@@ -11924,7 +12000,8 @@
    "annee": 1240,
    "auteurs": [],
    "courants": [
-    "empire-mongol"
+    "empire-mongol",
+    "royaute-des-steppes"
    ],
    "note": "Plus ancien texte en mongol : la vie de Gengis Khan et de ses ancêtres.",
    "anneeApprox": true,
@@ -12190,7 +12267,8 @@
    "annee": 1322,
    "auteurs": [],
    "courants": [
-    "ethiopie-salomonide"
+    "ethiopie-salomonide",
+    "royaute-salomonide"
    ],
    "note": "Épopée de la reine de Saba et de son fils Ménélik, né de Salomon, qui fonde la légitimité des rois d’Éthiopie.",
    "titreOriginal": "ክብረ ነገሥት",
@@ -12340,7 +12418,8 @@
     "pachacutec"
    ],
    "courants": [
-    "incas"
+    "incas",
+    "tawantinsuyu"
    ],
    "note": "Domaine royal inca perché sur une crête des Andes, découvert par le monde en 1911.",
    "anneeApprox": true,
@@ -12369,7 +12448,8 @@
    "annee": 1541,
    "auteurs": [],
    "courants": [
-    "azteques"
+    "azteques",
+    "altepetl"
    ],
    "note": "Livre peint pour le vice-roi de la Nouvelle-Espagne : histoire des souverains, tributs et vie quotidienne des Aztèques.",
    "anneeApprox": true,
@@ -12385,7 +12465,8 @@
     "garcilaso-de-la-vega"
    ],
    "courants": [
-    "incas"
+    "incas",
+    "tawantinsuyu"
    ],
    "note": "Histoire des Incas et de leur civilisation, écrite par un descendant de leurs souverains.",
    "titreOriginal": "Comentarios reales de los Incas"
@@ -12399,7 +12480,8 @@
    ],
    "courants": [
     "incas",
-    "empire-espagnol"
+    "empire-espagnol",
+    "tawantinsuyu"
    ],
    "note": "Lettre-chronique de près de 1 200 pages et 400 dessins sur le monde andin et les abus des colons.",
    "titreOriginal": "El primer nueva corónica y buen gobierno",

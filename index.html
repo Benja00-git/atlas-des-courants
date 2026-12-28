@@ -319,8 +319,9 @@ th{color:var(--mute);font-weight:600}
 .kind{color:var(--mute);font-size:13px}
 .tag{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:4px 12px 4px 10px;border:1px solid var(--line);border-radius:17px;background:var(--bg);font-size:13px;text-align:left}
 .tag i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--c)}
-.tag small{margin-left:-2px;color:var(--mute);font-size:12px}
+.tag small{flex:none;margin-left:-2px;color:var(--mute);font-size:12px}
 button.tag:hover{border-color:var(--ink)}
+@media(max-width:360px){.tag{overflow-wrap:anywhere;hyphens:auto}}
 .panel h2{margin:6px 0;font:400 clamp(30px,3vw,38px)/1.08 var(--serif)}
 .panel h2:focus{outline:0}
 .meta{margin:0;color:var(--mute);font-size:15px}

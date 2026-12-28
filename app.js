@@ -12,7 +12,7 @@ const KIND = { familles: 'Famille de courants', courants: 'Courant', personnes: 
 const NEWLBL = { familles: 'Nouvelle famille', courants: 'Nouveau courant', personnes: 'Nouvelle personne', oeuvres: 'Nouvelle œuvre', evenements: 'Nouvel événement' };
 const DOMAINES = { economie: 'Économie', politique: 'Politique', arts: 'Arts', philosophie: 'Philosophie', civilisations: 'Civilisations', societe: 'Société', technique: 'Technique' };
 const DOM_ORDER = Object.keys(DOMAINES);
-const SUBS = { economie: 'courants de pensée du monde entier, de Xénophon et de l’Arthashastra à aujourd’hui', politique: 'idées et régimes du monde entier, de la Chine des Zhou à aujourd’hui', arts: 'peinture, sculpture, musique et littérature, des grottes ornées à aujourd’hui', philosophie: 'traditions de pensée du monde entier, des présocratiques et des Upanishads à aujourd’hui', civilisations: 'États, empires et civilisations du monde entier, de Sumer au XXe siècle' };
+const SUBS = { economie: 'courants de pensée du monde entier, de Xénophon et de l’Arthashastra à aujourd’hui', politique: 'idées et régimes du monde entier, de l’Égypte des pharaons à aujourd’hui', arts: 'peinture, sculpture, musique et littérature, des grottes ornées à aujourd’hui', philosophie: 'traditions de pensée du monde entier, des présocratiques et des Upanishads à aujourd’hui', civilisations: 'États, empires et civilisations du monde entier, de Sumer au XXe siècle' };
 const SLOTS = ['Gris', 'Bleu', 'Orange', 'Turquoise', 'Jaune', 'Rose', 'Vert', 'Violet', 'Rouge', 'Brun', 'Cyan', 'Prune', 'Olive'];
 const REPERES = {
   economie: [
@@ -34,6 +34,8 @@ const REPERES = {
     [2008, 'Crise financière mondiale'],
   ],
   politique: [
+    [-1750, 'Hammurabi fait graver ses lois'],
+    [-539, 'Cyrus prend Babylone'],
     [-508, 'Démocratie à Athènes'],
     [-221, 'Unification de la Chine par Qin'],
     [-27, 'Auguste, premier empereur romain'],
@@ -59,10 +61,12 @@ const REPERES = {
     [1933, 'Hitler chancelier'],
     [1945, 'Fin de la Seconde Guerre mondiale'],
     [1955, 'Conférence de Bandung'],
+    [1960, 'Dix-sept pays d’Afrique deviennent indépendants'],
     [1968, 'Mai 68'],
     [1979, 'Révolution iranienne'],
     [1989, 'Chute du mur de Berlin'],
     [1991, 'Fin de l’URSS'],
+    [2011, 'Printemps arabes'],
   ],
   arts: [
     [-34000, 'Peintures de la grotte Chauvet'],
@@ -269,11 +273,11 @@ const COUNTRY = {};
   'Allemagne,Autriche,Hongrie,Pologne,Tchéquie,République tchèque,Slovaquie,Russie,URSS,Ukraine,Roumanie,Bulgarie,Yougoslavie,Serbie,Croatie,Slovénie,Prusse,Bohême,Autriche-Hongrie,Lituanie,Lettonie,Estonie,Grèce,Chypre,Géorgie,Macédoine du Nord,Biélorussie,Monténégro,Kosovo,Albanie,Bosnie-Herzégovine,Moldavie,Crimée,Arménie,Azerbaïdjan',
   'Suède,Norvège,Danemark,Finlande,Islande',
   'États-Unis,Canada',
-  'Mexique,Sainte-Lucie,Chili,Argentine,Brésil,Colombie,Pérou,Venezuela,Uruguay,Cuba,Bolivie,Équateur,Paraguay,Nicaragua,Haïti,Martinique,Guadeloupe,Guyane,Jamaïque,Trinité-et-Tobago,Guatemala,Honduras',
-  'Égypte,Sénégal,Afrique du Sud,Nigeria,Algérie,Maroc,Tunisie,Ghana,Kenya,Éthiopie,Tanzanie,République démocratique du Congo,Bénin,Cameroun,Mali,Angola,Soudan,Mauritanie,Guinée,Tchad,Zimbabwe,Guinée-Bissau,Mozambique,Burkina Faso,Libye',
-  'Israël,Iran,Turquie,Liban,Arabie saoudite,Irak,Syrie,Jordanie,Palestine',
-  'Inde,Chine,Japon,Corée,Corée du Sud,Indonésie,Bangladesh,Pakistan,Viêt Nam,Vietnam,Singapour,Afghanistan,Ouzbékistan,Kazakhstan,Mongolie,Cambodge,Thaïlande,Sri Lanka,Kirghizistan,Corée du Nord,Birmanie,Malaisie,Taïwan,Turkménistan,Tadjikistan',
-  'Australie,Nouvelle-Zélande,Polynésie française',
+  'Mexique,Sainte-Lucie,Chili,Argentine,Brésil,Colombie,Pérou,Venezuela,Uruguay,Cuba,Bolivie,Équateur,Paraguay,Nicaragua,Haïti,Martinique,Guadeloupe,Guyane,Jamaïque,Trinité-et-Tobago,Guatemala,Honduras,Salvador,Porto Rico,République dominicaine,Panama,Suriname,Guyana',
+  'Égypte,Sénégal,Afrique du Sud,Nigeria,Algérie,Maroc,Tunisie,Ghana,Kenya,Éthiopie,Tanzanie,République démocratique du Congo,Bénin,Cameroun,Mali,Angola,Soudan,Mauritanie,Guinée,Tchad,Zimbabwe,Guinée-Bissau,Mozambique,Burkina Faso,Libye,Lesotho,Botswana,Togo,Côte d’Ivoire,République centrafricaine,Rwanda,Liberia,Congo,Madagascar',
+  'Israël,Iran,Turquie,Liban,Arabie saoudite,Irak,Syrie,Jordanie,Palestine,Oman,Yémen',
+  'Inde,Chine,Japon,Corée,Corée du Sud,Indonésie,Bangladesh,Pakistan,Viêt Nam,Vietnam,Singapour,Afghanistan,Ouzbékistan,Kazakhstan,Mongolie,Cambodge,Thaïlande,Sri Lanka,Kirghizistan,Corée du Nord,Birmanie,Malaisie,Taïwan,Turkménistan,Tadjikistan,Philippines',
+  'Australie,Nouvelle-Zélande,Polynésie française,Hawaï,Tonga,Nouvelle-Calédonie,Papouasie-Nouvelle-Guinée,Fidji,Vanuatu',
 ].forEach((s, i) => s.split(',').forEach((c) => { COUNTRY[norm(c)] = REGIONS[i]; }));
 const CITY = { londres: 'Royaume-Uni', edimbourg: 'Royaume-Uni', glasgow: 'Royaume-Uni', manchester: 'Royaume-Uni', paris: 'France', versailles: 'France', lyon: 'France', philadelphie: 'États-Unis', 'new york': 'États-Unis', washington: 'États-Unis', chicago: 'États-Unis', boston: 'États-Unis', 'bretton woods': 'États-Unis', vienne: 'Autriche', berlin: 'Allemagne', francfort: 'Allemagne', petrograd: 'Russie', moscou: 'Russie', 'saint-petersbourg': 'Russie', stockholm: 'Suède', geneve: 'Suisse', lausanne: 'Suisse', 'mont-pelerin': 'Suisse', salamanque: 'Espagne', madrid: 'Espagne', barcelone: 'Espagne', santiago: 'Chili', 'buenos aires': 'Argentine', potosi: 'Bolivie', florence: 'Italie', rome: 'Italie', milan: 'Italie', turin: 'Italie', munich: 'Allemagne', weimar: 'Allemagne', gotha: 'Allemagne', bonn: 'Allemagne', 'la haye': 'Pays-Bas', amsterdam: 'Pays-Bas', bruxelles: 'Belgique', oslo: 'Norvège', pekin: 'Chine', 'yan an': 'Chine', delhi: 'Inde', 'new delhi': 'Inde', bandung: 'Indonésie', alger: 'Algérie', accra: 'Ghana', montgomery: 'États-Unis', amiens: 'France' };
 const regionOf = (place) => { const t = norm(place); return (t && (COUNTRY[t] || COUNTRY[norm(CITY[t])])) || ''; };
@@ -283,8 +287,8 @@ const ZONE = {};
 [
   'Chine,Japon,Corée,Corée du Sud,Corée du Nord,Mongolie,Taïwan',
   'Inde,Pakistan,Bangladesh,Sri Lanka,Afghanistan',
-  'Viêt Nam,Vietnam,Cambodge,Thaïlande,Birmanie,Indonésie,Malaisie,Singapour',
-  'Égypte,Libye,Algérie,Maroc,Tunisie,Israël,Palestine,Iran,Turquie,Liban,Arabie saoudite,Irak,Syrie,Jordanie',
+  'Viêt Nam,Vietnam,Cambodge,Thaïlande,Birmanie,Indonésie,Malaisie,Singapour,Philippines',
+  'Égypte,Libye,Algérie,Maroc,Tunisie,Israël,Palestine,Iran,Turquie,Liban,Arabie saoudite,Irak,Syrie,Jordanie,Oman,Yémen',
   'Allemagne,Prusse,Autriche,Autriche-Hongrie,Hongrie,Tchéquie,République tchèque,Bohême,Slovaquie,Slovénie,Croatie,Roumanie,Pologne',
   'Russie,URSS,Ukraine,Biélorussie,Crimée,Lituanie,Lettonie,Estonie,Moldavie,Géorgie,Arménie,Azerbaïdjan,Pologne',
   'Grèce,Chypre,Bulgarie,Moldavie,Serbie,Yougoslavie,Macédoine du Nord,Monténégro,Kosovo,Albanie,Bosnie-Herzégovine,Croatie,Turquie',
@@ -1904,7 +1908,9 @@ for (const s of ('Paris 48.86 2.35|Versailles 48.80 2.13|Saint-Cloud 48.84 2.22|
   + '|Mexico 19.43 -99.13|La Havane 23.11 -82.37|Port-au-Prince 18.54 -72.34|Saint-Domingue 19.76 -72.20|Fort-de-France 14.60 -61.07|Basse-Terre 16.00 -61.73|Cayenne 4.92 -52.33|Kingston 17.97 -76.79|Port-d’Espagne 10.65 -61.51|Managua 12.11 -86.24|Bogota 4.71 -74.07|Caracas 10.48 -66.90|Quito -0.18 -78.47|Lima -12.05 -77.04|La Paz -16.50 -68.15|Potosí -19.58 -65.75|Santiago -33.45 -70.67|Buenos Aires -34.60 -58.38|Montevideo -34.90 -56.16|Asuncion -25.26 -57.58|Rio de Janeiro -22.91 -43.17|São Paulo -23.55 -46.63|Medellín 6.24 -75.58|Baltimore 39.29 -76.61|Davos 46.80 9.84|Xi’an 34.34 108.94|Nicosie 35.17 33.36|Kinshasa -4.32 15.31|Porto-Novo 6.50 2.60|Yaoundé 3.87 11.52|Tachkent 41.30 69.24|Astana 51.17 71.45'
   + '|Qadesh 34.56 36.52|Actium 38.95 20.77|Verdun 49.16 5.38|Lindisfarne 55.68 -1.80|Hastings 50.91 0.49|Palos de la Frontera 37.23 -6.89|Lublin 51.25 22.57|Talas 42.52 72.24|Malazgirt 39.14 42.54|Aïn Djalout 32.55 35.36|Tchaldiran 39.07 44.38|Jhelum 32.94 73.73|Dhauli 20.19 85.84|Panipat 29.39 76.97|Talikota 16.47 76.31|Palashi 23.80 88.25|Meerut 28.98 77.71|Fukuoka 33.59 130.40|Busan 35.18 129.08|Sekigahara 35.36 136.47|Adoua 14.17 38.90|Cajamarca -7.16 -78.51|Bichkek 42.87 74.59|Phnom Penh 11.56 104.92|Bamako 12.64 -8.00|Guatemala 14.63 -90.51|Oulan-Bator 47.92 106.92|Bangkok 13.76 100.50|Luanda -8.84 13.23|Colombo 6.93 79.85|Khartoum 15.50 32.56|Nouakchott 18.08 -15.98|Conakry 9.64 -13.58|N’Djamena 12.13 15.06|Harare -17.83 31.05|Skopje 42.00 21.43|Pyongyang 39.02 125.75|Naypyidaw 19.76 96.08|Tegucigalpa 14.07 -87.19|Castries 14.01 -60.99|Kaifeng 34.80 114.31|Dodoma -6.16 35.75'
   + '|Chéronée 38.50 22.84|Capoue 41.08 14.25|Nicomédie 40.77 29.92|Karbala 32.61 44.02|Dariya 24.73 46.57|Sokoto 13.06 5.24|Mossoul 36.34 43.13|Gaza 31.50 34.47|Port-Saïd 31.26 32.30|Salonique 40.64 22.94|Amritsar 31.63 74.87|Ayodhya 26.80 82.20|Nagpur 21.15 79.09|Wuchang 30.54 114.31|Shimonoseki 33.96 130.94|Diên Biên Phu 21.39 103.02|Sharpeville -26.69 27.87|Soweto -26.27 27.86|San Cristóbal de Las Casas 16.74 -92.64|Parihaka -39.29 173.84|Kuala Lumpur 3.14 101.69|Taipei 25.03 121.57|Soissons 49.38 3.32|Beauvais 49.43 2.08|Bourges 47.08 2.40|Bouvines 50.58 3.19|Courtrai 50.83 3.26|Cantorbéry 51.28 1.08|Arbroath 56.56 -2.58|Legnano 45.60 8.92|Ramallah 31.90 35.20|Bissau 11.86 -15.60|Maputo -25.97 32.58|Ouagadougou 12.37 -1.52'
-  + '|Nicée 40.43 29.72|Thessalonique 40.64 22.94|Smyrne 38.42 27.14|Nauplie 37.57 22.80|Grande-Moravie 49.07 17.45|Pliska 43.38 27.13|Pleven 43.42 24.61|Kosovo Polje 42.64 21.10|Novgorod 58.52 31.28|Alexandrov 56.40 38.71|Kalouga 54.51 36.26|Koulikovo 53.67 38.67|Astrakhan 46.35 48.04|Orenbourg 51.77 55.10|Saratov 51.53 46.03|Cronstadt 59.99 29.77|Grozny 43.32 45.70|Lac Peïpous 58.68 27.48|Lioubetch 51.70 30.66|Pereïaslav 50.07 31.45|Poltava 49.59 34.55|Kharkiv 49.99 36.23|Tchernobyl 51.39 30.10|Odessa 46.48 30.73|Sébastopol 44.62 33.53|Tripoli 32.89 13.19|Podgorica 42.43 19.26|Pristina 42.66 21.17|Tirana 41.33 19.82|Sarajevo 43.86 18.41|Chisinau 47.01 28.86|Erevan 40.18 44.51|Bakou 40.41 49.87|Achgabat 37.95 58.38|Douchanbé 38.56 68.77').split('|')) {
+  + '|Nicée 40.43 29.72|Thessalonique 40.64 22.94|Smyrne 38.42 27.14|Nauplie 37.57 22.80|Grande-Moravie 49.07 17.45|Pliska 43.38 27.13|Pleven 43.42 24.61|Kosovo Polje 42.64 21.10|Novgorod 58.52 31.28|Alexandrov 56.40 38.71|Kalouga 54.51 36.26|Koulikovo 53.67 38.67|Astrakhan 46.35 48.04|Orenbourg 51.77 55.10|Saratov 51.53 46.03|Cronstadt 59.99 29.77|Grozny 43.32 45.70|Lac Peïpous 58.68 27.48|Lioubetch 51.70 30.66|Pereïaslav 50.07 31.45|Poltava 49.59 34.55|Kharkiv 49.99 36.23|Tchernobyl 51.39 30.10|Odessa 46.48 30.73|Sébastopol 44.62 33.53|Tripoli 32.89 13.19|Podgorica 42.43 19.26|Pristina 42.66 21.17|Tirana 41.33 19.82|Sarajevo 43.86 18.41|Chisinau 47.01 28.86|Erevan 40.18 44.51|Bakou 40.41 49.87|Achgabat 37.95 58.38|Douchanbé 38.56 68.77'
+  + '|Pi-Ramsès 30.80 31.83|Magdala 11.20 39.28|Siffin 35.95 39.02|Tanger 35.77 -5.80|Sremski Karlovci 45.20 19.93|Kokand 40.53 70.94|Halabja 35.18 45.99|Monts Qandil 36.55 45.00|Anoual 35.12 -3.58|Sétif 36.19 5.41|Source de l’Onon 48.79 109.00|Shigatsé 29.27 88.88|Xiangyang 32.01 112.14|Dan-no-ura 33.96 130.95|Nagasaki 32.75 129.88|Uraga 35.24 139.72|Uozu 36.83 137.41|Jaffna 9.66 80.02|Gwangju 35.16 126.85|Thiaroye 14.75 -17.38|Brazzaville -4.27 15.27|Moramanga -18.95 48.23|Lubumbashi -11.66 27.48|Goma -1.68 29.23|Cudjoe’s Town 18.34 -77.79|Querétaro 20.59 -100.39|Panama 8.98 -79.52|Salcedo 19.38 -70.42|El Alto -16.51 -68.16|Brasilia -15.79 -47.88'
+  + '|Mascate 23.59 58.41|Sanaa 15.35 44.21|Maseru -29.32 27.48|Gaborone -24.65 25.91|Lomé 6.13 1.22|Abidjan 5.32 -4.03|Bangui 4.36 18.56|Kigali -1.94 30.06|Monrovia 6.30 -10.80|Georgetown 6.80 -58.16|Paramaribo 5.85 -55.20|San Juan 18.47 -66.11|Santo Domingo 18.49 -69.93|San Salvador 13.69 -89.22|Honolulu 21.31 -157.86|Nukuʻalofa -21.14 -175.20|Nouméa -22.27 166.44|Port Moresby -9.44 147.18|Suva -18.14 178.44|Port-Vila -17.73 168.32|Antananarivo -18.88 47.51').split('|')) {
   const m = /^(.+) (-?[\d.]+) (-?[\d.]+)$/.exec(s);
   if (m) GEO.set(norm(m[1]), [Number(m[2]), Number(m[3])]);
 }
@@ -1915,7 +1921,8 @@ for (const s of ('France:Paris|Royaume-Uni:Londres|Angleterre:Londres|Écosse:É
   + '|États-Unis:Washington|Canada:Ottawa|Mexique:Mexico|Cuba:La Havane|Haïti:Port-au-Prince|Martinique:Fort-de-France|Guadeloupe:Basse-Terre|Guyane:Cayenne|Jamaïque:Kingston|Trinité-et-Tobago:Port-d’Espagne|Nicaragua:Managua|Colombie:Bogota|Venezuela:Caracas|Équateur:Quito|Pérou:Lima|Bolivie:La Paz|Chili:Santiago|Argentine:Buenos Aires|Uruguay:Montevideo|Paraguay:Asuncion|Brésil:Rio de Janeiro'
   + '|Égypte:Le Caire|Tunisie:Tunis|Algérie:Alger|Maroc:Rabat|Sénégal:Dakar|Nigeria:Lagos|Ghana:Accra|Éthiopie:Addis-Abeba|Kenya:Nairobi|Tanzanie:Dar es Salaam|Afrique du Sud:Pretoria'
   + '|Israël:Jérusalem|Liban:Beyrouth|Syrie:Damas|Irak:Bagdad|Iran:Téhéran|Turquie:Ankara|Empire ottoman:Istanbul|Arabie saoudite:Riyad|Pakistan:Karachi|Inde:New Delhi|Bangladesh:Dacca|Chine:Pékin|Japon:Tokyo|Corée:Séoul|Corée du Sud:Séoul|Viêt Nam:Hanoï|Vietnam:Hanoï|Singapour:Singapour|Indonésie:Jakarta|Philippines:Manille|Australie:Canberra|Nouvelle-Zélande:Wellington|Jordanie:Amman|Afghanistan:Kaboul|Polynésie française:Papeete|Chypre:Nicosie|République démocratique du Congo:Kinshasa|Bénin:Porto-Novo|Cameroun:Yaoundé|Ouzbékistan:Tachkent|Kazakhstan:Astana'
-  + '|Kirghizistan:Bichkek|Cambodge:Phnom Penh|Mali:Bamako|Guatemala:Guatemala|Mongolie:Oulan-Bator|Thaïlande:Bangkok|Angola:Luanda|Sri Lanka:Colombo|Soudan:Khartoum|Mauritanie:Nouakchott|Guinée:Conakry|Tchad:N’Djamena|Zimbabwe:Harare|Macédoine du Nord:Skopje|Corée du Nord:Pyongyang|Birmanie:Naypyidaw|Honduras:Tegucigalpa|Sainte-Lucie:Castries|Malaisie:Kuala Lumpur|Taïwan:Taipei|Palestine:Ramallah|Guinée-Bissau:Bissau|Mozambique:Maputo|Burkina Faso:Ouagadougou|Libye:Tripoli|Monténégro:Podgorica|Kosovo:Pristina|Albanie:Tirana|Bosnie-Herzégovine:Sarajevo|Moldavie:Chisinau|Arménie:Erevan|Azerbaïdjan:Bakou|Turkménistan:Achgabat|Tadjikistan:Douchanbé').split('|')) {
+  + '|Kirghizistan:Bichkek|Cambodge:Phnom Penh|Mali:Bamako|Guatemala:Guatemala|Mongolie:Oulan-Bator|Thaïlande:Bangkok|Angola:Luanda|Sri Lanka:Colombo|Soudan:Khartoum|Mauritanie:Nouakchott|Guinée:Conakry|Tchad:N’Djamena|Zimbabwe:Harare|Macédoine du Nord:Skopje|Corée du Nord:Pyongyang|Birmanie:Naypyidaw|Honduras:Tegucigalpa|Sainte-Lucie:Castries|Malaisie:Kuala Lumpur|Taïwan:Taipei|Palestine:Ramallah|Guinée-Bissau:Bissau|Mozambique:Maputo|Burkina Faso:Ouagadougou|Libye:Tripoli|Monténégro:Podgorica|Kosovo:Pristina|Albanie:Tirana|Bosnie-Herzégovine:Sarajevo|Moldavie:Chisinau|Arménie:Erevan|Azerbaïdjan:Bakou|Turkménistan:Achgabat|Tadjikistan:Douchanbé'
+  + '|Oman:Mascate|Yémen:Sanaa|Lesotho:Maseru|Botswana:Gaborone|Togo:Lomé|Côte d’Ivoire:Abidjan|République centrafricaine:Bangui|Rwanda:Kigali|Liberia:Monrovia|Congo:Brazzaville|Madagascar:Antananarivo|Guyana:Georgetown|Suriname:Paramaribo|Porto Rico:San Juan|République dominicaine:Santo Domingo|Salvador:San Salvador|Panama:Panama|Hawaï:Honolulu|Tonga:Nukuʻalofa|Nouvelle-Calédonie:Nouméa|Papouasie-Nouvelle-Guinée:Port Moresby|Fidji:Suva|Vanuatu:Port-Vila').split('|')) {
   const [p, v] = s.split(':');
   const c = GEO.get(norm(v));
   if (c) CAPS.set(norm(p), c);

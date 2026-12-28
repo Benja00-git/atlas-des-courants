@@ -1966,7 +1966,8 @@
     "haute-renaissance",
     "marxisme",
     "azteques",
-    "zapatisme"
+    "zapatisme",
+    "notre-amerique"
    ],
    "oppositions": [],
    "wiki": "Muralisme mexicain",
@@ -1977,7 +1978,8 @@
     "marxisme": "Rivera et Siqueiros, membres du Parti communiste, peignent la lutte des classes.",
     "azteques": "Rivera peint la capitale aztèque et son marché au Palais national de Mexico (1945).",
     "etats-unis": "Rivera peint les usines automobiles sur les murs du musée de Detroit (1932-1933).",
-    "zapatisme": "Diego Rivera peint Zapata et ses paysans armés sur ses murs."
+    "zapatisme": "Diego Rivera peint Zapata et ses paysans armés sur ses murs.",
+    "notre-amerique": "Ministre de l'Éducation, José Vasconcelos commande à Diego Rivera ses premières fresques, en 1922."
    },
    "sources": [
     {
@@ -4713,14 +4715,16 @@
     "soul-funk",
     "ethiopie-salomonide",
     "neo-babylonien",
-    "panafricanisme"
+    "panafricanisme",
+    "rastafari"
    ],
    "oppositions": [],
    "wiki": "Reggae",
    "raisons": {
     "ethiopie-salomonide": "Les rastas voient le Messie dans Haïlé Sélassié, couronné en 1930.",
     "neo-babylonien": "« Babylone », la ville où les Juifs furent exilés, désigne dans les chansons l'ordre qui opprime.",
-    "panafricanisme": "Le reggae chante Marcus Garvey, prophète du retour en Afrique pour les rastas."
+    "panafricanisme": "Le reggae chante Marcus Garvey, prophète du retour en Afrique pour les rastas.",
+    "rastafari": "Mortimer Planno guide Bob Marley, devenu rasta en 1966 ; le reggae porte cette foi dans le monde entier."
    },
    "sources": [
     {
@@ -6621,14 +6625,16 @@
     "surrealisme-litteraire",
     "anticolonialisme",
     "royaume-zoulou",
-    "spiritualisme-francais"
+    "spiritualisme-francais",
+    "marronnage"
    ],
    "oppositions": [],
    "wiki": "Négritude",
    "raisons": {
     "anticolonialisme": "Césaire et Senghor répondent au mépris colonial par la fierté des cultures noires.",
     "royaume-zoulou": "Senghor consacre un poème dramatique au roi zoulou Chaka (Éthiopiques, 1956).",
-    "spiritualisme-francais": "Senghor lit chez Bergson une intuition aussi digne que la raison."
+    "spiritualisme-francais": "Senghor lit chez Bergson une intuition aussi digne que la raison.",
+    "marronnage": "En 1955, Césaire appelle le poète haïtien René Depestre à « marronner », à fuir les maîtres à penser."
    },
    "sources": [
     {
@@ -11486,7 +11492,8 @@
    "mort": null,
    "pays": "Chine",
    "courants": [
-    "sculpture-contemporaine"
+    "sculpture-contemporaine",
+    "democrates-chinois"
    ],
    "influences": [
     "marcel-duchamp"
@@ -14425,7 +14432,8 @@
    "mort": 1981,
    "pays": "Jamaïque",
    "courants": [
-    "reggae"
+    "reggae",
+    "rastafari"
    ],
    "influences": [
     "lee-scratch-perry"
@@ -18654,7 +18662,8 @@
     },
     {
      "debut": 1956,
-     "texte": "Lance à Alger un appel à la trêve"
+     "texte": "Lance à Alger un appel à la trêve",
+     "evenement": "guerre-algerie"
     },
     {
      "debut": 1957,
@@ -19408,13 +19417,15 @@
    "mort": 1989,
    "pays": "Algérie",
    "courants": [
-    "litteratures-postcoloniales"
+    "litteratures-postcoloniales",
+    "nationalismes-maghreb"
    ],
    "resume": "Poète et dramaturge, arrêté à 15 ans lors des massacres de Sétif en 1945 ; il écrit en français, puis en arabe dialectal.",
    "moments": [
     {
      "debut": 1945,
-     "texte": "Arrêté lors de la répression de Sétif"
+     "texte": "Arrêté lors de la répression de Sétif",
+     "evenement": "massacres-setif"
     },
     {
      "debut": 1947,
@@ -21738,7 +21749,8 @@
    ],
    "courants": [
     "sculpture-mesopotamienne",
-    "babylone-ancienne"
+    "babylone-ancienne",
+    "rois-de-justice"
    ],
    "type": "sculpture",
    "conservation": "Musée du Louvre",
@@ -24260,7 +24272,8 @@
     "bob-marley"
    ],
    "courants": [
-    "reggae"
+    "reggae",
+    "rastafari"
    ],
    "type": "musique",
    "note": "« Émancipez-vous de l'esclavage mental » : une chanson seule à la guitare, reprise d'un discours de Marcus Garvey."
@@ -24542,7 +24555,8 @@
    "attribution": "Anonyme",
    "courants": [
     "litterature-proche-orient",
-    "egypte-nouvel-empire"
+    "egypte-nouvel-empire",
+    "maat-egypte"
    ],
    "type": "litterature",
    "conservation": "British Museum",

@@ -2288,13 +2288,15 @@
    "influences": [
     "anticolonialisme",
     "marxisme",
-    "cites-swahilies"
+    "cites-swahilies",
+    "conseils-et-palabres"
    ],
    "oppositions": [],
    "wiki": "Ujamaa",
    "raisons": {
     "anticolonialisme": "Après l'indépendance, la Tanzanie de Nyerere cherche une voie qui ne soit ni coloniale, ni soviétique.",
-    "cites-swahilies": "Le mot ujamaa, qui dit la famille élargie, vient du swahili, dont Nyerere fait une langue officielle."
+    "cites-swahilies": "Le mot ujamaa, qui dit la famille élargie, vient du swahili, dont Nyerere fait une langue officielle.",
+    "conseils-et-palabres": "Nyerere défend le parti unique par l'exemple des anciens, qui parlent sous l'arbre jusqu'à tomber d'accord."
    },
    "sources": [
     {
@@ -6289,7 +6291,8 @@
    "pays": "Chine",
    "courants": [
     "pensee-economique-chinoise",
-    "song"
+    "song",
+    "critiques-confuceens"
    ],
    "resume": "Chancelier des Song et poète ; ses « nouvelles lois » (1069-1085) prêtent aux paysans, remplacent la corvée par un impôt et font intervenir l'État sur les marchés.",
    "moments": [
@@ -6371,7 +6374,8 @@
    "courants": [
     "pensee-economique-islamique",
     "mamelouks",
-    "califat-sunnite"
+    "califat-sunnite",
+    "cite-vertueuse"
    ],
    "resume": "Historien et juriste né à Tunis, mort cadi au Caire ; la Muqaddima, introduction à son histoire universelle, étudie l'essor et le déclin des dynasties, le travail, les prix et l'impôt.",
    "moments": [
@@ -6935,7 +6939,8 @@
    "mort": null,
    "pays": "Bangladesh",
    "courants": [
-    "microcredit"
+    "microcredit",
+    "nationalisme-bengali"
    ],
    "resume": "Économiste formé aux États-Unis ; fonde la Grameen Bank, prix Nobel de la paix 2006 avec elle ; prend en 2024 la tête du gouvernement intérimaire du Bangladesh.",
    "moments": [
@@ -6958,7 +6963,8 @@
     },
     {
      "debut": 2024,
-     "texte": "Prend la tête du gouvernement intérimaire du Bangladesh"
+     "texte": "Prend la tête du gouvernement intérimaire du Bangladesh",
+     "evenement": "soulevement-bangladesh-2024"
     }
    ]
   }
@@ -8373,7 +8379,8 @@
    ],
    "courants": [
     "pensee-economique-islamique",
-    "califat-sunnite"
+    "califat-sunnite",
+    "cite-vertueuse"
    ],
    "note": "Introduction à l'histoire universelle d'Ibn Khaldoun ; souvent lue comme un précurseur de la sociologie et de l'économie."
   },
