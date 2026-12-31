@@ -320,8 +320,10 @@ let readOnly = false;
 let loadTimer = 0;
 let D = null;
 let pScope = null;
-const ui = { domain: 'economie', view: 'frise', gkind: 'courants', hidden: new Set(), from: 1490, to: NOW, preset: 'all', region: '', links: 'sel', ctx: true, rdf: 'all', person: null, year: 1871, cut: 'tous', ponts: true, sel: null, psel: null, lineage: false, open: null };
-const VIEW_NAMES = ['frise', 'graphe', 'carte', 'parcours'];
+const ui = { domain: 'economie', view: 'frise', gkind: 'courants', hidden: new Set(), from: 1490, to: NOW, preset: 'all', region: '', links: 'sel', ctx: true, rdf: 'all', person: null, year: 1871, cut: 'tous', ponts: true, sel: null, psel: null, lineage: false, open: null, qz: { dom: '', app: false, n: 10, libre: true } };
+const VIEW_NAMES = ['frise', 'graphe', 'carte', 'parcours', 'quiz'];
+// Le parcours et le quiz couvrent tous les domaines : ils remplacent la frise, sa coupe et ses filtres.
+const isPage = () => ui.view === 'parcours' || ui.view === 'quiz';
 const GKINDS = ['courants', 'personnes'];
 const isGraph = () => ui.view === 'graphe';
 // Le graphe relie des courants, ou des personnes ; chacun garde sa sélection (sel, psel).
@@ -336,12 +338,12 @@ let returnFocus = null;
 const el = {};
 for (const id of ['sub', 'q', 'results', 'addBtn', 'addMenu', 'dataBtn', 'doms', 'views', 'gbar', 'fams', 'presets', 'moreSum', 'from', 'to', 'region', 'links', 'ctx', 'pchip', 'frise', 'axis', 'ticks', 'handle', 'hy', 'state', 'lanes', 'over', 'grid', 'svg', 'curwrap', 'cur', 'coupe', 'coupeT', 'cy', 'csum', 'year', 'cut', 'ypre', 'cdom', 'ctous', 'cnote', 'cC', 'cW', 'cWt', 'cE', 'cP', 'cPt', 'lst', 'lcount', 'tbody', 'panel', 'tip', 'toast', 'dlg',
   'carte', 'mplay', 'mpi', 'mpl', 'myr', 'mfr', 'mbox', 'mg', 'mland', 'mhov', 'mov', 'myl', 'mly', 'mnote', 'mzin', 'mzout', 'mmsg', 'mhint', 'mnone',
-  'rdf', 'rdfw', 'parcours', 'prT', 'prSum', 'prBody', 'vdlg']) el[id] = document.getElementById(id);
+  'rdf', 'rdfw', 'parcours', 'prT', 'prSum', 'prBody', 'prQz', 'quiz', 'qzT', 'qzSum', 'qzBody', 'qzN', 'vdlg']) el[id] = document.getElementById(id);
 
 /* ================= Préférences locales ================= */
 const PREF = 'atlas-courants:prefs';
 function loadPrefs() { try { return JSON.parse(localStorage.getItem(PREF) || '{}') || {}; } catch { return {}; } }
-function prefsObj() { return { domain: ui.domain, view: ui.view, gkind: ui.gkind, hidden: [...ui.hidden], from: ui.from, to: ui.to, preset: ui.preset, region: ui.region, links: ui.links, ctx: ui.ctx, rdf: ui.rdf, year: ui.year, cut: ui.cut, ponts: ui.ponts }; }
+function prefsObj() { return { domain: ui.domain, view: ui.view, gkind: ui.gkind, hidden: [...ui.hidden], from: ui.from, to: ui.to, preset: ui.preset, region: ui.region, links: ui.links, ctx: ui.ctx, rdf: ui.rdf, year: ui.year, cut: ui.cut, ponts: ui.ponts, qz: ui.qz }; }
 function applyPrefs(p) {
   if (!p || typeof p !== 'object') return;
   if (typeof p.domain === 'string' && p.domain.trim()) ui.domain = p.domain.trim();
@@ -357,6 +359,7 @@ function applyPrefs(p) {
   if (Number.isFinite(p.year)) ui.year = clamp(Math.round(p.year), YMIN, NOW);
   if (p.cut === 'tous' || p.cut === 'dom') ui.cut = p.cut;
   if (typeof p.ponts === 'boolean') ui.ponts = p.ponts;
+  if (p.qz && typeof p.qz === 'object') ui.qz = { dom: typeof p.qz.dom === 'string' ? p.qz.dom : '', app: p.qz.app === true, n: QZ_NB.includes(p.qz.n) ? p.qz.n : 10, libre: p.qz.libre !== false };
 }
 let prefT = 0;
 function savePrefs() { clearTimeout(prefT); prefT = setTimeout(() => { try { localStorage.setItem(PREF, JSON.stringify(prefsObj())); } catch { /* stockage indisponible */ } }, 400); }
@@ -364,6 +367,7 @@ function savePrefs() { clearTimeout(prefT); prefT = setTimeout(() => { try { loc
 /* ================= Index dérivés ================= */
 function derive() {
   sidx = null;
+  qzx = null;
   const push = (m, k, v) => { const a = m.get(k); if (a) a.push(v); else m.set(k, [v]); };
   const famAll = [...data.familles.values()].sort((a, b) => domRank(famDom(a)) - domRank(famDom(b)) || num(a.ordre, 99) - num(b.ordre, 99) || cmpFr(nameOf(a), nameOf(b)));
   const slotOf = new Map(famAll.map((f) => [f.id, Number.isInteger(f.slot) && f.slot >= 0 && f.slot < SLOTS.length ? f.slot : 0]));
@@ -573,11 +577,14 @@ function lectGet(coll, id) {
   const p = lect.pend.get(lkey(coll, id));
   return p ? p.rec : lect.docs.get(lkey(coll, id)) || null;
 }
-function lectList() {
+function lectAll() {
   const m = new Map(lect.docs);
   for (const [k, p] of lect.pend) { if (p.rec) m.set(k, p.rec); else m.delete(k); }
+  return m;
+}
+function lectList() {
   const out = [];
-  for (const [k, doc] of m) {
+  for (const [k, doc] of lectAll()) {
     const i = k.indexOf('--');
     const coll = k.slice(0, i);
     if (i > 0 && LCOLLS.includes(coll)) out.push({ k, coll, id: k.slice(i + 2), doc });
@@ -703,7 +710,7 @@ function flush() {
   if (!need.size) return;
   if (need.has('data')) { derive(); validateUi(); for (const p of [...VIEWS, 'panel', 'sub', 'lect']) need.add(p); }
   // Suivi de lecture : les marques et le filtre touchent toutes les vues.
-  if (need.has('lect')) { buildLV(); for (const p of [...VIEWS, 'panel', 'parcours']) need.add(p); }
+  if (need.has('lect')) { buildLV(); for (const p of [...VIEWS, 'panel', 'parcours', 'quiz']) need.add(p); }
   const n = new Set(need);
   need.clear();
   syncPreset();
@@ -720,6 +727,7 @@ function flush() {
   if (n.has('panel')) { renderPanel(false); if (el.vdlg.open) vieBigDraw(); }
   if (n.has('sub')) renderSub();
   if (n.has('parcours')) renderParcours();
+  if (n.has('quiz')) renderQuiz();
   keepCut();
 }
 function validateUi() {
@@ -770,8 +778,8 @@ function updateState() {
       msg = 'La base est vide. Commencez par créer une famille de courants (par exemple « École classique »), puis ajoutez-y des courants, des personnes et des œuvres. Vous pouvez aussi importer un fichier JSON.';
       acts = '<div class="acts"><button type="button" class="btn sm" data-act="new" data-coll="familles" data-edit>Créer une famille</button><button type="button" class="btn ghost sm" data-act="data">Importer des données</button></div>';
     } else msg = slow ? 'La base met du temps à répondre. La page continue d’attendre ; vérifiez votre connexion.' : 'Chargement de la base…';
-  } else if (ui.view === 'parcours') {
-    // Le parcours couvre tous les domaines et ignore les filtres : seuls les messages de connexion le concernent.
+  } else if (isPage()) {
+    // Le parcours et le quiz couvrent tous les domaines et ignorent les filtres : seuls les messages de connexion les concernent.
     if (slow && !allFresh) msg = 'Affichage des données en cache : la base ne répond pas encore.';
   } else if (!D.cour.length) {
     if (allFresh) {
@@ -826,9 +834,13 @@ function renderFilters() {
   const g = ui.view !== 'frise';
   for (const b of el.views.children) {
     b.setAttribute('aria-pressed', String(b.dataset.view === ui.view));
-    // Le parcours n'existe que si le suivi de lecture est accessible (il reste affiché pendant son chargement).
-    if (b.dataset.view === 'parcours') b.hidden = lect.ok === false;
+    // Le parcours et le quiz n'existent que si le suivi de lecture est accessible (ils restent affichés pendant son chargement).
+    if (b.dataset.view === 'parcours' || b.dataset.view === 'quiz') b.hidden = lect.ok === false;
   }
+  // Sur l'onglet du quiz : le nombre de fiches à revoir aujourd'hui.
+  const nq = lectOn() ? qzPool().filter(qzIsDue).length : 0;
+  el.qzN.hidden = !nq;
+  el.qzN.innerHTML = nq ? `<span class="vh"> (</span>${nq}<span class="vh"> à revoir aujourd’hui)</span>` : '';
   el.links.parentElement.hidden = g;
   el.rdfw.hidden = !lectOn();
   document.body.classList.toggle('lo', lectOn());
@@ -1867,12 +1879,1024 @@ function renderParcours() {
 </div>`;
   }
   el.prSum.textContent = sum;
+  el.prQz.hidden = !LV.size;
   if (el.prBody.dataset.h === h) return;
   const inBody = el.prBody.contains(document.activeElement);
   keepFocus(el.prBody, () => { el.prBody.innerHTML = h; });
   el.prBody.dataset.h = h;
   // Une lecture terminée quitte « En cours » avec son bouton : le focus passe à la suivante, sinon au titre.
   if (inBody && !el.prBody.contains(document.activeElement)) { const n = $('[data-la="finish"],[data-la="ofinish"]', el.prBody) || el.prT; n.focus({ preventScroll: true }); }
+}
+
+/* ================= Quiz : les questions ================= */
+// Le quiz interroge ce qui est lu ou approfondi. Tout y vient des fiches : la question d'une fiche lue, les leurres d'autres
+// fiches de l'atlas. Un leurre ne doit jamais pouvoir se défendre : il ne touche ni à l'élément interrogé, ni aux courants
+// voisins, et aucune des deux fiches ne cite l'autre. Une fabrique (QT) rend null quand la fiche ne s'y prête pas.
+// Question : { k: type ; c, i: élément interrogé ; lv: son niveau ; m: qcm, frise, ordre ou libre ; s: sujet affiché ; q: énoncé ;
+//   cl: indice, nom masqué, et cr: l'indice entier ; vie: moments ; o: réponses [{ t, n: ce que c'est, r: fiche }], a: la bonne ;
+//   y, y2, tol, win: pour la frise ; l: ce qu'il fallait retrouver ; e: explication, et: son titre, r: la fiche qu'elle résume }.
+let qzRnd = Math.random;
+let qzx = null; // caches, refaits quand les fiches changent
+const qzPick = (a) => a[Math.floor(qzRnd() * a.length)];
+function qzMix(a) { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(qzRnd() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }
+function qzMemo(kind, k, fn) {
+  if (!qzx) qzx = {};
+  const m = qzx[kind] || (qzx[kind] = new Map());
+  if (!m.has(k)) m.set(k, fn());
+  return m.get(k);
+}
+
+// Masquer un nom : ses mots, sans les mots outils ni les mots trop courants, ramenés à leur racine (« Keynésianisme » masque
+// aussi « Keynes » et « keynésiens »). QZ_GENT rapproche les adjectifs de pays qui changent de racine.
+const QZ_M = '\u0001';
+const QZ_VIDE = new Set('le la les l un une des du de d et en au aux a the of and or ou par pour sur sous dans sans vers avec chez ses son sa ce cet cette ces qui que quoi dont est sont ne pas non plus entre contre ier ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi von van der den zu ibn ben bin abu abou al el ad ar as at az il elle nos notre'.split(' '));
+const QZ_FIN = /(?:ianismes?|ides?|ades?|ianistes?|ismes?|istes?|iennes?|iens?|iques?|aines?|ains?|oises?|ois|aises?|ais|eennes?|eens?|ines?|ins?|ales?|aux|al|es|s|e|x)$/;
+function qzStem(w) {
+  if (/^\d+$/.test(w)) return w;
+  const g = w.replace(/cques?$/, 'c');
+  const x = g.replace(QZ_FIN, '');
+  return x.length > 2 ? x : g;
+}
+const stems = (s) => new Set(s.split(' ').map(qzStem));
+const QZ_GEN = {
+  courants: stems('ecole mouvement art arts theorie pensee economie economique politique philosophie philosophique sculpture peinture musique litterature litteraire poesie theatre empire royaume dynastie republique etat roi royaute prince cite civilisation culture monde premier premiere nouveau nouvelle ancien ancienne moderne contemporain classique grand grande haut haute siecle age deux trois vie droit peuple nation guerre paix esprit idee homme gouvernement etude doctrine principe loi justice'),
+  personnes: stems('grand grande sage jeune vieux ancien saint roi reine empereur frere soeur maitre'),
+  oeuvres: stems('histoire livre monde homme vie art'),
+  evenements: stems('premier premiere grand grande fin debut monde'),
+};
+const QZ_GENT = [['allemand', 'allemag'], ['americ', 'ameriq'], ['afric', 'afriq'], ['mexic', 'mexiq'], ['espagnol', 'espagn'], ['britann', 'bretagn'], ['neerland', 'holland'], ['polon', 'pologn'], ['turc', 'turqu'], ['spartiat', 'spart'], ['byzant', 'byzanc'], ['moscovit', 'mosco'], ['congol', 'congo'], ['flamand', 'flandr'], ['rhenan', 'rhin'], ['bengali', 'bengal'], ['persan', 'pers'], ['florentin', 'florenc'], ['napolit', 'naples'], ['catalan', 'catalog'], ['venit', 'venis'], ['confuceen', 'confuc'], ['iroquo', 'iroqu'], ['tcheq', 'tchec'], ['aristotel', 'aristot']];
+function qzKeys(coll, r) {
+  return qzMemo('keys', `${coll}:${r.id}`, () => {
+    const out = new Set();
+    for (const nom of [nameOf(r), ...namesOf(coll, r.id), coll === 'oeuvres' ? r.titreOriginal : '']) {
+      for (const w of skey(nom || '').split(' ')) {
+        if (w.length < 3 || QZ_VIDE.has(w)) continue;
+        const s = qzStem(w);
+        if (QZ_GEN[coll].has(s)) continue;
+        for (const k of [s, s.replace(/^(?:neo|post)/, '')]) {
+          if (k.length < 3) continue;
+          out.add(k);
+          for (const [a, b] of QZ_GENT) if (k.startsWith(a)) out.add(b); else if (k.startsWith(b)) out.add(a);
+        }
+      }
+    }
+    return [...out];
+  });
+}
+function qzHit(w, keys) {
+  for (const k of keys) if (w === k || (k.length > 4 ? w.startsWith(k) : k.length === 4 ? w.startsWith(k) && (w.length < 8 || qzStem(w) === k) : qzStem(w) === k)) return true;
+  return false;
+}
+const qzLeak = (s, keys) => skey(s).split(' ').some((w) => qzHit(w, keys));
+function qzMask(s, keys) {
+  const t = String(s).replace(/[\p{L}\p{M}\p{N}]+/gu, (w) => (qzHit(skey(w), keys) ? QZ_M : w))
+    .replace(/\u0001(?: (?:Ier|I{2,3}|IV|VI{0,3}|IX|XI{0,3}|XIV|XV|XVI)(?!\p{L}))/gu, QZ_M)
+    .replace(/\u0001(?:(?:[\s’'-]|(?:de|du|des|d|la|le|les|l|von|van|der|ibn|al|el|ben)(?!\p{L}))+\u0001)+/gu, QZ_M);
+  return { t, n: (t.match(/\u0001/g) || []).length, left: t.replace(/\u0001/g, '').replace(/\s+/g, ' ').trim().length };
+}
+
+// Ce que dit une fiche, en un seul texte comparé ; et si un texte cite un élément (nom entier, ou nom de famille).
+function qzSays(coll, r) {
+  return qzMemo('says', `${coll}:${r.id}`, () => {
+    const v = coll === 'courants' ? [r.nom, r.resume, r.debat, ...arr(r.idees), ...Object.values(r.raisons || {})]
+      : coll === 'personnes' ? [r.resume, ...momentsOf(r).map((m) => m.texte)]
+        : coll === 'oeuvres' ? [r.titre, r.titreOriginal, r.note, r.attribution] : [r.titre, r.description];
+    return ` ${skey(v.filter((x) => typeof x === 'string').join(' '))} `;
+  });
+}
+function qzCites(txt, coll, r) {
+  const n = skey(nameOf(r));
+  if (n.length > 4 && txt.includes(` ${n} `)) return true;
+  if (coll === 'personnes') {
+    const w = n.split(' ').filter((x) => !QZ_VIDE.has(x)).pop();
+    return !!w && w.length > 3 && txt.includes(` ${w}`);
+  }
+  return coll === 'courants' && qzLeak(txt, qzKeys(coll, r));
+}
+// Mots pleins communs à deux idées, rapportés à la plus courte : au-delà de la moitié, elles disent presque la même chose.
+const qzBag = (s) => qzMemo('bag', s, () => new Set(skey(s).split(' ').filter((w) => w.length > 3 && !QZ_VIDE.has(w)).map(qzStem)));
+function qzClose(a, b) {
+  const x = qzBag(a);
+  const y = qzBag(b);
+  let n = 0;
+  for (const w of x) if (y.has(w)) n++;
+  return n / Math.max(1, Math.min(x.size, y.size)) >= 0.5;
+}
+
+// Courants trop proches pour servir de leurres : liés d'un pas, de deux pas dans la même famille, nés ou développés l'un chez
+// l'autre, ou qui partagent une figure ou une œuvre.
+function qzNear(id) {
+  return qzMemo('near', id, () => {
+    const c = data.courants.get(id) || {};
+    const step = (x) => [...arr((data.courants.get(x) || {}).influences), ...(D.children.get(x) || []).map((k) => k.id)];
+    const one = step(id);
+    const s = new Set([id, ...one, ...arr(c.berceaux), ...arr(c.foyers), ...(D.born.get(id) || []).map((x) => x.id), ...(D.grown.get(id) || []).map((x) => x.id)]);
+    const fams = new Set(famsOf(c));
+    for (const x of one) for (const y of step(x)) { const k = data.courants.get(y); if (k && famsOf(k).some((f) => fams.has(f))) s.add(y); }
+    for (const x of [...(D.figures.get(id) || []), ...(D.works.get(id) || [])]) for (const y of arr(x.courants)) s.add(y);
+    // En Politique et en Économie, une famille est une parenté d'idées : ses courants de la même époque se ressemblent trop.
+    const akin = famsOf(c).filter((f) => ['politique', 'economie'].includes((data.familles.get(f) || {}).domaine));
+    if (akin.length) for (const x of data.courants.values()) if (x.debut <= endC(c) && endC(x) >= c.debut && famsOf(x).some((f) => akin.includes(f))) s.add(x.id);
+    return s;
+  });
+}
+// Toute l'ascendance ('sources'), toute la descendance ('heirs') d'un courant ou d'une personne, ou les deux.
+function qzLine(coll, id, way = 'tous') {
+  return qzMemo(`line-${way}`, `${coll}:${id}`, () => {
+    const s = new Set([id]);
+    const kids = coll === 'courants' ? D.children : D.pkids;
+    for (const next of [way !== 'heirs' && ((x) => arr((data[coll].get(x) || {}).influences)), way !== 'sources' && ((x) => (kids.get(x) || []).map((k) => k.id))].filter(Boolean)) {
+      const todo = [id];
+      const seen = new Set(todo);
+      while (todo.length) for (const x of next(todo.pop())) if (!seen.has(x)) { seen.add(x); s.add(x); todo.push(x); }
+    }
+    return s;
+  });
+}
+const qzFoes = (c) => [...new Set([...arr(c.oppositions), ...(D.opposed.get(c.id) || []).map((x) => x.id)])].filter((x) => x !== c.id && data.courants.has(x));
+// Une personne, une œuvre touchent-elles au voisinage d'un courant ? Par leurs courants, leurs œuvres ou auteurs, ou une citation.
+function qzTouchP(p, c) {
+  const near = qzNear(c.id);
+  return arr(p.courants).some((x) => near.has(x)) || (D.worksBy.get(p.id) || []).some((w) => arr(w.courants).some((x) => near.has(x)))
+    || qzCites(qzSays('courants', c), 'personnes', p) || qzCites(qzSays('personnes', p), 'courants', c);
+}
+function qzTouchW(w, c) {
+  const near = qzNear(c.id);
+  return arr(w.courants).some((x) => near.has(x)) || arr(w.auteurs).some((a) => arr((data.personnes.get(a) || {}).courants).some((x) => near.has(x)))
+    || qzCites(qzSays('courants', c), 'oeuvres', w) || qzCites(qzSays('oeuvres', w), 'courants', c);
+}
+
+// Un lieu : est-ce une seule ville (ni un pays, ni un continent), et de quel pays ?
+const qzTown = (t) => !/monde|europe| et |,/i.test(t) && !COUNTRY[norm(t.replace(/\s*\(.*$/, ''))];
+const qzLand = (t) => { const m = /\(([^)]+)\)/.exec(t); return norm(m ? m[1] : CITY[norm(t)] || '').replace(/^(?:angleterre|ecosse|pays de galles)$/, 'royaume-uni'); };
+
+const qzT = (coll, r) => (coll === 'personnes' ? r.naissance : coll === 'oeuvres' ? r.annee : r.debut);
+const qzAp = (coll, r) => !!(coll === 'personnes' ? r.naissanceApprox : coll === 'oeuvres' ? r.anneeApprox : r.debutApprox);
+const qzDoms = (coll, r) => qzMemo('doms', `${coll}:${r.id}`, () => itemDoms(coll, r));
+const qzSame = (coll, r, doms) => qzDoms(coll, r).some((d) => doms.includes(d));
+const qzCiv = (c) => { const d = domsOf(c); return d.length === 1 && d[0] === 'civilisations'; };
+// Accorde une phrase selon qu'on parle d'un courant ou d'une civilisation (un courant et une civilisation ne se mélangent pas dans les réponses).
+const qzGen = (coll, r, m, f) => (coll === 'courants' && qzCiv(r) ? f : m);
+const qzDated = (r) => /\d{3}|si[èe]cle/i.test(nameOf(r)); // un nom qui dit déjà la date
+// Une personne dont la fiche s'accorde au féminin : ses leurres aussi, si possible, pour que l'accord ne donne pas la réponse.
+const qzFem = (s) => /(^|[\s'’(])(elle|née|reine|impératrice|femme|première|fondatrice|romancière|militante|sultane|fille|veuve|épouse|écrivaine|\p{L}+(?:trice|euse|ienne|ière|iste noire))(?=[\s,.;'’)]|$)/iu.test(String(s || '').slice(0, 90));
+// Ce qui éloigne un leurre du bon élément, en plus du temps (une unité vaut un an après 1400) : une autre discipline dans les
+// arts, un autre genre d'œuvre, un accord différent ; et, moins, une autre famille ou une autre région du monde.
+const qzFams = (coll, r) => qzMemo('fams', `${coll}:${r.id}`, () => (coll === 'courants' ? famsOf(r) : coll === 'evenements' ? [] : [...new Set(arr(r.courants).flatMap((x) => (data.courants.has(x) ? famsOf(data.courants.get(x)) : [])))]));
+const qzRegs = (coll, r) => qzMemo('regs', `${coll}:${r.id}`, () => (coll === 'courants' ? [...(D.regionsOf.get(r.id) || [])] : coll === 'personnes' ? [].concat(regionOf(r.pays) || []) : coll === 'evenements' ? [...(D.evRegions.get(r.id) || [])] : [...new Set(arr(r.courants).flatMap((x) => [...(D.regionsOf.get(x) || [])]))]));
+function qzFar(coll, r, lv, like) {
+  // « like » : l'élément interrogé, quand c'est lui qui donne la discipline (l'œuvre dont on cherche l'auteur).
+  const fams = like ? qzFams(...like) : qzFams(coll, r);
+  const regs = qzRegs(coll, r);
+  const art = qzDoms(...(like || [coll, r])).includes('arts');
+  const fem = coll === 'personnes' && qzFem(r.resume);
+  return (x) => (fams.length && !qzFams(coll, x).some((f) => fams.includes(f)) ? (art ? 400 : lv > 1 ? 12 : 0) : 0)
+    + (regs.length && !qzRegs(coll, x).some((g) => regs.includes(g)) ? (lv > 1 ? 40 : 15) : 0)
+    + (coll === 'oeuvres' && (x.type || '') !== (r.type || '') ? 60 : 0) + (coll === 'evenements' && x.domaine !== r.domaine ? 60 : 0) + (coll === 'personnes' && qzFem(x.resume) !== fem ? 90 : 0);
+}
+// Leurres : tirés au sort parmi les plus proches du bon élément (r), dans un cercle plus serré quand la fiche est approfondie.
+function qzLures(coll, g, lv, ok, n = 3, o = {}) {
+  const c = [];
+  const y = qzT(coll, g);
+  const far = qzFar(coll, g, lv, o.like);
+  for (const r of data[coll].values()) {
+    const t = qzT(coll, r);
+    if (r.id !== g.id && Number.isFinite(t) && ok(r)) c.push({ r, d: Math.abs(vt(t) - vt(y)) + far(r) + (o.pen ? o.pen(r) : 0) });
+  }
+  c.sort((a, b) => a.d - b.d);
+  const seen = new Set([g, ...(o.not || [])].map((x) => norm(nameOf(x))));
+  // Quand la bonne réponse est une fiche lue, une partie des leurres l'est aussi : elle ne se reconnaît pas à ce qu'elle est seule connue.
+  const known = lvOf(coll, g.id) ? qzMix(c.slice(0, 60).filter((x) => lvOf(coll, x.r.id))).slice(0, Math.ceil((n * 2) / 3)) : [];
+  const out = [];
+  for (const { r } of [...known, ...qzMix(c.slice(0, Math.max(n + 1, lv > 1 ? 8 : 14)))]) {
+    const k = norm(nameOf(r));
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push(r);
+    if (out.length === n) return out;
+  }
+  return null;
+}
+
+// Le début d'un texte, jusqu'à la fin d'une phrase (« av. J.-C. » et les initiales n'en sont pas une).
+function qzCut(s, max = 280) {
+  const t = String(s || '').trim();
+  if (t.length <= max) return t;
+  let end = 0;
+  for (const m of t.matchAll(/[.!?]\s+(?=[«A-ZÀ-Ý])/g)) {
+    if (m.index + 1 > max) break;
+    if (!/(?:^|[\s(])(?:av|ap|[A-ZÀ-Ý]|J\.-C|St|cf|vol|n°)$/.test(t.slice(0, m.index))) end = m.index + 1;
+  }
+  if (end > 60) return t.slice(0, end);
+  const c = t.slice(0, max);
+  return `${c.slice(0, c.lastIndexOf(' '))}…`;
+}
+const qzAbout = (coll, r) => qzCut(coll === 'oeuvres' ? r.note : coll === 'evenements' ? r.description : r.resume);
+// Une réponse proposée : son texte, puis, une fois la réponse donnée, ce que c'est et la fiche à ouvrir.
+function qzOpt(coll, r, t) {
+  const n = coll === 'courants' ? [period(r.debut, r.debutApprox, r.fin, r.finApprox), nameOf(data.familles.get(r.famille))]
+    : coll === 'personnes' ? [life(r), coursOfP(r).slice(0, 2).map(nameOf).join(', ')]
+      : coll === 'oeuvres' ? [fya(r.annee, r.anneeApprox), byline(r)] : [evPeriod(r), r.lieu];
+  return { t: t || nameOf(r), n: [t ? nameOf(r) : '', ...n].filter(Boolean).join(' · '), r: `${coll}:${r.id}` };
+}
+function qzQcm(q, good, bad, sort) {
+  const o = sort ? [good, ...bad].sort(sort) : qzMix([good, ...bad]);
+  for (const x of o) delete x.y;
+  return { ...q, m: 'qcm', o, a: o.indexOf(good) };
+}
+
+// Écarts admis sur une date, par ère (préhistoire, Antiquité, Moyen Âge, après 1400) : fiche lue, puis fiche approfondie.
+const QZ_TOL = [[5000, 150, 60, 25], [2500, 75, 30, 10]];
+const qzTol = (y, lv) => QZ_TOL[lv > 1 ? 1 : 0][y < -3500 ? 0 : y < 476 ? 1 : y < T0 ? 2 : 3];
+// Fenêtres de la frise du quiz : de, à, pas.
+const QZ_WIN = [[-70000, -3000, 500], [-3500, -500, 10], [-800, 500, 5], [400, 1500, 5], [1400, 1800, 1], [1700, NOW, 1]];
+const qzWin = (y) => QZ_WIN[y < -3500 ? 0 : y < -800 ? 1 : y < 476 ? 2 : y < T0 ? 3 : y < 1750 ? 4 : 5];
+const qzWhen = (m) => (Number.isFinite(m.fin) && m.fin > m.debut ? `${m.approx ? 'vers ' : ''}${spanTxt(m.debut, m.fin)}` : fya(m.debut, m.approx));
+const qzSpan = (coll, r) => (coll === 'courants' ? period(r.debut, r.debutApprox, r.fin, r.finApprox) : coll === 'personnes' ? life(r) : coll === 'oeuvres' ? fya(r.annee, r.anneeApprox) : evPeriod(r));
+
+// « Qui, ou quoi, se cache derrière ce texte ? »
+function qzQui(coll, r, lv, raw, q) {
+  if (typeof raw !== 'string') return null;
+  const k = qzMask(raw, qzKeys(coll, r));
+  if (k.left < 40 || k.n > 5 || k.n * 12 > k.left) return null;
+  const txt = ` ${skey(raw)} `;
+  const doms = qzDoms(coll, r);
+  const near = coll === 'courants' ? qzNear(r.id) : null;
+  const civ = coll === 'courants' && qzCiv(r);
+  const bad = qzLures(coll, r, lv, (x) => qzSame(coll, x, doms) && !(near && (near.has(x.id) || qzCiv(x) !== civ)) && !qzCites(txt, coll, x));
+  return bad && qzQcm({ q, cl: k.t, cr: raw }, qzOpt(coll, r), bad.map((x) => qzOpt(coll, x)));
+}
+// Idées qui serviraient de leurres dans une fiche : d'un courant du même domaine, sans lien, et assez différentes des siennes.
+function qzAlien(c, lv, n) {
+  const near = qzNear(c.id);
+  const foes = new Set(qzFoes(c));
+  const doms = qzDoms('courants', c);
+  const keys = qzKeys('courants', c);
+  const civ = qzCiv(c);
+  const cs = qzLures('courants', c, lv, (x) => !near.has(x.id) && arr(x.idees).length > 0 && qzCiv(x) === civ && qzSame('courants', x, doms) && !qzCites(qzSays('courants', c), 'courants', x), 7, { pen: (x) => (lv > 1 && foes.has(x.id) ? -90 : 0) })
+    || qzLures('courants', c, 1, (x) => !near.has(x.id) && arr(x.idees).length > 0 && qzCiv(x) === civ && qzSame('courants', x, doms), n);
+  const out = [];
+  for (const x of cs || []) {
+    const t = qzMix(x.idees).find((i) => typeof i === 'string' && !qzLeak(i, keys) && !arr(c.idees).some((j) => qzClose(i, j)) && !out.some((j) => qzClose(i, j.t)));
+    if (t) out.push(qzOpt('courants', x, t));
+    if (out.length === n) return out;
+  }
+  return null;
+}
+
+const QT = {
+  resume: (coll, r, lv) => qzQui(coll, r, lv, coll === 'oeuvres' ? r.note : coll === 'evenements' ? r.description : r.resume,
+    coll === 'courants' ? (qzCiv(r) ? 'De quelle civilisation s’agit-il ?' : 'De quel courant s’agit-il ?') : coll === 'personnes' ? 'Qui est-ce ?' : coll === 'oeuvres' ? 'Quelle est cette œuvre ?' : 'Quel est cet événement ?'),
+  debat: (coll, r, lv) => qzQui(coll, r, lv, r.debat, qzCiv(r) ? 'De quelle civilisation discute-t-on ici ?' : 'De quel courant discute-t-on ici ?'),
+  vie(coll, p, lv) {
+    const ms = momentsOf(p);
+    if (ms.length < 3) return null;
+    const keys = qzKeys(coll, p);
+    const vie = qzMix(ms).slice(0, 4).sort((a, b) => a.debut - b.debut).map((m) => ({ y: qzWhen(m), t: qzMask(m.texte, keys).t, r: m.texte }));
+    if (vie.reduce((n, m) => n + (m.t.match(/\u0001/g) || []).length, 0) > 3) return null;
+    const txt = ` ${skey(vie.map((m) => m.r).join(' '))} `;
+    const doms = qzDoms(coll, p);
+    const bad = qzLures(coll, p, lv, (x) => qzSame(coll, x, doms) && !qzCites(txt, coll, x));
+    return bad && qzQcm({ q: 'De qui est-ce la vie ?', vie, e: qzAbout(coll, p) }, qzOpt(coll, p), bad.map((x) => qzOpt(coll, x)));
+  },
+  // Une de ses idées parmi celles d'autres courants, puis l'inverse.
+  idee(coll, c, lv) {
+    const keys = qzKeys(coll, c);
+    const mine = arr(c.idees).filter((t) => typeof t === 'string' && !qzLeak(t, keys));
+    const bad = mine.length ? qzAlien(c, lv, 3) : null;
+    return bad && qzQcm({ s: nameOf(c), q: qzCiv(c) ? 'Lequel de ces traits lui appartient ?' : 'Laquelle de ces idées est la sienne ?', e: qzAbout(coll, c) }, qzOpt(coll, c, qzPick(mine)), bad);
+  },
+  idinv(coll, c, lv) {
+    const keys = qzKeys(coll, c);
+    const ks = arr(c.idees).filter((t) => typeof t === 'string').map((t) => ({ raw: t, ...qzMask(t, keys) })).filter((k) => k.n < 2 && k.left > 24);
+    if (!ks.length) return null;
+    const k = qzPick(ks);
+    const near = qzNear(c.id);
+    const doms = qzDoms(coll, c);
+    const txt = ` ${skey(k.raw)} `;
+    const civ = qzCiv(c);
+    const bad = qzLures(coll, c, lv, (x) => !near.has(x.id) && qzCiv(x) === civ && qzSame(coll, x, doms) && !qzCites(txt, coll, x) && !arr(x.idees).some((i) => qzClose(i, k.raw)));
+    return bad && qzQcm({ q: civ ? 'À quelle civilisation appartient ce trait ?' : 'À quel courant appartient cette idée ?', cl: k.t, cr: k.raw, e: qzAbout(coll, c) }, qzOpt(coll, c), bad.map((x) => qzOpt(coll, x)));
+  },
+  figure(coll, c, lv) {
+    const ok = (D.figures.get(c.id) || []).filter((p) => !qzLeak(nameOf(c), qzKeys('personnes', p)));
+    if (!ok.length) return null;
+    const p = qzPick(ok);
+    const doms = qzDoms(coll, c);
+    const bad = qzLures('personnes', p, lv, (x) => qzSame('personnes', x, doms) && !qzTouchP(x, c), 3, { like: [coll, c] });
+    return bad && qzQcm({ s: nameOf(c), q: 'Laquelle de ces personnes est l’une de ses figures ?', e: qzAbout('personnes', p), r: `personnes:${p.id}` }, qzOpt('personnes', p), bad.map((x) => qzOpt('personnes', x)));
+  },
+  oeuvre(coll, r, lv) {
+    const pers = coll === 'personnes';
+    const keys = qzKeys(coll, r);
+    const ok = ((pers ? D.worksBy : D.works).get(r.id) || []).filter((w) => !qzLeak(nameOf(w), keys));
+    if (!ok.length) return null;
+    const w = qzPick(ok);
+    const doms = qzDoms(coll, r);
+    const says = qzSays(coll, r);
+    const mine = new Set(pers ? arr(r.courants) : []);
+    const bad = qzLures('oeuvres', w, lv, (x) => qzSame('oeuvres', x, doms) && (pers
+      ? !arr(x.auteurs).includes(r.id) && !qzCites(qzSays('oeuvres', x), 'personnes', r) && !qzCites(says, 'oeuvres', x) && (lv > 1 || !arr(x.courants).some((k) => mine.has(k)))
+      : !qzTouchW(x, r)));
+    return bad && qzQcm({ s: nameOf(r), q: pers ? 'Laquelle de ces œuvres est la sienne ?' : 'Laquelle de ces œuvres s’y rattache ?', e: qzAbout('oeuvres', w), r: `oeuvres:${w.id}` }, qzOpt('oeuvres', w), bad.map((x) => qzOpt('oeuvres', x)));
+  },
+  courant(coll, r, lv) {
+    const keys = qzKeys(coll, r);
+    const mine = arr(r.courants).map((x) => data.courants.get(x)).filter(Boolean);
+    const ok = mine.filter((c) => !qzLeak(nameOf(c), keys) && !qzLeak(nameOf(r), qzKeys('courants', c)));
+    if (!ok.length) return null;
+    const c = qzPick(ok);
+    const doms = qzDoms('courants', c);
+    const civ = qzCiv(c);
+    const touch = coll === 'personnes' ? qzTouchP : qzTouchW;
+    const bad = qzLures('courants', c, lv, (x) => qzCiv(x) === civ && qzSame('courants', x, doms) && !mine.some((m) => qzNear(m.id).has(x.id)) && !touch(r, x));
+    return bad && qzQcm({ s: nameOf(r), q: `À ${civ ? 'quelle civilisation' : 'quel courant'} se rattache cette ${coll === 'personnes' ? 'personne' : 'œuvre'} ?`, e: qzAbout('courants', c), r: `courants:${c.id}` }, qzOpt('courants', c), bad.map((x) => qzOpt('courants', x)));
+  },
+  auteur(coll, w, lv) {
+    const au = arr(w.auteurs).map((x) => data.personnes.get(x)).filter(Boolean);
+    const ok = au.filter((p) => !qzLeak(nameOf(w), qzKeys('personnes', p)));
+    if (!ok.length) return null;
+    const p = qzPick(ok);
+    const doms = qzDoms(coll, w);
+    const says = qzSays(coll, w);
+    const bad = qzLures('personnes', p, lv, (x) => !au.includes(x) && qzSame('personnes', x, doms) && !qzCites(says, 'personnes', x) && !qzCites(qzSays('personnes', x), coll, w), 3, { like: [coll, w] });
+    return bad && qzQcm({ s: nameOf(w), q: 'De qui est cette œuvre ?', e: qzAbout('personnes', p), r: `personnes:${p.id}` }, qzOpt('personnes', p), bad.map((x) => qzOpt('personnes', x)));
+  },
+  // Quatre périodes dans l'ordre du temps ; la bonne peut être à n'importe quelle place.
+  quand(coll, r, lv) {
+    const y = qzT(coll, r);
+    if (qzDated(r) || !Number.isFinite(y)) return null;
+    const gap = 2 * qzTol(y, lv);
+    const doms = qzDoms(coll, r);
+    const c = [];
+    for (const x of data[coll].values()) {
+      const t = qzT(coll, x);
+      if (Number.isFinite(t) && Math.abs(t - y) >= gap && !qzDated(x) && qzSame(coll, x, doms)) c.push({ x, t, d: Math.abs(vt(t) - vt(y)) * (0.5 + qzRnd()) });
+    }
+    c.sort((a, b) => a.d - b.d);
+    const before = Math.floor(qzRnd() * 4);
+    const out = [];
+    for (const strict of [true, false]) {
+      for (const k of c) {
+        if (out.length === 3) break;
+        const early = out.filter((o) => o.t < y).length;
+        if (strict && (k.t < y ? early >= before : out.length - early >= 3 - before)) continue;
+        if (!out.includes(k) && out.every((o) => Math.abs(o.t - k.t) >= gap)) out.push(k);
+      }
+    }
+    if (out.length < 3) return null;
+    const opt = (x) => ({ t: qzSpan(coll, x), n: nameOf(x), r: `${coll}:${x.id}`, y: qzT(coll, x) });
+    const q = { courants: qzCiv(r) ? 'À quelle époque se situe cette civilisation ?' : 'À quelle époque se situe ce courant ?', personnes: 'Quand cette personne a-t-elle vécu ?', oeuvres: 'De quand date cette œuvre ?', evenements: 'Quand cet événement a-t-il lieu ?' }[coll];
+    return qzQcm({ s: nameOf(r), q, e: qzAbout(coll, r) }, opt(r), out.map((k) => opt(k.x)), (a, b) => a.y - b.y);
+  },
+  // Une date à placer soi-même. Pour une personne : une année de sa vie, ou celle d'un de ses grands moments.
+  frise(coll, r, lv) {
+    let y = qzT(coll, r);
+    if (qzDated(r) || !Number.isFinite(y)) return null;
+    const q = { m: 'frise', s: nameOf(r), y, y2: y, d: qzSpan(coll, r), e: qzAbout(coll, r) };
+    let ap = qzAp(coll, r);
+    if (coll === 'personnes') {
+      const ms = lv > 1 ? momentsOf(r).filter((m) => !/\d{3}/.test(m.texte)) : [];
+      if (ms.length) {
+        const m = qzPick(ms);
+        y = m.debut;
+        ap = !!m.approx;
+        Object.assign(q, { q: 'En quelle année ?', cl: m.texte, cr: m.texte, y, y2: num(m.fin, y), d: qzWhen(m) });
+      } else Object.assign(q, { q: 'Placez une année de sa vie sur la frise.', y2: num(r.mort, NOW), vit: true });
+    } else {
+      q.q = { courants: qzCiv(r) ? 'Quand cette civilisation apparaît-elle ?' : 'Quand ce courant apparaît-il ?', oeuvres: 'De quand date cette œuvre ?', evenements: 'Quand cet événement a-t-il lieu ?' }[coll];
+      if (coll === 'evenements') q.y2 = num(r.fin, y);
+    }
+    q.win = qzWin(y);
+    if (y < q.win[0] || q.y2 > q.win[1]) return null;
+    // Une année de la vie : cinq ans de jeu seulement, puisque toute la vie convient.
+    const t = q.vit ? (y < T0 ? 10 : 5) : qzTol(y, lv) * (ap ? 1.5 : 1);
+    q.tol = t >= 100 ? Math.round(t / 50) * 50 : t >= 20 ? Math.round(t / 5) * 5 : t;
+    return q;
+  },
+  lieu(coll, r, lv) {
+    const cour = coll === 'courants';
+    const at = (x) => (cour ? (arr(x.lieux)[0] && arr(x.lieux)[0].ville ? `${x.lieux[0].ville}${x.lieux[0].pays && x.lieux[0].pays !== x.lieux[0].ville ? ` (${x.lieux[0].pays})` : ''}` : '') : typeof x.lieu === 'string' ? x.lieu : '');
+    const good = at(r);
+    // Une ville parmi des villes, jamais face au pays ou au continent qui la contient, ni face à une autre ville du même pays.
+    // Un événement de deux ans ou plus a souvent plusieurs théâtres, et la carte n'en garde qu'un.
+    if (!good || !qzTown(good) || (!cour && r.fin - r.debut >= 2)) return null;
+    const words = (s) => skey(s).split(' ').filter((w) => w.length > 2 && !QZ_VIDE.has(w));
+    const root = (w) => qzStem(w).slice(0, 5);
+    const kin = (a, b) => { const A = words(a).flatMap((w) => [root(w), ...QZ_GENT.filter((g) => qzStem(w).startsWith(g[0]) || qzStem(w).startsWith(g[1])).flat().map((g) => g.slice(0, 5))]); return words(b).some((w) => A.includes(root(w)) || A.some((k) => k.length > 3 && (root(w).startsWith(k) || k.startsWith(root(w)) && root(w).length > 3))); };
+    if (kin(nameOf(r), good)) return null;
+    const all = cour ? placesText(r.lieux) : good;
+    const lands = new Set([good, ...(cour ? r.lieux.map((l) => (l.pays ? `(${l.pays})` : l.ville || '')) : [])].map(qzLand).concat(''));
+    const doms = qzDoms(coll, r);
+    const says = qzSays(coll, r);
+    // Un lieu d'une autre région du monde se devine : les leurres viennent d'abord de la même.
+    const regs = qzRegs(coll, r);
+    const loin = (x) => (regs.length && !qzRegs(coll, x).some((g) => regs.includes(g)) ? (lv > 1 ? 900 : 200) : 0);
+    const taken = [];
+    const bad = [];
+    for (const x of qzLures(coll, r, 1, (k) => qzSame(coll, k, doms) && at(k) && qzTown(at(k)) && !lands.has(qzLand(at(k))) && !kin(all, at(k)) && !words(at(k)).some((w) => says.includes(` ${w} `)), 12, { pen: loin }) || []) {
+      const t = at(x);
+      if (taken.some((k) => kin(k, t))) continue;
+      taken.push(t);
+      bad.push({ t, n: nameOf(x), r: `${coll}:${x.id}` });
+      if (bad.length === 3) break;
+    }
+    if (bad.length < 3) return null;
+    const q = !cour ? 'Où cet événement a-t-il lieu ?' : qzCiv(r) ? 'Parmi ces lieux, lequel est son principal centre ?' : 'Parmi ces lieux, lequel est son principal foyer ?';
+    return qzQcm({ s: nameOf(r), q, e: cour && all !== good ? all : qzAbout(coll, r), et: cour && all !== good ? 'Ses lieux' : '' }, { t: good, n: nameOf(r), r: `${coll}:${r.id}` }, bad);
+  },
+  // Filiation : ce dont il hérite, ce qu'il a influencé, ce à quoi il s'oppose, et la raison d'un lien.
+  source: (coll, r, lv) => qzFil(coll, r, lv, true, coll === 'courants' ? (g) => qzGen(coll, g, 'Lequel de ces courants compte parmi ses sources ?', 'Laquelle de ces civilisations compte parmi ses sources ?') : 'Laquelle de ces personnes compte parmi ses influences ?'),
+  suite: (coll, r, lv) => qzFil(coll, r, lv, false, coll === 'courants' ? (g) => qzGen(coll, g, 'Lequel de ces courants en hérite ?', 'Laquelle de ces civilisations en hérite ?') : 'Laquelle de ces personnes a reçu son influence ?'),
+  // Toutes les oppositions ne sont pas notées non plus : les trois autres réponses sont ses propres sources et héritiers, et l'énoncé le dit.
+  contre(coll, c) {
+    const foes = qzFoes(c);
+    const kin = [...new Set([...arr(c.influences), ...(D.children.get(c.id) || []).map((x) => x.id)])].filter((x) => x !== c.id);
+    const keys = qzKeys(coll, c);
+    const three = (g) => kin.filter((x) => !foes.includes(x)).map((x) => data.courants.get(x)).filter((x) => x && qzCiv(x) === qzCiv(g));
+    const ok = foes.filter((x) => !kin.includes(x)).map((x) => data.courants.get(x)).filter((x) => !qzLeak(nameOf(x), keys) && !qzLeak(nameOf(c), qzKeys(coll, x)) && three(x).length > 2);
+    if (!ok.length) return null;
+    const g = qzPick(ok);
+    const why = (arr(c.oppositions).includes(g.id) && whyIn(c, g.id)) || whyIn(g, c.id);
+    return qzQcm({ s: nameOf(c), q: qzGen(coll, g, 'Un seul de ces courants est son adversaire ; les trois autres sont ses sources ou ses héritiers. Lequel ?', 'Une seule de ces civilisations est son adversaire ; les trois autres sont ses sources ou ses héritières. Laquelle ?'), e: why || qzAbout(coll, g), et: why ? 'Ce qui les oppose' : '', r: `courants:${g.id}` }, qzOpt(coll, g), qzMix(three(g)).slice(0, 3).map((x) => qzOpt(coll, x)));
+  },
+  lien(coll, c, lv) {
+    const links = [...arr(c.influences), ...arr(c.oppositions)].map((x) => data.courants.get(x)).filter((x) => x && x.id !== c.id && whyIn(c, x.id));
+    const ks = links.map((x) => ({ x, raw: whyIn(c, x.id), ...qzMask(whyIn(c, x.id), qzKeys(coll, x)) })).filter((k) => k.left >= 40 && k.n < 4 && !qzLeak(nameOf(c), qzKeys(coll, k.x)));
+    if (!ks.length) return null;
+    const k = qzPick(ks);
+    const line = qzLine(coll, c.id);
+    const near = qzNear(c.id);
+    const foes = new Set(qzFoes(c));
+    const doms = qzDoms(coll, k.x);
+    const txt = ` ${skey(k.raw)} `;
+    const bad = qzLures(coll, k.x, lv, (x) => !line.has(x.id) && !near.has(x.id) && !foes.has(x.id) && !qzNear(k.x.id).has(x.id) && qzCiv(x) === qzCiv(k.x) && qzSame(coll, x, doms) && !qzCites(txt, coll, x));
+    const il = qzGen(coll, c, 'il', 'elle');
+    const autre = qzCiv(c) === qzCiv(k.x) ? ' autre' : '';
+    return bad && qzQcm({ s: nameOf(c), q: `Cette phrase explique ${arr(c.influences).includes(k.x.id) ? `ce qu’${il} doit à` : 'ce qui l’oppose à'} ${qzGen(coll, k.x, `un${autre} courant. Lequel ?`, `une${autre} civilisation. Laquelle ?`)}`, cl: k.t, cr: k.raw, e: qzAbout(coll, k.x), r: `courants:${k.x.id}` }, qzOpt(coll, k.x), bad.map((x) => qzOpt(coll, x)));
+  },
+  // Trois sont à lui, une ne l'est pas.
+  intrus(coll, c, lv) {
+    const figs = D.figures.get(c.id) || [];
+    const ids = arr(c.idees).filter((t) => typeof t === 'string');
+    const byFig = figs.length > 2 && (ids.length < 3 || qzRnd() < 0.5);
+    if (byFig) {
+      const three = qzMix(figs).slice(0, 3);
+      const doms = qzDoms(coll, c);
+      const bad = qzLures('personnes', three[0], lv, (x) => qzSame('personnes', x, doms) && !qzTouchP(x, c), 1, { not: figs, like: [coll, c] });
+      return bad && qzQcm({ s: nameOf(c), q: 'Trois de ces personnes sont de ses figures. Laquelle ne l’est pas ?', e: qzAbout('personnes', bad[0]), r: `personnes:${bad[0].id}` }, qzOpt('personnes', bad[0]), three.map((x) => qzOpt('personnes', x)));
+    }
+    if (ids.length < 3) return null;
+    const bad = qzAlien(c, lv, 1);
+    return bad && qzQcm({ s: nameOf(c), q: qzCiv(c) ? 'Trois de ces traits lui appartiennent. Lequel est l’intrus ?' : 'Trois de ces idées sont les siennes. Laquelle est l’intruse ?', r: bad[0].r }, bad[0], qzMix(ids).slice(0, 3).map((t) => qzOpt(coll, c, t)));
+  },
+  // Quatre éléments à ranger du plus ancien au plus récent : d'abord parmi ce qui est lu.
+  ordre(coll, r, lv) {
+    const y = qzT(coll, r);
+    if (qzDated(r) || !Number.isFinite(y)) return null;
+    const doms = qzDoms(coll, r);
+    const civ = coll === 'courants' && qzCiv(r);
+    const c = [];
+    for (const x of data[coll].values()) {
+      const t = qzT(coll, x);
+      const read = lvOf(coll, x.id) > 0;
+      if (x.id !== r.id && Number.isFinite(t) && !qzDated(x) && (coll !== 'courants' || qzCiv(x) === civ) && (read || qzSame(coll, x, doms))) c.push({ x, t, d: Math.abs(vt(t) - vt(y)) * (0.5 + qzRnd()) + (read ? 0 : 3000) });
+    }
+    c.sort((a, b) => a.d - b.d);
+    const out = [{ x: r, t: y }];
+    for (const k of c) {
+      if (out.length === 4) break;
+      if (out.every((o) => Math.abs(o.t - k.t) >= 1.5 * Math.max(qzTol(o.t, lv), qzTol(k.t, lv)) && norm(nameOf(o.x)) !== norm(nameOf(k.x)))) out.push(k);
+    }
+    if (out.length < 4) return null;
+    const q = coll === 'courants' && !qzCiv(r) ? 'Rangez ces courants du plus ancien au plus récent.' : coll === 'evenements' ? 'Rangez ces événements du plus ancien au plus récent.'
+      : `Rangez ces ${coll === 'courants' ? 'civilisations' : coll === 'personnes' ? 'personnes' : 'œuvres'} de la plus ancienne à la plus récente${coll === 'personnes' ? ', d’après leur naissance' : ''}.`;
+    return { m: 'ordre', q, o: qzMix(out).map(({ x, t }) => ({ t: nameOf(x), n: qzSpan(coll, x), r: `${coll}:${x.id}`, y: t })) };
+  },
+  // Sans réponses proposées : on se souvient d'abord, puis on compare et on s'évalue.
+  libre(coll, r) {
+    if (coll === 'courants') {
+      const l = arr(r.idees).filter((t) => typeof t === 'string');
+      return l.length > 1 ? { m: 'libre', s: nameOf(r), q: `Quel${qzCiv(r) ? 's sont ses traits marquants' : 'les sont ses idées clés'} ? Il y en a ${l.length}.`, l: l.map((t) => ({ t })) } : null;
+    }
+    if (coll === 'personnes') {
+      const l = momentsOf(r).slice(0, 7);
+      return l.length > 2 ? { m: 'libre', s: nameOf(r), q: 'Quels grands moments de sa vie vous reviennent ?', l: l.map((m) => ({ y: qzWhen(m), t: m.texte })) } : null;
+    }
+    const t = coll === 'oeuvres' ? r.note : r.description;
+    return typeof t === 'string' && t.length > 40 ? { m: 'libre', s: nameOf(r), q: coll === 'evenements' ? 'Que s’est-il passé ?' : toRead(r) ? 'Que défend, ou que raconte, cette œuvre ?' : 'Que pouvez-vous dire de cette œuvre ?', l: [{ t }] } : null;
+  },
+  libred: (coll, c) => (typeof c.debat === 'string' && c.debat.length > 40 ? { m: 'libre', s: nameOf(c), q: 'Qu’est-ce qui est débattu à son sujet ?', l: [{ t: c.debat }] } : null),
+  // Vos propres notes, prises dans « Ce que j'en retiens » : elles ne sont pas recopiées dans la question.
+  notes(coll, r) {
+    const n = (lectGet(coll, r.id) || {}).note;
+    return typeof n === 'string' && n.trim().length > 20 ? { m: 'libre', s: nameOf(r), q: 'Qu’en avez-vous retenu ? Vos notes s’afficheront ensuite.', notes: true, l: [] } : null;
+  },
+};
+// Filiation. L'atlas ne note pas toutes les influences : un leurre seulement plausible pourrait être vrai. Les leurres sont donc du
+// mauvais côté du temps : pour une source, venus trop tard ; pour un héritier, trop tôt. Sa propre lignée passe devant : la question
+// porte alors sur le sens de l'influence.
+function qzFil(coll, r, lv, src, q) {
+  const cour = coll === 'courants';
+  const heirs = ((cour ? D.children : D.pkids).get(r.id) || []).map((x) => x.id);
+  // Un courant prend ses sources à ses débuts ; une civilisation, tant qu'elle dure. Avant l'an 1000, les dates sont moins sûres.
+  const end = cour ? Math.min(r.fin ?? Infinity, qzCiv(r) ? Infinity : r.debut + Math.max(50, qzTol(r.debut, 1))) : r.mort ?? Infinity;
+  const sure = !cour && r.naissance < 1000 ? 30 : 0;
+  const off = cour ? (x) => (src ? x.debut >= end : (x.fin ?? Infinity) <= r.debut)
+    : (x) => (src ? x.naissance + 15 > end + sure : (x.mort ?? Infinity) < r.naissance + 15 - sure);
+  const keys = qzKeys(coll, r);
+  const ids = src ? arr(r.influences) : heirs;
+  const ok = ids.map((x) => data[coll].get(x)).filter((x) => x && x.id !== r.id && !off(x) && !qzLeak(nameOf(x), keys) && !qzLeak(nameOf(r), qzKeys(coll, x)));
+  if (!ok.length) return null;
+  const g = qzPick(ok);
+  const doms = qzDoms(coll, g);
+  const line = new Set(src ? heirs : arr(r.influences));
+  const side = qzLine(coll, r.id, src ? 'sources' : 'heirs');
+  const bad = qzLures(coll, g, lv, (x) => off(x) && !side.has(x.id) && qzSame(coll, x, doms) && (!cour || qzCiv(x) === qzCiv(g)), 3, { pen: (x) => (line.has(x.id) ? -80 : 0) });
+  const why = cour ? whyIn(r, g.id) || whyIn(g, r.id) : '';
+  return bad && qzQcm({ s: nameOf(r), q: typeof q === 'function' ? q(g) : q, e: `${why ? why.replace(/([^.!?…»])$/, '$1.') : qzAbout(coll, g)} Les trois autres réponses viennent trop ${src ? 'tard' : 'tôt'} pour cela.`, et: why ? 'Ce qui les relie' : '', r: `${coll}:${g.id}` }, qzOpt(coll, g), bad.map((x) => qzOpt(coll, x)));
+}
+// Poids de chaque type pour une fiche lue, puis approfondie (0 : pas à ce niveau). Les fiches approfondies ajoutent les débats,
+// les raisons, les intrus, les dates serrées et les questions sans réponses proposées.
+const QZ_POIDS = {
+  courants: { resume: [3, 1], idee: [3, 2], idinv: [2, 2], figure: [2, 1], oeuvre: [2, 1], quand: [2, 0.5], frise: [1, 2], lieu: [1, 1], source: [1, 1.5], suite: [0.5, 1], contre: [1.5, 1.5], ordre: [1, 1.5], debat: [0, 2], lien: [0, 3], intrus: [0, 2], libre: [0, 3], libred: [0, 1.5], notes: [1, 2] },
+  personnes: { resume: [3, 1], vie: [3, 3], courant: [2, 1.5], oeuvre: [3, 2], quand: [2, 0.5], frise: [0.5, 1.5], source: [1, 1.5], suite: [0.5, 1.5], ordre: [1, 1.5], libre: [0, 2], notes: [1, 2] },
+  oeuvres: { resume: [3, 1.5], auteur: [3, 2], courant: [2, 2], quand: [2, 0.5], frise: [0.5, 2], ordre: [1, 1.5], libre: [0, 2.5], notes: [1, 2] },
+  evenements: { resume: [3, 1.5], quand: [2, 1], frise: [1, 2], lieu: [2, 2], ordre: [1, 1.5], libre: [0, 2], notes: [1, 2] },
+};
+const QZ_LIBRE = new Set(['libre', 'libred', 'notes']);
+function qzMake(coll, r, lv, k) {
+  const q = QT[k] && QT[k](coll, r, lv);
+  return q ? { k, c: coll, i: r.id, lv, h: [KIND[coll], ...qzDoms(coll, r).slice(0, 2).map(domLabel)].join(' · '), ...q } : null;
+}
+
+/* ================= Quiz : résultats et révisions ================= */
+// Les résultats sont gardés dans « lectures », mais à part des lectures : un document par fiche interrogée, nommé
+// « quiz--courants--ecole-classique ». n : questions posées ; ok : réussies ; s : réussites espacées d'affilée (0 à 5) ;
+// d : date de la dernière ; p : date où la fiche revient ; l : type de la dernière question ; r : types ratés, à reposer d'abord.
+const QZ_PAS = [1, 3, 7, 16, 35, 90]; // jours avant le retour d'une fiche, selon s
+const QZ_ID = /^quiz--(courants|personnes|oeuvres|evenements)--(.+)$/;
+const QZ_NB = [5, 10, 20];
+function qzClean(x) {
+  const n = clamp(Math.round(num(x && x.n, 0)), 0, 99999);
+  if (!n || !okDate(x.d) || !okDate(x.p)) return null;
+  const o = { n, ok: clamp(Math.round(num(x.ok, 0)), 0, n), s: clamp(Math.round(num(x.s, 0)), 0, QZ_PAS.length - 1), d: x.d, p: x.p };
+  const r = [...new Set(arr(x.r).filter((k) => typeof k === 'string' && Object.hasOwn(QT, k)))].slice(0, 4);
+  if (typeof x.l === 'string' && Object.hasOwn(QT, x.l)) o.l = x.l;
+  if (r.length) o.r = r;
+  return o;
+}
+const qzRes = (coll, id) => qzClean(lectGet(`quiz--${coll}`, id));
+function qzList() {
+  const out = [];
+  for (const [k, doc] of lectAll()) { const m = QZ_ID.exec(k); if (m && qzClean(doc)) out.push({ k, coll: m[1], id: m[2], doc }); }
+  return out;
+}
+function qzDay(s, n) { const d = toDate(s); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
+const qzDays = (a, b) => Math.round((toDate(b) - toDate(a)) / 864e5);
+const qzBack = (p) => { const n = qzDays(today(), p); return n < 1 ? 'aujourd’hui' : n === 1 ? 'demain' : `dans ${n} jours`; };
+// Note une réponse. Ratée, la fiche revient le lendemain ; réussie, elle s'éloigne d'un cran, une fois par jour au plus et
+// seulement si son tour était venu : la revoir trop tôt ne prouve rien. Rend la date où elle revient.
+function qzGrade(q, ok) {
+  const day = today();
+  const x = qzRes(q.c, q.i) || { n: 0, ok: 0, s: 0 };
+  const up = x.d !== day && !(x.p && day < x.p);
+  const s = !ok ? 0 : up ? Math.min(x.s + 1, QZ_PAS.length - 1) : x.s;
+  const p = !ok || up || !x.p ? qzDay(day, QZ_PAS[s]) : x.p;
+  const r = arr(x.r).filter((k) => k !== q.k);
+  if (!ok) r.unshift(q.k);
+  if (db && lectOn() && lvOf(q.c, q.i)) lectPut(`quiz--${q.c}--${q.i}`, qzClean({ n: x.n + 1, ok: x.ok + (ok ? 1 : 0), s, d: day, p, l: q.k, r }));
+  return p;
+}
+// Les fiches lues qui répondent aux réglages, avec leur niveau (1 lu, 2 approfondi) et leurs résultats.
+function qzPool({ dom = '', app = false } = {}) {
+  const out = [];
+  for (const [k, lv] of LV) {
+    const i = k.indexOf(':');
+    const coll = k.slice(0, i);
+    const r = data[coll].get(k.slice(i + 1));
+    if (r && (!app || lv > 1) && (!dom || qzDoms(coll, r).includes(dom))) out.push({ coll, id: r.id, r, lv, x: qzRes(coll, r.id) });
+  }
+  return out;
+}
+const qzIsDue = (it) => !!it.x && it.x.p <= today();
+
+/* ---------- Composer un quiz ---------- */
+// Types dont la réponse est la fiche elle-même : inutiles quand on a choisi d'être interrogé sur elle.
+const QZ_MYST = new Set(['resume', 'debat', 'vie', 'idinv']);
+// Deux types d'un même groupe se répondent l'un l'autre : un seul par fiche dans un quiz.
+const qzGroup = (coll, k) => (k === 'quand' || k === 'frise' ? 'date' : coll === 'courants' ? (/^(idee|idinv|intrus|libre)$/.test(k) ? 'idees' : k) : /^(vie|libre)$/.test(k) && coll === 'personnes' ? 'vie' : /^(resume|libre)$/.test(k) && coll !== 'personnes' ? 'texte' : k);
+function qzAsk(it, ses) {
+  const key = `${it.coll}:${it.id}`;
+  const done = ses.seen.get(key) || new Set();
+  let c = Object.entries(QZ_POIDS[it.coll]).map(([k, w]) => {
+    let p = w[it.lv > 1 ? 1 : 0];
+    if (!p || done.has(qzGroup(it.coll, k)) || (ses.solo && QZ_MYST.has(k)) || (QZ_LIBRE.has(k) && ses.free < 1)) return null;
+    if (it.x && arr(it.x.r).includes(k)) p *= 6; else if (it.x && it.x.l === k) p *= 0.3;
+    return { k, p: p / (1 + 1.5 * (ses.uses[k] || 0)) };
+  }).filter(Boolean);
+  while (c.length) {
+    let t = qzRnd() * c.reduce((n, x) => n + x.p, 0);
+    const x = c.find((y) => (t -= y.p) < 0) || c[c.length - 1];
+    const q = qzMake(it.coll, it.r, it.lv, x.k);
+    if (q) {
+      ses.uses[x.k] = (ses.uses[x.k] || 0) + 1;
+      ses.seen.set(key, done.add(qzGroup(it.coll, x.k)));
+      if (QZ_LIBRE.has(x.k)) ses.free--;
+      return q;
+    }
+    c = c.filter((y) => y !== x);
+  }
+  return null;
+}
+// D'abord ce qui est à revoir (sept questions sur dix au plus s'il reste des fiches jamais interrogées), puis le jamais interrogé,
+// puis ce qui devait revenir plus tard. S'il y a peu de fiches, chacune donne plusieurs questions, jusqu'à cinq.
+function qzBuild(pool, n, { solo = false, libre = true } = {}) {
+  const cmp = (a, b) => (a.x.p < b.x.p ? -1 : a.x.p > b.x.p ? 1 : a.x.s - b.x.s);
+  const due = qzMix(pool.filter(qzIsDue)).sort(cmp);
+  const fresh1 = qzMix(pool.filter((it) => !it.x));
+  const later = qzMix(pool.filter((it) => it.x && !qzIsDue(it))).sort(cmp);
+  const nd = fresh1.length ? Math.ceil(n * 0.7) : n;
+  const deck = [...due.slice(0, nd), ...fresh1, ...due.slice(nd), ...later];
+  const ses = { solo, free: libre ? Math.ceil(n / 4) : 0, uses: {}, seen: new Map() };
+  const qs = [];
+  for (let round = 0; round < 5 && qs.length < n; round++) {
+    const before = qs.length;
+    for (const it of deck) { if (qs.length >= n) break; const q = qzAsk(it, ses); if (q) qs.push(q); }
+    if (qs.length === before) break;
+  }
+  return qzSpread(qs);
+}
+// Mélange, sans deux questions de suite sur la même fiche, ni du même type quand c'est possible ; pas de question ouverte en premier.
+function qzSpread(qs) {
+  const left = qzMix(qs);
+  const id = (q) => `${q.c}:${q.i}`;
+  const out = [];
+  while (left.length) {
+    const last = out[out.length - 1];
+    const many = (q) => left.filter((x) => id(x) === id(q)).length;
+    const cost = (q) => (last && id(last) === id(q) ? 100 : 0) + ((last ? last.k === q.k : QZ_LIBRE.has(q.k)) ? 10 : 0) - many(q);
+    out.push(...left.splice(left.reduce((b, q, i) => (cost(q) < cost(left[b]) ? i : b), 0), 1));
+  }
+  return out;
+}
+
+/* ---------- La vue « Quiz » ---------- */
+// ses : le quiz en cours { v, d: jour, qs: questions, i: la question affichée, rep: réponses données [{ ok, a, v, ord, jsp, p }], solo }.
+// Il est aussi gardé dans ce navigateur : on le reprend après un rechargement. tmp : la réponse en préparation ; foc : où va le focus.
+const QZ_SES = 'atlas-courants:quiz';
+const qz = { ses: null, home: false, busy: false, init: false, tmp: {}, foc: '', html: '' };
+const qzLive = () => !!qz.ses && qz.ses.i < qz.ses.qs.length;
+function qzStore() {
+  try { if (qzLive()) localStorage.setItem(QZ_SES, JSON.stringify(qz.ses)); else localStorage.removeItem(QZ_SES); } catch { /* stockage indisponible : le quiz reste en mémoire */ }
+}
+// Un quiz gardé se reprend pendant une semaine, si toutes ses fiches sont encore lues (un autre visiteur a pu se connecter).
+function qzLoad() {
+  let s = null;
+  try { s = JSON.parse(localStorage.getItem(QZ_SES) || 'null'); } catch { s = null; }
+  const ok = s && s.v === 1 && okDate(s.d) && Math.abs(qzDays(s.d, today())) <= 7 && Array.isArray(s.qs) && Array.isArray(s.rep) && Number.isInteger(s.i) && s.i >= 0 && s.i < s.qs.length && s.qs.length <= 40
+    && s.qs.every((q) => q && LCOLLS.includes(q.c) && lvOf(q.c, q.i) > 0 && ['qcm', 'frise', 'ordre', 'libre'].includes(q.m));
+  return ok ? s : null;
+}
+async function qzStart(o = {}) {
+  if (qz.busy || !lectOn()) return;
+  if (qzLive() && !(await confirmDlg('Abandonner le quiz en cours ?', `Vous en êtes à la question ${qz.ses.i + 1} sur ${qz.ses.qs.length}. Les réponses déjà données restent comptées.`, 'Abandonner'))) return;
+  if (!el.panel.hidden) { await closePanel(false); if (!el.panel.hidden) return; }
+  setView('quiz');
+  Object.assign(qz, { ses: null, home: false, busy: true, tmp: {} });
+  qzStore();
+  req('quiz');
+  // Les autres noms (noms.json) servent à masquer un nom dans un indice ; sans eux, le quiz se fait quand même.
+  await Promise.race([loadNames(), sleep(1500)]);
+  await sleep(30);
+  let qs = [];
+  try {
+    if (o.redo) {
+      for (const x of o.redo) {
+        const r = data[x.c].get(x.i);
+        const lv = lvOf(x.c, x.i);
+        const q = r && lv && (qzMake(x.c, r, lv, x.k) || qzAsk({ coll: x.c, id: x.i, r, lv, x: null }, { solo: false, free: 0, uses: {}, seen: new Map() }));
+        if (q) qs.push(q);
+      }
+      qs = qzSpread(qs);
+    } else {
+      const all = qzPool(o.solo ? {} : ui.qz);
+      qs = o.solo ? qzBuild(all.filter((it) => `${it.coll}:${it.id}` === o.solo), 5, { solo: true }) : qzBuild(all, ui.qz.n, { libre: ui.qz.libre });
+    }
+  } catch (e) { console.error(e); qs = []; }
+  qz.busy = false;
+  if (qs.length) { qz.ses = { v: 1, d: today(), qs, i: 0, rep: [], solo: o.solo || '' }; qzStore(); qz.foc = 'q'; } else {
+    qz.home = true;
+    qz.foc = 'home';
+    toast(o.solo ? 'Cette fiche ne se prête pas encore à une question.' : 'Ces réglages ne donnent aucune question.');
+  }
+  req('quiz');
+}
+function qzReply(rep) {
+  const s = qz.ses;
+  if (!qzLive() || s.rep[s.i]) return;
+  const q = s.qs[s.i];
+  s.rep[s.i] = { ...rep, p: qzGrade(q, rep.ok) };
+  qz.tmp = {};
+  // Une question ouverte a déjà montré sa réponse : on passe à la suite.
+  if (q.m === 'libre') { qzNext(); return; }
+  qzStore();
+  qz.foc = 'next';
+  req('quiz');
+}
+function qzNext() {
+  const s = qz.ses;
+  if (!qzLive() || !s.rep[s.i]) return;
+  s.i++;
+  qz.tmp = {};
+  qzStore();
+  qz.foc = qzLive() ? 'q' : 'end';
+  if (!el.panel.hidden && ui.open && !ui.open.form) closePanel(false);
+  req('quiz');
+}
+
+const QZ_ICO = { y: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.6l3.3 3.2L12 3.6"/></svg>', n: '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8"/></svg>' };
+const qzTxt = (t) => escFr(t).replace(/\u0001/g, '<i class="qm"><span class="vh">nom masqué</span></i>');
+const qzAt = (ref) => { const i = String(ref || '').indexOf(':'); return i > 0 && data[ref.slice(0, i)] ? data[ref.slice(0, i)].get(ref.slice(i + 1)) : null; };
+const qzFiche = (ref, t = 'Fiche', cls = 'qf') => (qzAt(ref) ? `<button type="button" class="${cls}" data-open="${esc(ref)}" aria-label="Ouvrir la fiche : ${esc(nameOf(qzAt(ref)))}">${esc(t)}</button>` : '');
+const qzPc = (x) => x.toFixed(2);
+const qzAns = (n) => (Math.abs(n) === 1 ? '1 an' : `${fyn(Math.abs(n))} ans`);
+
+function qzHQcm(q, rep) {
+  if (!rep) return `<ul class="qo" aria-labelledby="qzQ">${q.o.map((o, i) => `<li><button type="button" id="qzo${i}" data-qz="rep" data-i="${i}"><span class="qk" aria-hidden="true">${i + 1}</span><span class="qt">${escFr(o.t)}</span></button></li>`).join('')}</ul>`;
+  return `<ul class="qo on">${q.o.map((o, i) => {
+    const good = i === q.a;
+    const mine = i === rep.a;
+    return `<li class="${good ? 'ok' : mine ? 'ko' : ''}"><span class="qk">${good ? QZ_ICO.y : mine ? QZ_ICO.n : ''}</span><span class="qt">${good || mine ? `<small class="ql">${good ? (mine ? 'Votre réponse, la bonne' : 'La bonne réponse') : 'Votre réponse'}</small>` : ''}${escFr(o.t)}<small>${esc(o.n)}</small></span>${qzFiche(o.r)}</li>`;
+  }).join('')}</ul>`;
+}
+function qzHFrise(q, rep) {
+  const [a, b, p] = q.win;
+  const ends = `<div class="qends"><span>${esc(fy(a))}</span><span>${b >= NOW ? 'aujourd’hui' : esc(fy(b))}</span></div>`;
+  if (!rep) {
+    const st = (n, id) => `<button type="button" id="qzs${id}" data-qz="step" data-n="${n * p}" aria-label="${n < 0 ? 'Reculer' : 'Avancer'} de ${qzAns(n * p)}">${n < 0 ? '−' : '+'}${fyn(Math.abs(n * p))}</button>`;
+    return `<div class="qfr"><output id="qzY" class="qy" for="qzR">Quelle année ?</output><input type="range" id="qzR" min="${a}" max="${b}" step="${p}" aria-label="Année choisie" aria-valuetext="à choisir" aria-describedby="qzTol">${ends}<div class="yc">${st(-10, 'a')}${st(-1, 'b')}${st(1, 'c')}${st(10, 'd')}</div><p class="hint" id="qzTol">${q.vit ? 'Toute année de sa vie convient.' : `Une réponse juste à ${qzAns(q.tol)} près est acceptée.`}</p></div>`;
+  }
+  const at = (y) => clamp(((y - a) / (b - a)) * 100, 0, 100);
+  const x0 = at(q.y);
+  const x1 = at(q.y2);
+  const t0 = at(q.y - q.tol);
+  const lab = (x, cls, t) => `<span class="${cls}" style="left:${qzPc(x)}%;transform:translateX(-${qzPc(x)}%)">${esc(t)}</span>`;
+  const me = rep.jsp ? '' : `${lab(at(rep.v), 'qme', `Vous : ${fy(rep.v || 1)}`)}<i class="qmk" style="left:${qzPc(at(rep.v))}%"></i>`;
+  return `<div class="qfr on"><div class="qst"><span class="qtr"></span><span class="qtol" style="left:${qzPc(t0)}%;width:${qzPc(at(q.y2 + q.tol) - t0)}%"></span><span class="qok" style="left:${qzPc(x0)}%;width:${qzPc(x1 - x0)}%"></span>${me}${lab((x0 + x1) / 2, 'qre', q.d)}</div>${ends}</div>`;
+}
+function qzHOrdre(q, rep) {
+  if (!rep) {
+    const ord = arr(qz.tmp.ord);
+    return `<ul class="qo" aria-labelledby="qzQ">${q.o.map((o, i) => { const n = ord.indexOf(i); return `<li><button type="button" id="qzo${i}" data-qz="rank" data-i="${i}" aria-pressed="${n >= 0}"><span class="qk">${n >= 0 ? `<span class="vh">rang </span>${n + 1}` : ''}</span><span class="qt">${escFr(o.t)}</span></button></li>`; }).join('')}</ul><p class="hint">Touchez-les dans l’ordre du temps. Touchez à nouveau une réponse pour reprendre à partir d’elle.</p>`;
+  }
+  const mine = arr(rep.ord);
+  return `<ol class="qo on">${qzSorted(q).map((k, n) => {
+    const m = mine.indexOf(k);
+    const st = m < 0 ? '' : m === n ? 'ok' : 'ko';
+    return `<li class="${st}"><span class="qk">${n + 1}</span><span class="qt">${escFr(q.o[k].t)}<small>${esc(q.o[k].n)}${m < 0 ? '' : m === n ? ' · bien placé' : ` · vous l’aviez en ${m ? `${m + 1}e` : '1re'} position`}</small></span>${qzFiche(q.o[k].r)}</li>`;
+  }).join('')}</ol>`;
+}
+const qzSorted = (q) => q.o.map((_, i) => i).sort((x, y) => q.o[x].y - q.o[y].y);
+function qzHLibre(q) {
+  if (!qz.tmp.open) return '<label class="vh" for="qzW">Ce qui vous revient</label><textarea id="qzW" class="qw" rows="4" maxlength="4000" placeholder="Notez ce qui vous revient, ou répondez de tête."></textarea><p class="hint">Ce texte sert à comparer\u00a0: il n’est pas enregistré.</p>';
+  const txt = String(qz.tmp.txt || '').trim();
+  const note = String((lectGet(q.c, q.i) || {}).note || '').trim();
+  const many = q.l.length > 1;
+  const li = (x, i) => { const t = `${x.y ? `<b class="y">${esc(x.y)}</b> ` : ''}${escFr(x.t)}`; return many ? `<li><label class="ck"><input type="checkbox" id="qzk${i}" data-qzk="${i}"> <span>${t}</span></label></li>` : `<li>${t}</li>`; };
+  return `${txt ? `<h4>Votre réponse</h4><p class="qtx">${esc(txt)}</p>` : ''}${q.l.length ? `<h4 id="qzA" tabindex="-1">${many ? 'Cochez ce que vous aviez retrouvé' : 'La réponse'}</h4><ul class="${many ? 'qck' : 'qc1'}">${q.l.map(li).join('')}</ul>` : ''}${note ? `<h4${q.l.length ? '' : ' id="qzA" tabindex="-1"'}>Vos notes</h4><p class="qtx">${esc(note.length > 1500 ? `${note.slice(0, 1500)}…` : note)}</p>` : ''}`;
+}
+// Ce qu'on dit d'une réponse : le verdict, puis la bonne réponse.
+function qzSay(q, rep) {
+  const say = (t) => (t.length > 70 ? 'La bonne réponse est signalée plus haut.' : `La bonne réponse : ${qzDot(t)}`);
+  if (q.m === 'ordre') {
+    const n = qzSorted(q).filter((k, i) => arr(rep.ord)[i] === k).length;
+    return rep.jsp ? ['', 'Voici le bon ordre.'] : rep.ok ? ['Juste.', 'Les quatre sont à leur place.'] : ['Pas tout à fait.', n ? `${n} sur 4 ${n > 1 ? 'sont à leur' : 'est à sa'} place.` : 'Aucune place n’est la bonne.'];
+  }
+  if (rep.jsp) return ['', say(q.m === 'frise' ? q.d : q.o[q.a].t)];
+  if (q.m === 'frise') {
+    const gap = rep.v < q.y ? q.y - rep.v : rep.v > q.y2 ? rep.v - q.y2 : 0;
+    return rep.ok ? [gap ? `Juste, à ${qzAns(gap)} près.` : 'Juste.', gap ? say(q.d) : qzDot(q.d)] : [`Trop ${rep.v < q.y ? 'tôt' : 'tard'} de ${qzAns(gap)}.`, say(q.d)];
+  }
+  const t = q.o[q.a].t;
+  return rep.ok ? ['Juste.', t.length > 70 ? '' : qzDot(t)] : ['Non.', say(t)];
+}
+const qzDot = (t) => (/[.?!…]$/.test(t) ? t : `${t}.`);
+function qzCard() {
+  const s = qz.ses;
+  const q = s.qs[s.i];
+  const rep = s.rep[s.i] || null;
+  const n = s.qs.length;
+  const pips = s.qs.map((_, i) => `<i class="${i === s.i ? 'on ' : ''}${s.rep[i] ? (s.rep[i].ok ? 'ok' : 'ko') : ''}"></i>`).join('');
+  const clue = q.vie ? `<ul class="qv">${q.vie.map((m) => `<li><span class="y">${esc(m.y)}</span><span>${qzTxt(rep ? m.r : m.t)}</span></li>`).join('')}</ul>` : q.cl ? `<p class="qc">${qzTxt(rep ? q.cr : q.cl)}</p>` : '';
+  const main = { qcm: qzHQcm, frise: qzHFrise, ordre: qzHOrdre, libre: qzHLibre }[q.m](q, rep);
+  const btn = (id, k, t, cls = '', extra = '') => `<button type="button" class="btn${cls}" id="${id}" data-qz="${k}"${extra}>${t}</button>`;
+  const jsp = btn('qzj', 'jsp', 'Je ne sais pas', ' ghost');
+  let foot;
+  if (rep) {
+    const [v, d] = qzSay(q, rep);
+    foot = `<div class="qact on"><p id="qzFb" class="qfb ${rep.ok ? 'ok' : rep.jsp ? '' : 'ko'}">${rep.jsp ? '' : `<span class="qk">${rep.ok ? QZ_ICO.y : QZ_ICO.n}</span>`}<span>${v ? `<b>${esc(v)}</b> ` : ''}${escFr(d)}<small>Cette fiche revient ${esc(qzBack(rep.p))}.</small></span></p>${btn('qzn', 'next', s.i + 1 < n ? 'Question suivante' : 'Voir le résultat', '', ' aria-describedby="qzFb"')}</div>`;
+  } else if (q.m === 'libre') {
+    foot = `<div class="qact">${!qz.tmp.open ? btn('qzv', 'show', 'Voir la réponse') : q.l.length > 1 ? `${btn('qzv', 'val', 'Valider')}<span class="hint">La moitié suffit pour une réponse juste.</span>` : `${btn('qzy', 'self', 'Je l’avais', '', ' data-v="1"')}${btn('qzz', 'self', 'Pas vraiment', ' ghost', ' data-v="0"')}`}</div>`;
+  } else {
+    const off = q.m === 'ordre' ? arr(qz.tmp.ord).length < q.o.length : true;
+    foot = `<div class="qact">${q.m === 'qcm' ? '' : btn('qzv', 'val', 'Valider', '', off ? ' disabled' : '')}${jsp}</div>`;
+  }
+  const about = rep && q.e ? `<div class="qe"><h4>${esc(q.et || nameOf(qzAt(q.r) || data[q.c].get(q.i)))}</h4><p>${escFr(q.e)}</p></div>` : '';
+  const more = rep ? `<p class="qmore">${qzFiche(`${q.c}:${q.i}`, `Revoir la fiche «\u00a0${nameOf(data[q.c].get(q.i))}\u00a0»`, 'add')}</p>` : '';
+  return `<div class="qbar"><p class="qn">Question ${s.i + 1} sur ${n}</p><div class="qpips" aria-hidden="true">${pips}</div>${btn('qzx', 'quit', 'Quitter', ' ghost sm')}</div>
+<article class="qcard"><p class="qkind"><span>${esc(q.h)}</span>${stBadge(q.c, q.i)}</p>
+<h3 id="qzQ" tabindex="-1">${q.s ? `<span class="qs">${escFr(q.s)}</span> ` : ''}<span class="${q.s ? 'qq' : 'qs'}">${escFr(q.q)}</span></h3>
+${clue}${main}${about}${more}${foot}</article>`;
+}
+function qzEnd() {
+  const s = qz.ses;
+  const n = s.qs.length;
+  const good = s.rep.filter((x) => x && x.ok).length;
+  const bad = n - good;
+  const ids = (xs) => new Set(xs.map((q) => `${q.c}:${q.i}`)).size;
+  const miss = ids(s.qs.filter((q, i) => !s.rep[i].ok));
+  const back = qzBack(s.rep.map((x) => x.p).sort()[0]);
+  const due = qzPool().filter(qzIsDue).length;
+  const rows = s.qs.map((q, i) => {
+    const rep = s.rep[i];
+    const a = q.m === 'qcm' ? q.o[q.a].t : q.m === 'frise' ? q.d : '';
+    return `<li class="${rep.ok ? 'ok' : 'ko'}"><button type="button" data-open="${esc(`${q.c}:${q.i}`)}"><span class="qk">${rep.ok ? QZ_ICO.y : QZ_ICO.n}</span><span>${escFr(nameOf(data[q.c].get(q.i)))}<span class="vh"> : ${rep.ok ? 'juste' : 'raté'}</span></span><small>${escFr(q.q)}${a && a !== nameOf(data[q.c].get(q.i)) ? ` ${escFr(a)}` : ''}</small></button></li>`;
+  }).join('');
+  const again = s.solo ? `<button type="button" class="btn${bad ? ' ghost' : ''}" id="qzg" data-qz="solo" data-c="${esc(s.solo.split(':')[0])}" data-id="${esc(s.solo.slice(s.solo.indexOf(':') + 1))}">D’autres questions sur cette fiche</button>` : `<button type="button" class="btn${bad ? ' ghost' : ''}" id="qzg" data-qz="go">Nouveau quiz</button>`;
+  return `<div class="qend"><h3 id="qzE" tabindex="-1"><span class="qs">${good ? plural(good, 'bonne réponse', 'bonnes réponses') : 'Aucune bonne réponse'} sur ${n}</span> <span class="qq">${bad ? `${miss > 1 ? `Les ${miss} fiches ratées reviennent` : 'La fiche ratée revient'} ${back}.` : `Tout est juste. ${ids(s.qs) > 1 ? 'La première de ces fiches revient' : 'Cette fiche revient'} ${back}.`}</span></h3>
+<div class="acts">${bad ? `<button type="button" class="btn" id="qzr" data-qz="redo">Refaire ${bad > 1 ? `les ${bad} questions ratées` : 'la question ratée'}</button>` : ''}${again}<button type="button" class="btn ghost" id="qzx" data-qz="quit">Revenir à l’accueil du quiz</button></div>
+${due ? `<p class="hint">${plural(due, 'autre fiche est à revoir', 'autres fiches sont à revoir')} aujourd’hui.</p>` : ''}
+<h4>Vos réponses</h4><ul class="items qlist">${rows}</ul></div>`;
+}
+function qzHome() {
+  const all = qzPool();
+  const how = `<p class="hint qhow">${escFr('Les questions viennent des fiches que vous avez lues, et de vos notes. Une fiche lue donne des questions simples ; une fiche approfondie en donne de plus serrées : débats, raisons d’un lien, dates plus précises, questions ouvertes. Ce que vous savez revient de plus en plus tard, après 3, 7, 16, 35 puis 90 jours ; ce que vous ratez revient le lendemain.')}</p>`;
+  if (!all.length) {
+    return ['Le quiz vous interroge sur ce que vous avez lu ou approfondi. Rien n’est encore marqué comme lu.',
+      `<p class="pempty">${escFr('Ouvrez une fiche et lisez-la, puis cochez « Fiche de l’atlas lue » dans « Ma lecture », en bas de la fiche : le quiz peut alors vous interroger sur elle. ')}${escFr(WEB ? 'Si votre suivi est déjà dans votre compte GitHub, connectez-vous en haut de la page ; s’il est dans un fichier, reprenez-le avec « Données ».' : 'Si votre suivi se trouve dans la version web de l’atlas, exportez-le là-bas avec « Données », puis importez-le ici.')}</p><div class="acts"><button type="button" class="btn" data-act="frise">Ouvrir la frise</button><button type="button" class="btn ghost" data-act="data">Importer mon suivi</button></div>${how}`];
+  }
+  const o = ui.qz;
+  const app = all.filter((it) => it.lv > 1).length;
+  if (!app) o.app = false;
+  const base = o.app ? all.filter((it) => it.lv > 1) : all;
+  const nd = new Map();
+  for (const it of base) for (const d of qzDoms(it.coll, it.r)) nd.set(d, (nd.get(d) || 0) + 1);
+  if (!nd.get(o.dom)) o.dom = ''; // un domaine choisi plus tôt, où plus rien n'est lu
+  const due = all.filter(qzIsDue).sort((a, b) => (a.x.p < b.x.p ? -1 : a.x.p > b.x.p ? 1 : 0));
+  const hard = all.filter((it) => it.x && it.x.s < 2 && it.x.ok < it.x.n).sort((a, b) => b.x.n - b.x.ok - (a.x.n - a.x.ok) || a.x.ok / a.x.n - b.x.ok / b.x.n);
+  const seg = (k, v, t, dis) => `<button type="button" id="qz-${k}-${v}" data-qz="set" data-k="${k}" data-v="${v}" aria-pressed="${String(o[k]) === String(v)}"${dis ? ' disabled' : ''}>${t}</button>`;
+  const li = (it, sub) => `<li>${prItem(it.coll, it.id, it.r, nameOf(it.r), sub)}</li>`;
+  const list = (xs, sub) => `<ul class="items">${xs.slice(0, 6).map((it) => li(it, sub(it))).join('')}</ul>${xs.length > 6 ? `<p class="hint">Et ${plural(xs.length - 6, 'autre', 'autres')}.</p>` : ''}`;
+  const since = (it) => { const n = qzDays(it.x.p, today()); return n > 0 ? `depuis ${plural(n, 'jour', 'jours')}` : 'aujourd’hui'; };
+  const steps = [['Bien retenu', (it) => it.x && it.x.s > 3], ['En bonne voie', (it) => it.x && it.x.s > 1 && it.x.s < 4], ['À consolider', (it) => it.x && it.x.s < 2], ['Jamais interrogé', (it) => !it.x]];
+  const live = qzLive() ? `<div class="qcur"><p><b>Quiz en cours</b>\u00a0: question ${qz.ses.i + 1} sur ${qz.ses.qs.length}.</p><div class="acts"><button type="button" class="btn" id="qzc" data-qz="resume">Reprendre</button><button type="button" class="btn ghost" id="qzd" data-qz="drop">Abandonner</button></div></div>` : '';
+  const some = all.some((it) => it.x);
+  return [`${plural(all.length, 'élément lu', 'éléments lus')}${app ? `, dont ${plural(app, 'approfondi', 'approfondis')}` : ''} · ${due.length ? `${due.length} à revoir aujourd’hui` : some ? 'rien à revoir aujourd’hui' : 'aucun n’a encore été interrogé'}.`,
+    `${live}<div class="qset">
+<label>Domaine<select id="qzDom"><option value="">Tous les domaines (${base.length})</option>${D.domains.filter((d) => nd.get(d)).map((d) => `<option value="${esc(d)}"${d === o.dom ? ' selected' : ''}>${esc(domLabel(d))} (${nd.get(d)})</option>`).join('')}</select></label>
+<div><span id="qzl1">Matière</span><div class="seg" role="group" aria-labelledby="qzl1">${seg('app', false, 'Tout ce qui est lu')}${seg('app', true, 'L’approfondi seul', !app)}</div></div>
+<div><span id="qzl2">Questions</span><div class="seg" role="group" aria-labelledby="qzl2">${QZ_NB.map((x) => seg('n', x, x)).join('')}</div></div>
+</div>
+<label class="ck qlib"><input type="checkbox" id="qzLib"${o.libre ? ' checked' : ''}> <span>Avec des questions ouvertes <small>${escFr('sans réponses proposées : vous comparez, puis vous vous notez')}</small></span></label>
+<div class="acts"><button type="button" class="btn${live ? ' ghost' : ''}" id="qzg" data-qz="go">${live ? 'Commencer un autre quiz' : 'Commencer le quiz'}</button></div>
+${how}
+<div class="pgrid">
+<div><h3>À revoir aujourd’hui (${due.length})</h3>${due.length ? list(due, (it) => `${KIND[it.coll]} · à revoir ${since(it)}`) : `<p class="empty">${some ? 'Rien pour aujourd’hui : le quiz posera des questions sur le reste.' : 'Les fiches interrogées reviendront ici à leur date.'}</p>`}</div>
+<div><h3>Ce qui vous résiste (${hard.length})</h3>${hard.length ? list(hard, (it) => `${plural(it.x.ok, 'bonne réponse', 'bonnes réponses')} sur ${it.x.n} · revient ${qzBack(it.x.p)}`) : '<p class="empty">Les fiches ratées s’inscrivent ici jusqu’à ce que vous les reteniez.</p>'}</div>
+<div><h3>Ce que vous retenez</h3>${steps.map(([t, f]) => { const n = all.filter(f).length; return `<div class="prow"><div class="pk"><b>${t}</b><span class="pn">${n} sur ${all.length}</span></div>${meter(all.length, n, 0, `${t} : ${n} sur ${all.length}`)}</div>`; }).join('')}</div>
+</div>`];
+}
+function renderQuiz() {
+  if (ui.view !== 'quiz') return;
+  const ready = lectOn() && COLLS.every((c) => fresh[c] || data[c].size);
+  if (ready && !qz.init) { qz.init = true; if (!qz.ses) { qz.ses = qzLoad(); qz.home = !!qz.ses && qz.ses.d !== today(); } }
+  if (ready && qz.ses && !qz.ses.qs.some((q) => lvOf(q.c, q.i))) { qz.ses = null; qzStore(); }
+  let sum = '';
+  let h = '';
+  const on = ready && (qz.busy || (!!qz.ses && !qz.home));
+  if (!ready) sum = lect.ok === false ? 'Le quiz s’appuie sur le suivi de lecture, qui n’est pas accessible depuis cette vue.' : 'Chargement de votre suivi de lecture…';
+  else if (qz.busy) h = '<p class="qwait" role="status">Préparation des questions…</p>';
+  else {
+    if (on) try { h = qzLive() ? qzCard() : qzEnd(); } catch { qz.ses = null; qzStore(); }
+    if (!h) [sum, h] = qzHome();
+  }
+  el.quiz.classList.toggle('on', on && !!h && !sum);
+  el.qzSum.textContent = sum;
+  if (qz.html !== h) {
+    keepFocus(el.qzBody, () => { el.qzBody.innerHTML = h; });
+    qz.html = h;
+    // Ce qui n'est pas dans le HTML comparé : l'année choisie, le texte en cours, les cases cochées.
+    const w = $('#qzW', el.qzBody);
+    if (w) w.value = qz.tmp.txt || '';
+    if (qz.tmp.v != null) qzMove(qz.tmp.v);
+    for (const i of arr(qz.tmp.ck)) { const c = $(`#qzk${i}`, el.qzBody); if (c) c.checked = true; }
+  }
+  if (!qz.foc || !h) return;
+  const n = $({ q: '#qzQ', next: '#qzn', end: '#qzE', home: '#qzT', see: '#qzA' }[qz.foc], el.quiz);
+  const top = qz.foc !== 'next' && qz.foc !== 'see';
+  qz.foc = '';
+  if (!n) return;
+  n.focus({ preventScroll: true });
+  // Une question qui ne tient pas à l'écran commence tout en haut ; le reste ne défile que si l'élément est hors de vue.
+  const box = el.quiz.getBoundingClientRect();
+  const card = $('.qcard', el.quiz);
+  if (!top) n.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  else if (box.top < 0 || box.top > innerHeight * 0.5 || (card && card.getBoundingClientRect().bottom > innerHeight)) el.quiz.scrollIntoView({ block: 'start', behavior: 'instant' });
+}
+// L'année choisie sur la frise du quiz : affichée sans redessiner la question, pour ne pas gêner le geste.
+function qzMove(v) {
+  const q = qzLive() && qz.ses.qs[qz.ses.i];
+  const r = $('#qzR', el.qzBody);
+  if (!q || !q.win || !r) return;
+  const [a, b, p] = q.win;
+  v = clamp(a + Math.round((num(v, a) - a) / p) * p, a, b);
+  qz.tmp.v = v;
+  if (Number(r.value) !== v) r.value = v;
+  r.setAttribute('aria-valuetext', fy(v || 1));
+  $('#qzY', el.qzBody).textContent = fy(v || 1);
+  $('#qzv', el.qzBody).disabled = false;
+}
+function qzRank(i) {
+  const ord = arr(qz.tmp.ord);
+  qz.tmp.ord = ord.includes(i) ? ord.slice(0, ord.indexOf(i)) : [...ord, i];
+  req('quiz');
+}
+// Le second temps d'un double-clic ne compte pas : au même endroit, il déferait le rang donné, passerait la correction ou répondrait à la question suivante.
+let qzLast = null;
+function qzTwice(z, e) {
+  if (!e.detail || ['step', 'set'].includes(z.dataset.qz)) return false; // clavier ; boutons faits pour être pressés plusieurs fois
+  const s = qz.ses;
+  const c = { id: z.id, t: e.timeStamp, x: e.clientX, y: e.clientY, at: [qz.home, s && s.i, s && !!s.rep[s.i], !!qz.tmp.open].join() };
+  const l = qzLast;
+  if (l && c.t - l.t < 500 && Math.hypot(c.x - l.x, c.y - l.y) < 30 && (c.id === l.id || c.at !== l.at)) return true;
+  qzLast = c;
+  return false;
+}
+function qzAct(a) {
+  const s = qz.ses;
+  const q = qzLive() ? s.qs[s.i] : null;
+  const open = q && !s.rep[s.i];
+  switch (a.dataset.qz) {
+    case 'go': qzStart(); break;
+    case 'solo': qzStart({ solo: `${a.dataset.c}:${a.dataset.id}` }); break;
+    case 'redo': if (s) qzStart({ redo: s.qs.filter((x, i) => !s.rep[i].ok).map(({ c, i, k }) => ({ c, i, k })) }); break;
+    case 'resume': qz.home = false; qz.foc = 'q'; req('quiz'); break;
+    case 'drop': qz.ses = null; qzStore(); qz.foc = 'home'; req('quiz'); break;
+    case 'quit': qz.home = true; if (!qzLive()) qz.ses = null; qz.foc = 'home'; req('quiz'); break;
+    case 'set': ui.qz[a.dataset.k] = a.dataset.k === 'app' ? a.dataset.v === 'true' : Number(a.dataset.v); savePrefs(); req('quiz'); break;
+    case 'rep': if (open && q.m === 'qcm') { const i = Number(a.dataset.i); qzReply({ ok: i === q.a, a: i }); } break;
+    case 'jsp': if (open) qzReply({ ok: false, jsp: true }); break;
+    case 'step': if (open) qzMove(num(qz.tmp.v, Math.round((q.win[0] + q.win[1]) / 2)) + Number(a.dataset.n)); break;
+    case 'rank': if (open && q.m === 'ordre') qzRank(Number(a.dataset.i)); break;
+    case 'show': if (open) { qz.tmp.open = true; qz.foc = 'see'; req('quiz'); } break;
+    case 'self': if (open) qzReply({ ok: a.dataset.v === '1' }); break;
+    case 'val':
+      if (!open) break;
+      if (q.m === 'frise' && qz.tmp.v != null) qzReply({ ok: qz.tmp.v >= q.y - q.tol && qz.tmp.v <= q.y2 + q.tol, v: qz.tmp.v });
+      else if (q.m === 'ordre' && arr(qz.tmp.ord).length === q.o.length) qzReply({ ok: qzSorted(q).every((k, i) => qz.tmp.ord[i] === k), ord: qz.tmp.ord });
+      else if (q.m === 'libre') qzReply({ ok: arr(qz.tmp.ck).length * 2 >= q.l.length });
+      break;
+    case 'next': qzNext(); break;
+    case 'forget': {
+      const k = `quiz--${a.dataset.c}--${a.dataset.id}`;
+      const prev = qzRes(a.dataset.c, a.dataset.id);
+      if (prev) { lectPut(k, null); toast('Résultats oubliés.', () => lectPut(k, prev)); }
+      break;
+    }
+    default: break;
+  }
+}
+// Dans « Ma lecture », pour une fiche lue : ses résultats, et de quoi se faire interroger sur elle seule.
+function qzRow(coll, r) {
+  if (!lvOf(coll, r.id)) return '';
+  const x = qzRes(coll, r.id);
+  const at = `data-c="${coll}" data-id="${esc(r.id)}"`;
+  return `<li><span class="mlh">Quiz</span><p class="mld">${x ? `${plural(x.ok, 'bonne réponse', 'bonnes réponses')} sur ${x.n} · ${x.p <= today() ? 'à revoir aujourd’hui' : `revient ${qzBack(x.p)}`}` : 'Aucune question posée pour l’instant.'}</p><div class="mla"><button type="button" id="mla-qz" data-qz="solo" ${at}>M’interroger sur cette fiche</button>${x ? `<button type="button" id="mla-qzf" data-qz="forget" ${at}>Oublier ces résultats</button>` : ''}</div></li>`;
+}
+function qzBind() {
+  el.quiz.addEventListener('input', (e) => {
+    if (e.target.id === 'qzR') qzMove(Number(e.target.value));
+    else if (e.target.id === 'qzW') qz.tmp.txt = e.target.value;
+  });
+  el.quiz.addEventListener('change', (e) => {
+    const t = e.target;
+    if (t.id === 'qzDom') { ui.qz.dom = t.value; savePrefs(); req('quiz'); }
+    else if (t.id === 'qzLib') { ui.qz.libre = t.checked; savePrefs(); }
+    else if (t.dataset.qzk != null) { const i = Number(t.dataset.qzk); qz.tmp.ck = t.checked ? [...arr(qz.tmp.ck), i] : arr(qz.tmp.ck).filter((x) => x !== i); }
+  });
+  // Un clic sur la glissière sans la déplacer choisit aussi son année.
+  el.quiz.addEventListener('pointerup', (e) => { if (e.target.id === 'qzR') qzMove(Number(e.target.value)); });
+  document.addEventListener('keydown', (e) => {
+    if (ui.view !== 'quiz' || !qzLive() || qz.home || qz.busy || e.ctrlKey || e.altKey || e.metaKey || e.repeat || el.dlg.open || el.vdlg.open) return;
+    const a = document.activeElement;
+    if (a && (el.panel.contains(a) || el.q === a)) return;
+    if (e.key === 'Enter' && a && a.id === 'qzR') { e.preventDefault(); const v = $('#qzv', el.qzBody); if (v && !v.disabled) v.click(); return; }
+    // Touches 1 à 4, chiffres du haut ou pavé numérique, quelle que soit la disposition du clavier.
+    const m = /^(?:Digit|Numpad)([1-4])$/.exec(e.code);
+    const b = m && !/^(INPUT|TEXTAREA|SELECT)$/.test((a && a.tagName) || '') && $(`[data-qz="rep"][data-i="${m[1] - 1}"]`, el.qzBody);
+    if (b) { e.preventDefault(); b.click(); }
+  });
 }
 
 /* ---------- Carte ---------- */
@@ -2909,6 +3933,7 @@ function mlBlock(coll, r) {
     rows += `<li><span class="mlh">Autres lectures</span>${os.length ? `<ul class="mlo">${os.map(oRow).join('')}</ul>` : '<p class="mld">Un livre, un article ou un cours en dehors de l’atlas.</p>'}<button type="button" class="add" id="mla-onew" data-la="onew">+ Ajouter une lecture</button></li>`;
     rows += flag('afaire', 'À approfondir');
   }
+  rows += qzRow(coll, r);
   return `<section class="ml" id="ml" aria-labelledby="mlT"><h3 id="mlT" tabindex="-1">Ma lecture ${stBadge(coll, r.id)}</h3><ul class="mlr">${rows}</ul><label class="mlnl" for="mlN">Ce que j’en retiens</label><textarea id="mlN" rows="4" maxlength="20000" placeholder="Idées, citations, questions…"></textarea><p class="hint" id="mlNs" role="status"></p></section>`;
 }
 // Fin de fiche : le bloc de lecture, ou le lien vers Wikipédia quand le suivi n'est pas accessible.
@@ -2942,7 +3967,7 @@ function ficheCourant(c) {
 <h2 id="ph2" tabindex="-1">${esc(nameOf(c))}</h2>
 <p class="meta">${esc(period(c.debut, c.debutApprox, c.fin, c.finApprox))}${lieux ? ` · ${esc(lieux)}` : ''}</p>
 ${c.resume ? `<p class="lead">${escFr(c.resume)}</p>` : ''}
-${actions(c.debut, (pg || ui.view === 'carte' || ui.view === 'parcours' ? '' : lineageBtn()) + (arr(c.lieux).some(geoOf) ? MAP_BTN : ''))}
+${actions(c.debut, (pg || ui.view === 'carte' || isPage() ? '' : lineageBtn()) + (arr(c.lieux).some(geoOf) ? MAP_BTN : ''))}
 ${homesBlock(c)}
 ${arr(c.idees).length ? `<h3>${civ ? 'Traits marquants' : 'Idées clés'}</h3><ul class="ideas">${arr(c.idees).map((i) => `<li>${escFr(i)}</li>`).join('')}</ul>` : ''}
 ${debatBlock(c)}
@@ -3073,7 +4098,7 @@ async function openFiche(coll, id, from) {
   const keepLin = isGraph() && ui.lineage;
   // Un courant ou une famille d'un autre domaine (une personne, dans son graphe) : la frise passe dans ce domaine.
   const d = domOfRec(coll, data[coll] && data[coll].get(id));
-  if (d && d !== ui.domain && D.domains.includes(d)) setDomain(d, { announce: true, keepPanel: true });
+  if (d && d !== ui.domain && D.domains.includes(d)) setDomain(d, { announce: ui.view !== 'quiz', keepPanel: true });
   fs = null;
   ui.open = { coll, id };
   selectFor(coll, id, keepLin);
@@ -3573,26 +4598,29 @@ function lectClean(x, coll, id) {
   const r = data[coll] && data[coll].get(id);
   return { coll, ref: id, nom: (r && nameOf(r)) || x.nom || id, ...o, maj: new Date().toISOString() };
 }
-// Enregistre le suivi d'un élément. La page se met à jour tout de suite ; l'écriture en cours prime sur les
-// instantanés reçus jusqu'à ce que la base l'ait prise en compte.
-function lectSave(coll, id, next, o = {}) {
-  if (!db || !lectOn()) return Promise.resolve();
-  const k = lkey(coll, id);
-  const prev = lectGet(coll, id);
-  const rec = lectClean(next, coll, id);
+// Enregistre un document du suivi : une lecture, ou les résultats du quiz sur une fiche. La page se met à jour tout de
+// suite ; l'écriture en cours prime sur les instantanés reçus jusqu'à ce que la base l'ait prise en compte.
+const lectParts = (k) => (QZ_ID.test(k) ? ['quiz', 'panel', 'parcours', 'filters'] : ['lect']);
+function lectPut(k, rec) {
   const ent = { rec, n: ++lect.seq, done: false };
   lect.pend.set(k, ent);
-  req('lect');
+  req(...lectParts(k));
   const ref = db.doc(`lectures/${k}`);
   const p = enqueue(`lectures/${k}`, () => (rec ? ref.set(rec) : ref.delete()));
   p.then(() => {
     ent.done = true;
-    setTimeout(() => { if (lect.pend.get(k) === ent) { lect.pend.delete(k); req('lect'); } }, 4000);
+    setTimeout(() => { if (lect.pend.get(k) === ent) { lect.pend.delete(k); req(...lectParts(k)); } }, 4000);
   }, (e) => {
     if (lect.pend.get(k) === ent) lect.pend.delete(k);
-    req('lect');
+    req(...lectParts(k));
     toast(lectErr(e));
   });
+  return p;
+}
+function lectSave(coll, id, next, o = {}) {
+  if (!db || !lectOn()) return Promise.resolve();
+  const prev = lectGet(coll, id);
+  const p = lectPut(lkey(coll, id), lectClean(next, coll, id));
   if (o.msg) toast(o.msg, o.undo ? () => lectSave(coll, id, prev ? structuredClone(prev) : {}) : undefined);
   return p;
 }
@@ -3795,17 +4823,18 @@ function noteFlush() {
 // Sur le web, elle ne contient que lui : les fiches y sont les mêmes pour tout le monde.
 function exportJson() {
   const lists = WEB ? [] : COLLS.map((c) => [c, [...data[c].values()].map((r) => { const { id, ...rest } = r; return { id, ...rest }; })]);
-  if (lectOn()) lists.push(['lectures', lectList().map(({ k, doc }) => ({ id: k, ...doc }))]);
+  if (lectOn()) lists.push(['lectures', [...lectList(), ...qzList()].map(({ k, doc }) => ({ id: k, ...doc }))]);
   return `{\n${lists.map(([c, rs]) => `"${c}": [\n${rs.sort((a, b) => cmpFr(a.id, b.id)).map((r) => JSON.stringify(r)).join(',\n')}\n]`).join(',\n')}\n}\n`;
 }
 function openData() {
   const n = COLLS.reduce((s, c) => s + data[c].size, 0);
   const nl = lectOn() ? lectList().length : 0;
+  const nz = lectOn() ? qzList().length : 0;
   // En lecture seule, le suivi de lecture s'importe encore, si on y a accès.
   const imp = !readOnly || lectOn();
   const has = `${plural(n, 'élément', 'éléments')} : ${plural(data.familles.size, 'famille', 'familles')}, ${plural(data.courants.size, 'courant', 'courants')}, ${plural(data.personnes.size, 'personne', 'personnes')}, ${plural(data.oeuvres.size, 'œuvre', 'œuvres')} et ${plural(data.evenements.size, 'événement', 'événements')}`;
   el.dlg.innerHTML = `<div class="dh"><h3>Données</h3><button type="button" class="x" data-dlg="close" aria-label="Fermer">×</button></div>
-<p>${WEB ? `L’atlas contient ${has}. Ses fiches sont en lecture seule sur cette page.` : `La base contient ${has}. Elle est enregistrée avec l’outil et vous suit sur tous vos appareils.`}</p>${lectOn() ? `<p>Votre suivi de lecture porte sur ${plural(nl, 'élément', 'éléments')} ; ${WEB ? (WEB.ou ? WEB.ou() : 'il est enregistré dans ce navigateur, sur cet appareil seulement.') : 'il fait partie de l’export, sous « lectures ».'}</p>` : ''}
+<p>${WEB ? `L’atlas contient ${has}. Ses fiches sont en lecture seule sur cette page.` : `La base contient ${has}. Elle est enregistrée avec l’outil et vous suit sur tous vos appareils.`}</p>${lectOn() ? `<p>Votre suivi de lecture porte sur ${plural(nl, 'élément', 'éléments')}${nz ? `, avec les résultats du quiz sur ${plural(nz, 'fiche', 'fiches')}` : ''} ; ${WEB ? (WEB.ou ? WEB.ou() : 'il est enregistré dans ce navigateur, sur cet appareil seulement.') : 'il fait partie de l’export, sous « lectures ».'}</p>` : ''}
 <h4>Exporter${WEB ? ' mon suivi' : ''}</h4>
 <p>${WEB ? 'Copiez ce texte pour garder une sauvegarde, ou pour retrouver votre suivi sur un autre appareil.' : 'Copiez ce texte pour garder une sauvegarde ou retravailler les données ailleurs.'}</p>
 <textarea id="exp" rows="5" readonly aria-label="${WEB ? 'Suivi de lecture' : 'Données'} au format JSON"></textarea>
@@ -3848,6 +4877,9 @@ async function runImport(btn) {
       if (cur && stable(rest) === stable(coll === 'lectures' ? cur : strip(cur))) continue;
       if (coll === 'lectures') {
         // Un suivi se nomme « courants--ecole-classique » ; il est remis en forme comme une saisie (dates valides, champs connus).
+        // « quiz--courants--ecole-classique » : les résultats du quiz sur cette fiche.
+        const z = QZ_ID.exec(id);
+        if (z) { const rec = qzClean(rest); if (rec) ops.push([coll, id, rec]); continue; }
         const m = /^(courants|personnes|oeuvres|evenements)--(.+)$/.exec(id);
         if (!m) { say(`Le suivi « ${id} » doit se nommer d’après sa collection, par exemple « courants--ecole-classique ».`); return; }
         const rec = lectClean(rest, m[1], m[2]);
@@ -3894,7 +4926,8 @@ let NAMES = {};
 let namesP = null;
 const namesOf = (coll, id) => arr(NAMES[coll] && NAMES[coll][id]).filter((x) => typeof x === 'string');
 function loadNames() {
-  if (!namesP) namesP = fetch('noms.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && typeof j === 'object') { NAMES = j; sidx = null; if (!el.results.hidden) renderResults(); } }).catch(() => { namesP = null; });
+  if (!namesP) namesP = fetch('noms.json').then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && typeof j === 'object') { NAMES = j; sidx = null; qzx = null; if (!el.results.hidden) renderResults(); } }).catch(() => { namesP = null; });
+  return namesP;
 }
 // Index : le nom (nu : sans article) ; l'auteur, les dates et les autres noms (by, et ex pour ces noms entiers) ; le texte.
 // Chaque champ est tenu entre deux espaces. Refait quand les fiches changent.
@@ -4076,20 +5109,21 @@ function setDomain(d, o = {}) {
 }
 // La page suit la vue : légende du graphe (« vg »), de celui des personnes (« vp ») et de la carte (« vm ») ;
 // la carte prend la place de la frise, qui ne garde que son message d'état.
-// Le parcours (« vr ») remplace frise, coupe et tableau ; les filtres de la frise y sont masqués.
+// Le parcours et le quiz (« vr ») remplacent frise, coupe et tableau ; les filtres de la frise y sont masqués.
 function syncView() {
   const m = ui.view === 'carte';
-  const r = ui.view === 'parcours';
+  const r = isPage();
   document.body.classList.toggle('vg', isGraph());
   document.body.classList.toggle('vp', isPGraph());
   document.body.classList.toggle('vm', m);
   document.body.classList.toggle('vr', r);
   el.frise.classList.toggle('m', m || r);
   el.carte.hidden = !m;
-  el.parcours.hidden = !r;
+  el.parcours.hidden = ui.view !== 'parcours';
+  el.quiz.hidden = ui.view !== 'quiz';
 }
-// Une action qui montre la frise ou la coupe (aller à une date, filtrer par personne…) quitte le parcours.
-function leaveParcours() { if (ui.view === 'parcours') setView('frise'); }
+// Une action qui montre la frise ou la coupe (aller à une date, filtrer par personne…) quitte le parcours ou le quiz.
+function leaveParcours() { if (isPage()) setView('frise'); }
 // Change de vue, ou ce que relie le graphe. Dans la frise, la sélection suit la fiche ouverte ; dans le graphe,
 // elle reste quand la fiche se ferme. Une lignée isolée ne passe pas d'un genre d'élément à l'autre.
 function setView(v, kind = ui.gkind) {
@@ -4105,7 +5139,7 @@ function setView(v, kind = ui.gkind) {
     if (f !== 'personnes') ui.psel = null;
   }
   if (v !== 'carte') { mapPlay(false); mv.mark = null; }
-  req('frise', 'filters', 'cursor', 'panel', 'parcours');
+  req('frise', 'filters', 'cursor', 'panel', 'parcours', 'quiz');
   savePrefs();
 }
 function clearSel() {
@@ -4216,6 +5250,7 @@ function act(name, a) {
     case 'mlgo': { const h = $('#mlT', el.panel); if (h) { h.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth', block: 'start' }); h.focus({ preventScroll: true }); } break; }
     case 'prmore': prLim[a.dataset.k] = (prLim[a.dataset.k] || 0) + 40; req('parcours'); break;
     case 'frise': setView('frise'); break;
+    case 'quiz': qz.foc = qzLive() && !qz.home ? 'q' : 'home'; setView('quiz'); break;
     case 'vieevs': vie.evs = !vie.evs; req('panel'); break;
     case 'viekids': vie.kids = !vie.kids; req('panel'); break;
     case 'viebig': if (cur && cur.coll === 'personnes') vieBigOpen(cur.id); break;
@@ -4262,6 +5297,8 @@ function bind() {
       openFiche(v.slice(0, i), v.slice(i + 1), fromSearch ? null : o);
       return;
     }
+    const z = t.closest('[data-qz]');
+    if (z && !z.closest('dialog')) { if (!qzTwice(z, e)) qzAct(z); return; }
     const la = t.closest('[data-la]');
     if (la && !la.closest('dialog')) { lectAct(la); return; }
     const a = t.closest('[data-act]');
@@ -4281,6 +5318,7 @@ function bind() {
     }
   });
 
+  qzBind();
   el.q.addEventListener('input', () => { loadNames(); renderResults(); });
   el.q.addEventListener('focus', () => { loadNames(); if (el.q.value.trim().length >= 2) renderResults(); });
   el.q.addEventListener('keydown', (e) => {
@@ -4736,16 +5774,19 @@ function onLect(snap) {
     try { v = d.data(); } catch { v = null; }
     if (v && typeof v === 'object') m.set(d.id, v);
   }
+  // Quand seuls des résultats du quiz ont changé, les marques de lecture des autres vues restent bonnes.
+  const reads = (x) => stable(Object.fromEntries([...x].filter(([k]) => !QZ_ID.test(k))));
+  const same = lect.ok === true && reads(lect.docs) === reads(m);
   lect.docs = m;
   // Une écriture terminée figure désormais dans l'instantané : elle ne prime plus.
   for (const [k, e] of lect.pend) if (e.done) lect.pend.delete(k);
   lect.ok = true;
-  req('lect');
+  req(...(same ? ['quiz', 'panel', 'parcours', 'filters'] : ['lect']));
 }
 function onLectErr() {
   lect.ok = false;
   lect.pend.clear();
-  if (ui.view === 'parcours') setView('frise');
+  if (isPage()) setView('frise');
   req('lect');
 }
 async function connect() {

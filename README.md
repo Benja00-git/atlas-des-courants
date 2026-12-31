@@ -16,8 +16,9 @@ L'atlas contient aujourd'hui 544 courants, 1 971 personnes, 1 670 œuvres et 546
 - **Ligne du temps d'une personne** : en choisissant quelqu'un, voir sur un même axe ceux qui l'ont influencé, ses courants, les moments de sa vie, ses œuvres, les événements de son époque et ceux qu'il a influencés. « Voir en grand » l'ouvre en pleine page, et chaque personne y mène à sa propre ligne.
 - **Recherche** : trouver une fiche par son nom, un autre de ses noms (« Poquelin »), son auteur, une date ou un mot de son texte, même avec une faute de frappe.
 - **Parcours** : cocher ce qu'on a lu, vu ou écouté, garder ses notes et sa liste « À approfondir ».
+- **Quiz** : être interrogé sur les fiches qu'on a lues, avec des questions plus serrées sur celles qu'on a approfondies. Ce qu'on rate revient le lendemain ; ce qu'on sait, de plus en plus tard. Les questions sont tirées des fiches et de ses propres notes.
 
-Le suivi de lecture est gardé dans le navigateur de chaque visiteur. Pour le retrouver sur tous ses appareils, on peut se connecter avec son compte GitHub (bouton « Se connecter ») : il est alors rangé dans un Gist secret de son propre compte, avec un jeton qui n'ouvre que les Gists. Un Gist secret n'est pas listé, mais toute personne qui en a l'adresse peut le lire. Sans connexion, rien n'est envoyé ; le bouton « Données » permet aussi d'en garder une copie.
+Le suivi de lecture et les résultats du quiz sont gardés dans le navigateur de chaque visiteur. Pour les retrouver sur tous ses appareils, on peut se connecter avec son compte GitHub (bouton « Se connecter ») : ils sont alors rangés dans un Gist secret de son propre compte, avec un jeton qui n'ouvre que les Gists. Un Gist secret n'est pas listé, mais toute personne qui en a l'adresse peut le lire. Sans connexion, rien n'est envoyé ; le bouton « Données » permet aussi d'en garder une copie.
 
 ## Fiabilité
 

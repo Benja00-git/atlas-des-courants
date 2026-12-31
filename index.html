@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlas des courants</title>
-<meta name="description" content="Frise interactive des courants de pensée économique, politique et philosophique et des mouvements artistiques, et des civilisations du monde entier, avec la ligne du temps de chaque personne, un graphe des influences, une carte aux frontières de l’époque et un suivi de lecture.">
+<meta name="description" content="Frise interactive des courants de pensée économique, politique et philosophique et des mouvements artistiques, et des civilisations du monde entier, avec la ligne du temps de chaque personne, un graphe des influences, une carte aux frontières de l’époque, un suivi de lecture et un quiz sur ce qu’on a lu.">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Atlas des courants">
-<meta property="og:description" content="Frise interactive des courants de pensée économique, politique et philosophique et des mouvements artistiques, et des civilisations du monde entier, avec la ligne du temps de chaque personne, un graphe des influences, une carte aux frontières de l’époque et un suivi de lecture.">
+<meta property="og:description" content="Frise interactive des courants de pensée économique, politique et philosophique et des mouvements artistiques, et des civilisations du monde entier, avec la ligne du temps de chaque personne, un graphe des influences, une carte aux frontières de l’époque, un suivi de lecture et un quiz sur ce qu’on a lu.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg stroke-width='6' stroke-linecap='round'%3E%3Cpath d='M5 8h14' stroke='%232f6fb3'/%3E%3Cpath d='M11 16h16' stroke='%23d1622b'/%3E%3Cpath d='M7 24h11' stroke='%232f8a5b'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,6 +88,7 @@ a{color:inherit}
 .seg button{flex:none;height:42px;padding:0 13px;border:0;border-radius:21px;background:none;font-size:14px;white-space:nowrap}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 @media(max-width:520px){#views .gx{display:none}}
+@media(max-width:400px){#views button{padding:0 9px}}
 .doms{justify-self:start}
 .doms button{padding:0 20px;font-weight:600;font-size:15px}
 .num{display:inline-flex;align-items:center;gap:6px;color:var(--mute);font-size:14px}
@@ -546,6 +547,98 @@ body.vr #doms,body.vr #fams,body.vr .filters>.frow:last-child,body.vr .legend,bo
 .pnote{margin:0 0 10px 4px;padding-left:12px;border-left:2px solid var(--line);font-size:14px;white-space:pre-line;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .pempty{max-width:68ch;margin:18px 0 0;font-size:16px}
 
+/* Quiz : comme le parcours, il remplace frise, coupe et tableau. Juste et faux se lisent à l'icône et au texte, pas à la seule couleur */
+.quiz{padding:30px var(--side) 44px}
+.quiz.on{padding-top:18px}
+.quiz .ch h2:focus,.quiz h3:focus,.quiz h4:focus{outline:0}
+.quiz.on .ch{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.quiz h4{margin:20px 0 6px;font-size:14px;font-weight:700}
+.quiz svg{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.quiz .pgrid{margin-top:34px}
+.qset{display:flex;flex-wrap:wrap;gap:16px 24px;margin-top:24px}
+.qset>label,.qset>div{display:grid;gap:6px;justify-items:start;font-size:14px;font-weight:600}
+.qset select{max-width:100%;font-weight:400}
+.qset .seg{font-weight:400}
+.qset .seg button{min-width:44px}
+.qlib{margin-top:12px}
+.quiz .ck input{flex:none}
+.qlib small{color:var(--mute);font-size:13px}
+.qhow{max-width:80ch;margin:14px 0 0;line-height:1.5}
+.qcur{max-width:780px;margin-top:22px;padding:14px 18px;border-radius:16px;background:var(--soft)}
+.qcur p{margin:0}
+.qcur .acts{margin:10px 0 0}
+.qbar,.qcard,.qend{max-width:780px}
+.qbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.qn{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.qpips{display:flex;flex:1;gap:5px}
+.qpips i{flex:none;width:9px;height:9px;border:1.5px solid var(--line);border-radius:5px}
+.qpips .on{width:22px;border-color:var(--ink)}
+.qpips .ok{background:var(--ink);border-color:var(--ink)}
+.qpips .ko{border-color:var(--ink)}
+@media(max-width:600px){.qpips{order:3;flex-basis:100%}.qbar .qn{flex:1}}
+.qkind{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:22px 0 0;color:var(--mute);font-size:14px}
+.quiz h3{margin:10px 0 18px}
+.qs{display:block;font:400 clamp(30px,4.2vw,42px)/1.12 var(--serif);text-wrap:balance}
+.qq{display:block;margin-top:8px;font-size:18px;font-weight:600;line-height:1.4}
+.qc{max-width:68ch;margin:0 0 20px;padding-left:14px;border-left:3px solid var(--line);font-size:18px;line-height:1.55}
+.qv{display:grid;gap:7px;margin:0 0 20px;padding:0 0 0 14px;border-left:3px solid var(--line);list-style:none;font-size:17px}
+.qv li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:0 12px}
+.qv .y{color:var(--mute);font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:480px){.qv li{grid-template-columns:minmax(0,1fr)}}
+.qm{display:inline-block;width:3.2em;height:1em;border-radius:4px;background:repeating-linear-gradient(135deg,var(--bord) 0 1.5px,transparent 1.5px 5px);box-shadow:inset 0 0 0 1px var(--mute);vertical-align:-.13em}
+.qo{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.qo button[data-qz],.qo.on>li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;width:100%;min-height:56px;padding:9px 14px;border:1px solid var(--line);border-radius:14px;background:var(--bg);font-size:16px;line-height:1.4;text-align:left}
+.qo button[data-qz]:hover,.qo button[aria-pressed=true]{border-color:var(--ink)}
+.qk{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--soft);font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.qo button[aria-pressed=true] .qk{background:var(--ink);color:var(--bg)}
+.ok>.qk,.ok>button>.qk{background:var(--s6);color:var(--bg)}
+.ko>.qk,.ko>button>.qk{background:var(--warn);color:var(--bg)}
+.qo.on>li.ok{border-color:var(--s6)}
+.qo.on>li.ko{border-color:var(--warn)}
+.qt small{display:block;margin-top:1px;color:var(--mute);font-size:13px}
+.qt .ql{margin:0 0 1px;color:var(--ink);font-weight:700}
+.qf{min-width:44px;min-height:44px;padding:0;border:0;background:none;font-size:14px;font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.qf:hover{text-decoration-color:currentColor}
+.qfr{margin:6px 0 0}
+.qy{display:block;font:400 44px/1.15 var(--serif);text-align:center}
+.qfr input{display:block;width:100%;height:44px;margin:6px 0 0;accent-color:var(--ink);touch-action:pan-y}
+.qends{display:flex;justify-content:space-between;gap:12px;color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+.qfr .yc{justify-content:center;margin:10px 0 0}
+.qfr .hint{margin:12px 0 0;text-align:center}
+.qst{position:relative;height:92px}
+.qst>*{position:absolute}
+.qtr{left:0;right:0;top:44px;height:4px;border-radius:2px;background:color-mix(in srgb,var(--ink) 14%,var(--bg))}
+.qtol{top:36px;height:20px;border-radius:6px;background:color-mix(in srgb,var(--s6) 20%,transparent)}
+.qok{top:41px;height:10px;min-width:8px;border-radius:5px;background:var(--s6)}
+.qmk{top:30px;width:4px;height:32px;margin-left:-2px;border-radius:2px;background:var(--ink)}
+.qme,.qre{max-width:100%;font-size:14px;font-weight:600;white-space:nowrap}
+.qme{top:4px}
+.qre{top:66px}
+.qw{display:block;width:100%;min-height:112px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px;line-height:1.45;resize:vertical}
+.qw:focus{border-color:var(--ink);outline:0}
+.qw+.hint{margin:6px 0 0}
+.qck,.qc1{margin:0;padding:0;list-style:none;line-height:1.5}
+.qck .ck{align-items:flex-start;padding:7px 0;font-size:16px}
+.qck input{margin-top:2px}
+.qck .y,.qc1 .y{font-variant-numeric:tabular-nums}
+.qtx{max-width:72ch;margin:0;padding-left:12px;border-left:2px solid var(--line);white-space:pre-line}
+.qe{margin-top:16px;padding:12px 16px;border-radius:14px;background:var(--soft)}
+.qe h4{margin:0 0 3px}
+.qe p{margin:0;max-width:74ch}
+.qmore{margin:2px 0 0}
+.qmore button{min-height:44px;text-align:left}
+.qact{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:18px}
+.qact.on{position:sticky;z-index:4;bottom:0;margin-top:8px;padding:12px 0;border-top:1px solid var(--line);background:var(--bg)}
+.qfb{display:flex;flex:1 1 300px;align-items:center;gap:12px;margin:0;line-height:1.4}
+.qfb small{display:block;color:var(--mute);font-size:13px}
+.qwait{margin:20px 0;color:var(--mute)}
+.qlist{max-width:780px}
+.qlist .qk{align-self:start;width:22px;height:22px}
+.qlist .qk svg{width:11px;height:11px}
+.qd{display:inline-grid;place-items:center;min-width:18px;height:18px;margin-left:6px;padding:0 5px;border-radius:9px;background:var(--ink);color:var(--bg);font-size:11px;font-weight:700;font-variant-numeric:tabular-nums}
+[aria-pressed=true]>.qd{background:var(--bg);color:var(--ink)}
+@media(max-width:350px){.qd{display:none}}
+
 /* Messages et dialogues */
 .toast{position:fixed;z-index:70;left:50%;bottom:20px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;max-width:calc(100% - 32px);padding:8px 8px 8px 18px;border-radius:24px;background:var(--tipbg);color:var(--tipfg);box-shadow:0 10px 30px rgb(0 0 0/.25);font-size:15px}
 .toast button{height:36px;padding:0 14px;border:1px solid currentColor;border-radius:18px;background:none;color:inherit;font-weight:600}
@@ -594,6 +687,7 @@ dialog input[type=file]{max-width:100%;margin:6px 0;font-size:15px}
       <button type="button" data-view="graphe" aria-pressed="false">Graphe<span class="gx"> des influences</span></button>
       <button type="button" data-view="carte" aria-pressed="false">Carte</button>
       <button type="button" data-view="parcours" aria-pressed="false">Parcours</button>
+      <button type="button" data-view="quiz" aria-pressed="false">Quiz<span id="qzN" class="qd" hidden></span></button>
     </div>
   </div>
   <div id="fams" class="chips" role="group" aria-label="Familles affichées"></div>
@@ -662,8 +756,18 @@ dialog input[type=file]{max-width:100%;margin:6px 0;font-size:15px}
         <p class="sum" id="prSum"></p>
         <p class="hint" id="webHint">Votre suivi est enregistré dans ce navigateur, sur cet appareil seulement. Le bouton « Données » permet d’en garder une copie ou de le reprendre ailleurs.</p>
       </div>
+      <button id="prQz" type="button" class="btn" data-act="quiz" hidden>M’interroger</button>
     </div>
     <div id="prBody"></div>
+  </section>
+  <section id="quiz" class="quiz" aria-labelledby="qzT" hidden>
+    <div class="ch">
+      <div>
+        <h2 id="qzT" tabindex="-1">Quiz</h2>
+        <p class="sum" id="qzSum"></p>
+      </div>
+    </div>
+    <div id="qzBody"></div>
   </section>
   <div class="legend" aria-hidden="true">
     <span><svg width="34" height="10"><rect x="0" y="2" width="34" height="6" rx="3" style="fill:var(--mute)"/></svg><span class="tc">Courant, de son apparition à sa fin</span><span class="tp">Vie d’une personne, de sa naissance à sa mort</span></span>
@@ -724,7 +828,7 @@ dialog input[type=file]{max-width:100%;margin:6px 0;font-size:15px}
 </main>
 <footer class="foot">
   <p>Le corpus (courants, dates, figures, œuvres) a été rédigé avec Claude et n’a pas été vérifié fiche par fiche : mieux vaut vérifier avant de citer. Les dates de début et de fin d’un courant sont des repères, souvent discutés. Les sources d’un courant aident à vérifier et à aller plus loin ; elles n’ont pas servi à contrôler chaque date de sa fiche. Les dates des moments d’une vie ont été comparées à Wikipédia, Wikidata, Larousse et l’encyclopédie de Stanford : quatre sur cinq y ont été retrouvées, les autres ont seulement été relues. Le code et les fiches sont <a href="https://github.com/Benja00-git/atlas-des-courants">sur GitHub</a>.</p>
-  <p>Raccourcis : Ctrl + molette sur la frise ou la carte pour zoomer, Échap pour fermer une fiche.</p>
+  <p>Raccourcis : Ctrl + molette sur la frise ou la carte pour zoomer, 1 à 4 pour répondre au quiz, Échap pour fermer une fiche.</p>
 </footer>
 </div>
 

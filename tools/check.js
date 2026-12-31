@@ -121,6 +121,11 @@ for (const r of d.oeuvres) {
   }
 }
 for (const r of d.evenements) if (r.fin != null && r.fin < r.debut) err(`événement ${r.id}: dates`);
+// Une personne ou une œuvre rattachée à un courant éteint depuis plus de 500 ans : presque toujours un identifiant choisi par erreur.
+for (const [coll, quand] of [['personnes', (r) => r.naissance + 15], ['oeuvres', (r) => r.annee]]) for (const r of d[coll]) for (const k of r.courants || []) {
+  const c = d.courants.find((x) => x.id === k);
+  if (c && c.fin != null && quand(r) > c.fin + 500) err(`${coll} ${r.id}: rattaché à ${k}, éteint en ${c.fin}`);
+}
 // La même œuvre entrée deux fois : même titre et un auteur en commun.
 {
   const mots = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
