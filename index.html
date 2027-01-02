@@ -625,6 +625,19 @@ body.vr #doms,body.vr #fams,body.vr .filters>.frow:last-child,body.vr .legend,bo
 .qe{margin-top:16px;padding:12px 16px;border-radius:14px;background:var(--soft)}
 .qe h4{margin:0 0 3px}
 .qe p{margin:0;max-width:74ch}
+.qcor{margin:16px 0 4px}
+.qtx,.qcor{overflow-wrap:anywhere}
+.qcor:focus{outline:0}
+.qcor h4{margin-bottom:7px}
+.qcor .qfb{align-items:flex-start}
+.qcor h5{margin:12px 0 3px;font-size:14px;font-weight:700}
+.qcor ul{max-width:74ch;margin:0;padding-left:18px}
+.qcor .hint{margin-top:8px}
+.qcor .acts{margin:10px 0 4px}
+.qask{margin:10px 0 0}
+.qwt{font-weight:600}
+@media(prefers-reduced-motion:no-preference){.qwt{animation:qwt 1.6s ease-in-out infinite alternate}}
+@keyframes qwt{to{opacity:.45}}
 .qmore{margin:2px 0 0}
 .qmore button{min-height:44px;text-align:left}
 .qact{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:18px}
@@ -767,6 +780,7 @@ dialog input[type=file]{max-width:100%;margin:6px 0;font-size:15px}
         <p class="sum" id="qzSum"></p>
       </div>
     </div>
+    <p id="qzLive" class="vh" role="status"></p>
     <div id="qzBody"></div>
   </section>
   <div class="legend" aria-hidden="true">
