@@ -320,7 +320,7 @@ let readOnly = false;
 let loadTimer = 0;
 let D = null;
 let pScope = null;
-const ui = { domain: 'economie', view: 'frise', gkind: 'courants', hidden: new Set(), from: 1490, to: NOW, preset: 'all', region: '', links: 'sel', ctx: true, rdf: 'all', person: null, year: 1871, cut: 'tous', ponts: true, sel: null, psel: null, lineage: false, open: null, qz: { dom: '', app: false, n: 10, libre: true } };
+const ui = { domain: 'economie', view: 'frise', gkind: 'courants', hidden: new Set(), from: 1490, to: NOW, preset: 'all', region: '', links: 'sel', ctx: true, rdf: 'all', person: null, year: 1871, cut: 'tous', ponts: true, sel: null, psel: null, lineage: false, open: null, qz: { dom: '', app: false, n: 10, libre: true }, sg: { dom: '' } };
 const VIEW_NAMES = ['frise', 'graphe', 'carte', 'parcours', 'quiz'];
 // Le parcours et le quiz couvrent tous les domaines : ils remplacent la frise, sa coupe et ses filtres.
 const isPage = () => ui.view === 'parcours' || ui.view === 'quiz';
@@ -338,12 +338,12 @@ let returnFocus = null;
 const el = {};
 for (const id of ['sub', 'q', 'results', 'addBtn', 'addMenu', 'dataBtn', 'doms', 'views', 'gbar', 'fams', 'presets', 'moreSum', 'from', 'to', 'region', 'links', 'ctx', 'pchip', 'frise', 'axis', 'ticks', 'handle', 'hy', 'state', 'lanes', 'over', 'grid', 'svg', 'curwrap', 'cur', 'coupe', 'coupeT', 'cy', 'csum', 'year', 'cut', 'ypre', 'cdom', 'ctous', 'cnote', 'cC', 'cW', 'cWt', 'cE', 'cP', 'cPt', 'lst', 'lcount', 'tbody', 'panel', 'tip', 'toast', 'dlg',
   'carte', 'mplay', 'mpi', 'mpl', 'myr', 'mfr', 'mbox', 'mg', 'mland', 'mhov', 'mov', 'myl', 'mly', 'mnote', 'mzin', 'mzout', 'mmsg', 'mhint', 'mnone',
-  'rdf', 'rdfw', 'parcours', 'prT', 'prSum', 'prBody', 'prQz', 'quiz', 'qzT', 'qzSum', 'qzBody', 'qzLive', 'qzN', 'vdlg']) el[id] = document.getElementById(id);
+  'rdf', 'rdfw', 'parcours', 'prT', 'prSum', 'prSg', 'prBody', 'prQz', 'sgLive', 'quiz', 'qzT', 'qzSum', 'qzBody', 'qzLive', 'qzN', 'vdlg']) el[id] = document.getElementById(id);
 
 /* ================= Préférences locales ================= */
 const PREF = 'atlas-courants:prefs';
 function loadPrefs() { try { return JSON.parse(localStorage.getItem(PREF) || '{}') || {}; } catch { return {}; } }
-function prefsObj() { return { domain: ui.domain, view: ui.view, gkind: ui.gkind, hidden: [...ui.hidden], from: ui.from, to: ui.to, preset: ui.preset, region: ui.region, links: ui.links, ctx: ui.ctx, rdf: ui.rdf, year: ui.year, cut: ui.cut, ponts: ui.ponts, qz: ui.qz }; }
+function prefsObj() { return { domain: ui.domain, view: ui.view, gkind: ui.gkind, hidden: [...ui.hidden], from: ui.from, to: ui.to, preset: ui.preset, region: ui.region, links: ui.links, ctx: ui.ctx, rdf: ui.rdf, year: ui.year, cut: ui.cut, ponts: ui.ponts, qz: ui.qz, sg: ui.sg }; }
 function applyPrefs(p) {
   if (!p || typeof p !== 'object') return;
   if (typeof p.domain === 'string' && p.domain.trim()) ui.domain = p.domain.trim();
@@ -360,6 +360,7 @@ function applyPrefs(p) {
   if (p.cut === 'tous' || p.cut === 'dom') ui.cut = p.cut;
   if (typeof p.ponts === 'boolean') ui.ponts = p.ponts;
   if (p.qz && typeof p.qz === 'object') ui.qz = { dom: typeof p.qz.dom === 'string' ? p.qz.dom : '', app: p.qz.app === true, n: QZ_NB.includes(p.qz.n) ? p.qz.n : 10, libre: p.qz.libre !== false };
+  if (p.sg && typeof p.sg === 'object') ui.sg = { dom: typeof p.sg.dom === 'string' ? p.sg.dom : '' };
 }
 let prefT = 0;
 function savePrefs() { clearTimeout(prefT); prefT = setTimeout(() => { try { localStorage.setItem(PREF, JSON.stringify(prefsObj())); } catch { /* stockage indisponible */ } }, 400); }
@@ -1678,7 +1679,7 @@ function renderTable() {
 }
 
 /* ---------- Parcours ---------- */
-// Tout ce qui a été lu, dans tous les domaines : progression, lectures en cours, à approfondir, pistes, journal, notes.
+// Tout ce qui a été lu, dans tous les domaines : suggestions, progression, lectures en cours, à approfondir, journal, notes.
 const prLim = { j: 40, n: 12 };
 const KINDS = [['courants', 'Courants'], ['personnes', 'Personnes'], ['oeuvres', 'Œuvres'], ['evenements', 'Événements']];
 // Accords : « 1 lu », « 12 lus », « 3 lues »… (zéro et un au singulier).
@@ -1775,36 +1776,6 @@ function prJournal(list) {
   }
   return out.sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0));
 }
-// Pistes : prolonger une fiche lue, suivre la lignée d'un courant lu, découvrir les œuvres de ce qu'on a lu.
-function prPistes(list) {
-  const lastFiche = new Map(list.map(({ coll, id, doc }) => [`${coll}:${id}`, normDates(doc.fiche).pop() || '']));
-  const deeper = [];
-  for (const coll of ['courants', 'personnes', 'evenements']) {
-    for (const r of data[coll].values()) {
-      if (lvOf(coll, r.id) !== 1 || afaireOf(coll, r.id)) continue;
-      const ws = (coll === 'courants' ? D.works.get(r.id) || [] : coll === 'personnes' ? D.worksBy.get(r.id) || [] : []).filter(toRead);
-      const d = lastFiche.get(`${coll}:${r.id}`) || '';
-      deeper.push({ coll, r, d, sub: `Fiche lue${d ? ` le ${fmtD(d)}` : ''} · ${ws.length ? `l’article complet, ou ${plural(ws.length, 'œuvre', 'œuvres')} de l’atlas à lire` : 'l’article Wikipédia complet'}` });
-    }
-  }
-  deeper.sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0));
-  const near = new Map();
-  const reads = D.courAll.filter((c) => lvOf('courants', c.id)).sort((a, b) => lvOf('courants', b.id) - lvOf('courants', a.id));
-  for (const c of reads) {
-    for (const s of arr(c.influences)) { const k = data.courants.get(s); if (k && k.id !== c.id && !lvOf('courants', k.id) && !near.has(k.id)) near.set(k.id, { coll: 'courants', r: k, sub: `Source d’un courant lu : ${nameOf(c)}` }); }
-    for (const k of D.children.get(c.id) || []) if (!lvOf('courants', k.id) && !near.has(k.id)) near.set(k.id, { coll: 'courants', r: k, sub: `Héritier d’un courant lu : ${nameOf(c)}` });
-  }
-  const works = [];
-  for (const w of data.oeuvres.values()) {
-    if (lvOf('oeuvres', w.id) || afaireOf('oeuvres', w.id) || (lectGet('oeuvres', w.id) || {}).enCours) continue;
-    const via = [...arr(w.courants).map((x) => ['courants', data.courants.get(x)]), ...arr(w.auteurs).map((x) => ['personnes', data.personnes.get(x)])].find(([c, x]) => x && lvOf(c, x.id));
-    if (via) works.push({ coll: 'oeuvres', r: w, sub: `${byline(w) || 'Auteur non renseigné'} · ${via[0] === 'courants' ? 'courant lu' : 'auteur lu'} : ${nameOf(via[1])}` });
-  }
-  works.sort((a, b) => num(a.r.annee, 0) - num(b.r.annee, 0));
-  const li = (x) => `<li>${prItem(x.coll, x.r.id, x.r, nameOf(x.r), x.sub)}</li>`;
-  const part = (t, xs) => (xs.length ? `<h4>${esc(t)}</h4><ul class="items">${xs.slice(0, 5).map(li).join('')}</ul>` : '');
-  return part('Approfondir une fiche lue', deeper) + part('Dans la lignée de vos lectures', [...near.values()]) + part('Œuvres liées à vos lectures', works);
-}
 function renderParcours() {
   if (ui.view !== 'parcours') return;
   let sum;
@@ -1828,10 +1799,10 @@ function renderParcours() {
     sum = J.length || nRead
       ? `${[nRead || !nSeen ? `${plural(nRead, 'élément lu', 'éléments lus')}, dont ${plural(nApp, 'approfondi', 'approfondis')}` : '', nSeen ? plural(nSeen, 'œuvre vue ou écoutée', 'œuvres vues ou écoutées') : '', J.length ? `dernière entrée le ${fmtD(J[0].d)}` : ''].filter(Boolean).join(' · ')}.`
       : 'Rien n’est encore noté : votre parcours se remplit à mesure que vous lisez.';
-    h = J.length || list.length ? '' : '<p class="pempty">Ouvrez une fiche et lisez-la, puis cochez « Fiche de l’atlas lue » dans « Ma lecture », en bas de la fiche : l’élément est lu. Cochez « Article Wikipédia lu en entier », ajoutez un livre, ou lisez en entier un livre de l’atlas : il est approfondi. Un tableau, une sculpture ou une musique se marque dans sa propre fiche : « Vu » ou « Écouté en entier ». Chaque relecture ajoute une date.</p><div class="acts"><button type="button" class="btn sm" data-act="frise">Ouvrir la frise</button></div>';
+    h = J.length || list.length ? '' : `<p class="pempty">${escFr('Ouvrez une fiche et lisez-la, puis cochez « Fiche de l’atlas lue » dans « Ma lecture », en bas de la fiche : l’élément est lu. Cochez « Article Wikipédia lu en entier », ajoutez un livre, ou lisez en entier un livre de l’atlas : il est approfondi. Un tableau, une sculpture ou une musique se marque dans sa propre fiche : « Vu » ou « Écouté en entier ». Chaque relecture ajoute une date.')}</p><div class="acts"><button type="button" class="btn sm" data-act="frise">Ouvrir la frise</button></div>`;
     h += `<div class="pgrid">${D.domains.map(prDomain).join('')}</div>`;
     h += '<div class="pleg" aria-hidden="true"><span><span class="meter" style="--c:var(--ink)"><i class="a" style="width:100%"></i></span>Approfondi, ou œuvre lue, vue ou écoutée en entier</span><span><span class="meter" style="--c:var(--ink)"><i class="l" style="left:0;width:100%"></i></span>Lu : la fiche, ou le résumé d’une œuvre</span></div>';
-    // En cours, à approfondir, pistes.
+    // En cours, à approfondir.
     const name = (coll, id, doc) => { const r = data[coll] && data[coll].get(id); return [r, (r && nameOf(r)) || doc.nom || id]; };
     const cours = [];
     const todo = [];
@@ -1849,11 +1820,9 @@ function renderParcours() {
     cours.sort(byD);
     todo.sort(byD);
     const fin = (x) => `<button type="button" class="btn ghost sm" id="prf-${esc(x.coll)}-${esc(x.id)}-${x.i}" data-la="${x.i < 0 ? 'finish' : 'ofinish'}" data-c="${esc(x.coll)}" data-id="${esc(x.id)}" data-i="${x.i}" aria-label="Terminé : ${esc(x.nom)}">Terminé</button>`;
-    const pistes = prPistes(list);
-    h += `<div class="pgrid">
+    h += `<div class="pgrid pg2">
 <div><h3>En cours (${cours.length})</h3>${cours.length ? `<ul class="items">${cours.map((x) => `<li class="pi">${prItem(x.coll, x.id, x.r, x.nom, x.sub, undefined, false)}${fin(x)}</li>`).join('')}</ul>` : '<p class="empty">Aucune lecture en cours. Cochez « En cours de lecture » dans la fiche d’une œuvre, ou ajoutez une lecture en cours à un courant.</p>'}</div>
 <div><h3>À approfondir et à lire (${todo.length})</h3>${todo.length ? `<ul class="items">${todo.map((x) => `<li>${prItem(x.coll, x.id, x.r, x.nom, x.sub, undefined, !x.o)}</li>`).join('')}</ul>` : '<p class="empty">Rien de noté. Cochez « À approfondir » en bas d’une fiche pour la retrouver ici.</p>'}</div>
-<div class="pp"><h3>Pistes</h3>${pistes || '<p class="empty">Les pistes viennent avec vos premières lectures : fiches à approfondir, courants voisins, œuvres à découvrir.</p>'}</div>
 </div>`;
     // Journal, mois par mois, et notes.
     let jh = '';
@@ -1880,6 +1849,7 @@ function renderParcours() {
   }
   el.prSum.textContent = sum;
   el.prQz.hidden = !LV.size;
+  sgDraw();
   if (el.prBody.dataset.h === h) return;
   const inBody = el.prBody.contains(document.activeElement);
   keepFocus(el.prBody, () => { el.prBody.innerHTML = h; });
@@ -2873,7 +2843,7 @@ function qzHome() {
   const how = `<p class="hint qhow">${escFr('Les questions viennent des fiches que vous avez lues, et de vos notes. Une fiche lue donne des questions simples ; une fiche approfondie en donne de plus serrées : débats, raisons d’un lien, dates plus précises, questions ouvertes. Ce que vous savez revient de plus en plus tard, après 3, 7, 16, 35 puis 90 jours ; ce que vous ratez revient le lendemain.')}</p>`;
   if (!all.length) {
     return ['Le quiz vous interroge sur ce que vous avez lu ou approfondi. Rien n’est encore marqué comme lu.',
-      `<p class="pempty">${escFr('Ouvrez une fiche et lisez-la, puis cochez « Fiche de l’atlas lue » dans « Ma lecture », en bas de la fiche : le quiz peut alors vous interroger sur elle. ')}${escFr(WEB ? 'Si votre suivi est déjà dans votre compte GitHub, connectez-vous en haut de la page ; s’il est dans un fichier, reprenez-le avec « Données ».' : 'Si votre suivi se trouve dans la version web de l’atlas, exportez-le là-bas avec « Données », puis importez-le ici.')}</p><div class="acts"><button type="button" class="btn" data-act="frise">Ouvrir la frise</button><button type="button" class="btn ghost" data-act="data">Importer mon suivi</button></div>${how}`];
+      `<p class="pempty">${escFr('Ouvrez une fiche et lisez-la, puis cochez « Fiche de l’atlas lue » dans « Ma lecture », en bas de la fiche : le quiz peut alors vous interroger sur elle. ')}${escFr(WEB ? 'Si votre suivi est déjà dans votre compte GitHub, connectez-vous en haut de la page ; s’il est dans un fichier, reprenez-le avec « Données ».' : 'Si votre suivi se trouve dans la version web de l’atlas, exportez-le là-bas avec « Données », puis importez-le ici.')}</p><div class="acts"><button type="button" class="btn" id="qzsg" data-sg="all">Voir par quoi commencer</button><button type="button" class="btn ghost" data-act="data">Importer mon suivi</button></div>${how}`];
   }
   const o = ui.qz;
   const app = all.filter((it) => it.lv > 1).length;
@@ -3047,6 +3017,513 @@ function qzBind() {
     const b = m && !/^(INPUT|TEXTAREA|SELECT)$/.test((a && a.tagName) || '') && $(`[data-qz="rep"][data-i="${m[1] - 1}"]`, el.qzBody);
     if (b) { e.preventDefault(); b.click(); }
   });
+}
+
+/* ================= Suggestions ================= */
+// Que lire, qu'approfondir ? Les propositions viennent des liens entre les fiches et du suivi de lecture (lectures,
+// « À approfondir », résultats du quiz) ; chacune dit pourquoi. Rien n'est tiré au sort : tant que rien n'a changé,
+// l'ordre reste le même. Un sujet écarté est gardé avec le suivi, à part des lectures, dans un petit document nommé
+// « ecarte--courants--ecole-classique » : { d: date }.
+const SG_ID = /^ecarte--(courants|personnes|oeuvres|evenements)--(.+)$/;
+const sgClean = (x) => (x && okDate(x.d) ? { d: x.d } : null);
+function sgList() {
+  const out = [];
+  for (const [k, doc] of lectAll()) { const m = SG_ID.exec(k); if (m && sgClean(doc)) out.push({ k, coll: m[1], id: m[2], doc: sgClean(doc) }); }
+  return out;
+}
+const sgNo = (coll, id) => !!sgClean(lectGet(`ecarte--${coll}`, id));
+// Ce qu'une lecture pèse : davantage si elle est approfondie, et si elle est récente.
+function sgLast(coll, id) {
+  const x = lectGet(coll, id) || {};
+  return normDates([...arr(x.fiche), ...arr(x.wiki), ...arr(x.fois), ...arr(x.autres).flatMap((o) => arr(o && o.d))]).pop() || '';
+}
+function sgW(coll, id) {
+  const l = lvOf(coll, id);
+  if (!l) return 0;
+  const d = sgLast(coll, id);
+  return (l > 1 ? 1.4 : 1) * Math.max(0.4, 120 / (120 + (d ? Math.max(0, qzDays(d, today())) : 120)));
+}
+// La notoriété d'une œuvre : les fiches de ses auteurs et de ses courants la citent-elles ?
+const SG_VIDE = new Set('le la les l un une des de du d et en a au aux sur pour par dans ou son sa ses'.split(' '));
+const sgMots = (t) => norm(t).split(/[^a-z0-9]+/).filter((w) => w && !SG_VIDE.has(w));
+function sgCite(w, txt, not = '') {
+  const nom = String(w.titre).split(/[.:(,]/)[0].trim();
+  const t = sgMots(nom);
+  // Un titre d'un seul mot doit être cité tel quel, majuscule comprise, et ne pas être le nom du courant.
+  if (t.length < 2) { const m = nom.split(/[\s’']/).pop(); return m && !norm(not).includes(norm(m)) && txt.split(/[^\p{L}\p{N}]+/u).includes(m) ? 1 : 0; }
+  const x = ` ${sgMots(txt).join(' ')} `;
+  return t.some((m, i) => i && x.includes(` ${t[i - 1]} ${m} `)) ? 1 : 0;
+}
+function sgFame(w) {
+  const all = (D.sgFame ||= new Map());
+  if (!all.has(w.id)) {
+    const of = (coll, ids) => arr(ids).map((x) => data[coll].get(x)).filter(Boolean);
+    all.set(w.id, of('personnes', w.auteurs).reduce((s, p) => s + 3 * sgCite(w, String(p.resume)) + 2 * sgCite(w, arr(p.moments).map((m) => m.texte).join(' . ')), 0)
+      + of('courants', w.courants).reduce((s, c) => s + 2 * sgCite(w, `${c.resume} ${arr(c.idees).join(' . ')}`, c.nom), 0));
+  }
+  return all.get(w.id);
+}
+// La place d'un sujet dans l'atlas : ce qui en découle de proche en proche (surtout dans son propre domaine), ce qui y est né,
+// ses œuvres et ses figures. Calculée une fois pour toutes, tant que la base ne change pas.
+const sgNb = (m, id) => (m.get(id) || []).length;
+function sgReach(dom) {
+  const all = (D.sgReach ||= new Map());
+  if (!all.has(dom)) {
+    let r = new Map();
+    for (let i = 0; i < 8; i++) {
+      const was = r;
+      r = new Map(D.courAll.map((c) => [c.id, (D.children.get(c.id) || []).reduce((s, x) => s + (domsOf(x).includes(dom) ? 1 : 0.4) * (1 + 0.35 * (was.get(x.id) || 0)), 0)]));
+    }
+    all.set(dom, r);
+  }
+  return all.get(dom);
+}
+function sgHub(coll, r, dom) {
+  if (coll === 'courants') {
+    const reach = Math.max(0, ...(dom ? [dom] : domsOf(r)).map((d) => sgReach(d).get(r.id) || 0));
+    return Math.log2(1 + reach + 0.35 * (sgNb(D.born, r.id) + 0.5 * sgNb(D.grown, r.id)) + 0.5 * Math.sqrt(sgNb(D.works, r.id)) + 0.5 * Math.sqrt(sgNb(D.figures, r.id)));
+  }
+  if (coll === 'personnes') return Math.log2(1 + sgNb(D.pkids, r.id) + 0.5 * sgNb(D.worksBy, r.id));
+  if (coll === 'oeuvres') return Math.log2(1 + sgFame(r)) + 0.5 * Math.max(0, ...arr(r.auteurs).map((x) => data.personnes.get(x)).filter(Boolean).map((p) => sgHub('personnes', p)));
+  return r.majeur ? 1.5 : 0;
+}
+// Les personnes qui ont vécu un événement : un moment de leur vie y renvoie.
+function sgVie(id) {
+  if (!D.sgVie) { D.sgVie = new Map(); for (const p of data.personnes.values()) for (const x of new Set(arr(p.moments).map((m) => m.evenement))) { if (!D.sgVie.has(x)) D.sgVie.set(x, []); D.sgVie.get(x).push(p); } }
+  return D.sgVie.get(id) || [];
+}
+// Un événement ne dit pas à quels courants il tient : les mots rares que leurs deux textes partagent le montrent. De 0,45 à 1,6 ;
+// il en faut davantage si la région diffère, et bien plus si c'est l'époque ou le domaine. Loin derrière le meilleur, un courant n'est pas retenu.
+const sgRares = (...t) => new Set(sgMots(t.filter(Boolean).join(' . ')).filter((w) => w.length > 2 && !/^\d+$/.test(w)).map((w) => w.replace(/[sx]$/, '').slice(0, 7)));
+function sgSujets() {
+  if (D.sgSujets) return D.sgSujets;
+  const sets = D.courAll.map((c) => [c, sgRares(nameOf(c), c.resume, ...arr(c.idees), ...arr(c.lieux).flatMap((l) => (l ? [l.ville, l.pays] : [])))]);
+  const inv = new Map();
+  for (const [c, s] of sets) for (const w of s) { if (!inv.has(w)) inv.set(w, []); inv.get(w).push(c); }
+  for (const [w, l] of inv) if (l.length > sets.length / 5) inv.delete(w); // trop courant pour apprendre quelque chose
+  const val = new Map([...inv].map(([w, l]) => [w, Math.log(sets.length / l.length) ** 2]));
+  const size = (s) => [...s].reduce((n, w) => n + (val.get(w) || 0), 0) || 1;
+  const info = new Map(sets.map(([c, s]) => [c, { l: size(s) ** 0.25, z: zonesC(c), d: domsOf(c) }]));
+  const out = new Map(); // par fiche et non par identifiant : un événement et un courant peuvent avoir le même
+  const put = (a, b, v) => { if (!out.has(a)) out.set(a, new Map()); out.get(a).set(b, v); };
+  for (const e of data.evenements.values()) {
+    const words = sgRares(nameOf(e), e.description, e.lieu);
+    const sum = new Map();
+    for (const w of words) for (const c of inv.get(w) || []) sum.set(c, (sum.get(c) || 0) + val.get(w));
+    const z = [...(D.evZones.get(e.id) || [])];
+    const l = size(words) ** 0.5;
+    const ok = [];
+    for (const [c, n] of sum) {
+      const v = n / (l * info.get(c).l);
+      if (v < 0.45) continue;
+      const { z: zc, d } = info.get(c);
+      const alors = c.debut <= num(e.fin, e.debut) && endC(c) >= e.debut;
+      const own = d.includes(e.domaine);
+      const here = !z.length || !zc.size || z.some((x) => zc.has(x));
+      if (alors && own && here) ok.push([c, v]);
+      else if (v >= (alors && own ? 0.8 : alors || own ? 1.1 : Infinity)) ok.push([c, 0.7 * v]);
+    }
+    const best = Math.max(0, ...ok.map((x) => x[1]));
+    for (const [c, v] of ok) if (v >= 0.7 * best) { put(e, c, Math.min(1.6, v)); put(c, e, Math.min(1.6, v)); }
+  }
+  return (D.sgSujets = out);
+}
+const sgSujet = (r) => sgSujets().get(r) || new Map();
+// Les liens d'une fiche : sorte, force, et fiches au bout. La force sert à comparer les propositions.
+function sgLinks(coll, r) {
+  const get = (c, ids) => [...new Set(arr(ids))].filter((x) => c !== coll || x !== r.id).map((x) => data[c].get(x)).filter(Boolean);
+  if (coll === 'courants') {
+    return [['src', 3, 'courants', D.children.get(r.id)], ['her', 2.4, 'courants', get('courants', r.influences)], ['opp', 2, 'courants', get('courants', qzFoes(r))],
+      ['ber', 1, 'courants', D.born.get(r.id)], ['foy', 0.5, 'courants', D.grown.get(r.id)], ['ne', 0.9, 'courants', get('courants', r.berceaux)], ['dev', 0.5, 'courants', get('courants', r.foyers)],
+      ['fig', 2.2, 'personnes', D.figures.get(r.id)], ['oeu', 1.8, 'oeuvres', D.works.get(r.id)], ['suj', 1.5, 'evenements', [...sgSujet(r).keys()]]];
+  }
+  if (coll === 'personnes') return [['oeu', 2.2, 'oeuvres', D.worksBy.get(r.id)], ['cou', 1.6, 'courants', coursOfP(r)], ['inf', 1.6, 'personnes', D.pkids.get(r.id)], ['vec', 1.4, 'evenements', get('evenements', arr(r.moments).map((m) => m.evenement))], ['lig', 1.2, 'personnes', get('personnes', r.influences)]];
+  if (coll === 'oeuvres') return [['aut', 2, 'personnes', get('personnes', r.auteurs)], ['mem', 1.4, 'oeuvres', get('oeuvres', arr(r.auteurs).flatMap((x) => (D.worksBy.get(x) || []).map((w) => w.id)))], ['cou', 1.2, 'courants', get('courants', r.courants)]];
+  return [['suj', 3, 'courants', [...sgSujet(r).keys()]], ['viv', 2, 'personnes', sgVie(r.id)]];
+}
+// Entre deux domaines, un lien d'idées compte moins : les suites restent d'abord dans le sujet. S'en éloigner a sa propre place (sgMix).
+const sgDist = (k, r, x) => (k === 'suj' ? sgSujet(r).get(x) : /^(src|her|opp)$/.test(k) && !domsOf(r).some((d) => domsOf(x).includes(d)) ? 0.6 : 1);
+// La proximité dans le temps, mesurée sur la frise : 1 pour deux courants qui se croisent, la moitié à cinquante ans d'écart.
+const sgPres = (a, b) => 1 / (1 + Math.max(0, vt(a.debut) - vt(endC(b)), vt(b.debut) - vt(endC(a))) / 50);
+// Les courants d'une famille.
+function sgKin(f) {
+  if (!D.sgKin) { D.sgKin = new Map(); for (const c of D.courAll) for (const x of famsOf(c)) { if (!D.sgKin.has(x)) D.sgKin.set(x, []); D.sgKin.get(x).push(c); } }
+  return D.sgKin.get(f) || [];
+}
+// Ce qui relie une fiche à vos lectures : pour chaque sorte de lien, sa force et les fiches lues, la plus présente d'abord.
+function sgTies(coll, r, ctx) {
+  const near = ctx && ctx.get(r.id);
+  const links = [...(near ? [['ctx', 1.8, 'courants', [...near.keys()]]] : []), ...sgLinks(coll, r)];
+  const out = [];
+  for (const [k, v, c, list] of links) {
+    const l = arr(list).map((x) => [x, sgW(c, x.id) * (k === 'ctx' ? near.get(x) : sgDist(k, r, x))]).filter((x) => x[1]).sort((a, b) => b[1] - a[1] || cmpFr(nameOf(a[0]), nameOf(b[0])));
+    if (l.length) out.push({ k, c, v: v * l.reduce((s, x, i) => s + x[1] * 0.6 ** i, 0), l: l.map((x) => x[0]) });
+  }
+  // Né d'un courant lu et source d'un autre : c'est le chaînon qui manque entre les deux.
+  const a = out.find((t) => t.k === 'her');
+  const b = out.find((t) => t.k === 'src');
+  if (a && b) { out.splice(out.indexOf(a), 1); Object.assign(b, { k: 'pont', v: a.v + b.v + 1, l: [a.l[0], b.l[0]] }); }
+  // À défaut d'autre lien : la même famille, à une époque proche.
+  if (!out.length && coll === 'courants') {
+    const l = [...new Set(famsOf(r).flatMap(sgKin))].filter((x) => x.id !== r.id).map((x) => [x, sgW('courants', x.id) * sgPres(r, x)]).filter((x) => x[1]).sort((x, y) => y[1] - x[1] || cmpFr(nameOf(x[0]), nameOf(y[0])));
+    if (l.length) out.push({ k: 'fam', c: 'courants', v: 0.6 * l[0][1], p: sgPres(r, l[0][0]), l: l.map((x) => x[0]) });
+  }
+  return out.sort((x, y) => y.v - x.v);
+}
+// Choisit l'ordre : le plus fort d'abord, en évitant de proposer à la suite plusieurs voisins d'une même lecture ou d'une même famille.
+function sgOrder(list, max = 45) {
+  const rest = list.sort((a, b) => b.sc - a.sc || cmpFr(nameOf(a.r), nameOf(b.r)));
+  const out = [];
+  while (rest.length && out.length < max) {
+    const last = out.slice(-3);
+    let bi = 0;
+    let bs = -Infinity;
+    for (let i = 0; i < rest.length && rest[i].sc > bs; i++) {
+      const x = rest[i];
+      const s = x.sc - last.reduce((n, y) => n + (x.piv && x.piv === y.piv ? 1.6 : 0) + (x.fam && x.fam === y.fam ? 1.2 : 0), 0);
+      if (s > bs) { bs = s; bi = i; }
+    }
+    out.push(...rest.splice(bi, 1));
+  }
+  return out;
+}
+const sgItem = (coll, r, sc, o) => ({ key: `${coll}:${r.id}`, coll, r, sc, fam: coll === 'courants' ? r.famille : '', piv: o.ties && o.ties[0] ? o.ties[0].l[o.ties[0].l.length - 1].id : '', ...o });
+// Par trois : d'abord ce que vous avez noté, puis ce qui vient des liens, puis, s'il y en a, un changement d'horizon.
+function sgMix(noted, linked, far = []) {
+  const out = [];
+  const rest = [noted, linked, far];
+  while (rest.some((l) => l.length)) {
+    const i = out.length % 3;
+    out.push((i === 0 && noted.length ? noted : i === 2 && far.length ? far : linked.length ? linked : noted.length ? noted : far).shift());
+  }
+  return out;
+}
+// Pour commencer, quand rien n'est lu : dans chaque domaine, les sujets dont le plus d'autres découlent. Les domaines alternent.
+const sgBase = (c, d) => sgHub('courants', c, d) - 0.1 * arr(c.influences).filter((x) => data.courants.has(x) && domsOf(data.courants.get(x)).includes(d)).length;
+function sgDebut(dom) {
+  const used = new Set();
+  const per = (dom ? [dom] : D.domains).map((d) => sgOrder(D.courAll.filter((c) => domsOf(c).includes(d) && !sgNo('courants', c.id)).map((c) => sgItem('courants', c, sgBase(c, d), { dom: d }))));
+  const out = [];
+  for (let i = 0; i < 9; i++) for (const l of per) { const x = l.find((y) => !used.has(y.key)); if (x) { used.add(x.key); out.push(x); } }
+  return out;
+}
+// À lire : les courants non lus, et ce que vous avez noté sans l'avoir lu. Un changement d'horizon vient d'un domaine où rien
+// n'est lu (ni courant, ni personne, ni œuvre, ni événement) ou, à défaut, d'une famille neuve dans un domaine où des courants sont lus.
+const sgNeuf = () => !LV.size && !lectList().some((x) => x.doc.afaire);
+function sgLire(dom) {
+  if (sgNeuf()) return sgDebut(dom);
+  const fams = new Set(D.courAll.filter((c) => lvOf('courants', c.id)).flatMap(famsOf));
+  const domC = new Set([...fams].map((f) => famDom(data.familles.get(f))));
+  const doms = new Set([...LV.keys()].flatMap((k) => { const i = k.indexOf(':'); return qzDoms(k.slice(0, i), data[k.slice(0, i)].get(k.slice(i + 1))); }));
+  const noted = [];
+  const linked = [];
+  const alone = [];
+  const hz = new Map();
+  for (const coll of LCOLLS) {
+    for (const r of coll === 'courants' ? D.courAll : data[coll].values()) {
+      const doc = lectGet(coll, r.id) || {};
+      if ((coll !== 'courants' && !doc.afaire) || lvOf(coll, r.id) || doc.enCours || sgNo(coll, r.id) || (dom && !qzDoms(coll, r).includes(dom))) continue;
+      const ties = sgTies(coll, r);
+      // Un courant d'un domaine où rien n'est lu attend plutôt son tour comme changement d'horizon.
+      const loin = coll === 'courants' && !domsOf(r).some((d) => doms.has(d)) ? 1 : 0;
+      const x = sgItem(coll, r, ties.reduce((s, t, i) => s + t.v * (i ? 0.5 : 1), 0) + 0.35 * Math.min(6, sgHub(coll, r)) * (ties[0] && ties[0].p ? ties[0].p : 1) - loin, { ties, af: doc.afaire || '' });
+      if (x.af) { noted.push(x); continue; }
+      (ties.length ? linked : alone).push(x);
+      const f = data.familles.get(r.famille);
+      if (!f || famsOf(r).some((y) => fams.has(y))) continue;
+      const d = famDom(f);
+      const neuf = !doms.has(d);
+      if (!neuf && !domC.has(d)) continue; // déjà abordé par une personne, une œuvre ou un événement : ses courants en sont la suite
+      const s = (neuf ? 3 : 0) + (ties.length ? 4 : 0) + sgBase(r, d) + 0.3 * x.sc; // un courant relié à une lecture, de préférence
+      const k = neuf ? d : f.id;
+      if (!hz.has(k) || hz.get(k).s < s) hz.set(k, { s, x, hor: neuf ? `rien lu encore dans le domaine ${domLabel(d)}` : `${d === 'civilisations' ? 'aucune civilisation lue' : 'aucun courant lu'} encore dans la famille « ${nameOf(f)} »` });
+    }
+  }
+  // Si rien de ce qui tient à vos lectures n'est dans un domaine abordé, le lien le plus fort en est la suite, pas un changement d'horizon.
+  const suite = linked.some((x) => qzDoms(x.coll, x.r).some((d) => doms.has(d))) ? null : linked.reduce((a, x) => (a && a.sc >= x.sc ? a : x), null);
+  const far = [...hz.values()].filter((h) => h.x !== suite).sort((a, b) => b.s - a.s || cmpFr(nameOf(a.x.r), nameOf(b.x.r))).map((h) => Object.assign(h.x, { hor: h.hor }));
+  const near = (l) => sgOrder(l.filter((x) => !x.hor));
+  return sgMix(sgOrder(noted), [...near(linked), ...near(alone)], far);
+}
+// À approfondir : ce qui n'est que lu, et ce que vous avez noté. Passe d'abord ce que le quiz montre mal su, puis ce qui se
+// trouve au croisement de vos lectures.
+function sgApp(dom) {
+  const noted = [];
+  const list = [];
+  for (const [k, lv] of LV) {
+    const i = k.indexOf(':');
+    const coll = k.slice(0, i);
+    const r = data[coll].get(k.slice(i + 1));
+    const x = lectGet(coll, k.slice(i + 1)) || {};
+    if (!r || (lv > 1 && !x.afaire) || x.enCours || sgNo(coll, r.id) || (dom && !qzDoms(coll, r).includes(dom))) continue;
+    const q = qzRes(coll, r.id);
+    const ties = sgTies(coll, r);
+    // La même famille, à défaut d'autre lien, compte peu : ce n'est pas un croisement de lectures.
+    const near = [...new Set(ties.filter((t) => t.k !== 'fam').flatMap((t) => t.l))];
+    const d = sgLast(coll, r.id);
+    const sc = (q ? 3 * (1 - q.ok / q.n) * Math.min(1, q.n / 3) : 0) + (near.length ? 0.9 * Math.log2(1 + near.length) : ties.length ? 0.5 : 0) + 0.35 * Math.min(6, sgHub(coll, r))
+      + (coll === 'courants' ? 0.6 : coll === 'personnes' ? 0.3 : 0) + (d ? 0.8 * Math.min(1, Math.max(0, qzDays(d, today())) / 14) : 0);
+    (x.afaire ? noted : list).push(sgItem(coll, r, sc, { ties, near, q, d, af: x.afaire || '', lv }));
+  }
+  return sgMix(sgOrder(noted), sgOrder(list));
+}
+// Autour de vos lectures : une œuvre, une personne, un événement, tour à tour. Un événement vient de la vie d'une
+// personne lue, ou d'un courant lu dont il est proche par le lieu, le domaine et la date.
+function sgAut(dom) {
+  if (!LV.size) return [];
+  const ctx = new Map();
+  for (const c of D.courAll) {
+    if (!lvOf('courants', c.id)) continue;
+    const near = evCtx(c);
+    for (const e of data.evenements.values()) { const w = near(e); if (w >= 0.5) { if (!ctx.has(e.id)) ctx.set(e.id, new Map()); ctx.get(e.id).set(c, w); } }
+  }
+  const per = ['oeuvres', 'personnes', 'evenements'].map((coll) => {
+    const list = [];
+    for (const r of data[coll].values()) {
+      const x = lectGet(coll, r.id) || {};
+      if (lvOf(coll, r.id) || x.afaire || x.enCours || sgNo(coll, r.id) || (dom && !qzDoms(coll, r).includes(dom))) continue;
+      const ties = sgTies(coll, r, coll === 'evenements' ? ctx : null);
+      if (ties.length) list.push(sgItem(coll, r, ties.reduce((s, t, i) => s + t.v * (i ? 0.5 : 1), 0) + 0.35 * Math.min(6, sgHub(coll, r)), { ties }));
+    }
+    return sgOrder(list, 15);
+  });
+  const out = [];
+  for (let i = 0; i < 15; i++) for (const l of per) if (l[i]) out.push(l[i]);
+  return out;
+}
+/* ---------- Les mots d'une suggestion ---------- */
+// Les tournures évitent l'accord avec le sujet proposé, dont la fiche ne dit ni le genre ni le nombre.
+const sgKind = (coll, r) => (coll === 'courants' && qzCiv(r) ? 'Civilisation' : KIND[coll]);
+const sgEt = (a) => (a.length > 1 ? `${a.slice(0, -1).join(a.some((x) => x.includes(',')) ? ' ; ' : ', ')} et ${a[a.length - 1]}` : a[0] || '');
+const sgNoms = (l) => sgEt(l.length > 3 ? [...l.slice(0, 2).map(nameOf), `${l.length - 2} autres`] : l.map(nameOf));
+const sgDe = (m) => (/^u/.test(m) ? `d’${m}` : `de ${m}`);
+// « un courant lu », « 3 civilisations lues », « 2 sujets lus » quand les deux se mêlent.
+function sgMot(c, l) {
+  const n = l.length;
+  if (c === 'personnes') return n > 1 ? `${n} personnes lues` : 'une personne lue';
+  if (c === 'evenements') return n > 1 ? `${n} événements lus` : 'un événement lu';
+  if (c === 'oeuvres') return n > 1 ? `${n} œuvres que vous connaissez` : 'une œuvre que vous connaissez';
+  const civ = l.filter(qzCiv).length;
+  const [a, b] = !civ ? ['un courant lu', 'courants lus'] : civ === n ? ['une civilisation lue', 'civilisations lues'] : ['', 'sujets lus'];
+  return n > 1 ? `${n} ${b}` : a;
+}
+function sgTie(coll, r, t) {
+  const m = sgMot(t.c, t.l);
+  const n = t.l.length;
+  if (t.k === 'pont') return `Lien entre ${m.replace('2', 'deux')} : ${nameOf(t.l[0])}, sa source, et ${nameOf(t.l[1])}, son héritier`;
+  if (t.k === 'oeu' && coll === 'personnes') return `Vous connaissez ${n > 1 ? `${n} de ses œuvres` : 'l’une de ses œuvres'} : ${sgNoms(t.l)}`;
+  if (t.k === 'ne') return `${n > 1 ? `Ses berceaux comptent ${m}` : `Son berceau est ${m}`} : ${sgNoms(t.l)}`;
+  if (t.k === 'dev') return `${n > 1 ? `Ses foyers comptent ${m}` : `Son foyer est ${m}`} : ${sgNoms(t.l)}`;
+  const w = { src: 'Source', her: 'Héritier', opp: 'Adversaire', ber: 'Berceau', foy: 'Foyer', fig: sgKind(coll, r), oeu: sgKind(coll, r), cou: coll === 'oeuvres' ? 'Œuvre' : 'Figure', aut: 'Œuvre', lig: 'Dans la lignée', ctx: 'Contexte', viv: 'Moment de la vie' }[t.k];
+  if (t.k === 'fam') return `Même famille ${n > 1 ? 'que ' : 'qu’'}${m} : ${sgNoms(t.l)}`;
+  if (t.k === 'suj') return `Même sujet ${n > 1 ? 'que ' : 'qu’'}${m} : ${sgNoms(t.l)}`;
+  if (t.k === 'mem') return `Même auteur ${n > 1 ? 'que ' : 'qu’'}${m} : ${sgNoms(t.l)}`;
+  return t.k === 'inf' || t.k === 'vec' ? `A ${t.k === 'inf' ? 'influencé' : 'vécu'} ${m} : ${sgNoms(t.l)}` : `${w} ${sgDe(m)} : ${sgNoms(t.l)}`;
+}
+// La raison écrite dans les fiches pour ce lien, s'il y en a une.
+function sgRaison(r, t) {
+  if (t.c !== 'courants' || t.k === 'ctx' || t.k === 'suj') return '';
+  const x = t.l.find((y) => whyIn(r, y.id) || whyIn(y, r.id));
+  const w = x ? whyIn(r, x.id) || whyIn(x, r.id) : '';
+  return w && t.l.length > 1 ? `${nameOf(x)} : ${w}` : w;
+}
+// Sans lien avec vos lectures, c'est la place d'un sujet dans l'atlas qui compte : ce qui en découle, ou ce qui y est né.
+function sgPlace(r) {
+  const kids = D.children.get(r.id) || [];
+  const born = D.born.get(r.id) || [];
+  const near = (x) => domsOf(x).some((d) => domsOf(r).includes(d));
+  const l = [...(born.length > kids.length ? born : kids)].sort((a, b) => near(b) - near(a) || sgHub('courants', b) - sgHub('courants', a) || cmpFr(nameOf(a), nameOf(b)));
+  if (!l.length) return 'Aucune de vos lectures ne s’y rattache encore';
+  const civ = l.filter(qzCiv).length;
+  const verb = born.length > kids.length ? ['y est né', 'y sont nés'] : ['en découle', 'en découlent'];
+  return `${l.length > 1 ? `${l.length} ${!civ ? 'courants' : civ === l.length ? 'civilisations' : 'sujets'}` : civ ? 'Une civilisation' : 'Un courant'} de l’atlas ${verb[l.length > 1 ? 1 : 0]} : ${sgNoms(l)}`;
+}
+// Pourquoi ce sujet : [raison principale, précisions].
+function sgWhy(g, x) {
+  const { coll, r, ties } = x;
+  const out = [];
+  if (x.af) out.push(`Noté « ${coll === 'oeuvres' ? verbOf(r).todo : 'À approfondir'} » le ${fmtD(x.af)}`);
+  if (g === 'app') {
+    if (x.q && x.q.ok < x.q.n) out.push(`Au quiz : ${x.q.ok ? plural(x.q.ok, 'bonne réponse', 'bonnes réponses') : 'aucune bonne réponse'} sur ${x.q.n}`);
+    if (x.near.length) out.push(`En lien avec ${x.near.length > 1 ? `${x.near.length} de vos lectures` : 'une autre de vos lectures'} : ${sgNoms(x.near)}`);
+    else if (ties[0]) out.push(sgTie(coll, r, ties[0]));
+    if (!out.length && x.d) out.push(`${coll === 'oeuvres' ? 'Résumé lu' : 'Fiche lue'} le ${fmtD(x.d)}`);
+  } else if (x.hor) out.push(`Pour changer d’horizon : ${x.hor}`);
+  for (const t of g === 'app' ? [] : arr(ties).slice(0, 2)) out.push(sgTie(coll, r, t));
+  if (coll === 'courants' && (!out.length || (x.hor && out.length < 2))) out.push(sgPlace(r));
+  return [out[0] || '', [...out.slice(1, 2).map((t) => `${t}.`), g !== 'app' && arr(ties)[0] ? sgRaison(r, ties[0]) : ''].filter(Boolean).join(' ')];
+}
+// L'œuvre à conseiller pour approfondir : la plus citée dans l'atlas, ou celle d'un auteur déjà lu.
+function sgBook(coll, r) {
+  const list = ((coll === 'courants' ? D.works : coll === 'personnes' ? D.worksBy : new Map()).get(r.id) || []).filter((w) => toRead(w) && lvOf('oeuvres', w.id) < 2 && !sgNo('oeuvres', w.id));
+  const on = list.find((w) => (lectGet('oeuvres', w.id) || {}).enCours);
+  if (on) return { w: on, on: true };
+  const val = (w) => sgFame(w) + 0.7 * sgHub('oeuvres', w) + (arr(w.auteurs).some((a) => lvOf('personnes', a)) ? 1.5 : 0);
+  const best = list.map((w) => [w, val(w)]).sort((a, b) => b[1] - a[1] || num(a[0].annee, 0) - num(b[0].annee, 0))[0];
+  return best ? { w: best[0] } : null;
+}
+// Comment approfondir : ce qui fera passer la fiche de « Lu » à « Approfondi ». En HTML : l'article et l'œuvre s'ouvrent d'ici.
+function sgHow(coll, r) {
+  if (coll === 'oeuvres') { const v = verbOf(r); return `<p>${escFr(v === VERBS.voir ? `${v.todo}${whereOf(r) ? ` : ${whereOf(r)}` : ''}.` : `${v.todo} en entier.`)}</p>`; }
+  const b = sgBook(coll, r);
+  const art = arr((lectGet(coll, r.id) || {}).wiki).length ? '' : `<a href="${esc(wikiUrl(r.wiki || nameOf(r)))}">l’article Wikipédia en entier</a>`;
+  const book = b ? `<ul class="items"><li>${prItem('oeuvres', b.w.id, b.w, nameOf(b.w), byline(b.w) || wtypeLabel(b.w.type))}</li></ul>` : '';
+  if (b && b.on) return `<p>${escFr('Vous lisez déjà cette œuvre :')}</p>${book}`;
+  if (!art) return `<p>${escFr(b ? 'Pour aller plus loin, cette œuvre :' : 'Déjà approfondi ; vous l’avez noté pour y revenir.')}</p>${book}`;
+  return `<p>${escFr('Pour aller plus loin :')} ${art}${escFr(b ? ', ou cette œuvre :' : '.')}</p>${book}`;
+}
+/* ---------- Suggestions à l'écran ---------- */
+// En tête du Parcours : une proposition à lire et une à approfondir, deux autres sous chacune, puis ce qui les entoure.
+// « Une autre » passe à la suivante (rien n'est enregistré) ; « Écarter » retire le sujet des suggestions, et se défait en bas du bloc.
+const sg = { skip: { lire: new Set(), app: new Set(), aut: new Set() }, now: {}, all: null, etat: null, say: '', foc: '' };
+const SG_T = { lire: 'À lire', app: 'À approfondir', aut: 'Autour de vos lectures' };
+// Ce qui reste à montrer d'une liste ; une fois tout passé, on repart du début.
+function sgLeft(g, list) {
+  const s = sg.skip[g];
+  let l = list.filter((x) => !s.has(x.key));
+  if (!l.length && s.size) { s.clear(); l = list; }
+  sg.now[g] = l;
+  return l;
+}
+function sgRow1(g, x) {
+  const k = sgKind(x.coll, x.r);
+  const w = `${x.dom && !ui.sg.dom ? `${domLabel(x.dom)} · ` : ''}${sgWhy(g, x)[0]}`;
+  return `<li>${prItem(x.coll, x.r.id, x.r, nameOf(x.r), (g === 'lire' && x.coll === 'courants') || w.startsWith(k) ? w : `${k} · ${w}`)}</li>`;
+}
+function sgCard(g, x, more) {
+  const { coll, r } = x;
+  const at = `data-g="${g}" data-c="${coll}" data-id="${esc(r.id)}"`;
+  const d = x.dom || qzDoms(coll, r)[0];
+  const meta = [sgKind(coll, r), (coll === 'oeuvres' && byline(r)) || (coll === 'courants' && qzCiv(r) ? nameOf(data.familles.get(r.famille)) : d ? domLabel(d) : ''), qzSpan(coll, r)].filter(Boolean).join(' · ');
+  const [a, b] = sgWhy(g, x);
+  const txt = qzCut(coll === 'oeuvres' ? r.note : coll === 'evenements' ? r.description : r.resume, 290);
+  return `<div class="sgk" style="--c:${coll === 'courants' ? colC(r) : 'var(--ink)'}"><p class="sgm">${esc(meta)}</p><h5>${esc(nameOf(r))}${rdI(coll, r.id)}<span class="vh">${esc(rdVh(coll, r.id))}</span></h5>
+${a ? `<p class="sgw"><b>${escFr(a)}.</b>${b ? ` ${escFr(b)}` : ''}</p>` : ''}${g === 'app' ? sgHow(coll, r) : txt ? `<p>${escFr(txt)}</p>` : ''}
+<div class="acts"><button type="button" class="btn sm" id="sgo-${g}" data-open="${coll}:${esc(r.id)}" aria-label="Ouvrir la fiche : ${esc(nameOf(r))}">Ouvrir la fiche</button>${more ? `<button type="button" class="btn ghost sm" id="sgn-${g}" data-sg="next" ${at}>Une autre</button>` : ''}<button type="button" class="qf" id="sgx-${g}" data-sg="no" ${at} aria-label="Écarter des suggestions : ${esc(nameOf(r))}">Écarter</button></div></div>`;
+}
+function sgHtml() {
+  const o = ui.sg;
+  if (!D.domains.includes(o.dom)) o.dom = '';
+  const start = sgNeuf();
+  // Tant que ni la base, ni le suivi, ni le jour n'ont changé, les listes restent : « Une autre » ne refait pas le calcul.
+  const etat = [D, LV, lect.docs, o.dom, today(), ...lect.pend.values()];
+  if (!sg.etat || etat.length !== sg.etat.length || etat.some((x, i) => x !== sg.etat[i])) { sg.all = { lire: sgLire(o.dom), app: sgApp(o.dom), aut: sgAut(o.dom) }; sg.etat = etat; }
+  const app = sgLeft('app', sg.all.app);
+  const book = app.length ? sgBook(app[0].coll, app[0].r) : null; // déjà conseillée pour approfondir : pas répétée autour
+  const lists = { lire: sgLeft('lire', sg.all.lire), app, aut: sgLeft('aut', sg.all.aut.filter((x) => !book || x.r !== book.w)) };
+  const ici = o.dom ? ' dans ce domaine' : '';
+  const none = { lire: `Plus rien à proposer${ici}.`, app: !LV.size ? 'Les fiches que vous aurez lues viendront ici, pour aller plus loin.' : `Aucune fiche à approfondir${ici} pour l’instant.` };
+  const part = (g) => {
+    const l = lists[g];
+    return `<div class="sgc"><h4 id="sgt-${g}">${start && g === 'lire' ? 'Pour commencer' : SG_T[g]}</h4>${l.length ? `${sgCard(g, l[0], l.length > 1)}${l.length > 1 ? `<ul class="items">${l.slice(1, start && !o.dom ? 5 : 3).map((x) => sgRow1(g, x)).join('')}</ul>` : ''}` : `<p class="empty">${none[g]}</p>`}</div>`;
+  };
+  const aut = lists.aut.length ? `<div class="sga"><h4 id="sgt-aut">${SG_T.aut}</h4><ul class="items">${lists.aut.slice(0, 3).map((x) => sgRow1('aut', x)).join('')}</ul>${lists.aut.length > 3 || sg.skip.aut.size ? '<button type="button" class="add" id="sgn-aut" data-sg="next" data-g="aut">En voir d’autres</button>' : ''}</div>` : '';
+  const no = sgList().map((x) => ({ ...x, r: data[x.coll].get(x.id) })).filter((x) => x.r).sort((a, b) => (a.doc.d < b.doc.d ? 1 : a.doc.d > b.doc.d ? -1 : cmpFr(nameOf(a.r), nameOf(b.r))));
+  const out = no.length ? `<details class="sgd"><summary>${plural(no.length, 'sujet écarté', 'sujets écartés')}</summary><ul class="items">${no.map((x) => `<li class="pi">${prItem(x.coll, x.id, x.r, nameOf(x.r), `${sgKind(x.coll, x.r)} · depuis le ${fmtD(x.doc.d)}`)}<button type="button" class="btn ghost sm" id="sgy-${x.coll}-${esc(x.id)}" data-sg="yes" data-c="${x.coll}" data-id="${esc(x.id)}" aria-label="Proposer à nouveau : ${esc(nameOf(x.r))}">Proposer à nouveau</button></li>`).join('')}</ul></details>` : '';
+  const hint = start ? `${o.dom ? 'Des sujets dont beaucoup d’autres découlent.' : 'Dans chaque domaine, un sujet dont beaucoup d’autres découlent.'} Les suggestions suivront ensuite vos lectures.` : 'D’après vos lectures, ce que vous avez noté « À approfondir » et vos résultats au quiz.';
+  return `<section class="sg" aria-labelledby="sgT"><div class="sgh"><h3 id="sgT" tabindex="-1">Suggestions</h3><select id="sgDom" aria-label="Domaine des suggestions"><option value="">Tous les domaines</option>${D.domains.map((d) => `<option value="${esc(d)}"${d === o.dom ? ' selected' : ''}>${esc(domLabel(d))}</option>`).join('')}</select></div>
+<p class="hint">${escFr(hint)}</p><div class="sgg">${part('lire')}${part('app')}</div>${aut}${out}</section>`;
+}
+// Après un geste, la nouvelle proposition est dite aux lecteurs d'écran.
+function sgSay() {
+  const g = sg.say;
+  const l = g && sg.now[g];
+  sg.say = '';
+  if (g) el.sgLive.textContent = l && l.length ? `${SG_T[g]} : ${(g === 'aut' ? l.slice(0, 3) : l.slice(0, 1)).map((x) => `${nameOf(x.r)}. ${sgWhy(g, x)[0]}.`).join(' ')}` : 'Plus rien à proposer.';
+}
+let sgL = { act: '', t: 0 };
+function sgAct(a, e) {
+  const { g, c: coll, id } = a.dataset;
+  // Un double-clic ne vaut que pour un sujet, pas pour le suivant qui vient de prendre sa place.
+  const act = `${a.dataset.sg}:${g || ''}`;
+  const twice = !!(e && e.detail) && act === sgL.act && e.timeStamp - sgL.t < 500;
+  sgL = { act, t: e ? e.timeStamp : 0 };
+  const k = `ecarte--${coll}--${id}`;
+  const nom = coll && data[coll] ? nameOf(data[coll].get(id)) : '';
+  switch (a.dataset.sg) {
+    case 'next':
+      for (const x of arr(sg.now[g]).slice(0, g === 'aut' ? 3 : 1)) sg.skip[g].add(x.key);
+      sg.say = g;
+      req('parcours');
+      break;
+    case 'no':
+      if (twice || !db || !lectOn()) return;
+      lectPut(k, { d: today() }).catch(() => {});
+      sg.say = g;
+      toast(`Écarté des suggestions : ${nom}.`, () => lectPut(k, null));
+      break;
+    case 'yes':
+      if (twice || !db || !lectOn()) return;
+      lectPut(k, null).catch(() => {});
+      toast(`De nouveau dans les suggestions : ${nom}.`);
+      break;
+    case 'all': sgGo(); break;
+    default: break;
+  }
+}
+async function sgGo() {
+  if (!el.panel.hidden) { await closePanel(false); if (!el.panel.hidden) return; }
+  sg.foc = 'T';
+  setView('parcours');
+  req('parcours');
+}
+/* ---------- En bas d'une fiche lue : par quoi continuer ---------- */
+// Une ou deux fiches non lues qui s'y rattachent, avec ce qu'elles sont pour elle : [s'il n'y en a qu'une, l'une de plusieurs].
+const SG_VERS = {
+  src: ['Son héritier', 'L’un de ses héritiers'], her: ['Sa source', 'L’une de ses sources'], opp: ['Son adversaire', 'L’un de ses adversaires'],
+  ber: ['Le courant qui y est né', 'L’un des courants qui y sont nés'], foy: ['Un courant qui s’y est développé', 'L’un des courants qui s’y sont développés'],
+  ne: ['Son berceau', 'L’un de ses berceaux'], dev: ['Son foyer', 'L’un de ses foyers'], fig: ['L’une de ses figures', 'L’une de ses figures'], oeu: ['L’une de ses œuvres', 'L’une de ses œuvres'],
+  cou: ['Son courant', 'L’un de ses courants'], aut: ['Son auteur', 'L’un de ses auteurs'], mem: ['Du même auteur', 'Du même auteur'], inf: ['Dans sa lignée', 'Dans sa lignée'], lig: ['Sa source', 'L’une de ses sources'], ctx: ['Un courant né dans ce contexte', 'Un courant né dans ce contexte'],
+  suj: ['Sur le même sujet', 'Sur le même sujet'], viv: ['A vécu cet événement', 'A vécu cet événement'], vec: ['Un moment de sa vie', 'Un moment de sa vie'],
+};
+function sgNext(coll, r) {
+  const links = coll === 'evenements' ? [['ctx', 3, 'courants', D.courAll.filter((c) => evCtx(c)(r) >= 0.5)], ...sgLinks(coll, r)] : sgLinks(coll, r);
+  const best = new Map();
+  for (const [k, v, c, list] of links) {
+    for (const x of arr(list)) {
+      if (lvOf(c, x.id) || sgNo(c, x.id) || (lectGet(c, x.id) || {}).enCours) continue;
+      const key = `${c}:${x.id}`;
+      const s = v * (k === 'ctx' ? evCtx(x)(r) : sgDist(k, r, x)) + 0.35 * Math.min(6, sgHub(c, x)) + 0.3 * sgTies(c, x).reduce((n, t) => n + t.v, 0);
+      if (!best.has(key) || best.get(key).s < s) best.set(key, { s, coll: c, r: x, t: SG_VERS[k][list.length > 1 ? 1 : 0] });
+    }
+  }
+  const l = [...best.values()].sort((a, b) => b.s - a.s || cmpFr(nameOf(a.r), nameOf(b.r)));
+  return l.length < 2 ? l : [l[0], l.find((x) => x.coll !== l[0].coll) || l[1]];
+}
+function sgRow(coll, r) {
+  if (!lvOf(coll, r.id)) return '';
+  const l = sgNext(coll, r);
+  const sub = (x) => `${x.t}${(coll === 'courants' && x.coll === 'courants' && (whyIn(r, x.r.id) || whyIn(x.r, r.id))) ? `. ${whyIn(r, x.r.id) || whyIn(x.r, r.id)}` : ` · ${qzSpan(x.coll, x.r)}`}`;
+  return `<li><span class="mlh">À lire ensuite</span>${l.length ? `<ul class="items">${l.map((x) => `<li>${prItem(x.coll, x.r.id, x.r, nameOf(x.r), sub(x))}</li>`).join('')}</ul>` : '<p class="mld">Rien d’autre à lire qui s’y rattache.</p>'}<button type="button" class="add" id="mla-sg" data-sg="all">Toutes les suggestions</button></li>`;
+}
+/* ---------- Dessin ---------- */
+function sgDom(d) {
+  ui.sg.dom = d;
+  for (const s of Object.values(sg.skip)) s.clear();
+  savePrefs();
+  req('parcours');
+}
+// Le bloc a son propre conteneur : passer à une autre proposition ne redessine pas le reste du Parcours.
+function sgDraw() {
+  const ready = lectOn() && COLLS.every((c) => fresh[c] || data[c].size);
+  const h = ready ? sgHtml() : '';
+  if (sg.html !== h) {
+    const a = document.activeElement;
+    const was = el.prSg.contains(a);
+    const open = !!$('.sgd[open]', el.prSg);
+    keepFocus(el.prSg, () => { el.prSg.innerHTML = h; });
+    sg.html = h;
+    const d = $('.sgd', el.prSg);
+    if (d && open) d.open = true;
+    // Le bouton a disparu avec son sujet : le focus va à la liste des sujets écartés si elle est ouverte, sinon au titre du bloc.
+    if (was && !el.prSg.contains(document.activeElement)) { const n = (open && $('summary', d || el.prSg)) || $('#sgT', el.prSg); if (n) n.focus({ preventScroll: true }); }
+  }
+  if (sg.say) sgSay();
+  if (sg.foc && h) {
+    sg.foc = '';
+    const n = $('#sgT', el.prSg);
+    if (n) { n.focus({ preventScroll: true }); n.scrollIntoView({ block: 'start', behavior: 'instant' }); }
+  }
 }
 
 /* ---------- Carte ---------- */
@@ -4083,11 +4560,34 @@ function mlBlock(coll, r) {
     rows += `<li><span class="mlh">Autres lectures</span>${os.length ? `<ul class="mlo">${os.map(oRow).join('')}</ul>` : '<p class="mld">Un livre, un article ou un cours en dehors de l’atlas.</p>'}<button type="button" class="add" id="mla-onew" data-la="onew">+ Ajouter une lecture</button></li>`;
     rows += flag('afaire', 'À approfondir');
   }
-  rows += qzRow(coll, r);
+  rows += qzRow(coll, r) + sgRow(coll, r);
   return `<section class="ml" id="ml" aria-labelledby="mlT"><h3 id="mlT" tabindex="-1">Ma lecture ${stBadge(coll, r.id)}</h3><ul class="mlr">${rows}</ul><label class="mlnl" for="mlN">Ce que j’en retiens</label><textarea id="mlN" rows="4" maxlength="20000" placeholder="Idées, citations, questions…"></textarea><p class="hint" id="mlNs" role="status"></p></section>`;
 }
 // Fin de fiche : le bloc de lecture, ou le lien vers Wikipédia quand le suivi n'est pas accessible.
 const ficheEnd = (coll, r, wikiT) => (lectOn() ? mlBlock(coll, r) : wikiLink(wikiT));
+
+// Les régions d'un courant, d'après ses foyers.
+const zonesC = (c) => new Set(arr(c.lieux).filter(Boolean).flatMap((l) => { const z = zoneOf(l.pays); return z.length ? z : zoneOf(l.ville); }));
+// Contexte à l'apparition d'un courant : les événements de ses domaines, les majeurs, et ceux qui ont eu lieu près de lui,
+// civilisations comprises. Ceux de la politique, venus du monde entier, doivent toujours être majeurs ou proches.
+// La valeur dit combien l'événement est proche, par le lieu, le domaine et la date (0 : hors contexte).
+function evCtx(c) {
+  const doms = new Set(famsOf(c).map((x) => famDom(data.familles.get(x))));
+  const near = Math.max(10, tolAt(c.debut));
+  const zones = zonesC(c);
+  return (e) => {
+    const gap = e.debut - c.debut;
+    if (!Number.isFinite(gap) || gap < -near || gap > near / 2) return 0;
+    const z = [...(D.evZones.get(e.id) || [])];
+    const here = z.some((x) => zones.has(x));
+    const close = here || !z.length || !zones.size;
+    const own = doms.has(e.domaine);
+    if (!((e.domaine !== 'politique' && own) || (e.domaine === 'civilisations' ? close : evShared(e, doms) && (e.majeur || close)))) return 0;
+    const lien = own && (here || (e.majeur && !/^(politique|civilisations)$/.test(e.domaine))); // de loin, seul un grand événement compte
+    return ((here ? 1 : 0.3) + (lien ? 0.6 : 0)) * (1 - 0.4 * Math.abs(gap) / near);
+  };
+}
+const evNear = (c) => (Number.isFinite(c.debut) ? [...data.evenements.values()].filter(evCtx(c)).sort((a, b) => a.debut - b.debut) : []);
 
 function ficheCourant(c) {
   const figs = D.figures.get(c.id) || [];
@@ -4101,13 +4601,7 @@ function ficheCourant(c) {
   const cDoms = new Set(famsOf(c).map((x) => famDom(data.familles.get(x))));
   // Une civilisation n'a pas d'« idées » ni d'adversaires d'école : ses rubriques changent de nom.
   const civ = cDoms.size === 1 && cDoms.has('civilisations');
-  const tNear = Math.max(10, tolAt(c.debut));
-  // Contexte : les événements de ses domaines, les majeurs, et ceux qui ont eu lieu près de lui, civilisations comprises.
-  // Ceux de la politique, venus du monde entier, doivent toujours être majeurs ou proches.
-  const cZones = new Set(arr(c.lieux).filter(Boolean).flatMap((l) => { const z = zoneOf(l.pays); return z.length ? z : zoneOf(l.ville); }));
-  const close = (e) => { const z = D.evZones.get(e.id) || new Set(); return !z.size || !cZones.size || [...z].some((x) => cZones.has(x)); };
-  const here = (e) => (e.domaine !== 'politique' && cDoms.has(e.domaine)) || (e.domaine === 'civilisations' ? close(e) : evShared(e, cDoms) && (e.majeur || close(e)));
-  const near = Number.isFinite(c.debut) ? [...data.evenements.values()].filter((e) => Number.isFinite(e.debut) && here(e) && e.debut >= c.debut - tNear && e.debut <= c.debut + tNear / 2).sort((a, b) => a.debut - b.debut) : [];
+  const near = evNear(c);
   const whyOpp = (x) => (arr(c.oppositions).includes(x.id) && whyIn(c, x.id)) || (arr(x.oppositions).includes(c.id) ? whyIn(x, c.id) : '');
   const fams = famsOf(c).map((x) => data.familles.get(x)).filter(Boolean).sort((a, b) => (famDom(b) === ui.domain) - (famDom(a) === ui.domain));
   // Le graphe des personnes garde sa propre lignée : la fiche d'un courant y propose le graphe des courants.
@@ -4748,9 +5242,10 @@ function lectClean(x, coll, id) {
   const r = data[coll] && data[coll].get(id);
   return { coll, ref: id, nom: (r && nameOf(r)) || x.nom || id, ...o, maj: new Date().toISOString() };
 }
-// Enregistre un document du suivi : une lecture, ou les résultats du quiz sur une fiche. La page se met à jour tout de
+// Enregistre un document du suivi : une lecture, les résultats du quiz sur une fiche, ou un sujet écarté des suggestions. La page se met à jour tout de
 // suite ; l'écriture en cours prime sur les instantanés reçus jusqu'à ce que la base l'ait prise en compte.
-const lectParts = (k) => (QZ_ID.test(k) ? ['quiz', 'panel', 'parcours', 'filters'] : ['lect']);
+const lectSide = (k) => QZ_ID.test(k) || SG_ID.test(k); // à part des lectures : résultats du quiz, sujets écartés
+const lectParts = (k) => (lectSide(k) ? ['quiz', 'panel', 'parcours', 'filters'] : ['lect']);
 function lectPut(k, rec) {
   const ent = { rec, n: ++lect.seq, done: false };
   lect.pend.set(k, ent);
@@ -4973,18 +5468,18 @@ function noteFlush() {
 // Sur le web, elle ne contient que lui : les fiches y sont les mêmes pour tout le monde.
 function exportJson() {
   const lists = WEB ? [] : COLLS.map((c) => [c, [...data[c].values()].map((r) => { const { id, ...rest } = r; return { id, ...rest }; })]);
-  if (lectOn()) lists.push(['lectures', [...lectList(), ...qzList()].map(({ k, doc }) => ({ id: k, ...doc }))]);
+  if (lectOn()) lists.push(['lectures', [...lectList(), ...qzList(), ...sgList()].map(({ k, doc }) => ({ id: k, ...doc }))]);
   return `{\n${lists.map(([c, rs]) => `"${c}": [\n${rs.sort((a, b) => cmpFr(a.id, b.id)).map((r) => JSON.stringify(r)).join(',\n')}\n]`).join(',\n')}\n}\n`;
 }
 function openData() {
   const n = COLLS.reduce((s, c) => s + data[c].size, 0);
   const nl = lectOn() ? lectList().length : 0;
-  const nz = lectOn() ? qzList().length : 0;
+  const plus = lectOn() ? [[qzList(), (x) => `les résultats du quiz sur ${plural(x, 'fiche', 'fiches')}`], [sgList(), (x) => `${plural(x, 'sujet écarté', 'sujets écartés')} des suggestions`]].filter(([l]) => l.length).map(([l, f]) => f(l.length)) : [];
   // En lecture seule, le suivi de lecture s'importe encore, si on y a accès.
   const imp = !readOnly || lectOn();
   const has = `${plural(n, 'élément', 'éléments')} : ${plural(data.familles.size, 'famille', 'familles')}, ${plural(data.courants.size, 'courant', 'courants')}, ${plural(data.personnes.size, 'personne', 'personnes')}, ${plural(data.oeuvres.size, 'œuvre', 'œuvres')} et ${plural(data.evenements.size, 'événement', 'événements')}`;
   el.dlg.innerHTML = `<div class="dh"><h3>Données</h3><button type="button" class="x" data-dlg="close" aria-label="Fermer">×</button></div>
-<p>${WEB ? `L’atlas contient ${has}. Ses fiches sont en lecture seule sur cette page.` : `La base contient ${has}. Elle est enregistrée avec l’outil et vous suit sur tous vos appareils.`}</p>${lectOn() ? `<p>Votre suivi de lecture porte sur ${plural(nl, 'élément', 'éléments')}${nz ? `, avec les résultats du quiz sur ${plural(nz, 'fiche', 'fiches')}` : ''} ; ${WEB ? (WEB.ou ? WEB.ou() : 'il est enregistré dans ce navigateur, sur cet appareil seulement.') : 'il fait partie de l’export, sous « lectures ».'}</p>` : ''}
+<p>${WEB ? `L’atlas contient ${has}. Ses fiches sont en lecture seule sur cette page.` : `La base contient ${has}. Elle est enregistrée avec l’outil et vous suit sur tous vos appareils.`}</p>${lectOn() ? `<p>Votre suivi de lecture porte sur ${plural(nl, 'élément', 'éléments')}${plus.length ? `, avec ${sgEt(plus)}` : ''} ; ${WEB ? (WEB.ou ? WEB.ou() : 'il est enregistré dans ce navigateur, sur cet appareil seulement.') : 'il fait partie de l’export, sous « lectures ».'}</p>` : ''}
 <h4>Exporter${WEB ? ' mon suivi' : ''}</h4>
 <p>${WEB ? 'Copiez ce texte pour garder une sauvegarde, ou pour retrouver votre suivi sur un autre appareil.' : 'Copiez ce texte pour garder une sauvegarde ou retravailler les données ailleurs.'}</p>
 <textarea id="exp" rows="5" readonly aria-label="${WEB ? 'Suivi de lecture' : 'Données'} au format JSON"></textarea>
@@ -5030,6 +5525,8 @@ async function runImport(btn) {
         // « quiz--courants--ecole-classique » : les résultats du quiz sur cette fiche.
         const z = QZ_ID.exec(id);
         if (z) { const rec = qzClean(rest); if (rec) ops.push([coll, id, rec]); continue; }
+        // « ecarte--courants--ecole-classique » : un sujet écarté des suggestions.
+        if (SG_ID.test(id)) { const rec = sgClean(rest); if (rec) ops.push([coll, id, rec]); continue; }
         const m = /^(courants|personnes|oeuvres|evenements)--(.+)$/.exec(id);
         if (!m) { say(`Le suivi « ${id} » doit se nommer d’après sa collection, par exemple « courants--ecole-classique ».`); return; }
         const rec = lectClean(rest, m[1], m[2]);
@@ -5449,6 +5946,8 @@ function bind() {
     }
     const z = t.closest('[data-qz]');
     if (z && !z.closest('dialog')) { if (!qzTwice(z, e)) qzAct(z); return; }
+    const s = t.closest('[data-sg]');
+    if (s) { sgAct(s, e); return; }
     const la = t.closest('[data-la]');
     if (la && !la.closest('dialog')) { lectAct(la); return; }
     const a = t.closest('[data-act]');
@@ -5469,6 +5968,7 @@ function bind() {
   });
 
   qzBind();
+  el.parcours.addEventListener('change', (e) => { if (e.target.id === 'sgDom') sgDom(e.target.value); });
   el.q.addEventListener('input', () => { loadNames(); renderResults(); });
   el.q.addEventListener('focus', () => { loadNames(); if (el.q.value.trim().length >= 2) renderResults(); });
   el.q.addEventListener('keydown', (e) => {
@@ -5924,8 +6424,8 @@ function onLect(snap) {
     try { v = d.data(); } catch { v = null; }
     if (v && typeof v === 'object') m.set(d.id, v);
   }
-  // Quand seuls des résultats du quiz ont changé, les marques de lecture des autres vues restent bonnes.
-  const reads = (x) => stable(Object.fromEntries([...x].filter(([k]) => !QZ_ID.test(k))));
+  // Quand aucune lecture n'a changé (quiz, sujet écarté), les marques des autres vues restent bonnes.
+  const reads = (x) => stable(Object.fromEntries([...x].filter(([k]) => !lectSide(k))));
   const same = lect.ok === true && reads(lect.docs) === reads(m);
   lect.docs = m;
   // Une écriture terminée figure désormais dans l'instantané : elle ne prime plus.

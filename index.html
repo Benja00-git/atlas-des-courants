@@ -547,6 +547,33 @@ body.vr #doms,body.vr #fams,body.vr .filters>.frow:last-child,body.vr .legend,bo
 .pnote{margin:0 0 10px 4px;padding-left:12px;border-left:2px solid var(--line);font-size:14px;white-space:pre-line;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .pempty{max-width:68ch;margin:18px 0 0;font-size:16px}
 
+/* Suggestions, en tête du Parcours : une proposition à lire, une à approfondir, et ce qui les entoure */
+.sg{margin:26px 0 46px}
+.sgh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px}
+.sgh h3{margin:0;font:400 28px/1.1 var(--serif)}
+.sgh h3:focus{outline:0}
+.sgh select{max-width:100%}
+.sg>.hint{max-width:74ch;margin:6px 0 0}
+.sgg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:26px 36px;margin-top:18px}
+.sgc{min-width:0}
+.sg h4{margin:0 0 8px;color:var(--mute);font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.sgk{padding:15px 18px 16px;border-radius:16px;background:var(--soft)}
+.sgk p{margin:0;line-height:1.5}
+.sgk h5{margin:3px 0 8px;font:400 30px/1.14 var(--serif);text-wrap:balance;overflow-wrap:anywhere}
+.sgk .sgm{color:var(--mute);font-size:13px}
+.sgk .sgw{margin-bottom:7px}
+.sgk .acts{align-items:center;margin:14px 0 0}
+.sgk .items{margin-top:4px}
+.sgc .items{margin-top:8px}
+.sga{margin-top:22px}
+.sga .add{min-height:44px;margin-top:2px}
+.sga .items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 36px}
+.sgd{max-width:640px;margin-top:8px}
+.sgd .pi{flex-wrap:wrap}
+.sgd .pi>button:first-child{flex:1 1 170px}
+.sgd summary{display:flex;align-items:center;min-height:44px;font-weight:600;font-size:14px;cursor:pointer}
+.mlr .items{margin:2px 0 0}
+
 /* Quiz : comme le parcours, il remplace frise, coupe et tableau. Juste et faux se lisent à l'icône et au texte, pas à la seule couleur */
 .quiz{padding:30px var(--side) 44px}
 .quiz.on{padding-top:18px}
@@ -771,6 +798,8 @@ dialog input[type=file]{max-width:100%;margin:6px 0;font-size:15px}
       </div>
       <button id="prQz" type="button" class="btn" data-act="quiz" hidden>M’interroger</button>
     </div>
+    <p id="sgLive" class="vh" role="status"></p>
+    <div id="prSg"></div>
     <div id="prBody"></div>
   </section>
   <section id="quiz" class="quiz" aria-labelledby="qzT" hidden>
